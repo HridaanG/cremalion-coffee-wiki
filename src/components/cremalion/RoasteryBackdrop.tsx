@@ -4,6 +4,7 @@ export interface RoasteryZoneInfo {
 	floor: 1 | 2 | 3 | 4;
 	name: string;
 	shortName: string;
+	pillLabel: string;
 	rangeLabel: string;
 	agtronNote: string;
 	imagePath: string;
@@ -14,6 +15,7 @@ export const ROASTERY_ZONES: RoasteryZoneInfo[] = [
 		floor: 1,
 		name: 'Coal Bunker Basement',
 		shortName: 'F1 // COAL BUNKER',
+		pillLabel: 'F1 · Coal Bunker',
 		rangeLabel: '0–99 PTS',
 		agtronNote: 'Agtron < 40',
 		imagePath: '/art/zone-1-bunker.png',
@@ -22,6 +24,7 @@ export const ROASTERY_ZONES: RoasteryZoneInfo[] = [
 		floor: 2,
 		name: 'Sample Roasting Lab',
 		shortName: 'F2 // SAMPLE LAB',
+		pillLabel: 'F2 · Sample Lab',
 		rangeLabel: '100–249 PTS',
 		agtronNote: 'Agtron 45–65',
 		imagePath: '/art/zone-2-roastlab.png',
@@ -30,6 +33,7 @@ export const ROASTERY_ZONES: RoasteryZoneInfo[] = [
 		floor: 3,
 		name: 'Espresso & Cupping Bar',
 		shortName: 'F3 // ESPRESSO BAR',
+		pillLabel: 'F3 · Espresso Bar',
 		rangeLabel: '250–374 PTS',
 		agtronNote: 'Agtron 65–76',
 		imagePath: '/art/zone-3-cafebar.png',
@@ -38,6 +42,7 @@ export const ROASTERY_ZONES: RoasteryZoneInfo[] = [
 		floor: 4,
 		name: 'Nordic Skylight Brew Loft',
 		shortName: 'F4 // NORDIC LOFT',
+		pillLabel: 'F4 · Nordic Loft',
 		rangeLabel: '375–500 PTS',
 		agtronNote: 'Agtron 78–92',
 		imagePath: '/art/zone-4-loft.png',
@@ -77,8 +82,8 @@ interface Props {
 }
 
 /**
- * Full-screen pixel-art Cafe-Roastery background with 0.8s crossfades,
- * 14s subtle camera drift, and lightweight ambient pixel particles.
+ * Full-bleed pixel-art roastery stage with 0.8s zone crossfades, 14s subtle drift,
+ * edge vignetting, and lightweight ambient pixel particles (zero opaque sidebars).
  */
 export function RoasteryBackdrop({ score }: Props) {
 	const activeZone = getRoasteryZone(score);
@@ -86,100 +91,68 @@ export function RoasteryBackdrop({ score }: Props) {
 	const showEmberGlow = activeZone.floor <= 2;
 
 	return (
-		<>
-			<div
-				className="roastery-viewport"
-				aria-hidden="true"
-				data-zone={activeZone.floor}
-				data-zone-name={activeZone.name}
-			>
-				{/* 4 Layered Zone Plates with 0.8s crossfade + 14s subtle drift */}
-				<div className="roastery-drift-layer">
-					{ROASTERY_ZONES.map((zone) => {
-						const isActive = zone.floor === activeZone.floor;
-						return (
-							<img
-								key={zone.floor}
-								src={withBase(zone.imagePath)}
-								alt=""
-								className={`roastery-bg-plate ${isActive ? 'roastery-bg-plate--active' : ''}`}
-								loading="eager"
-								decoding="async"
-							/>
-						);
-					})}
-				</div>
+		<div
+			className="roastery-viewport"
+			aria-hidden="true"
+			data-zone={activeZone.floor}
+			data-zone-name={activeZone.name}
+		>
+			<div className="roastery-drift-layer">
+				{ROASTERY_ZONES.map((zone) => {
+					const isActive = zone.floor === activeZone.floor;
+					return (
+						<img
+							key={zone.floor}
+							src={withBase(zone.imagePath)}
+							alt=""
+							className={`roastery-bg-plate ${isActive ? 'roastery-bg-plate--active' : ''}`}
+							loading="eager"
+							decoding="async"
+						/>
+					);
+				})}
+			</div>
 
-				{/* Contrast Scrim for crisp console readability */}
-				<div className="roastery-scrim" />
+			{/* Subtle edge vignetting letting center artwork shine cleanly */}
+			<div className="roastery-vignette" />
 
-				{/* Lightweight Transparent Pixel-Particle Overlay */}
-				<div className="roastery-particles">
-					{/* Warm flickering lamp / ember glow */}
-					<div
-						className={`roastery-glow ${
-							showEmberGlow ? 'roastery-glow--ember' : 'roastery-glow--lamp'
-						}`}
+			{/* Lightweight transparent pixel-particle overlay */}
+			<div className="roastery-particles">
+				<div
+					className={`roastery-glow ${
+						showEmberGlow ? 'roastery-glow--ember' : 'roastery-glow--lamp'
+					}`}
+				/>
+
+				{STEAM_WISPS.map((w, i) => (
+					<span
+						key={`steam-${i}`}
+						className="pixel-steam-wisp"
+						style={{
+							left: w.left,
+							bottom: w.bottom,
+							width: `${w.size}px`,
+							height: `${w.size}px`,
+							animationDelay: w.delay,
+							animationDuration: w.dur,
+						}}
 					/>
+				))}
 
-					{/* Gently rising pixel steam wisps */}
-					{STEAM_WISPS.map((w, i) => (
+				{showDustMotes &&
+					DUST_MOTES.map((m, i) => (
 						<span
-							key={`steam-${i}`}
-							className="pixel-steam-wisp"
+							key={`mote-${i}`}
+							className="pixel-dust-mote"
 							style={{
-								left: w.left,
-								bottom: w.bottom,
-								width: `${w.size}px`,
-								height: `${w.size}px`,
-								animationDelay: w.delay,
-								animationDuration: w.dur,
+								left: m.left,
+								top: m.top,
+								animationDelay: m.delay,
+								animationDuration: m.dur,
 							}}
 						/>
 					))}
-
-					{/* Floating golden dust motes in Zone 3 & Zone 4 */}
-					{showDustMotes &&
-						DUST_MOTES.map((m, i) => (
-							<span
-								key={`mote-${i}`}
-								className="pixel-dust-mote"
-								style={{
-									left: m.left,
-									top: m.top,
-									animationDelay: m.delay,
-									animationDuration: m.dur,
-								}}
-							/>
-						))}
-				</div>
 			</div>
-
-			{/* Subtle Vertical Roastery Floor / Agtron Gauge pinned on right edge */}
-			<aside
-				className="roastery-gauge"
-				aria-label="Roastery Floor and Agtron Zone Gauge"
-			>
-				<div className="roastery-gauge__title">FLOOR</div>
-				{[...ROASTERY_ZONES].reverse().map((zone) => {
-					const active = zone.floor === activeZone.floor;
-					const unlocked =
-						score >=
-						(zone.floor === 1 ? 0 : zone.floor === 2 ? 100 : zone.floor === 3 ? 250 : 375);
-					return (
-						<div
-							key={zone.floor}
-							className={`roastery-gauge__step ${
-								active ? 'roastery-gauge__step--active' : ''
-							} ${unlocked ? 'roastery-gauge__step--unlocked' : ''}`}
-							title={`${zone.name} (${zone.rangeLabel})`}
-						>
-							<span className="roastery-gauge__fl">F{zone.floor}</span>
-							<span className="roastery-gauge__meta">{zone.agtronNote}</span>
-						</div>
-					);
-				})}
-			</aside>
-		</>
+		</div>
 	);
 }

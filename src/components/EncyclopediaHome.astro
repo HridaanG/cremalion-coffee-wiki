@@ -1,0 +1,414 @@
+---
+import { getCollection } from 'astro:content';
+import PixelSprite from './PixelSprite.astro';
+import { withBase } from '../lib/url';
+import type { WikiCategory } from '../lib/coffeeMeta';
+
+const allDocs = await getCollection('docs');
+const articles = allDocs.filter((doc) => {
+	const slug = doc.id.replace(/\/index$/, '');
+	return slug !== 'index' && slug !== 'play' && slug !== '404';
+});
+
+const categoryGroups: {
+	id: WikiCategory;
+	heading: string;
+	blurb: string;
+}[] = [
+	{
+		id: 'varietals',
+		heading: 'Varietals',
+		blurb: 'Botanical species, Ethiopian landraces, and heritage cultivars.',
+	},
+	{
+		id: 'processing',
+		heading: 'Processing',
+		blurb: 'Post-harvest fermentation, mucilage drying, and enzymatic methods.',
+	},
+	{
+		id: 'brewing',
+		heading: 'Brewing & Extraction',
+		blurb: 'Immersion pots, conical drippers, and zero-bypass percolation geometry.',
+	},
+	{
+		id: 'science',
+		heading: 'Water & Science',
+		blurb: 'Mineral hardness, bicarbonate alkalinity, and extraction chemistry.',
+	},
+	{
+		id: 'roasters',
+		heading: 'Roasters',
+		blurb: 'Independent micro-roasteries and featured technical profiles.',
+	},
+];
+
+const byCategory = Object.fromEntries(
+	categoryGroups.map((group) => [
+		group.id,
+		articles
+			.filter((a) => a.data.category === group.id)
+			.sort((a, b) => a.data.title.localeCompare(b.data.title)),
+	])
+) as Record<WikiCategory, typeof articles>;
+
+const featured =
+	articles.find((a) => a.id.replace(/\/index$/, '') === 'varietals/eugenioides') || articles[0];
+const featuredUrl = featured ? withBase(`/${featured.id.replace(/\/index$/, '')}/`) : withBase('/');
+
+const suggestEntryMailto = `mailto:compendium@cremalion.coffee?subject=${encodeURIComponent(
+	'[Coffee Compendium] New Wiki Entry Suggestion'
+)}&body=${encodeURIComponent(
+	`Title:\nCategory (varietals | processing | brewing | science | roasters):\nAliases:\nKey Specs (Origin / Altitude / Process / Ratio):\nField Notes & References:\n`
+)}`;
+---
+
+<div class="encyc-wrap">
+	<!-- Encyclopedia Welcome Masthead -->
+	<section class="encyc-masthead" aria-label="Encyclopedia Welcome">
+		<div class="encyc-masthead__top">
+			<span class="encyc-tag">SPECIALTY COFFEE COMPENDIUM // REFERENCE INDEX</span>
+			<span class="encyc-counts">
+				<strong>{articles.length}</strong> ARTICLES · <strong>{categoryGroups.length}</strong>{' '}
+				CATEGORIES
+			</span>
+		</div>
+
+		<h1 class="encyc-title">Welcome to the Specialty Coffee Compendium</h1>
+		<p class="encyc-lead">
+			An open, practical field encyclopedia covering botanical coffee varietals, post-harvest
+			fermentation chemistry, manual brewing geometry, water mineralization, and independent
+			roastery craft. Every entry cross-links into a verified reference graph.
+		</p>
+
+		<div class="encyc-actions">
+			<button type="button" class="pixel-btn" id="cr-home-search-trigger">
+				⌕ SEARCH COMPENDIUM [CTRL+K]
+			</button>
+			<a href={withBase('/varietals/arabica/')} class="pixel-btn pixel-btn--secondary">
+				START AT COFFEA ARABICA →
+			</a>
+		</div>
+	</section>
+
+	<!-- Featured Article Spotlight -->
+	{featured && (
+		<section class="encyc-featured" aria-label="Featured Article">
+			<div class="encyc-section-bar">
+				<span>★ FEATURED ARTICLE</span>
+				<span>{(featured.data.category || 'varietals').toUpperCase()}</span>
+			</div>
+			<div class="encyc-featured__body">
+				<div class="encyc-featured__icon">
+					<PixelSprite
+						category={(featured.data.category as WikiCategory) || 'varietals'}
+						size={52}
+						label="Featured article icon"
+					/>
+				</div>
+				<div class="encyc-featured__copy">
+					<h2 style="margin: 0 0 0.35rem;">
+						<a href={featuredUrl}>{featured.data.title}</a>
+					</h2>
+					<p style="margin: 0 0 0.75rem;">
+						{featured.data.description} — One of the two diploid wild ancestors of{' '}
+						<em>Coffea arabica</em>, prized in specialty cupping rooms for low caffeine content,
+						tiny cherries, and unmistakable marshmallow-like natural sweetness.
+					</p>
+					{featured.data.specs && (
+						<div class="encyc-featured__specs">
+							{Object.entries(featured.data.specs)
+								.slice(0, 4)
+								.map(([k, v]) => (
+									<span class="encyc-spec-pill">
+										<strong>{k}:</strong> {v}
+									</span>
+								))}
+						</div>
+					)}
+					<div style="margin-top: 0.85rem;">
+						<a href={featuredUrl} class="pixel-btn pixel-btn--teal pixel-btn--sm">
+							READ FULL ARTICLE →
+						</a>
+					</div>
+				</div>
+			</div>
+		</section>
+	)}
+
+	<!-- 2-Column Browse by Category Directory -->
+	<section aria-label="Browse by Category">
+		<div class="encyc-dir-header">
+			<h2 style="margin: 0;">Browse by Category</h2>
+			<span style="font-family: var(--cr-font-retro); font-size: 1.2rem; color: var(--cr-ink-muted);">
+				A–Z INDEXED FIELD ENTRIES
+			</span>
+		</div>
+
+		<div class="encyc-dir-grid">
+			{categoryGroups.map((group) => {
+				const list = byCategory[group.id] || [];
+				return (
+					<article class="encyc-cat-panel">
+						<header class="encyc-cat-panel__head">
+							<div style="display: flex; align-items: center; gap: 0.65rem;">
+								<PixelSprite category={group.id} size={32} label={`${group.heading} icon`} />
+								<div>
+									<h3 style="margin: 0; font-size: 0.95rem;">{group.heading}</h3>
+									<span class="encyc-cat-panel__sub">{group.blurb}</span>
+								</div>
+							</div>
+							<span class="encyc-count-pill">{list.length}</span>
+						</header>
+
+						<ul class="encyc-article-list">
+							{list.map((item) => {
+								const href = withBase(`/${item.id.replace(/\/index$/, '')}/`);
+								return (
+									<li>
+										<a href={href} class="encyc-article-link">
+											<span class="encyc-article-title">{item.data.title}</span>
+											{item.data.description && (
+												<span class="encyc-article-desc">{item.data.description}</span>
+											)}
+										</a>
+									</li>
+								);
+							})}
+						</ul>
+					</article>
+				);
+			})}
+		</div>
+	</section>
+
+	<!-- Footer Suggest a Wiki Entry Box -->
+	<section class="encyc-suggest-box" aria-label="Contribute to the Compendium">
+		<div>
+			<h3 style="margin: 0 0 0.25rem; font-size: 0.95rem;">
+				Help Expand the Specialty Coffee Compendium
+			</h3>
+			<p style="margin: 0; font-size: 0.92rem; color: var(--cr-ink-muted);">
+				Missing a cultivar, fermentation protocol, water mineralization recipe, or micro-roastery?
+				Send a structured field note for inclusion in the archive.
+			</p>
+		</div>
+		<a href={suggestEntryMailto} class="pixel-btn pixel-btn--secondary">
+			✉ SUGGEST A WIKI ENTRY
+		</a>
+	</section>
+</div>
+
+<script>
+	const trigger = document.getElementById('cr-home-search-trigger');
+	if (trigger) {
+		trigger.addEventListener('click', (event) => {
+			event.stopPropagation();
+			const openSearch = document.querySelector<HTMLButtonElement>(
+				'site-search button[data-open-modal]'
+			);
+			if (openSearch) {
+				openSearch.click();
+			} else {
+				window.dispatchEvent(new KeyboardEvent('keydown', { key: 'k', ctrlKey: true }));
+			}
+		});
+	}
+</script>
+
+<style>
+	.encyc-wrap {
+		display: flex;
+		flex-direction: column;
+		gap: 1.5rem;
+		padding-top: 0.5rem;
+	}
+	.encyc-masthead {
+		background: var(--cr-surface);
+		border: 3px solid var(--cr-ink);
+		box-shadow: 6px 6px 0 var(--cr-ink);
+		padding: 1.5rem;
+	}
+	.encyc-masthead__top {
+		display: flex;
+		flex-wrap: wrap;
+		justify-content: space-between;
+		align-items: center;
+		gap: 0.5rem;
+		border-bottom: 2px solid var(--cr-ink);
+		padding-bottom: 0.65rem;
+		margin-bottom: 0.9rem;
+	}
+	.encyc-tag {
+		font-family: var(--cr-font-display);
+		font-size: 0.7rem;
+		background: var(--cr-parchment);
+		border: 2px solid var(--cr-ink);
+		padding: 0.2rem 0.5rem;
+	}
+	.encyc-counts {
+		font-family: var(--cr-font-retro);
+		font-size: 1.25rem;
+		color: var(--cr-ink);
+	}
+	.encyc-title {
+		font-size: clamp(1.35rem, 2.8vw, 2.05rem);
+		line-height: 1.2;
+		margin: 0 0 0.7rem;
+	}
+	.encyc-lead {
+		margin: 0 0 1.2rem;
+		font-size: 0.98rem;
+		line-height: 1.7;
+		max-width: 72ch;
+	}
+	.encyc-actions {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.75rem;
+	}
+
+	.encyc-featured {
+		background: var(--cr-surface);
+		border: var(--cr-border);
+		box-shadow: var(--cr-shadow);
+	}
+	.encyc-section-bar {
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		background: var(--cr-parchment);
+		border-bottom: var(--cr-border);
+		padding: 0.6rem 1rem;
+		font-family: var(--cr-font-display);
+		font-size: 0.74rem;
+	}
+	.encyc-featured__body {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 1.15rem;
+		padding: 1.15rem;
+		align-items: flex-start;
+	}
+	.encyc-featured__icon {
+		background: var(--cr-parchment);
+		border: var(--cr-border);
+		padding: 0.65rem;
+		box-shadow: var(--cr-shadow-sm);
+	}
+	.encyc-featured__copy {
+		flex: 1;
+		min-width: 240px;
+	}
+	.encyc-featured__specs {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.45rem;
+	}
+	.encyc-spec-pill {
+		font-size: 0.82rem;
+		background: var(--cr-canvas);
+		border: 1px solid var(--cr-ink);
+		padding: 0.2rem 0.5rem;
+	}
+
+	.encyc-dir-header {
+		display: flex;
+		flex-wrap: wrap;
+		justify-content: space-between;
+		align-items: baseline;
+		gap: 0.5rem;
+		border-bottom: 3px solid var(--cr-ink);
+		padding-bottom: 0.45rem;
+		margin-bottom: 1rem;
+	}
+	.encyc-dir-grid {
+		display: grid;
+		grid-template-columns: 1fr;
+		gap: 1.15rem;
+	}
+	@media (min-width: 52rem) {
+		.encyc-dir-grid {
+			grid-template-columns: repeat(2, minmax(0, 1fr));
+		}
+	}
+
+	.encyc-cat-panel {
+		background: var(--cr-surface);
+		border: var(--cr-border);
+		box-shadow: var(--cr-shadow);
+		display: flex;
+		flex-direction: column;
+	}
+	.encyc-cat-panel__head {
+		display: flex;
+		justify-content: space-between;
+		align-items: flex-start;
+		gap: 0.75rem;
+		padding: 0.85rem 1rem;
+		background: var(--cr-parchment);
+		border-bottom: var(--cr-border);
+	}
+	.encyc-cat-panel__sub {
+		display: block;
+		font-size: 0.82rem;
+		line-height: 1.35;
+		color: var(--cr-ink-muted);
+		margin-top: 0.15rem;
+	}
+	.encyc-count-pill {
+		font-family: var(--cr-font-display);
+		font-size: 0.72rem;
+		background: var(--cr-surface);
+		border: var(--cr-border);
+		padding: 0.2rem 0.45rem;
+		flex-shrink: 0;
+	}
+
+	.encyc-article-list {
+		list-style: none;
+		margin: 0;
+		padding: 0.65rem 0.85rem;
+		display: flex;
+		flex-direction: column;
+		gap: 0.5rem;
+	}
+	.encyc-article-link {
+		display: block;
+		padding: 0.55rem 0.7rem;
+		background: var(--cr-canvas);
+		border: 1px solid #9f8a77;
+		text-decoration: none;
+		color: var(--cr-ink);
+	}
+	.encyc-article-link:hover {
+		background: var(--cr-teal-soft);
+		border: 1px solid var(--cr-ink);
+		box-shadow: var(--cr-shadow-sm);
+		transform: translate(-1px, -1px);
+	}
+	.encyc-article-title {
+		display: block;
+		font-family: var(--cr-font-display);
+		font-size: 0.82rem;
+		color: var(--cr-accent-dark);
+		margin-bottom: 0.15rem;
+	}
+	.encyc-article-desc {
+		display: block;
+		font-size: 0.84rem;
+		line-height: 1.45;
+		color: var(--cr-ink);
+	}
+
+	.encyc-suggest-box {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		justify-content: space-between;
+		gap: 1rem;
+		background: var(--cr-parchment);
+		border: var(--cr-border);
+		box-shadow: var(--cr-shadow);
+		padding: 1.1rem 1.25rem;
+	}
+</style>

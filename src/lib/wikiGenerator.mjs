@@ -197,10 +197,10 @@ export function generateWikiArtifacts(projectRoot = process.cwd()) {
 	}
 
 	for (const doc of parsedDocs) {
-		if (doc.slug === 'index') continue;
+		if (doc.slug === 'index' || doc.slug === 'play') continue;
 		const outgoingSlugs = extractInternalLinks(doc.body, doc.relPath, validSlugs);
 		for (const targetSlug of outgoingSlugs) {
-			if (targetSlug === doc.slug) continue;
+			if (targetSlug === doc.slug || targetSlug === 'play' || targetSlug === 'index') continue;
 			const list = backlinks[targetSlug];
 			if (!list.some((item) => item.slug === doc.slug)) {
 				list.push({
@@ -227,6 +227,7 @@ export function generateWikiArtifacts(projectRoot = process.cwd()) {
 		.filter(
 			(doc) =>
 				doc.slug !== 'index' &&
+				doc.slug !== 'play' &&
 				doc.data.roast_tier &&
 				typeof doc.data.roast_points === 'number' &&
 				Array.isArray(doc.data.prompts) &&

@@ -15,7 +15,7 @@ specs:
   Agtron Target: "84–92 (Ultralight)"
 ---
 
-**Coffea eugenioides** is not just a varietal—it is a separate botanical species and one of the two wild genetic parents (alongside *Coffea canephora*) that hybridized thousands of years ago to create [Arabica](/varietals/arabica/). With microscopic cherries, painfully low agricultural yields, and surreal zero-bitterness sweetness, *Eugenioides* is an undisputed **Ultralight (100 pts)** crown jewel.
+**Coffea eugenioides** is not just a varietal—it is a separate botanical species and one of the two wild genetic parents (alongside *Coffea canephora*) that hybridized thousands of years ago to create [Arabica](/varietals/arabica/). With microscopic cherries, low agricultural yields, and remarkably low natural bitterness, *Eugenioides* stands apart from all commercial cultivars.
 
 ## Why It Tastes Completely Different From Arabica
 

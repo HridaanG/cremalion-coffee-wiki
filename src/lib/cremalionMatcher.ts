@@ -52,7 +52,7 @@ function stripLeadingNoise(normalized: string): string {
 		.trim();
 }
 
-function levenshtein(a: string, b: string): number {
+export function levenshtein(a: string, b: string): number {
 	const m = a.length;
 	const n = b.length;
 	if (m === 0) return n;
@@ -93,17 +93,16 @@ function getCandidateTerms(entry: PoolEntry): { norm: string; isTitle: boolean }
 	return out;
 }
 
-function findBestEntryMatch(
+function findExactOrAliasMatch(
 	rawQuery: string,
 	candidates: PoolEntry[]
-): { entry: PoolEntry; matchType: 'exact' | 'alias' | 'fuzzy' } | null {
+): { entry: PoolEntry; matchType: 'exact' | 'alias' } | null {
 	const normQuery = normalizeTerm(rawQuery);
 	if (!normQuery) return null;
 	const strippedQuery = stripLeadingNoise(normQuery);
 	const compactQuery = compactTerm(normQuery);
 	const compactStripped = compactTerm(strippedQuery);
 
-	// 1. Exact or compact normalized match against title / slug / aliases
 	for (const entry of candidates) {
 		for (const cand of getCandidateTerms(entry)) {
 			if (
@@ -117,7 +116,6 @@ function findBestEntryMatch(
 		}
 	}
 
-	// 2. Unambiguous prefix or word-contained match for >= 4 character queries
 	if (normQuery.length >= 4) {
 		const tokenHits: PoolEntry[] = [];
 		for (const entry of candidates) {
@@ -134,28 +132,41 @@ function findBestEntryMatch(
 		}
 	}
 
-	// 3. Fuzzy typo tolerance (Levenshtein <= 1 for len >= 5, <= 2 for len >= 9)
-	if (compactQuery.length >= 5) {
-		let best: { entry: PoolEntry; dist: number } | null = null;
-		const maxDist = compactQuery.length >= 9 ? 2 : 1;
+	return null;
+}
 
-		for (const entry of candidates) {
-			for (const cand of getCandidateTerms(entry)) {
-				const cTerm = compactTerm(cand.norm);
-				if (Math.abs(cTerm.length - compactQuery.length) > maxDist) continue;
-				const dist = levenshtein(compactQuery, cTerm);
-				if (dist <= maxDist && (!best || dist < best.dist)) {
-					best = { entry, dist };
+function findFuzzyMatch(
+	rawQuery: string,
+	candidates: PoolEntry[]
+): { entry: PoolEntry; matchType: 'fuzzy' } | null {
+	const normQuery = normalizeTerm(rawQuery);
+	const compactQuery = compactTerm(normQuery);
+	const compactStripped = compactTerm(stripLeadingNoise(normQuery));
+	const probe = compactStripped.length >= 4 ? compactStripped : compactQuery;
+
+	if (probe.length < 4) return null;
+
+	// Allow up to 1 typo for 4-5 letter words, up to 2 typos for 6+ letter words
+	const maxDist = probe.length >= 6 ? 2 : 1;
+	let best: { entry: PoolEntry; dist: number; ratio: number } | null = null;
+
+	for (const entry of candidates) {
+		for (const cand of getCandidateTerms(entry)) {
+			const cTerm = compactTerm(cand.norm);
+			if (!cTerm) continue;
+			if (Math.abs(cTerm.length - probe.length) > maxDist) continue;
+			const dist = levenshtein(probe, cTerm);
+			const allowed = Math.min(maxDist, cTerm.length >= 6 ? 2 : 1);
+			if (dist <= allowed) {
+				const ratio = dist / Math.max(probe.length, cTerm.length);
+				if (!best || dist < best.dist || (dist === best.dist && ratio < best.ratio)) {
+					best = { entry, dist, ratio };
 				}
 			}
 		}
-
-		if (best) {
-			return { entry: best.entry, matchType: 'fuzzy' };
-		}
 	}
 
-	return null;
+	return best ? { entry: best.entry, matchType: 'fuzzy' } : null;
 }
 
 export function matchGuessForPrompt(
@@ -164,38 +175,26 @@ export function matchGuessForPrompt(
 	allEntries: PoolEntry[]
 ): MatchResult {
 	const promptEntries = allEntries.filter((e) => e.prompts.includes(promptId));
-	const inPrompt = findBestEntryMatch(rawQuery, promptEntries);
-	if (inPrompt) {
-		return { status: 'matched', entry: inPrompt.entry, matchType: inPrompt.matchType };
+
+	const exactInPrompt = findExactOrAliasMatch(rawQuery, promptEntries);
+	if (exactInPrompt) {
+		return { status: 'matched', entry: exactInPrompt.entry, matchType: exactInPrompt.matchType };
 	}
 
-	const elsewhere = findBestEntryMatch(rawQuery, allEntries);
-	if (elsewhere) {
-		return { status: 'wrong_prompt', entry: elsewhere.entry };
+	const fuzzyInPrompt = findFuzzyMatch(rawQuery, promptEntries);
+	if (fuzzyInPrompt) {
+		return { status: 'matched', entry: fuzzyInPrompt.entry, matchType: 'fuzzy' };
+	}
+
+	const exactElsewhere = findExactOrAliasMatch(rawQuery, allEntries);
+	if (exactElsewhere) {
+		return { status: 'wrong_prompt', entry: exactElsewhere.entry };
+	}
+
+	const fuzzyElsewhere = findFuzzyMatch(rawQuery, allEntries);
+	if (fuzzyElsewhere) {
+		return { status: 'wrong_prompt', entry: fuzzyElsewhere.entry };
 	}
 
 	return { status: 'unverified', query: rawQuery.trim() };
-}
-
-export function getPromptSuggestions(
-	rawQuery: string,
-	promptId: string,
-	allEntries: PoolEntry[]
-): PoolEntry[] {
-	const normQuery = normalizeTerm(rawQuery);
-	const promptEntries = allEntries.filter((e) => e.prompts.includes(promptId));
-
-	if (!normQuery) {
-		return [...promptEntries].sort((a, b) => a.title.localeCompare(b.title)).slice(0, 6);
-	}
-
-	return promptEntries
-		.filter((entry) => {
-			const haystacks = [entry.title, ...entry.aliases, entry.category].map(normalizeTerm);
-			return haystacks.some(
-				(h) => h.includes(normQuery) || compactTerm(h).includes(compactTerm(normQuery))
-			);
-		})
-		.sort((a, b) => a.title.localeCompare(b.title))
-		.slice(0, 6);
 }

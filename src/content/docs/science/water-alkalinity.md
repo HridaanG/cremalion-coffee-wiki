@@ -15,7 +15,7 @@ specs:
   Sweet Spot TDS: "75–120 ppm total dissolved minerals"
 ---
 
-Filter coffee is **98.5% water**. Even the rarest [Eugenioides](/varietals/eugenioides/) or double-[Washed](/processing/washed/) [SL28](/varietals/sl28/) will taste either battery-acid sharp or dead-flat chalk if your water chemistry is misaligned. Understanding the tug-of-war between **General Hardness (GH)** and **Alkalinity (KH)** earns a solid **City (60 pts)** score in *Cremalion*—and fixes 80% of home dial-in headaches!
+Filter coffee is **98.5% water**. Even the rarest [Eugenioides](/varietals/eugenioides/) or double-[Washed](/processing/washed/) [SL28](/varietals/sl28/) will taste either battery-acid sharp or dead-flat chalk if your water chemistry is misaligned. Understanding the tug-of-war between **General Hardness (GH)** and **Alkalinity (KH)** fixes 80% of home dial-in headaches!
 
 ## GH vs. KH Explained in 60 Seconds
 

@@ -12,8 +12,7 @@ const playHref = withBase('/play/');
 	<div class="sl-flex search-slot print:hidden"><Search /></div>
 	<div class="sl-flex print:hidden right-group">
 		<a href={playHref} class="pixel-btn pixel-btn--sm header-play-btn" aria-label="Play Cremalion">
-			<span class="play-btn-full">▶ PLAY CREMALION</span>
-			<span class="play-btn-short">▶ PLAY</span>
+			▶ Cremalion
 		</a>
 		<div class="sl-hidden md:sl-flex">
 			<ThemeSelect />
@@ -48,20 +47,6 @@ const playHref = withBase('/play/');
 	}
 	.header-play-btn {
 		white-space: nowrap;
-	}
-	.play-btn-short {
-		display: inline;
-	}
-	.play-btn-full {
-		display: none;
-	}
-	@media (min-width: 34rem) {
-		.play-btn-short {
-			display: none;
-		}
-		.play-btn-full {
-			display: inline;
-		}
 	}
 	@media (min-width: 50rem) {
 		.header {

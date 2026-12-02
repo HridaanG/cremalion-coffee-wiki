@@ -75,9 +75,9 @@ export default defineConfig({
 	integrations: [
 		cremalionSyncIntegration(),
 		starlight({
-			title: 'CREMALION',
+			title: 'COFFEE COMPENDIUM',
 			description:
-				'A 16-bit specialty coffee field compendium and playable roast-tier word game.',
+				'A 16-bit specialty coffee encyclopedia and playable Cremalion roast-tier trivia arcade.',
 			customCss: ['./src/styles/pixel-theme.css'],
 			head: [
 				{
@@ -109,65 +109,49 @@ export default defineConfig({
 				ThemeSelect: './src/components/starlight/ThemeSelect.astro',
 				SiteTitle: './src/components/starlight/SiteTitle.astro',
 				Header: './src/components/starlight/Header.astro',
-				Hero: './src/components/starlight/Hero.astro',
 				PageTitle: './src/components/starlight/PageTitle.astro',
 				Footer: './src/components/starlight/Footer.astro',
 				PageFrame: './src/components/starlight/PageFrame.astro',
 			},
 			sidebar: [
-				{
-					label: 'Arcade',
-					items: [
-						{
-							label: 'Play Cremalion',
-							link: '/play/',
-							badge: { text: '16-BIT', variant: 'tip' },
-						},
-						{ label: 'Compendium Home', slug: 'index' },
-					],
-				},
+				{ label: 'Encyclopedia Index', slug: 'index' },
 				{
 					label: 'Varietals',
 					items: [
-						{ slug: 'varietals/arabica', badge: { text: '10', variant: 'note' } },
-						{ slug: 'varietals/geisha', badge: { text: '15', variant: 'caution' } },
-						{ slug: 'varietals/bourbon', badge: { text: '30', variant: 'default' } },
-						{ slug: 'varietals/sl28', badge: { text: '60', variant: 'success' } },
-						{ slug: 'varietals/wush-wush', badge: { text: '85', variant: 'tip' } },
-						{ slug: 'varietals/eugenioides', badge: { text: '100', variant: 'tip' } },
+						{ slug: 'varietals/arabica' },
+						{ slug: 'varietals/bourbon' },
+						{ slug: 'varietals/eugenioides' },
+						{ slug: 'varietals/geisha' },
+						{ slug: 'varietals/sl28' },
+						{ slug: 'varietals/wush-wush' },
 					],
 				},
 				{
 					label: 'Processing',
 					items: [
-						{ slug: 'processing/washed', badge: { text: '10', variant: 'note' } },
-						{ slug: 'processing/honey-process', badge: { text: '30', variant: 'default' } },
-						{
-							slug: 'processing/anaerobic-fermentation',
-							badge: { text: '60', variant: 'success' },
-						},
-						{ slug: 'processing/thermal-shock', badge: { text: '85', variant: 'tip' } },
-						{ slug: 'processing/koji-fermentation', badge: { text: '100', variant: 'tip' } },
+						{ slug: 'processing/anaerobic-fermentation' },
+						{ slug: 'processing/honey-process' },
+						{ slug: 'processing/koji-fermentation' },
+						{ slug: 'processing/thermal-shock' },
+						{ slug: 'processing/washed' },
 					],
 				},
 				{
-					label: 'Brewing & Science',
+					label: 'Brewing & Extraction',
 					items: [
-						{ slug: 'brewing/french-press', badge: { text: '10', variant: 'note' } },
-						{ slug: 'brewing/chemex', badge: { text: '15', variant: 'caution' } },
-						{ slug: 'brewing/v60', badge: { text: '30', variant: 'default' } },
-						{ slug: 'science/water-alkalinity', badge: { text: '60', variant: 'success' } },
-						{ slug: 'brewing/tricolate', badge: { text: '85', variant: 'tip' } },
+						{ slug: 'brewing/chemex' },
+						{ slug: 'brewing/french-press' },
+						{ slug: 'brewing/tricolate' },
+						{ slug: 'brewing/v60' },
 					],
+				},
+				{
+					label: 'Water & Science',
+					items: [{ slug: 'science/water-alkalinity' }],
 				},
 				{
 					label: 'Roasters',
-					items: [
-						{
-							slug: 'roasters/sample-featured-roaster',
-							badge: { text: 'CRT', variant: 'tip' },
-						},
-					],
+					items: [{ slug: 'roasters/sample-featured-roaster' }],
 				},
 			],
 		}),

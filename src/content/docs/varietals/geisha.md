@@ -1,6 +1,6 @@
 ---
 title: "Geisha"
-description: "The bergamot-and-jasmine competition icon—and Cremalion's signature 'Too Clever' French/Vienna trap."
+description: "The bergamot-and-jasmine Ethiopian landrace popularized in Boquete, Panama for high floral clarity."
 category: "varietals"
 roast_tier: "French / Vienna"
 roast_points: 15
@@ -10,14 +10,14 @@ specs:
   Origin: "Bench Maji, Ethiopia → Boquete, Panama"
   Altitude: "1,650–2,100+ masl"
   Cup Profile: "Jasmine, bergamot, white peach, oolong"
-  Recommended Roast: "Nordic / Light (Agtron 75–82)"
+  Recommended Roast: "Light / High-Clarity (Agtron 75–82)"
   Optimal Ratio: "1:16.5 (V60 or Tricolate)"
-  Cremalion Trap: "Yes — French / Vienna (15 pts)"
+  Rest Window: "14–21 days off roast"
 ---
 
-Collected from the Gori Gesha forest in southwestern Ethiopia in 1931 and catapulted to fame by Hacienda Esmeralda in Boquete, Panama in 2004, **Geisha** (increasingly spelled *Gesha*) is the undisputed superstar of high-altitude [Arabica](/varietals/arabica/).
+Collected from the Gori Gesha forest in southwestern Ethiopia in 1931 and catapulted to fame by Hacienda Esmeralda in Boquete, Panama in 2004, **Geisha** (increasingly spelled *Gesha*) is one of the most celebrated cultivars of high-altitude [Arabica](/varietals/arabica/).
 
-> **Cremalion Trap Warning:** Because every coffee enthusiast immediately thinks of Geisha when asked for a "rare varietal," it lands squarely in the **French / Vienna (15 pts)** "Too Clever" tier. Reach for [Wush Wush](/varietals/wush-wush/) or [Eugenioides](/varietals/eugenioides/) if you want Nordic or Ultralight points!
+> **Agronomy Note:** Geisha trees exhibit a fragile root system and lower yields than standard commercial cultivars, requiring high elevation (>1,650 masl) and cool microclimates to develop their hallmark floral aromatics. Compare with fellow Ethiopian-lineage cultivars like [Wush Wush](/varietals/wush-wush/) or wild [Eugenioides](/varietals/eugenioides/).
 
 ## Why It Tastes Like Jasmine Tea
 

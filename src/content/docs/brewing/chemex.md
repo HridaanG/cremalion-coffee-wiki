@@ -1,6 +1,6 @@
 ---
 title: "Chemex"
-description: "Mid-century hourglass carafe with ultra-thick bonded paper filters—and Cremalion's 'Too Clever' French/Vienna brewer trap."
+description: "Mid-century hourglass carafe pairing borosilicate glass with thick bonded paper filters for tea-like clarity."
 category: "brewing"
 roast_tier: "French / Vienna"
 roast_points: 15
@@ -17,7 +17,7 @@ specs:
 
 Designed by German-born chemist Dr. Peter Schlumbohm in 1941 and enshrined in MoMA's permanent design collection, the **Chemex** pairs a borosilicate hourglass flask with proprietary bonded paper filters roughly 20–30% thicker than standard drip papers. Those heavy filters trap almost all diterpene oils and micro-fines, creating luminous, tea-like transparency.
 
-> **Cremalion Trap Warning:** Because every third-wave cafe poster features a wood-collar Chemex, guessing it triggers the **French / Vienna (15 pts)** "Too Clever" trap! Reach for a [Tricolate](/brewing/tricolate/) or dive into [Water Alkalinity](/science/water-alkalinity/) for real Nordic/City points.
+> **Paper Filtration Note:** Because Chemex bonded filters strip almost all coffee lipids, delicate floral coffees keep razor-sharp separation—while dense, high-extraction Nordic profiles often prefer zero-bypass extraction in a [Tricolate](/brewing/tricolate/) paired with calibrated [Water Alkalinity](/science/water-alkalinity/).
 
 ## Why Chemex Stalls (And How To Fix It)
 

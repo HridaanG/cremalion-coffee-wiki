@@ -1,3 +1,5 @@
+import type { RoastTier } from './coffeeMeta';
+
 /**
  * Pure Web Audio API 8-Bit Sound Engine (zero external audio files).
  * Safely degrades in headless/SSR/muted environments.
@@ -53,7 +55,7 @@ class SoundEngine {
 		duration: number,
 		type: OscillatorType,
 		delay = 0,
-		gainPeak = 0.08,
+		gainPeak = 0.075,
 		endFreq?: number
 	): void {
 		const ctx = this.ensureContext();
@@ -80,9 +82,31 @@ class SoundEngine {
 		osc.stop(start + duration + 0.01);
 	}
 
-	/** Subtle mechanical typewriter / Game Boy key tick */
+	/** Subtle mechanical typewriter key tick */
 	public playKeyTick(): void {
-		this.playTone(760, 0.025, 'square', 0, 0.028, 520);
+		this.playTone(760, 0.022, 'square', 0, 0.025, 520);
+	}
+
+	/** 1.6s ascending Roast & Scan sequence matching tier climax */
+	public playRoastScan(targetTier: RoastTier): void {
+		const tierSteps: RoastTier[] = [
+			'Coal',
+			'French / Vienna',
+			'Full City',
+			'City',
+			'Nordic',
+			'Ultralight',
+		];
+		const targetIdx = Math.max(0, tierSteps.indexOf(targetTier));
+		const scanNotes = [220, 277.18, 329.63, 440, 554.37, 659.25];
+
+		for (let i = 0; i <= targetIdx; i++) {
+			this.playTone(scanNotes[i], 0.12, 'square', i * 0.21, 0.045);
+		}
+		// Mechanical drum clicks during roast scan
+		for (let tick = 0; tick < 6; tick++) {
+			this.playTone(160 + tick * 25, 0.035, 'triangle', tick * 0.22 + 0.08, 0.03);
+		}
 	}
 
 	/** Descending low buzz for Coal (10) & French/Vienna (15) traps */
@@ -93,21 +117,27 @@ class SoundEngine {
 
 	/** Warm dual-tone chime for Full City (30) & City (60) hits */
 	public playGoodChime(): void {
-		this.playTone(523.25, 0.09, 'square', 0, 0.055); // C5
-		this.playTone(659.25, 0.16, 'triangle', 0.08, 0.08); // E5
+		this.playTone(523.25, 0.09, 'square', 0, 0.055);
+		this.playTone(659.25, 0.16, 'triangle', 0.08, 0.08);
 	}
 
 	/** Ascending chiptune arpeggio for Nordic (85) & Ultralight (100) gems */
 	public playRareArpeggio(): void {
-		const notes = [523.25, 659.25, 783.99, 1046.5, 1318.5]; // C5 E5 G5 C6 E6
+		const notes = [523.25, 659.25, 783.99, 1046.5, 1318.5];
 		notes.forEach((freq, idx) => {
-			this.playTone(freq, idx === notes.length - 1 ? 0.24 : 0.085, 'square', idx * 0.06, 0.06);
+			this.playTone(
+				freq,
+				idx === notes.length - 1 ? 0.24 : 0.085,
+				'square',
+				idx * 0.06,
+				0.06
+			);
 		});
 	}
 
 	/** Gentle muted error blip for unrecognized entries */
 	public playMissBlip(): void {
-		this.playTone(260, 0.08, 'triangle', 0, 0.05, 180);
+		this.playTone(240, 0.09, 'triangle', 0, 0.05, 165);
 	}
 
 	/** End-of-run 8-bit fanfare */

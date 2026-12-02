@@ -1,6 +1,6 @@
 ---
 title: "French Press"
-description: "Classic metal-mesh full-immersion brewer delivering heavy body—and Cremalion's universal Coal-tier brewer guess."
+description: "Classic metal-mesh full-immersion brewer delivering heavy body, suspended lipids, and velvety mouthfeel."
 category: "brewing"
 roast_tier: "Coal"
 roast_points: 10
@@ -15,9 +15,7 @@ specs:
   Mouthfeel: "Full, oily, suspended micro-fines"
 ---
 
-Patented in Milan in 1929 by Attilio Calimani, the **French Press** (*cafetière*) steeps ground coffee completely submerged in hot water before pressing a stainless-steel mesh filter downward. Because metal mesh passes aromatic coffee oils (*cafestol* and *kahweol*) along with fine sediment, it delivers heavy, tactile body impossible through paper filters.
-
-In *Cremalion*, **French Press** scores **Coal (10 pts)**—it sits in almost every kitchen cabinet, even though modern immersion technique can produce surprisingly clean specialty cups!
+Patented in Milan in 1929 by Attilio Calimani, the **French Press** (*cafetière*) steeps ground coffee completely submerged in hot water before pressing a stainless-steel mesh filter downward. Because metal mesh passes aromatic coffee oils (*cafestol* and *kahweol*) along with fine sediment, it delivers heavy, tactile body impossible through paper filters—and with careful decanting, it produces surprisingly clean specialty cups.
 
 ## Clean-Cup Field Protocol (No Mud)
 

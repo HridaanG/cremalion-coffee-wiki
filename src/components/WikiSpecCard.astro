@@ -1,22 +1,11 @@
 ---
-import PixelBean from './PixelBean.astro';
 import PixelSprite from './PixelSprite.astro';
-import {
-	CATEGORY_META,
-	ROAST_TIERS,
-	WEEKLY_PROMPTS,
-	type RoastTier,
-	type WikiCategory,
-} from '../lib/coffeeMeta';
-import { withBase } from '../lib/url';
+import { CATEGORY_META, type WikiCategory } from '../lib/coffeeMeta';
 
 interface Props {
 	title: string;
 	category?: WikiCategory;
-	roast_tier?: RoastTier;
-	roast_points?: number;
 	aliases?: string[];
-	prompts?: string[];
 	specs?: Record<string, string>;
 	sponsored?: boolean;
 	shop_url?: string;
@@ -26,25 +15,15 @@ interface Props {
 const {
 	title,
 	category,
-	roast_tier,
-	roast_points,
 	aliases = [],
-	prompts = [],
 	specs = {},
 	sponsored = false,
 	shop_url,
 	description,
 } = Astro.props;
 
-const tierMeta = roast_tier ? ROAST_TIERS[roast_tier] : undefined;
-const tierSlug = roast_tier ? roast_tier.toLowerCase().replace(/[^a-z0-9]+/g, '-') : 'full-city';
 const catMeta = category ? CATEGORY_META[category] : undefined;
 const specEntries = Object.entries(specs);
-const promptLabels = prompts.map((pid) => {
-	const found = WEEKLY_PROMPTS.find((p) => p.id === pid);
-	return found ? found.question : pid;
-});
-const playHref = withBase('/play/');
 ---
 
 {sponsored && (
@@ -83,30 +62,17 @@ const playHref = withBase('/play/');
 	</section>
 )}
 
-{(tierMeta || specEntries.length > 0) && (
-	<aside class="spec-card" aria-label="Entry Specifications and Cremalion Tier">
+{(catMeta || specEntries.length > 0 || aliases.length > 0) && (
+	<aside class="spec-card" aria-label="Technical Coffee Specifications">
 		<div class="spec-card__header">
 			<div class="spec-card__identity">
 				{category && <PixelSprite category={category} size={36} label={`${category} icon`} />}
-				{tierMeta && <PixelBean tier={tierMeta.tier} size={40} />}
 				<div>
-					{catMeta && <div class="spec-card__cat">{catMeta.shortLabel}</div>}
-					{tierMeta && (
-						<div class="spec-card__tier-note">
-							{tierMeta.agtron} · {tierMeta.tagline}
-						</div>
-					)}
+					{catMeta && <div class="spec-card__cat">ENCYCLOPEDIA // {catMeta.shortLabel}</div>}
+					{catMeta && <div class="spec-card__tier-note">{catMeta.description}</div>}
 				</div>
 			</div>
-
-			{tierMeta && (
-				<span class:list={['tier-badge', `tier-badge--${tierSlug}`]}>
-					<span>{tierMeta.emoji}</span>
-					<span>
-						{tierMeta.shortLabel} // {roast_points ?? tierMeta.points} PTS
-					</span>
-				</span>
-			)}
+			<span class="spec-card__ref-tag">FIELD SHEET</span>
 		</div>
 
 		{specEntries.length > 0 && (
@@ -120,23 +86,12 @@ const playHref = withBase('/play/');
 			</div>
 		)}
 
-		<div class="spec-card__footer">
-			<div>
-				{aliases.length > 0 && (
-					<div class="spec-card__aliases">
-						<strong>Aliases:</strong> {aliases.join(' · ')}
-					</div>
-				)}
-				{promptLabels.length > 0 && (
-					<div class="spec-card__aliases">
-						<strong>Cremalion Prompts:</strong> {promptLabels.join(' | ')}
-					</div>
-				)}
+		{aliases.length > 0 && (
+			<div class="spec-card__footer">
+				<div class="spec-card__aliases">
+					<strong>Also known as:</strong> {aliases.join(' · ')}
+				</div>
 			</div>
-
-			<a href={playHref} class="pixel-btn pixel-btn--sm">
-				Play Cremalion →
-			</a>
-		</div>
+		)}
 	</aside>
 )}

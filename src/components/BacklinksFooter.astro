@@ -1,6 +1,6 @@
 ---
 import backlinksMap from '../data/backlinks.json';
-import { ROAST_TIERS, type RoastTier } from '../lib/coffeeMeta';
+import { CATEGORY_META, type WikiCategory } from '../lib/coffeeMeta';
 import { withBase } from '../lib/url';
 
 interface BacklinkEntry {
@@ -8,8 +8,6 @@ interface BacklinkEntry {
 	url: string;
 	title: string;
 	category: string | null;
-	roast_tier: string | null;
-	roast_points: number | null;
 }
 
 const { entry, id } = Astro.locals.starlightRoute;
@@ -34,20 +32,17 @@ const yamlSuggestionTemplate = `---
 title: "${currentData.title}"
 description: "${currentData.description || ''}"
 category: "${currentData.category || 'varietals'}"
-roast_tier: "${currentData.roast_tier || 'City'}"
-roast_points: ${currentData.roast_points ?? 60}
 aliases: [${(currentData.aliases || []).map((a: string) => `"${a}"`).join(', ')}]
-prompts: [${(currentData.prompts || []).map((p: string) => `"${p}"`).join(', ')}]
 specs:
 ${specsLines}
 ---
 
 ## Proposed Field Note Update
-Describe your suggested brew spec, varietal history, or tasting correction here.
+Describe your suggested brew spec, varietal history, or sensory correction here.
 `;
 
 const mailtoHref = `mailto:compendium@cremalion.coffee?subject=${encodeURIComponent(
-	`[Cremalion Wiki Edit] ${currentData.title} (${normalizedSlug})`
+	`[Coffee Compendium Edit] ${currentData.title} (${normalizedSlug})`
 )}&body=${encodeURIComponent(yamlSuggestionTemplate)}`;
 ---
 
@@ -69,20 +64,19 @@ const mailtoHref = `mailto:compendium@cremalion.coffee?subject=${encodeURICompon
 		{backlinks.length > 0 ? (
 			<ul class="backlinks-list">
 				{backlinks.map((item) => {
-					const meta = item.roast_tier
-						? ROAST_TIERS[item.roast_tier as RoastTier]
-						: undefined;
+					const catLabel =
+						item.category && CATEGORY_META[item.category as WikiCategory]
+							? CATEGORY_META[item.category as WikiCategory].shortLabel
+							: 'ENTRY';
 					return (
 						<li class="backlinks-item">
 							<a href={withBase(item.url)}>
 								<span>{item.title}</span>
-								{meta && (
-									<span
-										style="font-family: var(--cr-font-retro); font-size: 1.05rem; white-space: nowrap;"
-									>
-										{meta.emoji} {item.roast_points ?? meta.points}
-									</span>
-								)}
+								<span
+									style="font-family: var(--cr-font-retro); font-size: 1rem; color: var(--cr-ink-muted); white-space: nowrap;"
+								>
+									{catLabel}
+								</span>
 							</a>
 						</li>
 					);
@@ -90,8 +84,8 @@ const mailtoHref = `mailto:compendium@cremalion.coffee?subject=${encodeURICompon
 			</ul>
 		) : (
 			<p class="backlinks-empty">
-				No other compendium entries reference this page yet. Link to{' '}
-				<code>/{normalizedSlug}/</code> in another entry to weave the knowledge graph!
+				No other compendium entries reference this article yet. Link to{' '}
+				<code>/{normalizedSlug}/</code> in another entry to expand the index.
 			</p>
 		)}
 
@@ -110,8 +104,8 @@ const mailtoHref = `mailto:compendium@cremalion.coffee?subject=${encodeURICompon
 			</div>
 			<div class="pixel-dialog__body">
 				<p style="margin: 0; font-size: 0.9rem;">
-					Cremalion is a static 16-bit compendium. Edit the pre-filled YAML block below,
-					then copy it or launch your email client with the draft attached.
+					Edit the pre-filled specification template below, then copy it or launch your email
+					client with the draft attached.
 				</p>
 				<label for="cr-edit-yaml" style="font-family: var(--cr-font-display); font-size: 0.72rem;">
 					YAML FRONTMATTER + FIELD NOTE DRAFT

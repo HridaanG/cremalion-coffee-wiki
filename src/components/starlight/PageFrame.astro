@@ -1,13 +1,15 @@
 ---
 import MobileMenuToggle from '@astrojs/starlight/components/MobileMenuToggle.astro';
 
-const { hasSidebar } = Astro.locals.starlightRoute;
+const { hasSidebar, entry, id } = Astro.locals.starlightRoute;
+const normalizedId = (id || entry.id || '').replace(/\/index$/, '');
+const isPlayPage = normalizedId === 'play';
 ---
 
-<div class="page sl-flex">
+<div class="page sl-flex" data-arcade={isPlayPage ? 'true' : undefined}>
 	<div class="crt-scanline-overlay" aria-hidden="true"></div>
-	<header class="header"><slot name="header" /></header>
-	{hasSidebar && (
+	{!isPlayPage && <header class="header"><slot name="header" /></header>}
+	{!isPlayPage && hasSidebar && (
 		<nav class="sidebar print:hidden" aria-label={Astro.locals.t('sidebarNav.accessibleLabel')}>
 			<MobileMenuToggle />
 			<script>
@@ -56,7 +58,7 @@ const { hasSidebar } = Astro.locals.starlightRoute;
 			border-bottom: 1px solid var(--sl-color-hairline-shade);
 			padding: var(--sl-nav-pad-y) var(--sl-nav-pad-x);
 			padding-inline-end: var(--sl-nav-pad-x);
-			background-color: var(--sl-color-bg-nav);
+			background-color: var(--cr-surface);
 		}
 		:global([data-has-sidebar]) .header {
 			padding-inline-end: calc(
@@ -93,6 +95,10 @@ const { hasSidebar } = Astro.locals.starlightRoute;
 		.main-frame {
 			padding-top: calc(var(--sl-nav-height) + var(--sl-mobile-toc-height));
 			padding-inline-start: var(--sl-content-inline-start);
+		}
+		.page[data-arcade='true'] .main-frame {
+			padding-top: 0;
+			padding-inline-start: 0;
 		}
 		@media (min-width: 50rem) {
 			:global([data-has-sidebar]) .header {

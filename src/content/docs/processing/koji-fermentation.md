@@ -17,7 +17,7 @@ specs:
 
 Adapted from Japanese sake, miso, and soy-sauce craft by roaster-researchers like Christopher Feran and Kaapo Paavolainen, **Koji Fermentation** inoculates coffee beans with *Aspergillus oryzae* spores under carefully controlled humidity and warmth. Unlike [Anaerobic Fermentation](/processing/anaerobic-fermentation/)—which feeds yeasts and bacteria on wet cherry sugars—koji enzymes (*amylase* and *protease*) directly convert complex starches and proteins inside the green seed into free simple sugars and sweet amino acids!
 
-## Why It Earns Ultralight (100 pts)
+## Roasting & Maillard Dynamics
 
 Because *Aspergillus oryzae* produces intense Maillard precursors during enzymatic growth, koji-fermented green beans roast **dramatically faster** than standard washed seeds. Roasters drop charge temperature 20–30 °C lower and finish with ultra-pale Agtron numbers to avoid scorching the surface sugars into acrid toast. Combined with [Eugenioides](/varietals/eugenioides/) or clean Kenyan lots, the result tastes like papaya cream, white chocolate, sake lees, and butterscotch—not sour wine.
 

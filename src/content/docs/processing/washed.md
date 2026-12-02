@@ -1,6 +1,6 @@
 ---
 title: "Washed Process"
-description: "Classic wet-mill fermentation stripping coffee mucilage cleanly for terroir transparency—and Cremalion's baseline Coal processing guess."
+description: "Classic wet-mill fermentation stripping coffee mucilage cleanly for terroir and varietal transparency."
 category: "processing"
 roast_tier: "Coal"
 roast_points: 10
@@ -15,9 +15,7 @@ specs:
   Defect Risk: "Over-ferment sourness / onion defect if tanks run hot"
 ---
 
-The **Washed Process** (also called Wet Process) removes both the cherry skin and fruit mucilage before the seed is dried. Depulped beans ferment in tanks (wet or dry fermentation) until enzymes break down the sticky pectin layer, after which clean channels wash the parchment spotless.
-
-In *Cremalion*, **Washed** scores **Coal (10 pts)**—it is the universal specialty baseline, even though executing a crystal-clean washed lot demands ruthless mill hygiene.
+The **Washed Process** (also called Wet Process) removes both the cherry skin and fruit mucilage before the seed is dried. Depulped beans ferment in tanks (wet or dry fermentation) until enzymes break down the sticky pectin layer, after which clean channels wash the parchment spotless. Executing a crystal-clean washed lot demands strict mill hygiene and careful water management.
 
 ## Why Roasters & Cuppers Revere Washed Lots
 

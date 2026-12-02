@@ -1,21 +1,22 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import rawPool from '../../data/cremalion-pool.json';
 import {
-	CATEGORY_META,
 	getRoastProfileTitle,
+	ROAST_TIER_ORDER,
 	ROAST_TIERS,
 	type RoastTier,
 } from '../../lib/coffeeMeta';
 import {
-	getPromptSuggestions,
 	matchGuessForPrompt,
 	type CremalionPoolData,
 	type PoolEntry,
 } from '../../lib/cremalionMatcher';
 import { soundEngine } from '../../lib/soundEngine';
 import { withBase } from '../../lib/url';
-import { PixelBean } from '../PixelBean';
 import { PixelSprite } from '../PixelSprite';
+import { PixelBean24 } from './PixelBean24';
+import { getRoasteryZone, RoasteryBackdrop } from './RoasteryBackdrop';
+import { SampleJars, type SampleJarEntry } from './SampleJars';
 
 const pool = rawPool as unknown as CremalionPoolData;
 
@@ -28,28 +29,13 @@ interface RoundOutcome {
 	skipped?: boolean;
 }
 
-function tierToMeterPercent(tier: RoastTier): number {
-	switch (tier) {
-		case 'Coal':
-			return 12;
-		case 'French / Vienna':
-			return 24;
-		case 'Full City':
-			return 44;
-		case 'City':
-			return 64;
-		case 'Nordic':
-			return 84;
-		case 'Ultralight':
-			return 100;
-	}
+function buildRoastSteps(targetTier: RoastTier): RoastTier[] {
+	const idx = Math.max(0, ROAST_TIER_ORDER.indexOf(targetTier));
+	if (idx === 0) return ['Coal', 'Coal'];
+	return ROAST_TIER_ORDER.slice(0, idx + 1);
 }
 
-function tierToColor(tier: RoastTier): string {
-	return ROAST_TIERS[tier]?.color || '#d96b27';
-}
-
-function playTierSound(tier: RoastTier): void {
+function playTierPayoff(tier: RoastTier): void {
 	if (tier === 'Coal' || tier === 'French / Vienna') {
 		soundEngine.playTrapBuzz();
 	} else if (tier === 'Nordic' || tier === 'Ultralight') {
@@ -65,29 +51,36 @@ export function CremalionGame() {
 
 	const [roundIndex, setRoundIndex] = useState(0);
 	const [input, setInput] = useState('');
-	const [casualMode, setCasualMode] = useState(true);
 	const [muted, setMuted] = useState(false);
-	const [activeSuggestionIdx, setActiveSuggestionIdx] = useState(-1);
 	const [outcomes, setOutcomes] = useState<RoundOutcome[]>([]);
-	const [currentResult, setCurrentResult] = useState<RoundOutcome | null>(null);
-	const [feedbackNotice, setFeedbackNotice] = useState<{
-		type: 'wrong_prompt' | 'unverified';
-		message: string;
-		wrongEntry?: PoolEntry;
-		query?: string;
-	} | null>(null);
+	const [unmatchedTerms, setUnmatchedTerms] = useState<{ term: string; promptId: string }[]>([]);
+	const [phase, setPhase] = useState<'input' | 'roasting' | 'revealed'>('input');
+	const [roastVisualTier, setRoastVisualTier] = useState<RoastTier>('Coal');
+	const [pendingReveal, setPendingReveal] = useState<RoundOutcome | null>(null);
+	const [shakeKey, setShakeKey] = useState(0);
+	const [errorMsg, setErrorMsg] = useState<string | null>(null);
 	const [copiedShare, setCopiedShare] = useState(false);
 	const [submitModalOpen, setSubmitModalOpen] = useState(false);
 	const [submitDraft, setSubmitDraft] = useState('');
 	const [copiedDraft, setCopiedDraft] = useState(false);
 
 	const inputRef = useRef<HTMLInputElement>(null);
+	const timersRef = useRef<number[]>([]);
+
+	const clearTimers = () => {
+		for (const id of timersRef.current) {
+			window.clearTimeout(id);
+			window.clearInterval(id);
+		}
+		timersRef.current = [];
+	};
 
 	useEffect(() => {
 		setMuted(soundEngine.isMuted());
+		return () => clearTimers();
 	}, []);
 
-	const isFinished = outcomes.length === prompts.length && currentResult === null;
+	const isFinished = outcomes.length === prompts.length && phase === 'input';
 	const currentPrompt = prompts[roundIndex];
 
 	const totalScore = useMemo(
@@ -95,23 +88,18 @@ export function CremalionGame() {
 		[outcomes]
 	);
 
-	const activeDisplayTier: RoastTier = useMemo(() => {
-		if (currentResult?.entry) return currentResult.entry.roast_tier;
-		const scored = outcomes.filter((o) => o.entry !== null);
-		if (scored.length === 0) return 'Full City';
-		const avg = totalScore / scored.length;
-		if (avg >= 90) return 'Ultralight';
-		if (avg >= 72) return 'Nordic';
-		if (avg >= 45) return 'City';
-		if (avg >= 22) return 'Full City';
-		if (avg >= 13) return 'French / Vienna';
-		return 'Coal';
-	}, [currentResult, outcomes, totalScore]);
+	const activeZone = useMemo(() => getRoasteryZone(totalScore), [totalScore]);
 
-	const suggestions = useMemo(() => {
-		if (!casualMode || !currentPrompt || currentResult || isFinished) return [];
-		return getPromptSuggestions(input, currentPrompt.id, entries);
-	}, [casualMode, currentPrompt, currentResult, isFinished, input, entries]);
+	const sampleJarItems: SampleJarEntry[] = useMemo(
+		() =>
+			outcomes.map((o, i) => ({
+				round: i + 1,
+				entry: o.entry,
+				points: o.points,
+				skipped: o.skipped,
+			})),
+		[outcomes]
+	);
 
 	const toggleMute = () => {
 		const next = !muted;
@@ -120,36 +108,61 @@ export function CremalionGame() {
 		if (!next) soundEngine.playKeyTick();
 	};
 
-	const openSubmitWikiModal = (term: string) => {
-		const slugBase =
-			term
-				.toLowerCase()
-				.replace(/[^a-z0-9]+/g, '-')
-				.replace(/^-|-$/g, '') || 'new-entry';
+	const openSubmitModal = (term: string, promptId: string) => {
 		const yaml = `---
 title: "${term}"
-description: "Community-submitted specialty coffee entry for Cremalion."
+description: "Suggested specialty coffee compendium entry."
 category: "varietals"
 roast_tier: "Nordic"
 roast_points: 85
 aliases: ["${term}"]
-prompts: ["${currentPrompt?.id || 'varietal'}"]
+prompts: ["${promptId}"]
 specs:
   Origin: "TBD"
   Profile: "TBD"
 ---
 
 ## Field Notes
-Suggested addition from Cremalion player run (${slugBase}).
+Nominated by a Cremalion player after Weekly Run #01.
 `;
 		setSubmitDraft(yaml);
 		setCopiedDraft(false);
 		setSubmitModalOpen(true);
 	};
 
-	const submitGuessText = (rawTerm: string) => {
-		if (!currentPrompt || currentResult || isFinished) return;
-		const trimmed = rawTerm.trim();
+	const startRoastReveal = (outcome: RoundOutcome) => {
+		clearTimers();
+		const targetEntry = outcome.entry!;
+		const steps = buildRoastSteps(targetEntry.roast_tier);
+		setErrorMsg(null);
+		setPendingReveal(outcome);
+		setRoastVisualTier(steps[0]);
+		setPhase('roasting');
+		soundEngine.playRoastScan(targetEntry.roast_tier);
+
+		const stepInterval = Math.max(180, Math.floor(1350 / steps.length));
+		steps.forEach((stepTier, idx) => {
+			if (idx === 0) return;
+			const tId = window.setTimeout(() => {
+				setRoastVisualTier(stepTier);
+			}, idx * stepInterval);
+			timersRef.current.push(tId);
+		});
+
+		const finishId = window.setTimeout(() => {
+			setRoastVisualTier(targetEntry.roast_tier);
+			playTierPayoff(targetEntry.roast_tier);
+			setOutcomes((prev) => [...prev, outcome]);
+			setPhase('revealed');
+		}, 1600);
+		timersRef.current.push(finishId);
+	};
+
+	const handleFormSubmit = (e: React.SyntheticEvent<HTMLFormElement>) => {
+		e.preventDefault();
+		if (!currentPrompt || phase !== 'input' || isFinished) return;
+
+		const trimmed = input.trim();
 		if (!trimmed) return;
 
 		const match = matchGuessForPrompt(trimmed, currentPrompt.id, entries);
@@ -162,45 +175,29 @@ Suggested addition from Cremalion player run (${slugBase}).
 				entry: match.entry,
 				points: match.entry.roast_points,
 			};
-			playTierSound(match.entry.roast_tier);
-			setFeedbackNotice(null);
-			setCurrentResult(outcome);
-			setOutcomes((prev) => [...prev, outcome]);
-			setActiveSuggestionIdx(-1);
+			startRoastReveal(outcome);
 			return;
 		}
 
-		if (match.status === 'wrong_prompt') {
-			soundEngine.playMissBlip();
-			setFeedbackNotice({
-				type: 'wrong_prompt',
-				message: `"${match.entry.title}" is in the compendium under ${CATEGORY_META[match.entry.category].label}, but it doesn't answer this prompt. Try another!`,
-				wrongEntry: match.entry,
-			});
-			return;
-		}
-
+		// Blind unrecognized or wrong-prompt term: subtle shake without spoiling answers
 		soundEngine.playMissBlip();
-		setFeedbackNotice({
-			type: 'unverified',
-			message: `"${trimmed}" isn't indexed in the Cremalion Compendium yet.`,
-			query: trimmed,
-		});
-	};
-
-	const handleFormSubmit = (e: React.SyntheticEvent<HTMLFormElement>) => {
-		e.preventDefault();
-		if (activeSuggestionIdx >= 0 && suggestions[activeSuggestionIdx]) {
-			const picked = suggestions[activeSuggestionIdx].title;
-			setInput(picked);
-			submitGuessText(picked);
-			return;
+		setShakeKey((k) => k + 1);
+		setErrorMsg(
+			match.status === 'wrong_prompt'
+				? 'Not in archive for this prompt — try another term or submit it after the run'
+				: 'Not in archive — try another term or submit it after the run'
+		);
+		if (match.status === 'unverified') {
+			setUnmatchedTerms((prev) =>
+				prev.some((x) => x.term.toLowerCase() === trimmed.toLowerCase())
+					? prev
+					: [...prev, { term: trimmed, promptId: currentPrompt.id }]
+			);
 		}
-		submitGuessText(input);
 	};
 
 	const handleSkipRound = () => {
-		if (!currentPrompt || currentResult || isFinished) return;
+		if (!currentPrompt || phase !== 'input' || isFinished) return;
 		const outcome: RoundOutcome = {
 			promptId: currentPrompt.id,
 			question: currentPrompt.question,
@@ -210,624 +207,466 @@ Suggested addition from Cremalion player run (${slugBase}).
 			skipped: true,
 		};
 		soundEngine.playMissBlip();
-		setFeedbackNotice(null);
-		setCurrentResult(outcome);
+		setErrorMsg(null);
+		setPendingReveal(outcome);
 		setOutcomes((prev) => [...prev, outcome]);
+		setPhase('revealed');
 	};
 
 	const handleNextPrompt = () => {
 		soundEngine.playKeyTick();
-		setCurrentResult(null);
-		setFeedbackNotice(null);
+		setPendingReveal(null);
+		setErrorMsg(null);
 		setInput('');
-		setActiveSuggestionIdx(-1);
+		setPhase('input');
 
 		if (roundIndex + 1 >= prompts.length) {
 			soundEngine.playVictoryFanfare();
 		} else {
 			setRoundIndex((i) => i + 1);
-			setTimeout(() => inputRef.current?.focus(), 20);
+			window.setTimeout(() => inputRef.current?.focus(), 25);
 		}
 	};
 
 	const handleRestart = () => {
+		clearTimers();
 		soundEngine.playKeyTick();
 		setRoundIndex(0);
 		setInput('');
 		setOutcomes([]);
-		setCurrentResult(null);
-		setFeedbackNotice(null);
+		setUnmatchedTerms([]);
+		setPendingReveal(null);
+		setErrorMsg(null);
 		setCopiedShare(false);
-		setActiveSuggestionIdx(-1);
-		setTimeout(() => inputRef.current?.focus(), 20);
+		setPhase('input');
+		window.setTimeout(() => inputRef.current?.focus(), 25);
 	};
 
 	const shareGridString = useMemo(() => {
 		const emojis = outcomes
 			.map((o) => (o.entry ? ROAST_TIERS[o.entry.roast_tier].emoji : '✖️'))
 			.join(' ');
-		return `CREMALION #01 — ${totalScore}/500 | ${emojis}`;
-	}, [outcomes, totalScore]);
+		return `CREMALION #01 — ${totalScore}/500 | ${emojis} | ${activeZone.shortName}`;
+	}, [outcomes, totalScore, activeZone.shortName]);
 
 	const copyShareGrid = async () => {
 		soundEngine.playKeyTick();
-		const text = `${shareGridString}\nPlay the 16-bit specialty coffee trivia compendium!`;
+		const text = `${shareGridString}\nPlay blind specialty coffee trivia: ${window.location.href}`;
 		try {
 			await navigator.clipboard.writeText(text);
 			setCopiedShare(true);
-			setTimeout(() => setCopiedShare(false), 2200);
+			window.setTimeout(() => setCopiedShare(false), 2200);
 		} catch {
-			// Fallback: ignore if clipboard unavailable
+			// Ignore if clipboard blocked
 		}
 	};
 
 	const profile = getRoastProfileTitle(totalScore);
-	const agtronFillPercent = isFinished
-		? Math.min(100, Math.max(8, Math.round((totalScore / 500) * 100)))
-		: tierToMeterPercent(activeDisplayTier);
+	const isHighTierBurst =
+		phase === 'revealed' &&
+		(pendingReveal?.entry?.roast_tier === 'Nordic' ||
+			pendingReveal?.entry?.roast_tier === 'Ultralight');
 
 	return (
-		<div className="cremalion-shell">
-			{/* Top Arcade Controls & HUD */}
-			<div
-				style={{
-					display: 'flex',
-					flexWrap: 'wrap',
-					alignItems: 'center',
-					justifyContent: 'space-between',
-					gap: '0.75rem',
-					marginBottom: '1rem',
-				}}
-			>
-				<div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem', alignItems: 'center' }}>
-					<span className="tier-badge tier-badge--nordic">WEEKLY RUN #01</span>
-					<button
-						type="button"
-						className={`pixel-btn pixel-btn--sm ${
-							casualMode ? 'pixel-btn--teal' : 'pixel-btn--secondary'
-						}`}
-						onClick={() => {
-							soundEngine.playKeyTick();
-							setCasualMode((m) => !m);
-						}}
-						title="Toggle autocomplete wiki hints"
-					>
-						{casualMode ? 'MODE: CASUAL (HINTS ON)' : 'MODE: HARDCORE BLIND'}
-					</button>
-					<button
-						type="button"
-						className="pixel-btn pixel-btn--secondary pixel-btn--sm"
-						onClick={toggleMute}
-						aria-pressed={muted}
-					>
-						{muted ? 'SFX: MUTED' : 'SFX: 8-BIT ON'}
-					</button>
-				</div>
+		<div className="cremalion-stage">
+			<RoasteryBackdrop score={totalScore} />
 
-				<a href={withBase('/')} className="pixel-btn pixel-btn--secondary pixel-btn--sm">
-					← BACK TO COMPENDIUM
-				</a>
-			</div>
-
-			{/* HUD Grid */}
-			<div className="cremalion-hud">
-				<div className="cremalion-hud__cell">
-					<span className="cremalion-hud__label">TOTAL SCORE</span>
-					<span className="cremalion-hud__value" data-testid="cremalion-score">
-						{totalScore} / 500
-					</span>
-				</div>
-				<div className="cremalion-hud__cell">
-					<span className="cremalion-hud__label">ROUND</span>
-					<span className="cremalion-hud__value">
-						{isFinished ? 'COMPLETE' : `${roundIndex + 1} / ${prompts.length}`}
-					</span>
-				</div>
-				<div
-					className="cremalion-hud__cell"
-					style={{ gridColumn: 'span 2', display: 'flex', alignItems: 'center', gap: '0.85rem' }}
-				>
-					<PixelBean tier={isFinished ? profile.tier : activeDisplayTier} size={44} />
-					<div style={{ flex: 1 }}>
-						<div
-							style={{
-								display: 'flex',
-								justifyContent: 'space-between',
-								fontFamily: 'var(--cr-font-display)',
-								fontSize: '0.66rem',
-								marginBottom: '0.3rem',
-							}}
-						>
-							<span>AGTRON ROAST THERMOMETER</span>
-							<span>
-								{isFinished
-									? profile.tier.toUpperCase()
-									: activeDisplayTier.toUpperCase()}
-							</span>
-						</div>
-						<div className="agtron-meter" role="progressbar" aria-valuenow={agtronFillPercent} aria-valuemin={0} aria-valuemax={100}>
-							<div
-								className="agtron-meter__fill"
-								style={{
-									width: `${agtronFillPercent}%`,
-									backgroundColor: tierToColor(isFinished ? profile.tier : activeDisplayTier),
-								}}
-							/>
-						</div>
-					</div>
-				</div>
-			</div>
-
-			{/* 5-Round Pip Bar */}
-			<div className="cremalion-pips" style={{ marginBottom: '1.15rem' }}>
-				{prompts.map((p, idx) => {
-					const done = outcomes[idx];
-					const isCurrent = !isFinished && idx === roundIndex && !currentResult;
-					return (
-						<div
-							key={p.id}
-							className={`cremalion-pip ${isCurrent ? 'cremalion-pip--current' : ''}`}
-						>
-							<span>R{idx + 1}:</span>
-							{done ? (
-								done.entry ? (
-									<span>
-										{ROAST_TIERS[done.entry.roast_tier].emoji} {done.points}
-									</span>
-								) : (
-									<span>✖️ 0</span>
-								)
-							) : (
-								<span>{isCurrent ? '▶' : '·'}</span>
-							)}
-						</div>
-					);
-				})}
-			</div>
-
-			{/* Active Prompt or Round Reveal */}
-			{!isFinished && currentPrompt && (
-				<section className="cremalion-prompt-card" aria-live="polite">
-					<div
-						style={{
-							display: 'flex',
-							justifyContent: 'space-between',
-							alignItems: 'center',
-							flexWrap: 'wrap',
-							gap: '0.5rem',
-						}}
-					>
-						<span className="tier-badge tier-badge--full-city">
-							PROMPT {roundIndex + 1} OF {prompts.length}
-						</span>
-						<span style={{ fontFamily: 'var(--cr-font-retro)', fontSize: '1.15rem' }}>
-							GOAL: AVOID COAL (10) &amp; FRENCH/VIENNA TRAPS (15)
+			<div className="cremalion-foreground">
+				{/* Full-Screen Arcade Top Bar */}
+				<header className="arcade-topbar">
+					<div className="arcade-topbar__left">
+						<a href={withBase('/')} className="pixel-btn pixel-btn--secondary pixel-btn--sm">
+							← Back to Wiki
+						</a>
+						<span className="arcade-zone-pill" data-testid="roastery-zone-pill">
+							{activeZone.shortName} · {activeZone.name.toUpperCase()}
 						</span>
 					</div>
 
-					<h2 className="cremalion-prompt-text">{currentPrompt.question}</h2>
-					<p style={{ margin: '0 0 1rem', fontSize: '0.92rem', color: 'var(--cr-ink-muted)' }}>
-						{currentPrompt.hint}
-					</p>
+					<div className="arcade-topbar__right">
+						<div className="arcade-score-pill" data-testid="cremalion-score">
+							SCORE: <strong>{totalScore}</strong> / 500
+						</div>
+						<button
+							type="button"
+							className="pixel-btn pixel-btn--secondary pixel-btn--sm"
+							onClick={toggleMute}
+							aria-pressed={muted}
+						>
+							{muted ? 'SFX: OFF' : 'SFX: 8-BIT'}
+						</button>
+					</div>
+				</header>
 
-					{!currentResult ? (
-						<div>
-							<form
-								onSubmit={handleFormSubmit}
-								style={{ display: 'flex', flexWrap: 'wrap', gap: '0.65rem' }}
-							>
-								<div style={{ flex: 1, minWidth: '220px' }}>
-									<input
-										ref={inputRef}
-										type="text"
-										className="pixel-input"
-										value={input}
-										placeholder={
-											casualMode
-												? 'Type a coffee term or pick a suggestion...'
-												: 'Hardcore Blind Mode — type from memory...'
-										}
-										aria-label="Enter your specialty coffee answer"
-										autoComplete="off"
-										onChange={(e) => {
-											soundEngine.playKeyTick();
-											setInput(e.target.value);
-											setFeedbackNotice(null);
-											setActiveSuggestionIdx(-1);
-										}}
-										onKeyDown={(e) => {
-											if (!casualMode || suggestions.length === 0) return;
-											if (e.key === 'ArrowDown') {
-												e.preventDefault();
-												setActiveSuggestionIdx((prev) =>
-													Math.min(suggestions.length - 1, prev + 1)
-												);
-											} else if (e.key === 'ArrowUp') {
-												e.preventDefault();
-												setActiveSuggestionIdx((prev) => Math.max(-1, prev - 1));
-											} else if (e.key === 'Escape') {
-												setActiveSuggestionIdx(-1);
-											}
-										}}
-									/>
+				{/* Central Arcade Playfield */}
+				<main className="arcade-center">
+					{!isFinished && currentPrompt && (
+						<section className="arcade-console" aria-live="polite">
+							<div className="arcade-console__head">
+								<span className="tier-badge tier-badge--full-city">
+									SHOT {roundIndex + 1} OF {prompts.length}
+								</span>
+								<span className="arcade-console__mode">BLIND ROAST TERMINAL</span>
+							</div>
 
-									{casualMode && suggestions.length > 0 && (
-										<div
-											className="cremalion-suggestions"
-											role="listbox"
-											aria-label="Matching wiki entries"
-										>
-											{suggestions.map((sug, idx) => (
-												<button
-													key={sug.slug}
-													type="button"
-													role="option"
-													aria-selected={idx === activeSuggestionIdx}
-													className={`cremalion-suggestion-btn ${
-														idx === activeSuggestionIdx
-															? 'cremalion-suggestion-btn--active'
-															: ''
-													}`}
-													onClick={() => {
-														setInput(sug.title);
-														submitGuessText(sug.title);
-													}}
-												>
-													<span>{sug.title}</span>
-													<span
-														style={{
-															fontFamily: 'var(--cr-font-display)',
-															fontSize: '0.64rem',
-															color: 'var(--cr-ink-muted)',
-														}}
-													>
-														{CATEGORY_META[sug.category].shortLabel}
-													</span>
-												</button>
-											))}
+							<h1 className="arcade-prompt">{currentPrompt.question}</h1>
+							<p className="arcade-hint">{currentPrompt.hint}</p>
+
+							{phase === 'input' && (
+								<div key={shakeKey} className={errorMsg ? 'cr-shake' : ''}>
+									<form onSubmit={handleFormSubmit} className="arcade-terminal-form">
+										<div className="arcade-terminal-input-wrap">
+											<span className="arcade-terminal-caret" aria-hidden="true">
+												&gt;_
+											</span>
+											<input
+												ref={inputRef}
+												type="text"
+												className="arcade-terminal-input"
+												value={input}
+												placeholder="Type from memory..."
+												aria-label="Enter specialty coffee answer from memory"
+												autoComplete="off"
+												autoCorrect="off"
+												spellCheck={false}
+												autoFocus
+												onChange={(e) => {
+													soundEngine.playKeyTick();
+													setInput(e.target.value);
+													if (errorMsg) setErrorMsg(null);
+												}}
+											/>
+										</div>
+										<button type="submit" className="pixel-btn">
+											PULL SHOT
+										</button>
+									</form>
+
+									{errorMsg && (
+										<div className="arcade-error-banner" role="alert">
+											<span>{errorMsg}</span>
+											<button
+												type="button"
+												className="pixel-btn pixel-btn--secondary pixel-btn--sm"
+												onClick={handleSkipRound}
+											>
+												SKIP SHOT →
+											</button>
 										</div>
 									)}
 								</div>
+							)}
 
-								<button type="submit" className="pixel-btn" style={{ alignSelf: 'flex-start' }}>
-									SUBMIT ROAST →
-								</button>
-							</form>
+							{/* 1.6s Roast & Scan Sequence + Tier Reveal */}
+							{(phase === 'roasting' || phase === 'revealed') && pendingReveal && (
+								<div className="roast-reveal-stage">
+									{pendingReveal.entry ? (
+										<div className="roast-reveal-grid">
+											{/* Drum Roaster + 24x24 Bean Visualizer */}
+											<div
+												className={`roast-drum-box ${
+													isHighTierBurst ? 'roast-drum-box--burst' : ''
+												}`}
+											>
+												<PixelBean24
+													tier={roastVisualTier}
+													size={96}
+													roasting={phase === 'roasting'}
+													burst={isHighTierBurst}
+												/>
 
-							{feedbackNotice && (
-								<div
-									className="pixel-panel pixel-panel--parchment"
-									style={{ marginTop: '1rem' }}
-								>
-									<p style={{ margin: '0 0 0.75rem', fontWeight: 600 }}>
-										{feedbackNotice.message}
-									</p>
-									<div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.6rem' }}>
-										{feedbackNotice.type === 'wrong_prompt' && feedbackNotice.wrongEntry && (
-											<a
-												href={withBase(feedbackNotice.wrongEntry.url)}
-												className="pixel-btn pixel-btn--secondary pixel-btn--sm"
-											>
-												VIEW {feedbackNotice.wrongEntry.title.toUpperCase()} ENTRY ↗
-											</a>
-										)}
-										{feedbackNotice.type === 'unverified' && feedbackNotice.query && (
-											<button
-												type="button"
-												className="pixel-btn pixel-btn--teal pixel-btn--sm"
-												onClick={() => openSubmitWikiModal(feedbackNotice.query!)}
-											>
-												✎ SUBMIT TO WIKI
+												{/* Spinning drum paddles & gas flames SVG */}
+												<svg
+													viewBox="0 0 96 28"
+													width="144"
+													height="42"
+													shapeRendering="crispEdges"
+													className="pixel-svg"
+													aria-hidden="true"
+												>
+													<rect x="8" y="2" width="80" height="16" fill="#2c1a12" />
+													<rect x="12" y="4" width="72" height="12" fill="#4a2f22" />
+													{/* Spinning paddles */}
+													<g
+														className={
+															phase === 'roasting'
+																? 'drum-paddles drum-paddles--spinning'
+																: 'drum-paddles'
+														}
+													>
+														<rect x="20" y="6" width="8" height="8" fill="#d96b27" />
+														<rect x="44" y="6" width="8" height="8" fill="#e6a82e" />
+														<rect x="68" y="6" width="8" height="8" fill="#d96b27" />
+													</g>
+													{/* Flickering burner flames */}
+													{[18, 32, 46, 60, 74].map((fx, i) => (
+														<g key={`fl-${i}`} className="roastery-flame">
+															<rect x={fx} y="20" width="6" height="5" fill="#2a9d8f" />
+															<rect x={fx + 1} y="18" width="4" height="4" fill="#ffd166" />
+														</g>
+													))}
+												</svg>
+
+												<div className="roast-scan-readout">
+													{phase === 'roasting'
+														? `ROASTING & SCANNING... [${roastVisualTier.toUpperCase()}]`
+														: `${ROAST_TIERS[pendingReveal.entry.roast_tier].agtron} LOCKED`}
+												</div>
+											</div>
+
+											{/* Revealed Card Copy */}
+											<div className="roast-reveal-info">
+												{phase === 'roasting' ? (
+													<div>
+														<span className="tier-badge tier-badge--full-city">
+															ANALYZING SAMPLE...
+														</span>
+														<h2 style={{ margin: '0.65rem 0 0.35rem' }}>
+															Evaluating &ldquo;{pendingReveal.guessText}&rdquo;
+														</h2>
+														<p style={{ margin: 0 }}>
+															Spinning sample drum, measuring Agtron reflectance, and
+															mapping roast tier...
+														</p>
+													</div>
+												) : (
+													<div>
+														<div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem', alignItems: 'center' }}>
+															<span
+																className={`tier-badge tier-badge--${pendingReveal.entry.roast_tier
+																	.toLowerCase()
+																	.replace(/[^a-z0-9]+/g, '-')}`}
+															>
+																{ROAST_TIERS[pendingReveal.entry.roast_tier].emoji}{' '}
+																{ROAST_TIERS[pendingReveal.entry.roast_tier].shortLabel} // +
+																{pendingReveal.points} PTS
+															</span>
+															{ROAST_TIERS[pendingReveal.entry.roast_tier].isTrap && (
+																<span className="arcade-trap-note">
+																	★ &quot;TOO CLEVER&quot; TRAP!
+																</span>
+															)}
+															{(pendingReveal.entry.roast_tier === 'Nordic' ||
+																pendingReveal.entry.roast_tier === 'Ultralight') && (
+																<span className="arcade-gem-note">
+																	★ HIGH-AGTRON GEM!
+																</span>
+															)}
+														</div>
+
+														<h2 style={{ margin: '0.6rem 0 0.25rem' }}>
+															<a href={withBase(pendingReveal.entry.url)}>
+																{pendingReveal.entry.title} ↗
+															</a>
+														</h2>
+														<p style={{ margin: '0 0 0.9rem', fontSize: '0.92rem' }}>
+															{pendingReveal.entry.summary}
+														</p>
+
+														<button
+															type="button"
+															className="pixel-btn"
+															onClick={handleNextPrompt}
+														>
+															{roundIndex + 1 >= prompts.length
+																? 'OPEN CUPPING SHEET →'
+																: 'NEXT PROMPT →'}
+														</button>
+													</div>
+												)}
+											</div>
+										</div>
+									) : (
+										<div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', alignItems: 'center', gap: '1rem' }}>
+											<div>
+												<span className="tier-badge tier-badge--coal">EMPTY JAR // +0 PTS</span>
+												<h2 style={{ margin: '0.5rem 0 0.25rem' }}>Shot Skipped</h2>
+												<p style={{ margin: 0, fontSize: '0.92rem' }}>
+													All valid archive answers will appear on your Post-Game Cupping Sheet.
+												</p>
+											</div>
+											<button type="button" className="pixel-btn" onClick={handleNextPrompt}>
+												{roundIndex + 1 >= prompts.length
+													? 'OPEN CUPPING SHEET →'
+													: 'NEXT PROMPT →'}
 											</button>
-										)}
+										</div>
+									)}
+								</div>
+							)}
+						</section>
+					)}
+
+					{/* Post-Game Cupping Sheet */}
+					{isFinished && (
+						<section className="cupping-sheet" aria-label="Post-Game Cupping Sheet">
+							<div className="cupping-sheet__hero">
+								<div style={{ display: 'flex', alignItems: 'center', gap: '1rem', flexWrap: 'wrap' }}>
+									<PixelBean24 tier={profile.tier} size={88} burst={profile.tier === 'Ultralight' || profile.tier === 'Nordic'} />
+									<div>
+										<span
+											className={`tier-badge tier-badge--${profile.tier
+												.toLowerCase()
+												.replace(/[^a-z0-9]+/g, '-')}`}
+										>
+											CUPPING SHEET // {activeZone.shortName}
+										</span>
+										<h1 style={{ margin: '0.45rem 0 0.2rem', fontSize: 'clamp(1.3rem, 2.5vw, 1.85rem)' }}>
+											{profile.title}
+										</h1>
+										<div style={{ fontFamily: 'var(--cr-font-retro)', fontSize: '2.1rem', lineHeight: 1 }}>
+											{totalScore} / 500 PTS
+										</div>
+										<p style={{ margin: '0.35rem 0 0', fontSize: '0.9rem' }}>
+											{profile.note}
+										</p>
+									</div>
+								</div>
+
+								<div className="pixel-panel pixel-panel--parchment" style={{ minWidth: '250px' }}>
+									<div style={{ fontFamily: 'var(--cr-font-display)', fontSize: '0.7rem', marginBottom: '0.4rem' }}>
+										SHAREABLE ROAST GRID
+									</div>
+									<pre className="cupping-share-pre">{shareGridString}</pre>
+									<div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem' }}>
+										<button
+											type="button"
+											className="pixel-btn pixel-btn--teal pixel-btn--sm"
+											onClick={copyShareGrid}
+										>
+											{copiedShare ? '✓ COPIED SHARE GRID!' : 'Copy Share Grid'}
+										</button>
 										<button
 											type="button"
 											className="pixel-btn pixel-btn--secondary pixel-btn--sm"
-											onClick={handleSkipRound}
+											onClick={handleRestart}
 										>
-											SKIP ROUND (0 PTS)
+											↻ PLAY AGAIN
 										</button>
 									</div>
 								</div>
-							)}
-						</div>
-					) : (
-						<div className="pixel-panel pixel-panel--parchment" style={{ marginTop: '0.85rem' }}>
-							{currentResult.entry ? (
-								<div
-									style={{
-										display: 'flex',
-										flexWrap: 'wrap',
-										gap: '1rem',
-										alignItems: 'center',
-										justifyContent: 'space-between',
-									}}
-								>
-									<div style={{ display: 'flex', gap: '0.9rem', alignItems: 'center', flex: 1 }}>
-										<PixelBean tier={currentResult.entry.roast_tier} size={56} />
-										<div>
-											<div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem', alignItems: 'center' }}>
-												<span
-													className={`tier-badge tier-badge--${currentResult.entry.roast_tier
-														.toLowerCase()
-														.replace(/[^a-z0-9]+/g, '-')}`}
-												>
-													{ROAST_TIERS[currentResult.entry.roast_tier].emoji}{' '}
-													{ROAST_TIERS[currentResult.entry.roast_tier].shortLabel} // +
-													{currentResult.points} PTS
-												</span>
-												{ROAST_TIERS[currentResult.entry.roast_tier].isTrap && (
-													<span style={{ fontFamily: 'var(--cr-font-retro)', fontSize: '1.2rem', color: '#7d4b2d' }}>
-														★ &quot;TOO CLEVER&quot; TRAP TRIGGERED!
-													</span>
-												)}
-											</div>
-
-											<h3 style={{ margin: '0.5rem 0 0.25rem' }}>
-												<a href={withBase(currentResult.entry.url)}>
-													{currentResult.entry.title} ↗
-												</a>
-											</h3>
-											<p style={{ margin: 0, fontSize: '0.9rem' }}>
-												{currentResult.entry.summary}
-											</p>
-										</div>
-									</div>
-
-									<button type="button" className="pixel-btn" onClick={handleNextPrompt}>
-										{roundIndex + 1 >= prompts.length
-											? 'REVEAL FINAL ROAST →'
-											: 'NEXT PROMPT →'}
-									</button>
-								</div>
-							) : (
-								<div
-									style={{
-										display: 'flex',
-										flexWrap: 'wrap',
-										gap: '1rem',
-										alignItems: 'center',
-										justifyContent: 'space-between',
-									}}
-								>
-									<div>
-										<strong>Round Skipped — +0 PTS</strong>
-										<p style={{ margin: '0.25rem 0 0', fontSize: '0.9rem' }}>
-											All valid compendium answers will be revealed at the end of the run.
-										</p>
-									</div>
-									<button type="button" className="pixel-btn" onClick={handleNextPrompt}>
-										{roundIndex + 1 >= prompts.length
-											? 'REVEAL FINAL ROAST →'
-											: 'NEXT PROMPT →'}
-									</button>
-								</div>
-							)}
-						</div>
-					)}
-				</section>
-			)}
-
-			{/* Post-Game Roast Reveal & Answer Sheet */}
-			{isFinished && (
-				<section aria-label="Post-Game Roast Reveal">
-					<div
-						className="cremalion-prompt-card"
-						style={{
-							display: 'grid',
-							gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))',
-							gap: '1.25rem',
-							alignItems: 'center',
-						}}
-					>
-						<div style={{ display: 'flex', alignItems: 'center', gap: '1rem' }}>
-							<PixelBean tier={profile.tier} size={68} />
-							<div>
-								<span
-									className={`tier-badge tier-badge--${profile.tier
-										.toLowerCase()
-										.replace(/[^a-z0-9]+/g, '-')}`}
-								>
-									ROAST PROFILE UNLOCKED
-								</span>
-								<h2 style={{ margin: '0.45rem 0 0.25rem' }}>{profile.title}</h2>
-								<div
-									style={{
-										fontFamily: 'var(--cr-font-retro)',
-										fontSize: '2.1rem',
-										lineHeight: 1,
-									}}
-								>
-									{totalScore} / 500 PTS
-								</div>
-								<p style={{ margin: '0.4rem 0 0', fontSize: '0.9rem' }}>{profile.note}</p>
 							</div>
-						</div>
 
-						<div className="pixel-panel pixel-panel--parchment">
-							<div
-								style={{
-									fontFamily: 'var(--cr-font-display)',
-									fontSize: '0.72rem',
-									marginBottom: '0.4rem',
-								}}
-							>
-								SHAREABLE RUN CARD
-							</div>
-							<pre
-								style={{
-									margin: '0 0 0.75rem',
-									padding: '0.65rem',
-									background: 'var(--cr-surface)',
-									border: 'var(--cr-border)',
-									fontFamily: 'var(--cr-font-body)',
-									fontSize: '0.88rem',
-									whiteSpace: 'pre-wrap',
-								}}
-							>
-								{shareGridString}
-							</pre>
-							<div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.55rem' }}>
-								<button type="button" className="pixel-btn pixel-btn--teal" onClick={copyShareGrid}>
-									{copiedShare ? '✓ COPIED SHARE GRID!' : 'COPY SHARE GRID'}
-								</button>
-								<button
-									type="button"
-									className="pixel-btn pixel-btn--secondary"
-									onClick={handleRestart}
-								>
-									↻ PLAY AGAIN
-								</button>
-							</div>
-						</div>
-					</div>
-
-					<h2 style={{ marginTop: '1.75rem' }}>Post-Game Answer Sheet &amp; Missed Ultralight Gems</h2>
-					<div style={{ display: 'flex', flexDirection: 'column', gap: '1rem', marginTop: '0.85rem' }}>
-						{outcomes.map((outcome, idx) => {
-							const validAnswers = entries
-								.filter((e) => e.prompts.includes(outcome.promptId))
-								.sort((a, b) => b.roast_points - a.roast_points);
-
-							return (
-								<div key={outcome.promptId} className="pixel-panel">
-									<div
-										style={{
-											display: 'flex',
-											flexWrap: 'wrap',
-											justifyContent: 'space-between',
-											gap: '0.5rem',
-											borderBottom: 'var(--cr-border)',
-											paddingBottom: '0.6rem',
-											marginBottom: '0.85rem',
-										}}
-									>
-										<div>
-											<span
-												style={{
-													fontFamily: 'var(--cr-font-display)',
-													fontSize: '0.72rem',
-													color: 'var(--cr-ink-muted)',
-												}}
+							{unmatchedTerms.length > 0 && (
+								<div className="pixel-panel pixel-panel--parchment" style={{ marginBottom: '1rem' }}>
+									<strong style={{ fontFamily: 'var(--cr-font-display)', fontSize: '0.76rem' }}>
+										UNINDEXED TERMS YOU ENTERED
+									</strong>
+									<div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem', marginTop: '0.55rem' }}>
+										{unmatchedTerms.map((item) => (
+											<button
+												key={item.term}
+												type="button"
+												className="pixel-btn pixel-btn--secondary pixel-btn--sm"
+												onClick={() => openSubmitModal(item.term, item.promptId)}
 											>
-												ROUND {idx + 1} // {outcome.question}
-											</span>
-											<div style={{ marginTop: '0.25rem', fontWeight: 700 }}>
-												Your Pick:{' '}
-												{outcome.entry ? (
-													<a href={withBase(outcome.entry.url)}>
-														{outcome.entry.title} ({outcome.entry.roast_tier}, +{outcome.points} pts) ↗
-													</a>
-												) : (
-													<span>{outcome.guessText} (+0 pts)</span>
-												)}
-											</div>
-										</div>
-									</div>
-
-									<div
-										style={{
-											display: 'grid',
-											gridTemplateColumns: 'repeat(auto-fill, minmax(210px, 1fr))',
-											gap: '0.55rem',
-										}}
-									>
-										{validAnswers.map((ans) => {
-											const isPlayerPick = outcome.entry?.slug === ans.slug;
-											const isMissedGem =
-												!isPlayerPick &&
-												(ans.roast_tier === 'Ultralight' || ans.roast_tier === 'Nordic');
-											const meta = ROAST_TIERS[ans.roast_tier];
-											return (
-												<a
-													key={ans.slug}
-													href={withBase(ans.url)}
-													style={{
-														display: 'flex',
-														alignItems: 'center',
-														justifyContent: 'space-between',
-														gap: '0.5rem',
-														padding: '0.55rem 0.7rem',
-														textDecoration: 'none',
-														color: 'var(--cr-ink)',
-														border: isPlayerPick
-															? '2px solid #2c1a12'
-															: isMissedGem
-															? '2px dashed #2a9d8f'
-															: '1px solid #8a6c5c',
-														background: isPlayerPick
-															? '#f9dcc7'
-															: isMissedGem
-															? '#d5f2ed'
-															: 'var(--cr-canvas)',
-														boxShadow: isPlayerPick ? 'var(--cr-shadow-sm)' : 'none',
-													}}
-												>
-													<span style={{ display: 'flex', alignItems: 'center', gap: '0.45rem' }}>
-														<PixelSprite category={ans.category} size={20} />
-														<span style={{ fontWeight: 700, fontSize: '0.88rem' }}>
-															{ans.title}
-															{isMissedGem && (
-																<span
-																	style={{
-																		display: 'block',
-																		fontFamily: 'var(--cr-font-display)',
-																		fontSize: '0.58rem',
-																		color: '#1b7a70',
-																	}}
-																>
-																	★ MISSED {meta.shortLabel} GEM
-																</span>
-															)}
-														</span>
-													</span>
-													<span
-														style={{
-															fontFamily: 'var(--cr-font-retro)',
-															fontSize: '1.15rem',
-															whiteSpace: 'nowrap',
-														}}
-													>
-														{meta.emoji} {ans.roast_points}
-													</span>
-												</a>
-											);
-										})}
+												✎ Submit &ldquo;{item.term}&rdquo; to Wiki
+											</button>
+										))}
 									</div>
 								</div>
-							);
-						})}
-					</div>
-				</section>
-			)}
+							)}
 
-			{/* Unverified Guess -> Submit to Wiki Modal */}
+							<h2 style={{ margin: '0 0 0.75rem', fontSize: '1.05rem' }}>
+								Full Answer Sheet &amp; Missed Ultralight Gems
+							</h2>
+
+							<div style={{ display: 'flex', flexDirection: 'column', gap: '0.9rem' }}>
+								{outcomes.map((outcome, idx) => {
+									const validAnswers = entries
+										.filter((e) => e.prompts.includes(outcome.promptId))
+										.sort((a, b) => b.roast_points - a.roast_points);
+
+									return (
+										<div key={outcome.promptId} className="pixel-panel">
+											<div className="cupping-round-head">
+												<span className="cupping-round-q">
+													SHOT {idx + 1} // {outcome.question}
+												</span>
+												<div style={{ fontWeight: 700, marginTop: '0.2rem' }}>
+													Your Pick:{' '}
+													{outcome.entry ? (
+														<a href={withBase(outcome.entry.url)}>
+															{outcome.entry.title} ({outcome.entry.roast_tier}, +{outcome.points} pts) ↗
+														</a>
+													) : (
+														<span>{outcome.guessText} (+0 pts)</span>
+													)}
+												</div>
+											</div>
+
+											<div className="cupping-answers-grid">
+												{validAnswers.map((ans) => {
+													const isPlayerPick = outcome.entry?.slug === ans.slug;
+													const isMissedUltralight =
+														!isPlayerPick && ans.roast_tier === 'Ultralight';
+													const isMissedNordic =
+														!isPlayerPick && ans.roast_tier === 'Nordic';
+													const meta = ROAST_TIERS[ans.roast_tier];
+													return (
+														<a
+															key={ans.slug}
+															href={withBase(ans.url)}
+															className={`cupping-answer-card ${
+																isPlayerPick
+																	? 'cupping-answer-card--picked'
+																	: isMissedUltralight
+																	? 'cupping-answer-card--gem'
+																	: ''
+															}`}
+														>
+															<span style={{ display: 'flex', alignItems: 'center', gap: '0.45rem' }}>
+																<PixelSprite category={ans.category} size={20} />
+																<span>
+																	<strong>{ans.title}</strong>
+																	{isMissedUltralight && (
+																		<span className="cupping-gem-tag">
+																			★ MISSED ULTRALIGHT GEM
+																		</span>
+																	)}
+																	{isMissedNordic && (
+																		<span className="cupping-nordic-tag">
+																			★ MISSED NORDIC GEM
+																		</span>
+																	)}
+																</span>
+															</span>
+															<span className="cupping-pts-tag">
+																{meta.emoji} {ans.roast_points}
+															</span>
+														</a>
+													);
+												})}
+											</div>
+										</div>
+									);
+								})}
+							</div>
+						</section>
+					)}
+				</main>
+
+				{/* Bottom 5 Sample Jars Bar */}
+				<footer className="arcade-bottom-jars">
+					<SampleJars items={sampleJarItems} currentRound={roundIndex} totalRounds={prompts.length} />
+				</footer>
+			</div>
+
+			{/* Post-Run Wiki Submission Modal */}
 			{submitModalOpen && (
 				<div
 					role="dialog"
 					aria-modal="true"
-					aria-label="Submit new entry to Cremalion Wiki"
-					style={{
-						position: 'fixed',
-						inset: 0,
-						zIndex: 1000,
-						background: 'rgba(44, 26, 18, 0.65)',
-						display: 'flex',
-						alignItems: 'center',
-						justifyContent: 'center',
-						padding: '1rem',
-					}}
+					aria-label="Submit entry to Specialty Coffee Compendium"
+					className="arcade-modal-backdrop"
 					onClick={(e) => {
 						if (e.target === e.currentTarget) setSubmitModalOpen(false);
 					}}
 				>
-					<div
-						className="pixel-panel"
-						style={{ maxWidth: '620px', width: '100%', padding: 0 }}
-					>
+					<div className="pixel-panel" style={{ maxWidth: '620px', width: '100%', padding: 0 }}>
 						<div className="pixel-dialog__head">
 							<strong style={{ fontFamily: 'var(--cr-font-display)', fontSize: '0.82rem' }}>
-								SUBMIT MISSING TERM TO WIKI
+								SUBMIT MISSING TERM TO ARCHIVE
 							</strong>
 							<button
 								type="button"
@@ -839,12 +678,12 @@ Suggested addition from Cremalion player run (${slugBase}).
 						</div>
 						<div className="pixel-dialog__body">
 							<p style={{ margin: 0, fontSize: '0.9rem' }}>
-								Copy or email this formatted YAML entry to nominate it for the next weekly
-								compendium update:
+								Copy or email this YAML entry to propose adding it to the Specialty Coffee
+								Compendium:
 							</p>
 							<textarea
 								className="pixel-textarea"
-								rows={12}
+								rows={11}
 								value={submitDraft}
 								onChange={(e) => setSubmitDraft(e.target.value)}
 							/>
@@ -856,7 +695,7 @@ Suggested addition from Cremalion player run (${slugBase}).
 										try {
 											await navigator.clipboard.writeText(submitDraft);
 											setCopiedDraft(true);
-											setTimeout(() => setCopiedDraft(false), 1800);
+											window.setTimeout(() => setCopiedDraft(false), 1800);
 										} catch {
 											// ignore
 										}
@@ -866,11 +705,11 @@ Suggested addition from Cremalion player run (${slugBase}).
 								</button>
 								<a
 									href={`mailto:compendium@cremalion.coffee?subject=${encodeURIComponent(
-										'[Cremalion Submission] New Coffee Entry'
+										'[Cremalion Archive Submission]'
 									)}&body=${encodeURIComponent(submitDraft)}`}
 									className="pixel-btn"
 								>
-									EMAIL SUBMISSION ✉
+									EMAIL ENTRY ✉
 								</a>
 							</div>
 						</div>

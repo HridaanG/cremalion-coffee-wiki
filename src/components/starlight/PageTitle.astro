@@ -2,37 +2,38 @@
 import WikiSpecCard from '../WikiSpecCard.astro';
 
 const PAGE_TITLE_ID = '_top';
-const { entry } = Astro.locals.starlightRoute;
+const { entry, id } = Astro.locals.starlightRoute;
+const normalizedId = (id || entry.id || '').replace(/\/index$/, '');
+const isPlayPage = normalizedId === 'play';
+
 const {
 	title,
 	category,
-	roast_tier,
-	roast_points,
 	aliases,
-	prompts,
 	specs,
 	sponsored,
 	shop_url,
 	description,
 } = entry.data;
 
-const showSpecCard = Boolean(roast_tier || specs || sponsored);
+const showSpecCard = !isPlayPage && Boolean(specs || sponsored || category);
 ---
 
-<h1 id={PAGE_TITLE_ID}>{title}</h1>
-{showSpecCard && (
-	<WikiSpecCard
-		title={title}
-		category={category}
-		roast_tier={roast_tier}
-		roast_points={roast_points}
-		aliases={aliases}
-		prompts={prompts}
-		specs={specs}
-		sponsored={sponsored}
-		shop_url={shop_url}
-		description={description}
-	/>
+{!isPlayPage && (
+	<>
+		<h1 id={PAGE_TITLE_ID}>{title}</h1>
+		{showSpecCard && (
+			<WikiSpecCard
+				title={title}
+				category={category}
+				aliases={aliases}
+				specs={specs}
+				sponsored={sponsored}
+				shop_url={shop_url}
+				description={description}
+			/>
+		)}
+	</>
 )}
 
 <style>

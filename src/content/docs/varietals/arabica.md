@@ -1,6 +1,6 @@
 ---
 title: "Arabica"
-description: "Coffea arabica — the tetraploid commercial backbone of specialty coffee, and the ultimate Coal-tier obvious guess."
+description: "Coffea arabica — the tetraploid botanical species forming the commercial and specialty foundation of coffee cultivation."
 category: "varietals"
 roast_tier: "Coal"
 roast_points: 10
@@ -15,9 +15,7 @@ specs:
   Agtron Sweet Spot: "45–75 depending on cultivar"
 ---
 
-*Coffea arabica* accounts for roughly 60% of global coffee production and virtually 100% of competition-grade specialty lots. Genetically, it is an allotetraploid natural hybrid between *Coffea canephora* (Robusta) and the ultra-rare parent species [Eugenioides](/varietals/eugenioides/).
-
-In *Cremalion*, naming **Arabica** scores **Coal (10 pts)**—it is the first thing anyone writes on a trivia card, even though every cultivar from [Bourbon](/varietals/bourbon/) to [Geisha](/varietals/geisha/) lives under the *Arabica* umbrella.
+*Coffea arabica* accounts for roughly 60% of global coffee production and virtually 100% of competition-grade specialty lots. Genetically, it is an allotetraploid natural hybrid between *Coffea canephora* (Robusta) and the diploid wild parent species [Eugenioides](/varietals/eugenioides/). Virtually every celebrated specialty cultivar from [Bourbon](/varietals/bourbon/) to [Geisha](/varietals/geisha/) belongs to the *C. arabica* species.
 
 ## Field Notes & Botanical Context
 

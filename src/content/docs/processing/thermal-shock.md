@@ -19,7 +19,7 @@ Pioneered in Cauca, Colombia by Diego Bermúdez (Finca El Paraíso), **Thermal S
 
 ## Sensory Fingerprint
 
-Thermal Shock sits at **Nordic (85 pts)** in *Cremalion* because it requires closed-loop bioreactors, chilled water infrastructure, and multi-stage drying dehumidifiers. On the cupping table, Thermal Shock lots—especially [Wush Wush](/varietals/wush-wush/) and Pink Bourbon featured by [Sample Featured Roaster](/roasters/sample-featured-roaster/)—display unmistakable strawberry milkshake, peach ring, lychee, and clean herbal mint aromatics without the muddy funk of sloppy naturals.
+Thermal Shock sits at the cutting edge of modern post-harvest processing because it requires closed-loop bioreactors, chilled water infrastructure, and multi-stage drying dehumidifiers. On the cupping table, Thermal Shock lots—especially [Wush Wush](/varietals/wush-wush/) and Pink Bourbon featured by [Sample Featured Roaster](/roasters/sample-featured-roaster/)—display unmistakable strawberry milkshake, peach ring, lychee, and clean herbal mint aromatics without the muddy funk of sloppy naturals.
 
 ## Brewing Field Notes
 

@@ -15,7 +15,7 @@ specs:
   Agtron Target: "74–82 (Nordic Light)"
 ---
 
-Named after the small town of Wushwush in Ethiopia's Keffa region—and popularized globally by experimental farms in Huila, Tolima, and Cauca, Colombia—**Wush Wush** is a prized heirloom cultivar sitting at **Nordic (85 pts)** rarity in *Cremalion*. While [Geisha](/varietals/geisha/) leans white-floral and citrusy, Wush Wush delivers vivid purple fruit, candied violet, and spiced berry complexity.
+Named after the small town of Wushwush in Ethiopia's Keffa region—and popularized globally by experimental farms in Huila, Tolima, and Cauca, Colombia—**Wush Wush** is a prized heirloom cultivar prized for deep purple-berry aromatics. While [Geisha](/varietals/geisha/) leans white-floral and citrusy, Wush Wush delivers vivid purple fruit, candied violet, and spiced berry complexity.
 
 ## Sensory Signature & Genetics
 

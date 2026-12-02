@@ -63,30 +63,39 @@ const suggestEntryMailto = `mailto:compendium@cremalion.coffee?subject=${encodeU
 ---
 
 <div class="encyc-wrap">
-	<!-- Encyclopedia Welcome Masthead -->
+	<!-- Encyclopedia Welcome Masthead with Atmospheric Pixel-Art Backdrop -->
 	<section class="encyc-masthead" aria-label="Encyclopedia Welcome">
-		<div class="encyc-masthead__top">
-			<span class="encyc-tag">SPECIALTY COFFEE COMPENDIUM // REFERENCE INDEX</span>
-			<span class="encyc-counts">
-				<strong>{articles.length}</strong> ARTICLES · <strong>{categoryGroups.length}</strong>{' '}
-				CATEGORIES
-			</span>
-		</div>
+		<img
+			src={withBase('/art/wiki-banner.png')}
+			alt=""
+			aria-hidden="true"
+			class="encyc-masthead__bg"
+		/>
+		<div class="encyc-masthead__scrim" aria-hidden="true"></div>
+		<div class="encyc-masthead__inner">
+			<div class="encyc-masthead__top">
+				<span class="encyc-tag">SPECIALTY COFFEE COMPENDIUM // REFERENCE INDEX</span>
+				<span class="encyc-counts">
+					<strong>{articles.length}</strong> ARTICLES · <strong>{categoryGroups.length}</strong>{' '}
+					CATEGORIES
+				</span>
+			</div>
 
-		<h1 class="encyc-title">Welcome to the Specialty Coffee Compendium</h1>
-		<p class="encyc-lead">
-			An open, practical field encyclopedia covering botanical coffee varietals, post-harvest
-			fermentation chemistry, manual brewing geometry, water mineralization, and independent
-			roastery craft. Every entry cross-links into a verified reference graph.
-		</p>
+			<h1 class="encyc-title">Welcome to the Specialty Coffee Compendium</h1>
+			<p class="encyc-lead">
+				An open, practical field encyclopedia covering botanical coffee varietals, post-harvest
+				fermentation chemistry, manual brewing geometry, water mineralization, and independent
+				roastery craft. Every entry cross-links into a verified reference graph.
+			</p>
 
-		<div class="encyc-actions">
-			<button type="button" class="pixel-btn" id="cr-home-search-trigger">
-				⌕ SEARCH COMPENDIUM [CTRL+K]
-			</button>
-			<a href={withBase('/varietals/arabica/')} class="pixel-btn pixel-btn--secondary">
-				START AT COFFEA ARABICA →
-			</a>
+			<div class="encyc-actions">
+				<button type="button" class="pixel-btn" id="cr-home-search-trigger">
+					⌕ SEARCH COMPENDIUM [CTRL+K]
+				</button>
+				<a href={withBase('/varietals/arabica/')} class="pixel-btn pixel-btn--secondary">
+					START AT COFFEA ARABICA →
+				</a>
+			</div>
 		</div>
 	</section>
 
@@ -223,10 +232,38 @@ const suggestEntryMailto = `mailto:compendium@cremalion.coffee?subject=${encodeU
 		padding-top: 0.5rem;
 	}
 	.encyc-masthead {
+		position: relative;
+		overflow: hidden;
 		background: var(--cr-surface);
 		border: 3px solid var(--cr-ink);
 		box-shadow: 6px 6px 0 var(--cr-ink);
-		padding: 1.5rem;
+		padding: 1.65rem;
+	}
+	.encyc-masthead__bg {
+		position: absolute;
+		inset: 0;
+		width: 100%;
+		height: 100%;
+		object-fit: cover;
+		object-position: center;
+		image-rendering: pixelated;
+		opacity: 0.34;
+		pointer-events: none;
+	}
+	.encyc-masthead__scrim {
+		position: absolute;
+		inset: 0;
+		background: linear-gradient(
+			105deg,
+			rgba(255, 250, 240, 0.94) 0%,
+			rgba(244, 235, 217, 0.84) 55%,
+			rgba(244, 235, 217, 0.62) 100%
+		);
+		pointer-events: none;
+	}
+	.encyc-masthead__inner {
+		position: relative;
+		z-index: 1;
 	}
 	.encyc-masthead__top {
 		display: flex;

@@ -278,6 +278,7 @@ Nominated by a Cremalion player after Weekly Run #01.
 						<a href={withBase('/')} className="pixel-btn pixel-btn--secondary pixel-btn--sm">
 							← Back to Wiki
 						</a>
+						<span className="arcade-brand-title">CREMALION</span>
 						<span className="arcade-zone-pill" data-testid="roastery-zone-pill">
 							{activeZone.shortName} · {activeZone.name.toUpperCase()}
 						</span>

@@ -1,0 +1,16 @@
+---
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import { CremalionGame } from '../components/cremalion/CremalionGame';
+---
+
+<StarlightPage
+	frontmatter={{
+		title: 'Play Cremalion',
+		description:
+			'Score up to 500 points across 5 specialty coffee prompts by dodging Coal and French/Vienna traps and uncovering Ultralight compendium gems.',
+		template: 'splash',
+		pagefind: false,
+	}}
+>
+	<CremalionGame client:load />
+</StarlightPage>

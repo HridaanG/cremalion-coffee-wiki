@@ -1,0 +1,8 @@
+{/* Always enforce the 16-bit parchment light palette and restore CRT scanline toggle */}
+<script is:inline>
+	(() => {
+		document.documentElement.dataset.theme = 'light';
+		const crt = typeof localStorage !== 'undefined' && localStorage.getItem('cremalion-crt');
+		document.documentElement.dataset.crt = crt === 'off' ? 'off' : 'on';
+	})();
+</script>

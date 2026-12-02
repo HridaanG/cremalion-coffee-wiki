@@ -1,0 +1,178 @@
+---
+import backlinksMap from '../data/backlinks.json';
+import { ROAST_TIERS, type RoastTier } from '../lib/coffeeMeta';
+import { withBase } from '../lib/url';
+
+interface BacklinkEntry {
+	slug: string;
+	url: string;
+	title: string;
+	category: string | null;
+	roast_tier: string | null;
+	roast_points: number | null;
+}
+
+const { entry, id } = Astro.locals.starlightRoute;
+const normalizedSlug = (id || entry.id || 'index').replace(/\/index$/, '') || 'index';
+const isWikiDoc =
+	normalizedSlug !== 'index' &&
+	normalizedSlug !== 'play' &&
+	!normalizedSlug.endsWith('/404') &&
+	normalizedSlug !== '404';
+
+const backlinks: BacklinkEntry[] =
+	(backlinksMap as Record<string, BacklinkEntry[]>)[normalizedSlug] || [];
+
+const currentData = entry.data;
+const specsLines = currentData.specs
+	? Object.entries(currentData.specs)
+			.map(([k, v]) => `  ${k}: "${v}"`)
+			.join('\n')
+	: '  Origin: ""';
+
+const yamlSuggestionTemplate = `---
+title: "${currentData.title}"
+description: "${currentData.description || ''}"
+category: "${currentData.category || 'varietals'}"
+roast_tier: "${currentData.roast_tier || 'City'}"
+roast_points: ${currentData.roast_points ?? 60}
+aliases: [${(currentData.aliases || []).map((a: string) => `"${a}"`).join(', ')}]
+prompts: [${(currentData.prompts || []).map((p: string) => `"${p}"`).join(', ')}]
+specs:
+${specsLines}
+---
+
+## Proposed Field Note Update
+Describe your suggested brew spec, varietal history, or tasting correction here.
+`;
+
+const mailtoHref = `mailto:compendium@cremalion.coffee?subject=${encodeURIComponent(
+	`[Cremalion Wiki Edit] ${currentData.title} (${normalizedSlug})`
+)}&body=${encodeURIComponent(yamlSuggestionTemplate)}`;
+---
+
+{isWikiDoc && (
+	<section class="backlinks-box" aria-label="Referenced By Backlinks">
+		<div class="backlinks-box__head">
+			<h2 class="backlinks-box__title">
+				REFERENCED BY (BACKLINKS) [{backlinks.length}]
+			</h2>
+			<button
+				type="button"
+				class="pixel-btn pixel-btn--secondary pixel-btn--sm"
+				data-open-edit-modal
+			>
+				✎ SUGGEST AN EDIT
+			</button>
+		</div>
+
+		{backlinks.length > 0 ? (
+			<ul class="backlinks-list">
+				{backlinks.map((item) => {
+					const meta = item.roast_tier
+						? ROAST_TIERS[item.roast_tier as RoastTier]
+						: undefined;
+					return (
+						<li class="backlinks-item">
+							<a href={withBase(item.url)}>
+								<span>{item.title}</span>
+								{meta && (
+									<span
+										style="font-family: var(--cr-font-retro); font-size: 1.05rem; white-space: nowrap;"
+									>
+										{meta.emoji} {item.roast_points ?? meta.points}
+									</span>
+								)}
+							</a>
+						</li>
+					);
+				})}
+			</ul>
+		) : (
+			<p class="backlinks-empty">
+				No other compendium entries reference this page yet. Link to{' '}
+				<code>/{normalizedSlug}/</code> in another entry to weave the knowledge graph!
+			</p>
+		)}
+
+		<dialog class="pixel-dialog" id="cr-edit-dialog" aria-labelledby="cr-edit-dialog-title">
+			<div class="pixel-dialog__head">
+				<strong id="cr-edit-dialog-title" style="font-family: var(--cr-font-display); font-size: 0.85rem;">
+					SUGGEST AN EDIT // {currentData.title.toUpperCase()}
+				</strong>
+				<button
+					type="button"
+					class="pixel-btn pixel-btn--secondary pixel-btn--sm"
+					data-close-edit-modal
+				>
+					✕ CLOSE
+				</button>
+			</div>
+			<div class="pixel-dialog__body">
+				<p style="margin: 0; font-size: 0.9rem;">
+					Cremalion is a static 16-bit compendium. Edit the pre-filled YAML block below,
+					then copy it or launch your email client with the draft attached.
+				</p>
+				<label for="cr-edit-yaml" style="font-family: var(--cr-font-display); font-size: 0.72rem;">
+					YAML FRONTMATTER + FIELD NOTE DRAFT
+				</label>
+				<textarea
+					id="cr-edit-yaml"
+					class="pixel-textarea"
+					rows={12}
+				>{yamlSuggestionTemplate}</textarea>
+				<div style="display: flex; flex-wrap: wrap; gap: 0.65rem; justify-content: flex-end;">
+					<button type="button" class="pixel-btn pixel-btn--secondary" id="cr-copy-edit-btn">
+						COPY YAML DRAFT
+					</button>
+					<a href={mailtoHref} id="cr-mailto-edit-link" class="pixel-btn">
+						OPEN EMAIL DRAFT ✉
+					</a>
+				</div>
+			</div>
+		</dialog>
+	</section>
+)}
+
+<script>
+	const dialog = document.getElementById('cr-edit-dialog') as HTMLDialogElement | null;
+	const openBtn = document.querySelector('[data-open-edit-modal]');
+	const closeBtn = document.querySelector('[data-close-edit-modal]');
+	const copyBtn = document.getElementById('cr-copy-edit-btn');
+	const textarea = document.getElementById('cr-edit-yaml') as HTMLTextAreaElement | null;
+	const mailtoLink = document.getElementById('cr-mailto-edit-link') as HTMLAnchorElement | null;
+
+	if (dialog && openBtn && closeBtn) {
+		openBtn.addEventListener('click', () => {
+			dialog.showModal();
+		});
+		closeBtn.addEventListener('click', () => {
+			dialog.close();
+		});
+		dialog.addEventListener('click', (event) => {
+			if (event.target === dialog) dialog.close();
+		});
+	}
+
+	if (textarea && mailtoLink) {
+		const baseHref = mailtoLink.href.split('&body=')[0];
+		textarea.addEventListener('input', () => {
+			mailtoLink.href = `${baseHref}&body=${encodeURIComponent(textarea.value)}`;
+		});
+	}
+
+	if (copyBtn && textarea) {
+		copyBtn.addEventListener('click', async () => {
+			try {
+				await navigator.clipboard.writeText(textarea.value);
+				const prev = copyBtn.textContent;
+				copyBtn.textContent = '✓ COPIED!';
+				setTimeout(() => {
+					copyBtn.textContent = prev || 'COPY YAML DRAFT';
+				}, 1800);
+			} catch {
+				textarea.select();
+			}
+		});
+	}
+</script>

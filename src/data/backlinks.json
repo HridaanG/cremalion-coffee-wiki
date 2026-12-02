@@ -1,0 +1,853 @@
+{
+  "brewing/chemex": [
+    {
+      "slug": "brewing/tricolate",
+      "url": "/brewing/tricolate/",
+      "title": "Tricolate",
+      "category": "brewing",
+      "roast_tier": "Nordic",
+      "roast_points": 85
+    },
+    {
+      "slug": "brewing/v60",
+      "url": "/brewing/v60/",
+      "title": "Hario V60",
+      "category": "brewing",
+      "roast_tier": "Full City",
+      "roast_points": 30
+    },
+    {
+      "slug": "processing/honey-process",
+      "url": "/processing/honey-process/",
+      "title": "Honey Process",
+      "category": "processing",
+      "roast_tier": "Full City",
+      "roast_points": 30
+    },
+    {
+      "slug": "varietals/geisha",
+      "url": "/varietals/geisha/",
+      "title": "Geisha",
+      "category": "varietals",
+      "roast_tier": "French / Vienna",
+      "roast_points": 15
+    },
+    {
+      "slug": "brewing/french-press",
+      "url": "/brewing/french-press/",
+      "title": "French Press",
+      "category": "brewing",
+      "roast_tier": "Coal",
+      "roast_points": 10
+    }
+  ],
+  "brewing/french-press": [
+    {
+      "slug": "varietals/bourbon",
+      "url": "/varietals/bourbon/",
+      "title": "Bourbon",
+      "category": "varietals",
+      "roast_tier": "Full City",
+      "roast_points": 30
+    },
+    {
+      "slug": "brewing/v60",
+      "url": "/brewing/v60/",
+      "title": "Hario V60",
+      "category": "brewing",
+      "roast_tier": "Full City",
+      "roast_points": 30
+    },
+    {
+      "slug": "brewing/chemex",
+      "url": "/brewing/chemex/",
+      "title": "Chemex",
+      "category": "brewing",
+      "roast_tier": "French / Vienna",
+      "roast_points": 15
+    },
+    {
+      "slug": "varietals/arabica",
+      "url": "/varietals/arabica/",
+      "title": "Arabica",
+      "category": "varietals",
+      "roast_tier": "Coal",
+      "roast_points": 10
+    }
+  ],
+  "brewing/tricolate": [
+    {
+      "slug": "varietals/eugenioides",
+      "url": "/varietals/eugenioides/",
+      "title": "Eugenioides",
+      "category": "varietals",
+      "roast_tier": "Ultralight",
+      "roast_points": 100
+    },
+    {
+      "slug": "processing/koji-fermentation",
+      "url": "/processing/koji-fermentation/",
+      "title": "Koji Fermentation",
+      "category": "processing",
+      "roast_tier": "Ultralight",
+      "roast_points": 100
+    },
+    {
+      "slug": "roasters/sample-featured-roaster",
+      "url": "/roasters/sample-featured-roaster/",
+      "title": "Sample Featured Roaster",
+      "category": "roasters",
+      "roast_tier": "Nordic",
+      "roast_points": 85
+    },
+    {
+      "slug": "processing/thermal-shock",
+      "url": "/processing/thermal-shock/",
+      "title": "Thermal Shock",
+      "category": "processing",
+      "roast_tier": "Nordic",
+      "roast_points": 85
+    },
+    {
+      "slug": "varietals/wush-wush",
+      "url": "/varietals/wush-wush/",
+      "title": "Wush Wush",
+      "category": "varietals",
+      "roast_tier": "Nordic",
+      "roast_points": 85
+    },
+    {
+      "slug": "processing/anaerobic-fermentation",
+      "url": "/processing/anaerobic-fermentation/",
+      "title": "Anaerobic Fermentation",
+      "category": "processing",
+      "roast_tier": "City",
+      "roast_points": 60
+    },
+    {
+      "slug": "varietals/sl28",
+      "url": "/varietals/sl28/",
+      "title": "SL28",
+      "category": "varietals",
+      "roast_tier": "City",
+      "roast_points": 60
+    },
+    {
+      "slug": "science/water-alkalinity",
+      "url": "/science/water-alkalinity/",
+      "title": "Water Alkalinity",
+      "category": "science",
+      "roast_tier": "City",
+      "roast_points": 60
+    },
+    {
+      "slug": "brewing/v60",
+      "url": "/brewing/v60/",
+      "title": "Hario V60",
+      "category": "brewing",
+      "roast_tier": "Full City",
+      "roast_points": 30
+    },
+    {
+      "slug": "brewing/chemex",
+      "url": "/brewing/chemex/",
+      "title": "Chemex",
+      "category": "brewing",
+      "roast_tier": "French / Vienna",
+      "roast_points": 15
+    }
+  ],
+  "brewing/v60": [
+    {
+      "slug": "roasters/sample-featured-roaster",
+      "url": "/roasters/sample-featured-roaster/",
+      "title": "Sample Featured Roaster",
+      "category": "roasters",
+      "roast_tier": "Nordic",
+      "roast_points": 85
+    },
+    {
+      "slug": "brewing/tricolate",
+      "url": "/brewing/tricolate/",
+      "title": "Tricolate",
+      "category": "brewing",
+      "roast_tier": "Nordic",
+      "roast_points": 85
+    },
+    {
+      "slug": "processing/anaerobic-fermentation",
+      "url": "/processing/anaerobic-fermentation/",
+      "title": "Anaerobic Fermentation",
+      "category": "processing",
+      "roast_tier": "City",
+      "roast_points": 60
+    },
+    {
+      "slug": "varietals/sl28",
+      "url": "/varietals/sl28/",
+      "title": "SL28",
+      "category": "varietals",
+      "roast_tier": "City",
+      "roast_points": 60
+    },
+    {
+      "slug": "science/water-alkalinity",
+      "url": "/science/water-alkalinity/",
+      "title": "Water Alkalinity",
+      "category": "science",
+      "roast_tier": "City",
+      "roast_points": 60
+    },
+    {
+      "slug": "varietals/bourbon",
+      "url": "/varietals/bourbon/",
+      "title": "Bourbon",
+      "category": "varietals",
+      "roast_tier": "Full City",
+      "roast_points": 30
+    },
+    {
+      "slug": "processing/honey-process",
+      "url": "/processing/honey-process/",
+      "title": "Honey Process",
+      "category": "processing",
+      "roast_tier": "Full City",
+      "roast_points": 30
+    },
+    {
+      "slug": "brewing/chemex",
+      "url": "/brewing/chemex/",
+      "title": "Chemex",
+      "category": "brewing",
+      "roast_tier": "French / Vienna",
+      "roast_points": 15
+    },
+    {
+      "slug": "varietals/geisha",
+      "url": "/varietals/geisha/",
+      "title": "Geisha",
+      "category": "varietals",
+      "roast_tier": "French / Vienna",
+      "roast_points": 15
+    },
+    {
+      "slug": "varietals/arabica",
+      "url": "/varietals/arabica/",
+      "title": "Arabica",
+      "category": "varietals",
+      "roast_tier": "Coal",
+      "roast_points": 10
+    },
+    {
+      "slug": "brewing/french-press",
+      "url": "/brewing/french-press/",
+      "title": "French Press",
+      "category": "brewing",
+      "roast_tier": "Coal",
+      "roast_points": 10
+    },
+    {
+      "slug": "processing/washed",
+      "url": "/processing/washed/",
+      "title": "Washed Process",
+      "category": "processing",
+      "roast_tier": "Coal",
+      "roast_points": 10
+    }
+  ],
+  "index": [],
+  "processing/anaerobic-fermentation": [
+    {
+      "slug": "processing/koji-fermentation",
+      "url": "/processing/koji-fermentation/",
+      "title": "Koji Fermentation",
+      "category": "processing",
+      "roast_tier": "Ultralight",
+      "roast_points": 100
+    },
+    {
+      "slug": "processing/thermal-shock",
+      "url": "/processing/thermal-shock/",
+      "title": "Thermal Shock",
+      "category": "processing",
+      "roast_tier": "Nordic",
+      "roast_points": 85
+    },
+    {
+      "slug": "varietals/wush-wush",
+      "url": "/varietals/wush-wush/",
+      "title": "Wush Wush",
+      "category": "varietals",
+      "roast_tier": "Nordic",
+      "roast_points": 85
+    },
+    {
+      "slug": "processing/honey-process",
+      "url": "/processing/honey-process/",
+      "title": "Honey Process",
+      "category": "processing",
+      "roast_tier": "Full City",
+      "roast_points": 30
+    },
+    {
+      "slug": "processing/washed",
+      "url": "/processing/washed/",
+      "title": "Washed Process",
+      "category": "processing",
+      "roast_tier": "Coal",
+      "roast_points": 10
+    }
+  ],
+  "processing/honey-process": [
+    {
+      "slug": "processing/anaerobic-fermentation",
+      "url": "/processing/anaerobic-fermentation/",
+      "title": "Anaerobic Fermentation",
+      "category": "processing",
+      "roast_tier": "City",
+      "roast_points": 60
+    },
+    {
+      "slug": "varietals/bourbon",
+      "url": "/varietals/bourbon/",
+      "title": "Bourbon",
+      "category": "varietals",
+      "roast_tier": "Full City",
+      "roast_points": 30
+    },
+    {
+      "slug": "processing/washed",
+      "url": "/processing/washed/",
+      "title": "Washed Process",
+      "category": "processing",
+      "roast_tier": "Coal",
+      "roast_points": 10
+    }
+  ],
+  "processing/koji-fermentation": [
+    {
+      "slug": "varietals/eugenioides",
+      "url": "/varietals/eugenioides/",
+      "title": "Eugenioides",
+      "category": "varietals",
+      "roast_tier": "Ultralight",
+      "roast_points": 100
+    },
+    {
+      "slug": "brewing/tricolate",
+      "url": "/brewing/tricolate/",
+      "title": "Tricolate",
+      "category": "brewing",
+      "roast_tier": "Nordic",
+      "roast_points": 85
+    },
+    {
+      "slug": "processing/anaerobic-fermentation",
+      "url": "/processing/anaerobic-fermentation/",
+      "title": "Anaerobic Fermentation",
+      "category": "processing",
+      "roast_tier": "City",
+      "roast_points": 60
+    }
+  ],
+  "processing/thermal-shock": [
+    {
+      "slug": "processing/koji-fermentation",
+      "url": "/processing/koji-fermentation/",
+      "title": "Koji Fermentation",
+      "category": "processing",
+      "roast_tier": "Ultralight",
+      "roast_points": 100
+    },
+    {
+      "slug": "roasters/sample-featured-roaster",
+      "url": "/roasters/sample-featured-roaster/",
+      "title": "Sample Featured Roaster",
+      "category": "roasters",
+      "roast_tier": "Nordic",
+      "roast_points": 85
+    },
+    {
+      "slug": "varietals/wush-wush",
+      "url": "/varietals/wush-wush/",
+      "title": "Wush Wush",
+      "category": "varietals",
+      "roast_tier": "Nordic",
+      "roast_points": 85
+    },
+    {
+      "slug": "processing/anaerobic-fermentation",
+      "url": "/processing/anaerobic-fermentation/",
+      "title": "Anaerobic Fermentation",
+      "category": "processing",
+      "roast_tier": "City",
+      "roast_points": 60
+    }
+  ],
+  "processing/washed": [
+    {
+      "slug": "varietals/sl28",
+      "url": "/varietals/sl28/",
+      "title": "SL28",
+      "category": "varietals",
+      "roast_tier": "City",
+      "roast_points": 60
+    },
+    {
+      "slug": "science/water-alkalinity",
+      "url": "/science/water-alkalinity/",
+      "title": "Water Alkalinity",
+      "category": "science",
+      "roast_tier": "City",
+      "roast_points": 60
+    },
+    {
+      "slug": "brewing/v60",
+      "url": "/brewing/v60/",
+      "title": "Hario V60",
+      "category": "brewing",
+      "roast_tier": "Full City",
+      "roast_points": 30
+    },
+    {
+      "slug": "processing/honey-process",
+      "url": "/processing/honey-process/",
+      "title": "Honey Process",
+      "category": "processing",
+      "roast_tier": "Full City",
+      "roast_points": 30
+    },
+    {
+      "slug": "brewing/chemex",
+      "url": "/brewing/chemex/",
+      "title": "Chemex",
+      "category": "brewing",
+      "roast_tier": "French / Vienna",
+      "roast_points": 15
+    },
+    {
+      "slug": "varietals/geisha",
+      "url": "/varietals/geisha/",
+      "title": "Geisha",
+      "category": "varietals",
+      "roast_tier": "French / Vienna",
+      "roast_points": 15
+    },
+    {
+      "slug": "varietals/arabica",
+      "url": "/varietals/arabica/",
+      "title": "Arabica",
+      "category": "varietals",
+      "roast_tier": "Coal",
+      "roast_points": 10
+    }
+  ],
+  "roasters/sample-featured-roaster": [
+    {
+      "slug": "processing/thermal-shock",
+      "url": "/processing/thermal-shock/",
+      "title": "Thermal Shock",
+      "category": "processing",
+      "roast_tier": "Nordic",
+      "roast_points": 85
+    },
+    {
+      "slug": "brewing/tricolate",
+      "url": "/brewing/tricolate/",
+      "title": "Tricolate",
+      "category": "brewing",
+      "roast_tier": "Nordic",
+      "roast_points": 85
+    },
+    {
+      "slug": "varietals/wush-wush",
+      "url": "/varietals/wush-wush/",
+      "title": "Wush Wush",
+      "category": "varietals",
+      "roast_tier": "Nordic",
+      "roast_points": 85
+    },
+    {
+      "slug": "science/water-alkalinity",
+      "url": "/science/water-alkalinity/",
+      "title": "Water Alkalinity",
+      "category": "science",
+      "roast_tier": "City",
+      "roast_points": 60
+    },
+    {
+      "slug": "varietals/geisha",
+      "url": "/varietals/geisha/",
+      "title": "Geisha",
+      "category": "varietals",
+      "roast_tier": "French / Vienna",
+      "roast_points": 15
+    }
+  ],
+  "science/water-alkalinity": [
+    {
+      "slug": "varietals/eugenioides",
+      "url": "/varietals/eugenioides/",
+      "title": "Eugenioides",
+      "category": "varietals",
+      "roast_tier": "Ultralight",
+      "roast_points": 100
+    },
+    {
+      "slug": "processing/koji-fermentation",
+      "url": "/processing/koji-fermentation/",
+      "title": "Koji Fermentation",
+      "category": "processing",
+      "roast_tier": "Ultralight",
+      "roast_points": 100
+    },
+    {
+      "slug": "roasters/sample-featured-roaster",
+      "url": "/roasters/sample-featured-roaster/",
+      "title": "Sample Featured Roaster",
+      "category": "roasters",
+      "roast_tier": "Nordic",
+      "roast_points": 85
+    },
+    {
+      "slug": "brewing/tricolate",
+      "url": "/brewing/tricolate/",
+      "title": "Tricolate",
+      "category": "brewing",
+      "roast_tier": "Nordic",
+      "roast_points": 85
+    },
+    {
+      "slug": "varietals/sl28",
+      "url": "/varietals/sl28/",
+      "title": "SL28",
+      "category": "varietals",
+      "roast_tier": "City",
+      "roast_points": 60
+    },
+    {
+      "slug": "varietals/bourbon",
+      "url": "/varietals/bourbon/",
+      "title": "Bourbon",
+      "category": "varietals",
+      "roast_tier": "Full City",
+      "roast_points": 30
+    },
+    {
+      "slug": "brewing/v60",
+      "url": "/brewing/v60/",
+      "title": "Hario V60",
+      "category": "brewing",
+      "roast_tier": "Full City",
+      "roast_points": 30
+    },
+    {
+      "slug": "brewing/chemex",
+      "url": "/brewing/chemex/",
+      "title": "Chemex",
+      "category": "brewing",
+      "roast_tier": "French / Vienna",
+      "roast_points": 15
+    },
+    {
+      "slug": "varietals/geisha",
+      "url": "/varietals/geisha/",
+      "title": "Geisha",
+      "category": "varietals",
+      "roast_tier": "French / Vienna",
+      "roast_points": 15
+    },
+    {
+      "slug": "brewing/french-press",
+      "url": "/brewing/french-press/",
+      "title": "French Press",
+      "category": "brewing",
+      "roast_tier": "Coal",
+      "roast_points": 10
+    },
+    {
+      "slug": "processing/washed",
+      "url": "/processing/washed/",
+      "title": "Washed Process",
+      "category": "processing",
+      "roast_tier": "Coal",
+      "roast_points": 10
+    }
+  ],
+  "varietals/arabica": [
+    {
+      "slug": "varietals/eugenioides",
+      "url": "/varietals/eugenioides/",
+      "title": "Eugenioides",
+      "category": "varietals",
+      "roast_tier": "Ultralight",
+      "roast_points": 100
+    },
+    {
+      "slug": "varietals/bourbon",
+      "url": "/varietals/bourbon/",
+      "title": "Bourbon",
+      "category": "varietals",
+      "roast_tier": "Full City",
+      "roast_points": 30
+    },
+    {
+      "slug": "varietals/geisha",
+      "url": "/varietals/geisha/",
+      "title": "Geisha",
+      "category": "varietals",
+      "roast_tier": "French / Vienna",
+      "roast_points": 15
+    },
+    {
+      "slug": "brewing/french-press",
+      "url": "/brewing/french-press/",
+      "title": "French Press",
+      "category": "brewing",
+      "roast_tier": "Coal",
+      "roast_points": 10
+    }
+  ],
+  "varietals/bourbon": [
+    {
+      "slug": "varietals/sl28",
+      "url": "/varietals/sl28/",
+      "title": "SL28",
+      "category": "varietals",
+      "roast_tier": "City",
+      "roast_points": 60
+    },
+    {
+      "slug": "science/water-alkalinity",
+      "url": "/science/water-alkalinity/",
+      "title": "Water Alkalinity",
+      "category": "science",
+      "roast_tier": "City",
+      "roast_points": 60
+    },
+    {
+      "slug": "processing/honey-process",
+      "url": "/processing/honey-process/",
+      "title": "Honey Process",
+      "category": "processing",
+      "roast_tier": "Full City",
+      "roast_points": 30
+    },
+    {
+      "slug": "varietals/arabica",
+      "url": "/varietals/arabica/",
+      "title": "Arabica",
+      "category": "varietals",
+      "roast_tier": "Coal",
+      "roast_points": 10
+    },
+    {
+      "slug": "brewing/french-press",
+      "url": "/brewing/french-press/",
+      "title": "French Press",
+      "category": "brewing",
+      "roast_tier": "Coal",
+      "roast_points": 10
+    }
+  ],
+  "varietals/eugenioides": [
+    {
+      "slug": "processing/koji-fermentation",
+      "url": "/processing/koji-fermentation/",
+      "title": "Koji Fermentation",
+      "category": "processing",
+      "roast_tier": "Ultralight",
+      "roast_points": 100
+    },
+    {
+      "slug": "brewing/tricolate",
+      "url": "/brewing/tricolate/",
+      "title": "Tricolate",
+      "category": "brewing",
+      "roast_tier": "Nordic",
+      "roast_points": 85
+    },
+    {
+      "slug": "varietals/wush-wush",
+      "url": "/varietals/wush-wush/",
+      "title": "Wush Wush",
+      "category": "varietals",
+      "roast_tier": "Nordic",
+      "roast_points": 85
+    },
+    {
+      "slug": "science/water-alkalinity",
+      "url": "/science/water-alkalinity/",
+      "title": "Water Alkalinity",
+      "category": "science",
+      "roast_tier": "City",
+      "roast_points": 60
+    },
+    {
+      "slug": "varietals/geisha",
+      "url": "/varietals/geisha/",
+      "title": "Geisha",
+      "category": "varietals",
+      "roast_tier": "French / Vienna",
+      "roast_points": 15
+    },
+    {
+      "slug": "varietals/arabica",
+      "url": "/varietals/arabica/",
+      "title": "Arabica",
+      "category": "varietals",
+      "roast_tier": "Coal",
+      "roast_points": 10
+    }
+  ],
+  "varietals/geisha": [
+    {
+      "slug": "roasters/sample-featured-roaster",
+      "url": "/roasters/sample-featured-roaster/",
+      "title": "Sample Featured Roaster",
+      "category": "roasters",
+      "roast_tier": "Nordic",
+      "roast_points": 85
+    },
+    {
+      "slug": "varietals/wush-wush",
+      "url": "/varietals/wush-wush/",
+      "title": "Wush Wush",
+      "category": "varietals",
+      "roast_tier": "Nordic",
+      "roast_points": 85
+    },
+    {
+      "slug": "brewing/v60",
+      "url": "/brewing/v60/",
+      "title": "Hario V60",
+      "category": "brewing",
+      "roast_tier": "Full City",
+      "roast_points": 30
+    },
+    {
+      "slug": "brewing/chemex",
+      "url": "/brewing/chemex/",
+      "title": "Chemex",
+      "category": "brewing",
+      "roast_tier": "French / Vienna",
+      "roast_points": 15
+    },
+    {
+      "slug": "varietals/arabica",
+      "url": "/varietals/arabica/",
+      "title": "Arabica",
+      "category": "varietals",
+      "roast_tier": "Coal",
+      "roast_points": 10
+    },
+    {
+      "slug": "processing/washed",
+      "url": "/processing/washed/",
+      "title": "Washed Process",
+      "category": "processing",
+      "roast_tier": "Coal",
+      "roast_points": 10
+    }
+  ],
+  "varietals/sl28": [
+    {
+      "slug": "science/water-alkalinity",
+      "url": "/science/water-alkalinity/",
+      "title": "Water Alkalinity",
+      "category": "science",
+      "roast_tier": "City",
+      "roast_points": 60
+    },
+    {
+      "slug": "varietals/bourbon",
+      "url": "/varietals/bourbon/",
+      "title": "Bourbon",
+      "category": "varietals",
+      "roast_tier": "Full City",
+      "roast_points": 30
+    },
+    {
+      "slug": "brewing/v60",
+      "url": "/brewing/v60/",
+      "title": "Hario V60",
+      "category": "brewing",
+      "roast_tier": "Full City",
+      "roast_points": 30
+    },
+    {
+      "slug": "varietals/arabica",
+      "url": "/varietals/arabica/",
+      "title": "Arabica",
+      "category": "varietals",
+      "roast_tier": "Coal",
+      "roast_points": 10
+    },
+    {
+      "slug": "processing/washed",
+      "url": "/processing/washed/",
+      "title": "Washed Process",
+      "category": "processing",
+      "roast_tier": "Coal",
+      "roast_points": 10
+    }
+  ],
+  "varietals/wush-wush": [
+    {
+      "slug": "varietals/eugenioides",
+      "url": "/varietals/eugenioides/",
+      "title": "Eugenioides",
+      "category": "varietals",
+      "roast_tier": "Ultralight",
+      "roast_points": 100
+    },
+    {
+      "slug": "roasters/sample-featured-roaster",
+      "url": "/roasters/sample-featured-roaster/",
+      "title": "Sample Featured Roaster",
+      "category": "roasters",
+      "roast_tier": "Nordic",
+      "roast_points": 85
+    },
+    {
+      "slug": "processing/thermal-shock",
+      "url": "/processing/thermal-shock/",
+      "title": "Thermal Shock",
+      "category": "processing",
+      "roast_tier": "Nordic",
+      "roast_points": 85
+    },
+    {
+      "slug": "brewing/tricolate",
+      "url": "/brewing/tricolate/",
+      "title": "Tricolate",
+      "category": "brewing",
+      "roast_tier": "Nordic",
+      "roast_points": 85
+    },
+    {
+      "slug": "processing/anaerobic-fermentation",
+      "url": "/processing/anaerobic-fermentation/",
+      "title": "Anaerobic Fermentation",
+      "category": "processing",
+      "roast_tier": "City",
+      "roast_points": 60
+    },
+    {
+      "slug": "varietals/geisha",
+      "url": "/varietals/geisha/",
+      "title": "Geisha",
+      "category": "varietals",
+      "roast_tier": "French / Vienna",
+      "roast_points": 15
+    },
+    {
+      "slug": "varietals/arabica",
+      "url": "/varietals/arabica/",
+      "title": "Arabica",
+      "category": "varietals",
+      "roast_tier": "Coal",
+      "roast_points": 10
+    }
+  ]
+}

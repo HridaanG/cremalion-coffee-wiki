@@ -1,0 +1,37 @@
+<button
+	type="button"
+	id="cr-crt-toggle"
+	class="pixel-btn pixel-btn--secondary pixel-btn--sm crt-toggle-btn"
+	aria-pressed="true"
+	title="Toggle retro CRT scanlines"
+>
+	CRT: ON
+</button>
+
+<script>
+	const btn = document.getElementById('cr-crt-toggle');
+	if (btn) {
+		const syncLabel = () => {
+			const isOn = document.documentElement.dataset.crt !== 'off';
+			btn.textContent = isOn ? 'CRT: ON' : 'CRT: OFF';
+			btn.setAttribute('aria-pressed', String(isOn));
+		};
+		syncLabel();
+		btn.addEventListener('click', () => {
+			const nextOff = document.documentElement.dataset.crt !== 'off';
+			document.documentElement.dataset.crt = nextOff ? 'off' : 'on';
+			try {
+				localStorage.setItem('cremalion-crt', nextOff ? 'off' : 'on');
+			} catch {
+				// Ignore storage access restrictions
+			}
+			syncLabel();
+		});
+	}
+</script>
+
+<style>
+	.crt-toggle-btn {
+		white-space: nowrap;
+	}
+</style>

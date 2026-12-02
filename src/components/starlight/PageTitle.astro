@@ -1,0 +1,48 @@
+---
+import WikiSpecCard from '../WikiSpecCard.astro';
+
+const PAGE_TITLE_ID = '_top';
+const { entry } = Astro.locals.starlightRoute;
+const {
+	title,
+	category,
+	roast_tier,
+	roast_points,
+	aliases,
+	prompts,
+	specs,
+	sponsored,
+	shop_url,
+	description,
+} = entry.data;
+
+const showSpecCard = Boolean(roast_tier || specs || sponsored);
+---
+
+<h1 id={PAGE_TITLE_ID}>{title}</h1>
+{showSpecCard && (
+	<WikiSpecCard
+		title={title}
+		category={category}
+		roast_tier={roast_tier}
+		roast_points={roast_points}
+		aliases={aliases}
+		prompts={prompts}
+		specs={specs}
+		sponsored={sponsored}
+		shop_url={shop_url}
+		description={description}
+	/>
+)}
+
+<style>
+	@layer starlight.core {
+		h1 {
+			margin-top: 1rem;
+			font-size: var(--sl-text-h1);
+			line-height: var(--sl-line-height-headings);
+			font-weight: 700;
+			color: var(--sl-color-white);
+		}
+	}
+</style>

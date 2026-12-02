@@ -114,6 +114,8 @@ export interface CategoryMeta {
 	label: string;
 	shortLabel: string;
 	description: string;
+	bannerImage: string;
+	sceneLabel: string;
 }
 
 export const CATEGORY_META: Record<WikiCategory, CategoryMeta> = {
@@ -122,42 +124,56 @@ export const CATEGORY_META: Record<WikiCategory, CategoryMeta> = {
 		label: 'Varietals & Species',
 		shortLabel: 'VARIETALS',
 		description: 'Botanical lineages, wild landraces, and rare Coffea species.',
+		bannerImage: '/art/cat-varietals.png',
+		sceneLabel: 'HIGHLAND COFFEE FARM',
 	},
 	processing: {
 		id: 'processing',
 		label: 'Post-Harvest Processing',
 		shortLabel: 'PROCESSING',
 		description: 'Fermentation protocols, mucilage retention, and drying curves.',
+		bannerImage: '/art/cat-processing.png',
+		sceneLabel: 'WET MILL & DRYING BEDS',
 	},
 	brewing: {
 		id: 'brewing',
 		label: 'Manual Brewing & Hardware',
 		shortLabel: 'BREWING',
 		description: 'Percolation geometry, filter resistance, and agitation recipes.',
+		bannerImage: '/art/cat-brewing.png',
+		sceneLabel: 'SPECIALTY BREW CAFE',
 	},
 	science: {
 		id: 'science',
 		label: 'Water & Extraction Science',
 		shortLabel: 'SCIENCE',
 		description: 'Buffer chemistry, GH/KH balance, and refractometry.',
+		bannerImage: '/art/cat-science.png',
+		sceneLabel: 'CUPPING & CHEMISTRY LAB',
 	},
 	origins: {
 		id: 'origins',
 		label: 'Coffee Origins & Terroir',
 		shortLabel: 'ORIGINS',
 		description: 'High-altitude producing regions, volcanic soils, and regional harvest traditions.',
+		bannerImage: '/art/cat-origins.png',
+		sceneLabel: 'VOLCANIC HIGHLANDS',
 	},
 	roasters: {
 		id: 'roasters',
 		label: 'Featured Roasters',
 		shortLabel: 'ROASTERS',
 		description: 'Independent micro-roasteries pushing high-agtron clarity.',
+		bannerImage: '/art/cat-roasters.png',
+		sceneLabel: 'MICRO-ROASTERY WORKSHOP',
 	},
 	notes: {
 		id: 'notes',
 		label: 'Tasting Notes & Sensory',
 		shortLabel: 'NOTES',
 		description: 'Sensory lexicon, volatile flavor compounds, and cupping reference descriptors.',
+		bannerImage: '/art/cat-notes.png',
+		sceneLabel: 'BOTANICAL TASTING TABLE',
 	},
 };
 

@@ -360,7 +360,7 @@ Nominated by a Cremalion player after Weekly Run #01.
 	}, [entries, selectedArchiveOutcome]);
 
 	return (
-		<div className="cremalion-stage kr-stage">
+		<div className="cremalion-stage kr-stage not-content">
 			<RoasteryBackdrop score={totalScore} />
 
 			<div className="kr-foreground">

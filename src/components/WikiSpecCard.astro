@@ -1,6 +1,7 @@
 ---
 import PixelSprite from './PixelSprite.astro';
 import { CATEGORY_META, type WikiCategory } from '../lib/coffeeMeta';
+import { withBase } from '../lib/url';
 
 interface Props {
 	title: string;
@@ -66,6 +67,22 @@ const specEntries = Object.entries(specs);
 
 {(catMeta || specEntries.length > 0 || aliases.length > 0 || tags.length > 0) && (
 	<aside class="spec-card" aria-label="Technical Coffee Specifications">
+		{catMeta && (
+			<div class="spec-card__scene">
+				<img
+					src={withBase(catMeta.bannerImage)}
+					alt=""
+					aria-hidden="true"
+					class="spec-card__scene-img"
+					loading="eager"
+					decoding="async"
+				/>
+				<div class="spec-card__scene-vignette" aria-hidden="true"></div>
+				<span class="spec-card__scene-badge">
+					{catMeta.shortLabel} // {catMeta.sceneLabel}
+				</span>
+			</div>
+		)}
 		<div class="spec-card__header">
 			<div class="spec-card__identity">
 				{category && <PixelSprite category={category} size={36} label={`${category} icon`} />}

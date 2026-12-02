@@ -1,12 +1,32 @@
 ---
 import MobileMenuToggle from '@astrojs/starlight/components/MobileMenuToggle.astro';
+import { CATEGORY_META, type WikiCategory } from '../../lib/coffeeMeta';
+import { withBase } from '../../lib/url';
 
 const { hasSidebar, entry, id } = Astro.locals.starlightRoute;
 const normalizedId = (id || entry.id || '').replace(/\/index$/, '');
 const isPlayPage = normalizedId === 'play';
+const rawCategory = entry?.data?.category as WikiCategory | undefined;
+const catMeta = !isPlayPage && rawCategory ? CATEGORY_META[rawCategory] : undefined;
 ---
 
-<div class="page sl-flex" data-arcade={isPlayPage ? 'true' : undefined}>
+<div
+	class="page sl-flex"
+	data-arcade={isPlayPage ? 'true' : undefined}
+	data-wiki-category={catMeta ? catMeta.id : undefined}
+>
+	{catMeta && (
+		<div class="wiki-cat-backdrop" aria-hidden="true">
+			<img
+				src={withBase(catMeta.bannerImage)}
+				alt=""
+				class="wiki-cat-backdrop__img"
+				loading="eager"
+				decoding="async"
+			/>
+			<div class="wiki-cat-backdrop__wash"></div>
+		</div>
+	)}
 	<div class="crt-scanline-overlay" aria-hidden="true"></div>
 	{!isPlayPage && <header class="header"><slot name="header" /></header>}
 	{!isPlayPage && hasSidebar && (

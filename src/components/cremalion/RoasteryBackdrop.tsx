@@ -105,6 +105,9 @@ export function RoasteryBackdrop({ score }: Props) {
 							key={zone.floor}
 							src={withBase(zone.imagePath)}
 							alt=""
+							draggable={false}
+							data-zone-plate={zone.floor}
+							data-active={isActive ? 'true' : 'false'}
 							className={`roastery-bg-plate ${isActive ? 'roastery-bg-plate--active' : ''}`}
 							loading="eager"
 							decoding="async"

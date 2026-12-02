@@ -8,7 +8,7 @@ export type RoastTier =
 
 export type RoastPoints = 10 | 15 | 30 | 60 | 85 | 100;
 
-export type WikiCategory = 'varietals' | 'processing' | 'brewing' | 'science' | 'roasters';
+export type WikiCategory = 'varietals' | 'processing' | 'brewing' | 'science' | 'origins' | 'roasters';
 
 export interface RoastTierMeta {
 	tier: RoastTier;
@@ -133,6 +133,12 @@ export const CATEGORY_META: Record<WikiCategory, CategoryMeta> = {
 		label: 'Water & Extraction Science',
 		shortLabel: 'SCIENCE',
 		description: 'Buffer chemistry, GH/KH balance, and refractometry.',
+	},
+	origins: {
+		id: 'origins',
+		label: 'Coffee Origins & Terroir',
+		shortLabel: 'ORIGINS',
+		description: 'High-altitude producing regions, volcanic soils, and regional harvest traditions.',
 	},
 	roasters: {
 		id: 'roasters',

@@ -121,6 +121,33 @@ export const CATEGORY_SPRITES: Record<WikiCategory, SpriteDefinition> = {
 			t: '#96ece2',
 		},
 	},
+	origins: {
+		grid: [
+			'................',
+			'.......KK.......',
+			'......KSSK......',
+			'.....KSSSSK.....',
+			'....KSSMMSSK....',
+			'...KMMMMMMMSK...',
+			'..KMMGGGGMMMSK..',
+			'.KMMGGGGGGMMMSK.',
+			'.KMGGGGGGGGMMSK.',
+			'KKGGGGGGGGGGGMKK',
+			'KGGGGGGGGGGGGGGK',
+			'KGGGGGTTTTGGGGGK',
+			'KGGGGTTTTTTGGGGK',
+			'KGGGTTTTTTTTGGGK',
+			'KKKKKKKKKKKKKKKK',
+			'................',
+		],
+		palette: {
+			K: '#2c1a12',
+			S: '#fffaf0',
+			M: '#8c6d53',
+			G: '#2a9d8f',
+			T: '#1f7a6e',
+		},
+	},
 	roasters: {
 		grid: [
 			'...KKKK.........',

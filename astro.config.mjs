@@ -117,41 +117,27 @@ export default defineConfig({
 				{ label: 'Encyclopedia Index', slug: 'index' },
 				{
 					label: 'Varietals',
-					items: [
-						{ slug: 'varietals/arabica' },
-						{ slug: 'varietals/bourbon' },
-						{ slug: 'varietals/eugenioides' },
-						{ slug: 'varietals/geisha' },
-						{ slug: 'varietals/sl28' },
-						{ slug: 'varietals/wush-wush' },
-					],
+					items: [{ autogenerate: { directory: 'varietals' } }],
 				},
 				{
 					label: 'Processing',
-					items: [
-						{ slug: 'processing/anaerobic-fermentation' },
-						{ slug: 'processing/honey-process' },
-						{ slug: 'processing/koji-fermentation' },
-						{ slug: 'processing/thermal-shock' },
-						{ slug: 'processing/washed' },
-					],
+					items: [{ autogenerate: { directory: 'processing' } }],
 				},
 				{
 					label: 'Brewing & Extraction',
-					items: [
-						{ slug: 'brewing/chemex' },
-						{ slug: 'brewing/french-press' },
-						{ slug: 'brewing/tricolate' },
-						{ slug: 'brewing/v60' },
-					],
+					items: [{ autogenerate: { directory: 'brewing' } }],
 				},
 				{
 					label: 'Water & Science',
-					items: [{ slug: 'science/water-alkalinity' }],
+					items: [{ autogenerate: { directory: 'science' } }],
+				},
+				{
+					label: 'Origins & Terroir',
+					items: [{ autogenerate: { directory: 'origins' } }],
 				},
 				{
 					label: 'Roasters',
-					items: [{ slug: 'roasters/sample-featured-roaster' }],
+					items: [{ autogenerate: { directory: 'roasters' } }],
 				},
 			],
 		}),

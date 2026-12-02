@@ -9,7 +9,7 @@ export const collections = {
 		schema: docsSchema({
 			extend: z.object({
 				category: z
-					.enum(['varietals', 'processing', 'brewing', 'science', 'roasters'])
+					.enum(['varietals', 'processing', 'brewing', 'science', 'origins', 'roasters'])
 					.optional(),
 				aliases: z.array(z.string()).default([]),
 				roast_tier: z

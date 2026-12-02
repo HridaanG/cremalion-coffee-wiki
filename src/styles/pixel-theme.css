@@ -585,6 +585,21 @@ starlight-toc a[aria-current='true'] {
 	color: var(--cr-ink-muted);
 }
 
+.spec-card__tags {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.35rem;
+}
+
+.spec-card__tag-pill {
+	font-family: var(--cr-font-mono);
+	font-size: 0.72rem;
+	padding: 0.14rem 0.42rem;
+	background: var(--cr-parchment);
+	border: 1px solid #9f8a77;
+	color: var(--cr-ink);
+}
+
 .spec-card__ref-tag {
 	font-family: var(--cr-font-mono);
 	font-size: 0.74rem;

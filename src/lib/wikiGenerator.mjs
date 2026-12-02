@@ -1,8 +1,11 @@
-import fs from 'node:fs';
 import path from 'node:path';
-import { parse as parseYaml } from 'yaml';
+import {
+	loadAllWikiEntries,
+	readProseOrFallback,
+	writeJsonIfChanged,
+} from './wikiDb.mjs';
 
-const WEEKLY_PROMPTS = [
+export const WEEKLY_PROMPTS = [
 	{
 		id: 'varietal',
 		question: 'Name a specialty coffee varietal or species',
@@ -30,45 +33,9 @@ const WEEKLY_PROMPTS = [
 	},
 ];
 
-function walkDocs(dir, rootDir) {
-	if (!fs.existsSync(dir)) return [];
-	const results = [];
-	for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
-		const fullPath = path.join(dir, entry.name);
-		if (entry.isDirectory()) {
-			results.push(...walkDocs(fullPath, rootDir));
-		} else if (/\.(md|mdx)$/i.test(entry.name)) {
-			results.push(path.relative(rootDir, fullPath).replace(/\\/g, '/'));
-		}
-	}
-	return results;
-}
-
-function filePathToSlug(relPath) {
-	let slug = relPath.replace(/\.(md|mdx)$/i, '');
-	if (slug === 'index') return 'index';
-	if (slug.endsWith('/index')) slug = slug.slice(0, -'/index'.length);
-	return slug;
-}
-
 function slugToUrl(slug) {
 	if (slug === 'index') return '/';
 	return `/${slug}/`;
-}
-
-function parseFrontmatterAndBody(raw) {
-	const normalized = raw.replace(/\r\n/g, '\n');
-	if (!normalized.startsWith('---\n')) {
-		return { data: {}, body: normalized };
-	}
-	const endIdx = normalized.indexOf('\n---\n', 4);
-	if (endIdx === -1) {
-		return { data: {}, body: normalized };
-	}
-	const yamlBlock = normalized.slice(4, endIdx);
-	const body = normalized.slice(endIdx + 5);
-	const data = parseYaml(yamlBlock) || {};
-	return { data, body };
 }
 
 function stripCodeBlocks(markdown) {
@@ -78,9 +45,9 @@ function stripCodeBlocks(markdown) {
 		.replace(/`[^`\n]+`/g, '');
 }
 
-function extractSummary(data, body) {
-	if (typeof data.description === 'string' && data.description.trim()) {
-		return data.description.trim();
+function extractSummary(entry, body) {
+	if (typeof entry.description === 'string' && entry.description.trim()) {
+		return entry.description.trim();
 	}
 	const clean = stripCodeBlocks(body)
 		.replace(/^import\s+.*$/gm, '')
@@ -151,106 +118,73 @@ function extractInternalLinks(body, sourceRelPath, validSlugs) {
 	return Array.from(targets);
 }
 
-function writeJsonIfChanged(filePath, payload) {
-	const dir = path.dirname(filePath);
-	if (!fs.existsSync(dir)) {
-		fs.mkdirSync(dir, { recursive: true });
-	}
-	const nextContent = JSON.stringify(payload, null, 2) + '\n';
-	if (fs.existsSync(filePath)) {
-		const prevContent = fs.readFileSync(filePath, 'utf8');
-		if (prevContent === nextContent) {
-			return false;
-		}
-	}
-	fs.writeFileSync(filePath, nextContent, 'utf8');
-	return true;
-}
-
-export function generateWikiArtifacts(projectRoot = process.cwd()) {
-	const docsRoot = path.join(projectRoot, 'src', 'content', 'docs');
+/**
+ * Generates backlinks.json (spoiler-free) and cremalion-pool.json from preloaded SQLite+Markdown records.
+ */
+export function syncArtifactsFromEntries(projectRoot, resolvedEntries) {
 	const dataRoot = path.join(projectRoot, 'src', 'data');
+	const validSlugs = new Set(resolvedEntries.map((entry) => entry.slug));
 
-	const relFiles = walkDocs(docsRoot, docsRoot);
-	const parsedDocs = [];
-	const validSlugs = new Set();
-
-	for (const relPath of relFiles) {
-		const absPath = path.join(docsRoot, relPath);
-		const raw = fs.readFileSync(absPath, 'utf8');
-		const { data, body } = parseFrontmatterAndBody(raw);
-		const slug = filePathToSlug(relPath);
-		validSlugs.add(slug);
-		parsedDocs.push({
-			relPath,
-			slug,
-			url: slugToUrl(slug),
-			data,
-			body,
-		});
-	}
-
-	/** @type {Record<string, Array<{ slug: string; url: string; title: string; category: string | null; roast_tier: string | null; roast_points: number | null }>>} */
+	/** @type {Record<string, Array<{ slug: string; url: string; title: string; category: string | null }>>} */
 	const backlinks = {};
 	for (const slug of validSlugs) {
 		backlinks[slug] = [];
 	}
 
-	for (const doc of parsedDocs) {
+	for (const doc of resolvedEntries) {
 		if (doc.slug === 'index' || doc.slug === 'play') continue;
-		const outgoingSlugs = extractInternalLinks(doc.body, doc.relPath, validSlugs);
+		const relPath = `${doc.slug}.md`;
+		const outgoingSlugs = extractInternalLinks(doc.body || '', relPath, validSlugs);
+		const sourceUrl = slugToUrl(doc.slug);
+
 		for (const targetSlug of outgoingSlugs) {
 			if (targetSlug === doc.slug || targetSlug === 'play' || targetSlug === 'index') continue;
 			const list = backlinks[targetSlug];
-			if (!list.some((item) => item.slug === doc.slug)) {
+			if (list && !list.some((item) => item.slug === doc.slug)) {
 				list.push({
 					slug: doc.slug,
-					url: doc.url,
-					title: String(doc.data.title || doc.slug),
-					category: doc.data.category || null,
-					roast_tier: doc.data.roast_tier || null,
-					roast_points: typeof doc.data.roast_points === 'number' ? doc.data.roast_points : null,
+					url: sourceUrl,
+					title: String(doc.title || doc.slug),
+					category: doc.category || null,
 				});
 			}
 		}
 	}
 
 	for (const slug of Object.keys(backlinks)) {
-		backlinks[slug].sort((a, b) => {
-			const ptsDiff = (b.roast_points ?? 0) - (a.roast_points ?? 0);
-			if (ptsDiff !== 0) return ptsDiff;
-			return a.title.localeCompare(b.title);
-		});
+		backlinks[slug].sort(
+			(a, b) => a.title.localeCompare(b.title) || a.slug.localeCompare(b.slug)
+		);
 	}
 
-	const poolEntries = parsedDocs
+	const poolEntries = resolvedEntries
 		.filter(
 			(doc) =>
 				doc.slug !== 'index' &&
 				doc.slug !== 'play' &&
-				doc.data.roast_tier &&
-				typeof doc.data.roast_points === 'number' &&
-				Array.isArray(doc.data.prompts) &&
-				doc.data.prompts.length > 0
+				doc.roast_tier &&
+				typeof doc.roast_points === 'number' &&
+				Array.isArray(doc.prompts) &&
+				doc.prompts.length > 0
 		)
 		.map((doc) => ({
 			slug: doc.slug,
-			url: doc.url,
-			title: String(doc.data.title || doc.slug),
-			category: String(doc.data.category || 'varietals'),
-			aliases: Array.isArray(doc.data.aliases) ? doc.data.aliases.map(String) : [],
-			roast_tier: String(doc.data.roast_tier),
-			roast_points: Number(doc.data.roast_points),
-			prompts: doc.data.prompts.map(String),
+			url: slugToUrl(doc.slug),
+			title: String(doc.title || doc.slug),
+			category: String(doc.category || 'varietals'),
+			aliases: Array.isArray(doc.aliases) ? doc.aliases.map(String) : [],
+			roast_tier: String(doc.roast_tier),
+			roast_points: Number(doc.roast_points),
+			prompts: doc.prompts.map(String),
 			specs:
-				doc.data.specs && typeof doc.data.specs === 'object'
+				doc.specs && typeof doc.specs === 'object'
 					? Object.fromEntries(
-							Object.entries(doc.data.specs).map(([k, v]) => [String(k), String(v)])
+							Object.entries(doc.specs).map(([k, v]) => [String(k), String(v)])
 						)
 					: {},
-			sponsored: Boolean(doc.data.sponsored),
-			shop_url: doc.data.shop_url ? String(doc.data.shop_url) : undefined,
-			summary: extractSummary(doc.data, doc.body),
+			sponsored: Boolean(doc.sponsored),
+			shop_url: doc.shop_url ? String(doc.shop_url) : undefined,
+			summary: extractSummary(doc, doc.body || ''),
 		}))
 		.sort((a, b) => a.roast_points - b.roast_points || a.title.localeCompare(b.title));
 
@@ -269,16 +203,35 @@ export function generateWikiArtifacts(projectRoot = process.cwd()) {
 	);
 
 	return {
-		docCount: parsedDocs.length,
+		docCount: resolvedEntries.length,
 		poolCount: poolEntries.length,
 		backlinksWritten,
 		poolWritten,
 	};
 }
 
+export function generateWikiArtifacts(projectRoot = process.cwd()) {
+	const { dbExists, entries } = loadAllWikiEntries(projectRoot);
+	if (!dbExists) {
+		return {
+			docCount: 0,
+			poolCount: 0,
+			backlinksWritten: false,
+			poolWritten: false,
+		};
+	}
+
+	const resolvedEntries = entries.map((entry) => {
+		const { body } = readProseOrFallback(projectRoot, entry);
+		return { ...entry, body };
+	});
+
+	return syncArtifactsFromEntries(projectRoot, resolvedEntries);
+}
+
 if (import.meta.url === `file://${process.argv[1]}`) {
 	const result = generateWikiArtifacts(process.cwd());
 	console.log(
-		`[cremalion] Indexed ${result.docCount} docs, ${result.poolCount} game entries.`
+		`[cremalion] Indexed ${result.docCount} DB entries, ${result.poolCount} game entries.`
 	);
 }

@@ -4,619 +4,469 @@
       "slug": "science/general-hardness",
       "url": "/science/general-hardness/",
       "title": "General Hardness",
-      "category": "science",
-      "roast_tier": "Nordic",
-      "roast_points": 85
+      "category": "science"
     },
     {
       "slug": "science/total-dissolved-solids",
       "url": "/science/total-dissolved-solids/",
       "title": "Total Dissolved Solids",
-      "category": "science",
-      "roast_tier": "Full City",
-      "roast_points": 30
+      "category": "science"
     }
   ],
   "brewing/april-brewer": [
     {
+      "slug": "origins/boquete",
+      "url": "/origins/boquete/",
+      "title": "Boquete",
+      "category": "origins"
+    },
+    {
       "slug": "processing/cryo-maceration",
       "url": "/processing/cryo-maceration/",
       "title": "Cryo-Maceration",
-      "category": "processing",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
-    },
-    {
-      "slug": "varietals/stenophylla",
-      "url": "/varietals/stenophylla/",
-      "title": "Stenophylla",
-      "category": "varietals",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
+      "category": "processing"
     },
     {
       "slug": "processing/double-fermentation",
       "url": "/processing/double-fermentation/",
       "title": "Double Fermentation",
-      "category": "processing",
-      "roast_tier": "Nordic",
-      "roast_points": 85
+      "category": "processing"
+    },
+    {
+      "slug": "science/fines-migration",
+      "url": "/science/fines-migration/",
+      "title": "Fines Migration",
+      "category": "science"
+    },
+    {
+      "slug": "brewing/kalita-wave",
+      "url": "/brewing/kalita-wave/",
+      "title": "Kalita Wave",
+      "category": "brewing"
     },
     {
       "slug": "varietals/laurina",
       "url": "/varietals/laurina/",
       "title": "Laurina",
-      "category": "varietals",
-      "roast_tier": "Nordic",
-      "roast_points": 85
+      "category": "varietals"
+    },
+    {
+      "slug": "varietals/stenophylla",
+      "url": "/varietals/stenophylla/",
+      "title": "Stenophylla",
+      "category": "varietals"
     },
     {
       "slug": "varietals/sudan-rume",
       "url": "/varietals/sudan-rume/",
       "title": "Sudan Rume",
-      "category": "varietals",
-      "roast_tier": "Nordic",
-      "roast_points": 85
+      "category": "varietals"
     },
     {
       "slug": "roasters/tim-wendelboe",
       "url": "/roasters/tim-wendelboe/",
       "title": "Tim Wendelboe",
-      "category": "roasters",
-      "roast_tier": "Nordic",
-      "roast_points": 85
-    },
-    {
-      "slug": "origins/boquete",
-      "url": "/origins/boquete/",
-      "title": "Boquete",
-      "category": "origins",
-      "roast_tier": "City",
-      "roast_points": 60
-    },
-    {
-      "slug": "science/fines-migration",
-      "url": "/science/fines-migration/",
-      "title": "Fines Migration",
-      "category": "science",
-      "roast_tier": "City",
-      "roast_points": 60
-    },
-    {
-      "slug": "brewing/kalita-wave",
-      "url": "/brewing/kalita-wave/",
-      "title": "Kalita Wave",
-      "category": "brewing",
-      "roast_tier": "Full City",
-      "roast_points": 30
+      "category": "roasters"
     },
     {
       "slug": "origins/yirgacheffe",
       "url": "/origins/yirgacheffe/",
       "title": "Yirgacheffe",
-      "category": "origins",
-      "roast_tier": "Full City",
-      "roast_points": 30
+      "category": "origins"
     }
   ],
   "brewing/chemex": [
     {
-      "slug": "brewing/tricolate",
-      "url": "/brewing/tricolate/",
-      "title": "Tricolate",
-      "category": "brewing",
-      "roast_tier": "Nordic",
-      "roast_points": 85
+      "slug": "science/bypass-brewing",
+      "url": "/science/bypass-brewing/",
+      "title": "Bypass Brewing",
+      "category": "science"
     },
     {
       "slug": "science/fines-migration",
       "url": "/science/fines-migration/",
       "title": "Fines Migration",
-      "category": "science",
-      "roast_tier": "City",
-      "roast_points": 60
-    },
-    {
-      "slug": "varietals/maragogipe",
-      "url": "/varietals/maragogipe/",
-      "title": "Maragogipe",
-      "category": "varietals",
-      "roast_tier": "City",
-      "roast_points": 60
-    },
-    {
-      "slug": "science/bypass-brewing",
-      "url": "/science/bypass-brewing/",
-      "title": "Bypass Brewing",
-      "category": "science",
-      "roast_tier": "Full City",
-      "roast_points": 30
-    },
-    {
-      "slug": "brewing/v60",
-      "url": "/brewing/v60/",
-      "title": "Hario V60",
-      "category": "brewing",
-      "roast_tier": "Full City",
-      "roast_points": 30
-    },
-    {
-      "slug": "processing/honey-process",
-      "url": "/processing/honey-process/",
-      "title": "Honey Process",
-      "category": "processing",
-      "roast_tier": "Full City",
-      "roast_points": 30
-    },
-    {
-      "slug": "varietals/typica",
-      "url": "/varietals/typica/",
-      "title": "Typica",
-      "category": "varietals",
-      "roast_tier": "Full City",
-      "roast_points": 30
-    },
-    {
-      "slug": "varietals/geisha",
-      "url": "/varietals/geisha/",
-      "title": "Geisha",
-      "category": "varietals",
-      "roast_tier": "French / Vienna",
-      "roast_points": 15
+      "category": "science"
     },
     {
       "slug": "brewing/french-press",
       "url": "/brewing/french-press/",
       "title": "French Press",
-      "category": "brewing",
-      "roast_tier": "Coal",
-      "roast_points": 10
-    }
-  ],
-  "brewing/clever-dripper": [
-    {
-      "slug": "science/fines-migration",
-      "url": "/science/fines-migration/",
-      "title": "Fines Migration",
-      "category": "science",
-      "roast_tier": "City",
-      "roast_points": 60
+      "category": "brewing"
     },
     {
-      "slug": "brewing/hario-switch",
-      "url": "/brewing/hario-switch/",
-      "title": "Hario Switch",
-      "category": "brewing",
-      "roast_tier": "City",
-      "roast_points": 60
-    },
-    {
-      "slug": "varietals/maragogipe",
-      "url": "/varietals/maragogipe/",
-      "title": "Maragogipe",
-      "category": "varietals",
-      "roast_tier": "City",
-      "roast_points": 60
-    },
-    {
-      "slug": "origins/chikmagalur",
-      "url": "/origins/chikmagalur/",
-      "title": "Chikmagalur",
-      "category": "origins",
-      "roast_tier": "Full City",
-      "roast_points": 30
-    },
-    {
-      "slug": "varietals/typica",
-      "url": "/varietals/typica/",
-      "title": "Typica",
-      "category": "varietals",
-      "roast_tier": "Full City",
-      "roast_points": 30
-    },
-    {
-      "slug": "processing/natural-process",
-      "url": "/processing/natural-process/",
-      "title": "Natural Process",
-      "category": "processing",
-      "roast_tier": "Coal",
-      "roast_points": 10
-    }
-  ],
-  "brewing/espresso": [
-    {
-      "slug": "science/rotational-speed-rpm",
-      "url": "/science/rotational-speed-rpm/",
-      "title": "Rotational Speed (RPM)",
-      "category": "science",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
-    },
-    {
-      "slug": "brewing/soup-shot",
-      "url": "/brewing/soup-shot/",
-      "title": "Soup Shot",
-      "category": "brewing",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
-    },
-    {
-      "slug": "science/general-hardness",
-      "url": "/science/general-hardness/",
-      "title": "General Hardness",
-      "category": "science",
-      "roast_tier": "Nordic",
-      "roast_points": 85
-    },
-    {
-      "slug": "brewing/turbo-shot",
-      "url": "/brewing/turbo-shot/",
-      "title": "Turbo Shot",
-      "category": "brewing",
-      "roast_tier": "Nordic",
-      "roast_points": 85
-    },
-    {
-      "slug": "science/channeling",
-      "url": "/science/channeling/",
-      "title": "Channeling",
-      "category": "science",
-      "roast_tier": "City",
-      "roast_points": 60
-    },
-    {
-      "slug": "science/first-crack",
-      "url": "/science/first-crack/",
-      "title": "First Crack",
-      "category": "science",
-      "roast_tier": "City",
-      "roast_points": 60
-    },
-    {
-      "slug": "science/maillard-reaction",
-      "url": "/science/maillard-reaction/",
-      "title": "Maillard Reaction",
-      "category": "science",
-      "roast_tier": "City",
-      "roast_points": 60
-    },
-    {
-      "slug": "processing/monsooned-malabar",
-      "url": "/processing/monsooned-malabar/",
-      "title": "Monsooned Malabar",
-      "category": "processing",
-      "roast_tier": "City",
-      "roast_points": 60
-    },
-    {
-      "slug": "origins/chikmagalur",
-      "url": "/origins/chikmagalur/",
-      "title": "Chikmagalur",
-      "category": "origins",
-      "roast_tier": "Full City",
-      "roast_points": 30
-    },
-    {
-      "slug": "science/total-dissolved-solids",
-      "url": "/science/total-dissolved-solids/",
-      "title": "Total Dissolved Solids",
-      "category": "science",
-      "roast_tier": "Full City",
-      "roast_points": 30
-    },
-    {
-      "slug": "processing/wet-hulled",
-      "url": "/processing/wet-hulled/",
-      "title": "Wet-Hulled",
-      "category": "processing",
-      "roast_tier": "French / Vienna",
-      "roast_points": 15
-    },
-    {
-      "slug": "brewing/moka-pot",
-      "url": "/brewing/moka-pot/",
-      "title": "Moka Pot",
-      "category": "brewing",
-      "roast_tier": "Coal",
-      "roast_points": 10
-    },
-    {
-      "slug": "varietals/robusta",
-      "url": "/varietals/robusta/",
-      "title": "Robusta",
-      "category": "varietals",
-      "roast_tier": "Coal",
-      "roast_points": 10
-    }
-  ],
-  "brewing/french-press": [
-    {
-      "slug": "brewing/hario-switch",
-      "url": "/brewing/hario-switch/",
-      "title": "Hario Switch",
-      "category": "brewing",
-      "roast_tier": "City",
-      "roast_points": 60
-    },
-    {
-      "slug": "processing/monsooned-malabar",
-      "url": "/processing/monsooned-malabar/",
-      "title": "Monsooned Malabar",
-      "category": "processing",
-      "roast_tier": "City",
-      "roast_points": 60
-    },
-    {
-      "slug": "varietals/bourbon",
-      "url": "/varietals/bourbon/",
-      "title": "Bourbon",
-      "category": "varietals",
-      "roast_tier": "Full City",
-      "roast_points": 30
-    },
-    {
-      "slug": "brewing/clever-dripper",
-      "url": "/brewing/clever-dripper/",
-      "title": "Clever Dripper",
-      "category": "brewing",
-      "roast_tier": "Full City",
-      "roast_points": 30
+      "slug": "varietals/geisha",
+      "url": "/varietals/geisha/",
+      "title": "Geisha",
+      "category": "varietals"
     },
     {
       "slug": "brewing/v60",
       "url": "/brewing/v60/",
       "title": "Hario V60",
-      "category": "brewing",
-      "roast_tier": "Full City",
-      "roast_points": 30
+      "category": "brewing"
     },
     {
-      "slug": "science/total-dissolved-solids",
-      "url": "/science/total-dissolved-solids/",
-      "title": "Total Dissolved Solids",
-      "category": "science",
-      "roast_tier": "Full City",
-      "roast_points": 30
-    },
-    {
-      "slug": "brewing/chemex",
-      "url": "/brewing/chemex/",
-      "title": "Chemex",
-      "category": "brewing",
-      "roast_tier": "French / Vienna",
-      "roast_points": 15
-    },
-    {
-      "slug": "processing/wet-hulled",
-      "url": "/processing/wet-hulled/",
-      "title": "Wet-Hulled",
-      "category": "processing",
-      "roast_tier": "French / Vienna",
-      "roast_points": 15
-    },
-    {
-      "slug": "varietals/arabica",
-      "url": "/varietals/arabica/",
-      "title": "Arabica",
-      "category": "varietals",
-      "roast_tier": "Coal",
-      "roast_points": 10
-    }
-  ],
-  "brewing/hario-switch": [
-    {
-      "slug": "roasters/tim-wendelboe",
-      "url": "/roasters/tim-wendelboe/",
-      "title": "Tim Wendelboe",
-      "category": "roasters",
-      "roast_tier": "Nordic",
-      "roast_points": 85
-    },
-    {
-      "slug": "varietals/castillo",
-      "url": "/varietals/castillo/",
-      "title": "Castillo",
-      "category": "varietals",
-      "roast_tier": "City",
-      "roast_points": 60
-    },
-    {
-      "slug": "science/extraction-yield",
-      "url": "/science/extraction-yield/",
-      "title": "Extraction Yield",
-      "category": "science",
-      "roast_tier": "Full City",
-      "roast_points": 30
-    }
-  ],
-  "brewing/kalita-wave": [
-    {
-      "slug": "brewing/osmatic-flow",
-      "url": "/brewing/osmatic-flow/",
-      "title": "Osmatic Flow",
-      "category": "brewing",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
-    },
-    {
-      "slug": "brewing/april-brewer",
-      "url": "/brewing/april-brewer/",
-      "title": "April Brewer",
-      "category": "brewing",
-      "roast_tier": "Nordic",
-      "roast_points": 85
-    },
-    {
-      "slug": "science/general-hardness",
-      "url": "/science/general-hardness/",
-      "title": "General Hardness",
-      "category": "science",
-      "roast_tier": "Nordic",
-      "roast_points": 85
-    },
-    {
-      "slug": "processing/lactic-fermentation",
-      "url": "/processing/lactic-fermentation/",
-      "title": "Lactic Fermentation",
-      "category": "processing",
-      "roast_tier": "Nordic",
-      "roast_points": 85
-    },
-    {
-      "slug": "brewing/origami-dripper",
-      "url": "/brewing/origami-dripper/",
-      "title": "Origami Dripper",
-      "category": "brewing",
-      "roast_tier": "City",
-      "roast_points": 60
-    },
-    {
-      "slug": "varietals/sln-795",
-      "url": "/varietals/sln-795/",
-      "title": "SLN 795",
-      "category": "varietals",
-      "roast_tier": "City",
-      "roast_points": 60
-    },
-    {
-      "slug": "varietals/catuai",
-      "url": "/varietals/catuai/",
-      "title": "Catuai",
-      "category": "varietals",
-      "roast_tier": "Full City",
-      "roast_points": 30
-    },
-    {
-      "slug": "varietals/caturra",
-      "url": "/varietals/caturra/",
-      "title": "Caturra",
-      "category": "varietals",
-      "roast_tier": "Full City",
-      "roast_points": 30
-    },
-    {
-      "slug": "origins/chikmagalur",
-      "url": "/origins/chikmagalur/",
-      "title": "Chikmagalur",
-      "category": "origins",
-      "roast_tier": "Full City",
-      "roast_points": 30
-    },
-    {
-      "slug": "processing/pulped-natural",
-      "url": "/processing/pulped-natural/",
-      "title": "Pulped Natural",
-      "category": "processing",
-      "roast_tier": "Full City",
-      "roast_points": 30
-    },
-    {
-      "slug": "varietals/typica",
-      "url": "/varietals/typica/",
-      "title": "Typica",
-      "category": "varietals",
-      "roast_tier": "Full City",
-      "roast_points": 30
-    },
-    {
-      "slug": "varietals/pacamara",
-      "url": "/varietals/pacamara/",
-      "title": "Pacamara",
-      "category": "varietals",
-      "roast_tier": "French / Vienna",
-      "roast_points": 15
-    },
-    {
-      "slug": "processing/natural-process",
-      "url": "/processing/natural-process/",
-      "title": "Natural Process",
-      "category": "processing",
-      "roast_tier": "Coal",
-      "roast_points": 10
-    }
-  ],
-  "brewing/moka-pot": [
-    {
-      "slug": "processing/monsooned-malabar",
-      "url": "/processing/monsooned-malabar/",
-      "title": "Monsooned Malabar",
-      "category": "processing",
-      "roast_tier": "City",
-      "roast_points": 60
-    },
-    {
-      "slug": "varietals/sln-795",
-      "url": "/varietals/sln-795/",
-      "title": "SLN 795",
-      "category": "varietals",
-      "roast_tier": "City",
-      "roast_points": 60
-    },
-    {
-      "slug": "varietals/catuai",
-      "url": "/varietals/catuai/",
-      "title": "Catuai",
-      "category": "varietals",
-      "roast_tier": "Full City",
-      "roast_points": 30
-    },
-    {
-      "slug": "origins/chikmagalur",
-      "url": "/origins/chikmagalur/",
-      "title": "Chikmagalur",
-      "category": "origins",
-      "roast_tier": "Full City",
-      "roast_points": 30
-    }
-  ],
-  "brewing/origami-dripper": [
-    {
-      "slug": "processing/mosto-fermentation",
-      "url": "/processing/mosto-fermentation/",
-      "title": "Mosto Fermentation",
-      "category": "processing",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
-    },
-    {
-      "slug": "processing/lactic-fermentation",
-      "url": "/processing/lactic-fermentation/",
-      "title": "Lactic Fermentation",
-      "category": "processing",
-      "roast_tier": "Nordic",
-      "roast_points": 85
-    },
-    {
-      "slug": "processing/carbonic-maceration",
-      "url": "/processing/carbonic-maceration/",
-      "title": "Carbonic Maceration",
-      "category": "processing",
-      "roast_tier": "City",
-      "roast_points": 60
+      "slug": "processing/honey-process",
+      "url": "/processing/honey-process/",
+      "title": "Honey Process",
+      "category": "processing"
     },
     {
       "slug": "varietals/maragogipe",
       "url": "/varietals/maragogipe/",
       "title": "Maragogipe",
-      "category": "varietals",
-      "roast_tier": "City",
-      "roast_points": 60
+      "category": "varietals"
     },
+    {
+      "slug": "brewing/tricolate",
+      "url": "/brewing/tricolate/",
+      "title": "Tricolate",
+      "category": "brewing"
+    },
+    {
+      "slug": "varietals/typica",
+      "url": "/varietals/typica/",
+      "title": "Typica",
+      "category": "varietals"
+    }
+  ],
+  "brewing/clever-dripper": [
+    {
+      "slug": "origins/chikmagalur",
+      "url": "/origins/chikmagalur/",
+      "title": "Chikmagalur",
+      "category": "origins"
+    },
+    {
+      "slug": "science/fines-migration",
+      "url": "/science/fines-migration/",
+      "title": "Fines Migration",
+      "category": "science"
+    },
+    {
+      "slug": "brewing/hario-switch",
+      "url": "/brewing/hario-switch/",
+      "title": "Hario Switch",
+      "category": "brewing"
+    },
+    {
+      "slug": "varietals/maragogipe",
+      "url": "/varietals/maragogipe/",
+      "title": "Maragogipe",
+      "category": "varietals"
+    },
+    {
+      "slug": "processing/natural-process",
+      "url": "/processing/natural-process/",
+      "title": "Natural Process",
+      "category": "processing"
+    },
+    {
+      "slug": "varietals/typica",
+      "url": "/varietals/typica/",
+      "title": "Typica",
+      "category": "varietals"
+    }
+  ],
+  "brewing/espresso": [
+    {
+      "slug": "science/channeling",
+      "url": "/science/channeling/",
+      "title": "Channeling",
+      "category": "science"
+    },
+    {
+      "slug": "origins/chikmagalur",
+      "url": "/origins/chikmagalur/",
+      "title": "Chikmagalur",
+      "category": "origins"
+    },
+    {
+      "slug": "science/first-crack",
+      "url": "/science/first-crack/",
+      "title": "First Crack",
+      "category": "science"
+    },
+    {
+      "slug": "science/general-hardness",
+      "url": "/science/general-hardness/",
+      "title": "General Hardness",
+      "category": "science"
+    },
+    {
+      "slug": "science/maillard-reaction",
+      "url": "/science/maillard-reaction/",
+      "title": "Maillard Reaction",
+      "category": "science"
+    },
+    {
+      "slug": "brewing/moka-pot",
+      "url": "/brewing/moka-pot/",
+      "title": "Moka Pot",
+      "category": "brewing"
+    },
+    {
+      "slug": "processing/monsooned-malabar",
+      "url": "/processing/monsooned-malabar/",
+      "title": "Monsooned Malabar",
+      "category": "processing"
+    },
+    {
+      "slug": "varietals/robusta",
+      "url": "/varietals/robusta/",
+      "title": "Robusta",
+      "category": "varietals"
+    },
+    {
+      "slug": "science/rotational-speed-rpm",
+      "url": "/science/rotational-speed-rpm/",
+      "title": "Rotational Speed (RPM)",
+      "category": "science"
+    },
+    {
+      "slug": "brewing/soup-shot",
+      "url": "/brewing/soup-shot/",
+      "title": "Soup Shot",
+      "category": "brewing"
+    },
+    {
+      "slug": "science/total-dissolved-solids",
+      "url": "/science/total-dissolved-solids/",
+      "title": "Total Dissolved Solids",
+      "category": "science"
+    },
+    {
+      "slug": "brewing/turbo-shot",
+      "url": "/brewing/turbo-shot/",
+      "title": "Turbo Shot",
+      "category": "brewing"
+    },
+    {
+      "slug": "processing/wet-hulled",
+      "url": "/processing/wet-hulled/",
+      "title": "Wet-Hulled",
+      "category": "processing"
+    }
+  ],
+  "brewing/french-press": [
+    {
+      "slug": "varietals/arabica",
+      "url": "/varietals/arabica/",
+      "title": "Arabica",
+      "category": "varietals"
+    },
+    {
+      "slug": "varietals/bourbon",
+      "url": "/varietals/bourbon/",
+      "title": "Bourbon",
+      "category": "varietals"
+    },
+    {
+      "slug": "brewing/chemex",
+      "url": "/brewing/chemex/",
+      "title": "Chemex",
+      "category": "brewing"
+    },
+    {
+      "slug": "brewing/clever-dripper",
+      "url": "/brewing/clever-dripper/",
+      "title": "Clever Dripper",
+      "category": "brewing"
+    },
+    {
+      "slug": "brewing/hario-switch",
+      "url": "/brewing/hario-switch/",
+      "title": "Hario Switch",
+      "category": "brewing"
+    },
+    {
+      "slug": "brewing/v60",
+      "url": "/brewing/v60/",
+      "title": "Hario V60",
+      "category": "brewing"
+    },
+    {
+      "slug": "processing/monsooned-malabar",
+      "url": "/processing/monsooned-malabar/",
+      "title": "Monsooned Malabar",
+      "category": "processing"
+    },
+    {
+      "slug": "science/total-dissolved-solids",
+      "url": "/science/total-dissolved-solids/",
+      "title": "Total Dissolved Solids",
+      "category": "science"
+    },
+    {
+      "slug": "processing/wet-hulled",
+      "url": "/processing/wet-hulled/",
+      "title": "Wet-Hulled",
+      "category": "processing"
+    }
+  ],
+  "brewing/hario-switch": [
+    {
+      "slug": "varietals/castillo",
+      "url": "/varietals/castillo/",
+      "title": "Castillo",
+      "category": "varietals"
+    },
+    {
+      "slug": "science/extraction-yield",
+      "url": "/science/extraction-yield/",
+      "title": "Extraction Yield",
+      "category": "science"
+    },
+    {
+      "slug": "roasters/tim-wendelboe",
+      "url": "/roasters/tim-wendelboe/",
+      "title": "Tim Wendelboe",
+      "category": "roasters"
+    }
+  ],
+  "brewing/kalita-wave": [
+    {
+      "slug": "brewing/april-brewer",
+      "url": "/brewing/april-brewer/",
+      "title": "April Brewer",
+      "category": "brewing"
+    },
+    {
+      "slug": "varietals/catuai",
+      "url": "/varietals/catuai/",
+      "title": "Catuai",
+      "category": "varietals"
+    },
+    {
+      "slug": "varietals/caturra",
+      "url": "/varietals/caturra/",
+      "title": "Caturra",
+      "category": "varietals"
+    },
+    {
+      "slug": "origins/chikmagalur",
+      "url": "/origins/chikmagalur/",
+      "title": "Chikmagalur",
+      "category": "origins"
+    },
+    {
+      "slug": "science/general-hardness",
+      "url": "/science/general-hardness/",
+      "title": "General Hardness",
+      "category": "science"
+    },
+    {
+      "slug": "processing/lactic-fermentation",
+      "url": "/processing/lactic-fermentation/",
+      "title": "Lactic Fermentation",
+      "category": "processing"
+    },
+    {
+      "slug": "processing/natural-process",
+      "url": "/processing/natural-process/",
+      "title": "Natural Process",
+      "category": "processing"
+    },
+    {
+      "slug": "brewing/origami-dripper",
+      "url": "/brewing/origami-dripper/",
+      "title": "Origami Dripper",
+      "category": "brewing"
+    },
+    {
+      "slug": "brewing/osmatic-flow",
+      "url": "/brewing/osmatic-flow/",
+      "title": "Osmatic Flow",
+      "category": "brewing"
+    },
+    {
+      "slug": "varietals/pacamara",
+      "url": "/varietals/pacamara/",
+      "title": "Pacamara",
+      "category": "varietals"
+    },
+    {
+      "slug": "processing/pulped-natural",
+      "url": "/processing/pulped-natural/",
+      "title": "Pulped Natural",
+      "category": "processing"
+    },
+    {
+      "slug": "varietals/sln-795",
+      "url": "/varietals/sln-795/",
+      "title": "SLN 795",
+      "category": "varietals"
+    },
+    {
+      "slug": "varietals/typica",
+      "url": "/varietals/typica/",
+      "title": "Typica",
+      "category": "varietals"
+    }
+  ],
+  "brewing/moka-pot": [
+    {
+      "slug": "varietals/catuai",
+      "url": "/varietals/catuai/",
+      "title": "Catuai",
+      "category": "varietals"
+    },
+    {
+      "slug": "origins/chikmagalur",
+      "url": "/origins/chikmagalur/",
+      "title": "Chikmagalur",
+      "category": "origins"
+    },
+    {
+      "slug": "processing/monsooned-malabar",
+      "url": "/processing/monsooned-malabar/",
+      "title": "Monsooned Malabar",
+      "category": "processing"
+    },
+    {
+      "slug": "varietals/sln-795",
+      "url": "/varietals/sln-795/",
+      "title": "SLN 795",
+      "category": "varietals"
+    }
+  ],
+  "brewing/origami-dripper": [
     {
       "slug": "science/bypass-brewing",
       "url": "/science/bypass-brewing/",
       "title": "Bypass Brewing",
-      "category": "science",
-      "roast_tier": "Full City",
-      "roast_points": 30
+      "category": "science"
+    },
+    {
+      "slug": "processing/carbonic-maceration",
+      "url": "/processing/carbonic-maceration/",
+      "title": "Carbonic Maceration",
+      "category": "processing"
     },
     {
       "slug": "brewing/kalita-wave",
       "url": "/brewing/kalita-wave/",
       "title": "Kalita Wave",
-      "category": "brewing",
-      "roast_tier": "Full City",
-      "roast_points": 30
+      "category": "brewing"
+    },
+    {
+      "slug": "processing/lactic-fermentation",
+      "url": "/processing/lactic-fermentation/",
+      "title": "Lactic Fermentation",
+      "category": "processing"
+    },
+    {
+      "slug": "varietals/maragogipe",
+      "url": "/varietals/maragogipe/",
+      "title": "Maragogipe",
+      "category": "varietals"
+    },
+    {
+      "slug": "processing/mosto-fermentation",
+      "url": "/processing/mosto-fermentation/",
+      "title": "Mosto Fermentation",
+      "category": "processing"
     }
   ],
   "brewing/osmatic-flow": [
@@ -624,664 +474,501 @@
       "slug": "science/fines-migration",
       "url": "/science/fines-migration/",
       "title": "Fines Migration",
-      "category": "science",
-      "roast_tier": "City",
-      "roast_points": 60
+      "category": "science"
     }
   ],
   "brewing/siphon-brewer": [],
   "brewing/soup-shot": [
     {
+      "slug": "science/extraction-yield",
+      "url": "/science/extraction-yield/",
+      "title": "Extraction Yield",
+      "category": "science"
+    },
+    {
       "slug": "science/rotational-speed-rpm",
       "url": "/science/rotational-speed-rpm/",
       "title": "Rotational Speed (RPM)",
-      "category": "science",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
+      "category": "science"
     },
     {
       "slug": "roasters/sey-coffee",
       "url": "/roasters/sey-coffee/",
       "title": "SEY Coffee",
-      "category": "roasters",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
-    },
-    {
-      "slug": "science/extraction-yield",
-      "url": "/science/extraction-yield/",
-      "title": "Extraction Yield",
-      "category": "science",
-      "roast_tier": "Full City",
-      "roast_points": 30
+      "category": "roasters"
     }
   ],
   "brewing/tricolate": [
     {
+      "slug": "science/agtron-scale",
+      "url": "/science/agtron-scale/",
+      "title": "Agtron Scale",
+      "category": "science"
+    },
+    {
+      "slug": "processing/anaerobic-fermentation",
+      "url": "/processing/anaerobic-fermentation/",
+      "title": "Anaerobic Fermentation",
+      "category": "processing"
+    },
+    {
+      "slug": "origins/boquete",
+      "url": "/origins/boquete/",
+      "title": "Boquete",
+      "category": "origins"
+    },
+    {
+      "slug": "science/bypass-brewing",
+      "url": "/science/bypass-brewing/",
+      "title": "Bypass Brewing",
+      "category": "science"
+    },
+    {
+      "slug": "brewing/chemex",
+      "url": "/brewing/chemex/",
+      "title": "Chemex",
+      "category": "brewing"
+    },
+    {
       "slug": "processing/cryo-maceration",
       "url": "/processing/cryo-maceration/",
       "title": "Cryo-Maceration",
-      "category": "processing",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
+      "category": "processing"
     },
     {
       "slug": "varietals/eugenioides",
       "url": "/varietals/eugenioides/",
       "title": "Eugenioides",
-      "category": "varietals",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
-    },
-    {
-      "slug": "processing/koji-fermentation",
-      "url": "/processing/koji-fermentation/",
-      "title": "Koji Fermentation",
-      "category": "processing",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
-    },
-    {
-      "slug": "brewing/osmatic-flow",
-      "url": "/brewing/osmatic-flow/",
-      "title": "Osmatic Flow",
-      "category": "brewing",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
-    },
-    {
-      "slug": "roasters/sey-coffee",
-      "url": "/roasters/sey-coffee/",
-      "title": "SEY Coffee",
-      "category": "roasters",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
-    },
-    {
-      "slug": "varietals/sidra",
-      "url": "/varietals/sidra/",
-      "title": "Sidra",
-      "category": "varietals",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
-    },
-    {
-      "slug": "brewing/soup-shot",
-      "url": "/brewing/soup-shot/",
-      "title": "Soup Shot",
-      "category": "brewing",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
-    },
-    {
-      "slug": "processing/yeast-inoculation",
-      "url": "/processing/yeast-inoculation/",
-      "title": "Yeast Inoculation",
-      "category": "processing",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
-    },
-    {
-      "slug": "science/agtron-scale",
-      "url": "/science/agtron-scale/",
-      "title": "Agtron Scale",
-      "category": "science",
-      "roast_tier": "Nordic",
-      "roast_points": 85
-    },
-    {
-      "slug": "roasters/sample-featured-roaster",
-      "url": "/roasters/sample-featured-roaster/",
-      "title": "Sample Featured Roaster",
-      "category": "roasters",
-      "roast_tier": "Nordic",
-      "roast_points": 85
-    },
-    {
-      "slug": "varietals/sudan-rume",
-      "url": "/varietals/sudan-rume/",
-      "title": "Sudan Rume",
-      "category": "varietals",
-      "roast_tier": "Nordic",
-      "roast_points": 85
-    },
-    {
-      "slug": "processing/thermal-shock",
-      "url": "/processing/thermal-shock/",
-      "title": "Thermal Shock",
-      "category": "processing",
-      "roast_tier": "Nordic",
-      "roast_points": 85
-    },
-    {
-      "slug": "roasters/tim-wendelboe",
-      "url": "/roasters/tim-wendelboe/",
-      "title": "Tim Wendelboe",
-      "category": "roasters",
-      "roast_tier": "Nordic",
-      "roast_points": 85
-    },
-    {
-      "slug": "varietals/wush-wush",
-      "url": "/varietals/wush-wush/",
-      "title": "Wush Wush",
-      "category": "varietals",
-      "roast_tier": "Nordic",
-      "roast_points": 85
-    },
-    {
-      "slug": "processing/anaerobic-fermentation",
-      "url": "/processing/anaerobic-fermentation/",
-      "title": "Anaerobic Fermentation",
-      "category": "processing",
-      "roast_tier": "City",
-      "roast_points": 60
-    },
-    {
-      "slug": "origins/boquete",
-      "url": "/origins/boquete/",
-      "title": "Boquete",
-      "category": "origins",
-      "roast_tier": "City",
-      "roast_points": 60
-    },
-    {
-      "slug": "varietals/sl28",
-      "url": "/varietals/sl28/",
-      "title": "SL28",
-      "category": "varietals",
-      "roast_tier": "City",
-      "roast_points": 60
-    },
-    {
-      "slug": "science/water-alkalinity",
-      "url": "/science/water-alkalinity/",
-      "title": "Water Alkalinity",
-      "category": "science",
-      "roast_tier": "City",
-      "roast_points": 60
-    },
-    {
-      "slug": "science/bypass-brewing",
-      "url": "/science/bypass-brewing/",
-      "title": "Bypass Brewing",
-      "category": "science",
-      "roast_tier": "Full City",
-      "roast_points": 30
+      "category": "varietals"
     },
     {
       "slug": "science/extraction-yield",
       "url": "/science/extraction-yield/",
       "title": "Extraction Yield",
-      "category": "science",
-      "roast_tier": "Full City",
-      "roast_points": 30
+      "category": "science"
     },
     {
       "slug": "brewing/v60",
       "url": "/brewing/v60/",
       "title": "Hario V60",
-      "category": "brewing",
-      "roast_tier": "Full City",
-      "roast_points": 30
+      "category": "brewing"
     },
     {
-      "slug": "varietals/sl34",
-      "url": "/varietals/sl34/",
-      "title": "SL34",
-      "category": "varietals",
-      "roast_tier": "Full City",
-      "roast_points": 30
+      "slug": "processing/koji-fermentation",
+      "url": "/processing/koji-fermentation/",
+      "title": "Koji Fermentation",
+      "category": "processing"
     },
     {
-      "slug": "brewing/chemex",
-      "url": "/brewing/chemex/",
-      "title": "Chemex",
-      "category": "brewing",
-      "roast_tier": "French / Vienna",
-      "roast_points": 15
+      "slug": "brewing/osmatic-flow",
+      "url": "/brewing/osmatic-flow/",
+      "title": "Osmatic Flow",
+      "category": "brewing"
     },
     {
       "slug": "varietals/pink-bourbon",
       "url": "/varietals/pink-bourbon/",
       "title": "Pink Bourbon",
-      "category": "varietals",
-      "roast_tier": "French / Vienna",
-      "roast_points": 15
-    }
-  ],
-  "brewing/turbo-shot": [
-    {
-      "slug": "science/rotational-speed-rpm",
-      "url": "/science/rotational-speed-rpm/",
-      "title": "Rotational Speed (RPM)",
-      "category": "science",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
-    },
-    {
-      "slug": "roasters/sey-coffee",
-      "url": "/roasters/sey-coffee/",
-      "title": "SEY Coffee",
-      "category": "roasters",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
-    },
-    {
-      "slug": "varietals/sidra",
-      "url": "/varietals/sidra/",
-      "title": "Sidra",
-      "category": "varietals",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
-    },
-    {
-      "slug": "brewing/soup-shot",
-      "url": "/brewing/soup-shot/",
-      "title": "Soup Shot",
-      "category": "brewing",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
-    },
-    {
-      "slug": "science/agtron-scale",
-      "url": "/science/agtron-scale/",
-      "title": "Agtron Scale",
-      "category": "science",
-      "roast_tier": "Nordic",
-      "roast_points": 85
-    },
-    {
-      "slug": "roasters/tim-wendelboe",
-      "url": "/roasters/tim-wendelboe/",
-      "title": "Tim Wendelboe",
-      "category": "roasters",
-      "roast_tier": "Nordic",
-      "roast_points": 85
-    },
-    {
-      "slug": "science/channeling",
-      "url": "/science/channeling/",
-      "title": "Channeling",
-      "category": "science",
-      "roast_tier": "City",
-      "roast_points": 60
-    },
-    {
-      "slug": "origins/nyeri",
-      "url": "/origins/nyeri/",
-      "title": "Nyeri",
-      "category": "origins",
-      "roast_tier": "City",
-      "roast_points": 60
-    },
-    {
-      "slug": "brewing/espresso",
-      "url": "/brewing/espresso/",
-      "title": "Espresso",
-      "category": "brewing",
-      "roast_tier": "Coal",
-      "roast_points": 10
-    }
-  ],
-  "brewing/v60": [
-    {
-      "slug": "processing/mosto-fermentation",
-      "url": "/processing/mosto-fermentation/",
-      "title": "Mosto Fermentation",
-      "category": "processing",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
-    },
-    {
-      "slug": "roasters/sey-coffee",
-      "url": "/roasters/sey-coffee/",
-      "title": "SEY Coffee",
-      "category": "roasters",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
-    },
-    {
-      "slug": "varietals/sidra",
-      "url": "/varietals/sidra/",
-      "title": "Sidra",
-      "category": "varietals",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
-    },
-    {
-      "slug": "varietals/stenophylla",
-      "url": "/varietals/stenophylla/",
-      "title": "Stenophylla",
-      "category": "varietals",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
-    },
-    {
-      "slug": "processing/yeast-inoculation",
-      "url": "/processing/yeast-inoculation/",
-      "title": "Yeast Inoculation",
-      "category": "processing",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
-    },
-    {
-      "slug": "brewing/april-brewer",
-      "url": "/brewing/april-brewer/",
-      "title": "April Brewer",
-      "category": "brewing",
-      "roast_tier": "Nordic",
-      "roast_points": 85
-    },
-    {
-      "slug": "processing/double-fermentation",
-      "url": "/processing/double-fermentation/",
-      "title": "Double Fermentation",
-      "category": "processing",
-      "roast_tier": "Nordic",
-      "roast_points": 85
-    },
-    {
-      "slug": "science/general-hardness",
-      "url": "/science/general-hardness/",
-      "title": "General Hardness",
-      "category": "science",
-      "roast_tier": "Nordic",
-      "roast_points": 85
-    },
-    {
-      "slug": "varietals/laurina",
-      "url": "/varietals/laurina/",
-      "title": "Laurina",
-      "category": "varietals",
-      "roast_tier": "Nordic",
-      "roast_points": 85
+      "category": "varietals"
     },
     {
       "slug": "roasters/sample-featured-roaster",
       "url": "/roasters/sample-featured-roaster/",
       "title": "Sample Featured Roaster",
-      "category": "roasters",
-      "roast_tier": "Nordic",
-      "roast_points": 85
+      "category": "roasters"
     },
     {
-      "slug": "roasters/tim-wendelboe",
-      "url": "/roasters/tim-wendelboe/",
-      "title": "Tim Wendelboe",
-      "category": "roasters",
-      "roast_tier": "Nordic",
-      "roast_points": 85
+      "slug": "roasters/sey-coffee",
+      "url": "/roasters/sey-coffee/",
+      "title": "SEY Coffee",
+      "category": "roasters"
     },
     {
-      "slug": "brewing/tricolate",
-      "url": "/brewing/tricolate/",
-      "title": "Tricolate",
-      "category": "brewing",
-      "roast_tier": "Nordic",
-      "roast_points": 85
-    },
-    {
-      "slug": "processing/anaerobic-fermentation",
-      "url": "/processing/anaerobic-fermentation/",
-      "title": "Anaerobic Fermentation",
-      "category": "processing",
-      "roast_tier": "City",
-      "roast_points": 60
-    },
-    {
-      "slug": "origins/boquete",
-      "url": "/origins/boquete/",
-      "title": "Boquete",
-      "category": "origins",
-      "roast_tier": "City",
-      "roast_points": 60
-    },
-    {
-      "slug": "processing/carbonic-maceration",
-      "url": "/processing/carbonic-maceration/",
-      "title": "Carbonic Maceration",
-      "category": "processing",
-      "roast_tier": "City",
-      "roast_points": 60
-    },
-    {
-      "slug": "varietals/castillo",
-      "url": "/varietals/castillo/",
-      "title": "Castillo",
-      "category": "varietals",
-      "roast_tier": "City",
-      "roast_points": 60
-    },
-    {
-      "slug": "science/channeling",
-      "url": "/science/channeling/",
-      "title": "Channeling",
-      "category": "science",
-      "roast_tier": "City",
-      "roast_points": 60
-    },
-    {
-      "slug": "science/fines-migration",
-      "url": "/science/fines-migration/",
-      "title": "Fines Migration",
-      "category": "science",
-      "roast_tier": "City",
-      "roast_points": 60
-    },
-    {
-      "slug": "science/first-crack",
-      "url": "/science/first-crack/",
-      "title": "First Crack",
-      "category": "science",
-      "roast_tier": "City",
-      "roast_points": 60
-    },
-    {
-      "slug": "brewing/hario-switch",
-      "url": "/brewing/hario-switch/",
-      "title": "Hario Switch",
-      "category": "brewing",
-      "roast_tier": "City",
-      "roast_points": 60
-    },
-    {
-      "slug": "brewing/origami-dripper",
-      "url": "/brewing/origami-dripper/",
-      "title": "Origami Dripper",
-      "category": "brewing",
-      "roast_tier": "City",
-      "roast_points": 60
+      "slug": "varietals/sidra",
+      "url": "/varietals/sidra/",
+      "title": "Sidra",
+      "category": "varietals"
     },
     {
       "slug": "varietals/sl28",
       "url": "/varietals/sl28/",
       "title": "SL28",
-      "category": "varietals",
-      "roast_tier": "City",
-      "roast_points": 60
-    },
-    {
-      "slug": "science/water-alkalinity",
-      "url": "/science/water-alkalinity/",
-      "title": "Water Alkalinity",
-      "category": "science",
-      "roast_tier": "City",
-      "roast_points": 60
-    },
-    {
-      "slug": "varietals/bourbon",
-      "url": "/varietals/bourbon/",
-      "title": "Bourbon",
-      "category": "varietals",
-      "roast_tier": "Full City",
-      "roast_points": 30
-    },
-    {
-      "slug": "science/bypass-brewing",
-      "url": "/science/bypass-brewing/",
-      "title": "Bypass Brewing",
-      "category": "science",
-      "roast_tier": "Full City",
-      "roast_points": 30
-    },
-    {
-      "slug": "varietals/caturra",
-      "url": "/varietals/caturra/",
-      "title": "Caturra",
-      "category": "varietals",
-      "roast_tier": "Full City",
-      "roast_points": 30
-    },
-    {
-      "slug": "brewing/clever-dripper",
-      "url": "/brewing/clever-dripper/",
-      "title": "Clever Dripper",
-      "category": "brewing",
-      "roast_tier": "Full City",
-      "roast_points": 30
-    },
-    {
-      "slug": "processing/honey-process",
-      "url": "/processing/honey-process/",
-      "title": "Honey Process",
-      "category": "processing",
-      "roast_tier": "Full City",
-      "roast_points": 30
-    },
-    {
-      "slug": "brewing/kalita-wave",
-      "url": "/brewing/kalita-wave/",
-      "title": "Kalita Wave",
-      "category": "brewing",
-      "roast_tier": "Full City",
-      "roast_points": 30
+      "category": "varietals"
     },
     {
       "slug": "varietals/sl34",
       "url": "/varietals/sl34/",
       "title": "SL34",
-      "category": "varietals",
-      "roast_tier": "Full City",
-      "roast_points": 30
+      "category": "varietals"
     },
     {
-      "slug": "varietals/typica",
-      "url": "/varietals/typica/",
-      "title": "Typica",
-      "category": "varietals",
-      "roast_tier": "Full City",
-      "roast_points": 30
+      "slug": "brewing/soup-shot",
+      "url": "/brewing/soup-shot/",
+      "title": "Soup Shot",
+      "category": "brewing"
     },
     {
-      "slug": "brewing/chemex",
-      "url": "/brewing/chemex/",
-      "title": "Chemex",
-      "category": "brewing",
-      "roast_tier": "French / Vienna",
-      "roast_points": 15
+      "slug": "varietals/sudan-rume",
+      "url": "/varietals/sudan-rume/",
+      "title": "Sudan Rume",
+      "category": "varietals"
     },
     {
-      "slug": "varietals/geisha",
-      "url": "/varietals/geisha/",
-      "title": "Geisha",
-      "category": "varietals",
-      "roast_tier": "French / Vienna",
-      "roast_points": 15
+      "slug": "processing/thermal-shock",
+      "url": "/processing/thermal-shock/",
+      "title": "Thermal Shock",
+      "category": "processing"
     },
     {
-      "slug": "varietals/pacamara",
-      "url": "/varietals/pacamara/",
-      "title": "Pacamara",
-      "category": "varietals",
-      "roast_tier": "French / Vienna",
-      "roast_points": 15
+      "slug": "roasters/tim-wendelboe",
+      "url": "/roasters/tim-wendelboe/",
+      "title": "Tim Wendelboe",
+      "category": "roasters"
     },
     {
-      "slug": "varietals/pink-bourbon",
-      "url": "/varietals/pink-bourbon/",
-      "title": "Pink Bourbon",
-      "category": "varietals",
-      "roast_tier": "French / Vienna",
-      "roast_points": 15
+      "slug": "science/water-alkalinity",
+      "url": "/science/water-alkalinity/",
+      "title": "Water Alkalinity",
+      "category": "science"
     },
     {
-      "slug": "varietals/arabica",
-      "url": "/varietals/arabica/",
-      "title": "Arabica",
-      "category": "varietals",
-      "roast_tier": "Coal",
-      "roast_points": 10
+      "slug": "varietals/wush-wush",
+      "url": "/varietals/wush-wush/",
+      "title": "Wush Wush",
+      "category": "varietals"
+    },
+    {
+      "slug": "processing/yeast-inoculation",
+      "url": "/processing/yeast-inoculation/",
+      "title": "Yeast Inoculation",
+      "category": "processing"
+    }
+  ],
+  "brewing/turbo-shot": [
+    {
+      "slug": "science/agtron-scale",
+      "url": "/science/agtron-scale/",
+      "title": "Agtron Scale",
+      "category": "science"
+    },
+    {
+      "slug": "science/channeling",
+      "url": "/science/channeling/",
+      "title": "Channeling",
+      "category": "science"
     },
     {
       "slug": "brewing/espresso",
       "url": "/brewing/espresso/",
       "title": "Espresso",
-      "category": "brewing",
-      "roast_tier": "Coal",
-      "roast_points": 10
+      "category": "brewing"
+    },
+    {
+      "slug": "origins/nyeri",
+      "url": "/origins/nyeri/",
+      "title": "Nyeri",
+      "category": "origins"
+    },
+    {
+      "slug": "science/rotational-speed-rpm",
+      "url": "/science/rotational-speed-rpm/",
+      "title": "Rotational Speed (RPM)",
+      "category": "science"
+    },
+    {
+      "slug": "roasters/sey-coffee",
+      "url": "/roasters/sey-coffee/",
+      "title": "SEY Coffee",
+      "category": "roasters"
+    },
+    {
+      "slug": "varietals/sidra",
+      "url": "/varietals/sidra/",
+      "title": "Sidra",
+      "category": "varietals"
+    },
+    {
+      "slug": "brewing/soup-shot",
+      "url": "/brewing/soup-shot/",
+      "title": "Soup Shot",
+      "category": "brewing"
+    },
+    {
+      "slug": "roasters/tim-wendelboe",
+      "url": "/roasters/tim-wendelboe/",
+      "title": "Tim Wendelboe",
+      "category": "roasters"
+    }
+  ],
+  "brewing/v60": [
+    {
+      "slug": "processing/anaerobic-fermentation",
+      "url": "/processing/anaerobic-fermentation/",
+      "title": "Anaerobic Fermentation",
+      "category": "processing"
+    },
+    {
+      "slug": "brewing/april-brewer",
+      "url": "/brewing/april-brewer/",
+      "title": "April Brewer",
+      "category": "brewing"
+    },
+    {
+      "slug": "varietals/arabica",
+      "url": "/varietals/arabica/",
+      "title": "Arabica",
+      "category": "varietals"
+    },
+    {
+      "slug": "origins/boquete",
+      "url": "/origins/boquete/",
+      "title": "Boquete",
+      "category": "origins"
+    },
+    {
+      "slug": "varietals/bourbon",
+      "url": "/varietals/bourbon/",
+      "title": "Bourbon",
+      "category": "varietals"
+    },
+    {
+      "slug": "science/bypass-brewing",
+      "url": "/science/bypass-brewing/",
+      "title": "Bypass Brewing",
+      "category": "science"
+    },
+    {
+      "slug": "processing/carbonic-maceration",
+      "url": "/processing/carbonic-maceration/",
+      "title": "Carbonic Maceration",
+      "category": "processing"
+    },
+    {
+      "slug": "varietals/castillo",
+      "url": "/varietals/castillo/",
+      "title": "Castillo",
+      "category": "varietals"
+    },
+    {
+      "slug": "varietals/caturra",
+      "url": "/varietals/caturra/",
+      "title": "Caturra",
+      "category": "varietals"
+    },
+    {
+      "slug": "science/channeling",
+      "url": "/science/channeling/",
+      "title": "Channeling",
+      "category": "science"
+    },
+    {
+      "slug": "brewing/chemex",
+      "url": "/brewing/chemex/",
+      "title": "Chemex",
+      "category": "brewing"
+    },
+    {
+      "slug": "brewing/clever-dripper",
+      "url": "/brewing/clever-dripper/",
+      "title": "Clever Dripper",
+      "category": "brewing"
+    },
+    {
+      "slug": "processing/double-fermentation",
+      "url": "/processing/double-fermentation/",
+      "title": "Double Fermentation",
+      "category": "processing"
+    },
+    {
+      "slug": "brewing/espresso",
+      "url": "/brewing/espresso/",
+      "title": "Espresso",
+      "category": "brewing"
+    },
+    {
+      "slug": "science/fines-migration",
+      "url": "/science/fines-migration/",
+      "title": "Fines Migration",
+      "category": "science"
+    },
+    {
+      "slug": "science/first-crack",
+      "url": "/science/first-crack/",
+      "title": "First Crack",
+      "category": "science"
     },
     {
       "slug": "brewing/french-press",
       "url": "/brewing/french-press/",
       "title": "French Press",
-      "category": "brewing",
-      "roast_tier": "Coal",
-      "roast_points": 10
+      "category": "brewing"
+    },
+    {
+      "slug": "varietals/geisha",
+      "url": "/varietals/geisha/",
+      "title": "Geisha",
+      "category": "varietals"
+    },
+    {
+      "slug": "science/general-hardness",
+      "url": "/science/general-hardness/",
+      "title": "General Hardness",
+      "category": "science"
+    },
+    {
+      "slug": "brewing/hario-switch",
+      "url": "/brewing/hario-switch/",
+      "title": "Hario Switch",
+      "category": "brewing"
+    },
+    {
+      "slug": "processing/honey-process",
+      "url": "/processing/honey-process/",
+      "title": "Honey Process",
+      "category": "processing"
+    },
+    {
+      "slug": "brewing/kalita-wave",
+      "url": "/brewing/kalita-wave/",
+      "title": "Kalita Wave",
+      "category": "brewing"
+    },
+    {
+      "slug": "varietals/laurina",
+      "url": "/varietals/laurina/",
+      "title": "Laurina",
+      "category": "varietals"
+    },
+    {
+      "slug": "processing/mosto-fermentation",
+      "url": "/processing/mosto-fermentation/",
+      "title": "Mosto Fermentation",
+      "category": "processing"
     },
     {
       "slug": "processing/natural-process",
       "url": "/processing/natural-process/",
       "title": "Natural Process",
-      "category": "processing",
-      "roast_tier": "Coal",
-      "roast_points": 10
+      "category": "processing"
+    },
+    {
+      "slug": "brewing/origami-dripper",
+      "url": "/brewing/origami-dripper/",
+      "title": "Origami Dripper",
+      "category": "brewing"
+    },
+    {
+      "slug": "varietals/pacamara",
+      "url": "/varietals/pacamara/",
+      "title": "Pacamara",
+      "category": "varietals"
+    },
+    {
+      "slug": "varietals/pink-bourbon",
+      "url": "/varietals/pink-bourbon/",
+      "title": "Pink Bourbon",
+      "category": "varietals"
+    },
+    {
+      "slug": "roasters/sample-featured-roaster",
+      "url": "/roasters/sample-featured-roaster/",
+      "title": "Sample Featured Roaster",
+      "category": "roasters"
+    },
+    {
+      "slug": "roasters/sey-coffee",
+      "url": "/roasters/sey-coffee/",
+      "title": "SEY Coffee",
+      "category": "roasters"
+    },
+    {
+      "slug": "varietals/sidra",
+      "url": "/varietals/sidra/",
+      "title": "Sidra",
+      "category": "varietals"
+    },
+    {
+      "slug": "varietals/sl28",
+      "url": "/varietals/sl28/",
+      "title": "SL28",
+      "category": "varietals"
+    },
+    {
+      "slug": "varietals/sl34",
+      "url": "/varietals/sl34/",
+      "title": "SL34",
+      "category": "varietals"
+    },
+    {
+      "slug": "varietals/stenophylla",
+      "url": "/varietals/stenophylla/",
+      "title": "Stenophylla",
+      "category": "varietals"
+    },
+    {
+      "slug": "roasters/tim-wendelboe",
+      "url": "/roasters/tim-wendelboe/",
+      "title": "Tim Wendelboe",
+      "category": "roasters"
+    },
+    {
+      "slug": "brewing/tricolate",
+      "url": "/brewing/tricolate/",
+      "title": "Tricolate",
+      "category": "brewing"
+    },
+    {
+      "slug": "varietals/typica",
+      "url": "/varietals/typica/",
+      "title": "Typica",
+      "category": "varietals"
     },
     {
       "slug": "processing/washed",
       "url": "/processing/washed/",
       "title": "Washed Process",
-      "category": "processing",
-      "roast_tier": "Coal",
-      "roast_points": 10
+      "category": "processing"
+    },
+    {
+      "slug": "science/water-alkalinity",
+      "url": "/science/water-alkalinity/",
+      "title": "Water Alkalinity",
+      "category": "science"
+    },
+    {
+      "slug": "processing/yeast-inoculation",
+      "url": "/processing/yeast-inoculation/",
+      "title": "Yeast Inoculation",
+      "category": "processing"
     }
   ],
-  "index": [],
   "origins/boquete": [],
   "origins/chikmagalur": [
     {
       "slug": "varietals/sln-795",
       "url": "/varietals/sln-795/",
       "title": "SLN 795",
-      "category": "varietals",
-      "roast_tier": "City",
-      "roast_points": 60
+      "category": "varietals"
     }
   ],
   "origins/nyeri": [
     {
-      "slug": "roasters/sey-coffee",
-      "url": "/roasters/sey-coffee/",
-      "title": "SEY Coffee",
-      "category": "roasters",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
-    },
-    {
       "slug": "processing/double-fermentation",
       "url": "/processing/double-fermentation/",
       "title": "Double Fermentation",
-      "category": "processing",
-      "roast_tier": "Nordic",
-      "roast_points": 85
+      "category": "processing"
+    },
+    {
+      "slug": "roasters/sey-coffee",
+      "url": "/roasters/sey-coffee/",
+      "title": "SEY Coffee",
+      "category": "roasters"
     },
     {
       "slug": "varietals/sl34",
       "url": "/varietals/sl34/",
       "title": "SL34",
-      "category": "varietals",
-      "roast_tier": "Full City",
-      "roast_points": 30
+      "category": "varietals"
     }
   ],
   "origins/yirgacheffe": [
@@ -1289,174 +976,131 @@
       "slug": "science/fines-migration",
       "url": "/science/fines-migration/",
       "title": "Fines Migration",
-      "category": "science",
-      "roast_tier": "City",
-      "roast_points": 60
+      "category": "science"
     },
     {
       "slug": "processing/natural-process",
       "url": "/processing/natural-process/",
       "title": "Natural Process",
-      "category": "processing",
-      "roast_tier": "Coal",
-      "roast_points": 10
+      "category": "processing"
     }
   ],
-  "play": [],
   "processing/anaerobic-fermentation": [
-    {
-      "slug": "processing/cryo-maceration",
-      "url": "/processing/cryo-maceration/",
-      "title": "Cryo-Maceration",
-      "category": "processing",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
-    },
-    {
-      "slug": "processing/koji-fermentation",
-      "url": "/processing/koji-fermentation/",
-      "title": "Koji Fermentation",
-      "category": "processing",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
-    },
-    {
-      "slug": "varietals/sidra",
-      "url": "/varietals/sidra/",
-      "title": "Sidra",
-      "category": "varietals",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
-    },
-    {
-      "slug": "science/water-activity",
-      "url": "/science/water-activity/",
-      "title": "Water Activity",
-      "category": "science",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
-    },
     {
       "slug": "brewing/april-brewer",
       "url": "/brewing/april-brewer/",
       "title": "April Brewer",
-      "category": "brewing",
-      "roast_tier": "Nordic",
-      "roast_points": 85
-    },
-    {
-      "slug": "processing/lactic-fermentation",
-      "url": "/processing/lactic-fermentation/",
-      "title": "Lactic Fermentation",
-      "category": "processing",
-      "roast_tier": "Nordic",
-      "roast_points": 85
-    },
-    {
-      "slug": "processing/thermal-shock",
-      "url": "/processing/thermal-shock/",
-      "title": "Thermal Shock",
-      "category": "processing",
-      "roast_tier": "Nordic",
-      "roast_points": 85
-    },
-    {
-      "slug": "roasters/tim-wendelboe",
-      "url": "/roasters/tim-wendelboe/",
-      "title": "Tim Wendelboe",
-      "category": "roasters",
-      "roast_tier": "Nordic",
-      "roast_points": 85
-    },
-    {
-      "slug": "varietals/wush-wush",
-      "url": "/varietals/wush-wush/",
-      "title": "Wush Wush",
-      "category": "varietals",
-      "roast_tier": "Nordic",
-      "roast_points": 85
+      "category": "brewing"
     },
     {
       "slug": "origins/boquete",
       "url": "/origins/boquete/",
       "title": "Boquete",
-      "category": "origins",
-      "roast_tier": "City",
-      "roast_points": 60
-    },
-    {
-      "slug": "processing/carbonic-maceration",
-      "url": "/processing/carbonic-maceration/",
-      "title": "Carbonic Maceration",
-      "category": "processing",
-      "roast_tier": "City",
-      "roast_points": 60
-    },
-    {
-      "slug": "varietals/castillo",
-      "url": "/varietals/castillo/",
-      "title": "Castillo",
-      "category": "varietals",
-      "roast_tier": "City",
-      "roast_points": 60
+      "category": "origins"
     },
     {
       "slug": "science/bypass-brewing",
       "url": "/science/bypass-brewing/",
       "title": "Bypass Brewing",
-      "category": "science",
-      "roast_tier": "Full City",
-      "roast_points": 30
+      "category": "science"
+    },
+    {
+      "slug": "processing/carbonic-maceration",
+      "url": "/processing/carbonic-maceration/",
+      "title": "Carbonic Maceration",
+      "category": "processing"
+    },
+    {
+      "slug": "varietals/castillo",
+      "url": "/varietals/castillo/",
+      "title": "Castillo",
+      "category": "varietals"
+    },
+    {
+      "slug": "processing/cryo-maceration",
+      "url": "/processing/cryo-maceration/",
+      "title": "Cryo-Maceration",
+      "category": "processing"
     },
     {
       "slug": "processing/honey-process",
       "url": "/processing/honey-process/",
       "title": "Honey Process",
-      "category": "processing",
-      "roast_tier": "Full City",
-      "roast_points": 30
+      "category": "processing"
+    },
+    {
+      "slug": "processing/koji-fermentation",
+      "url": "/processing/koji-fermentation/",
+      "title": "Koji Fermentation",
+      "category": "processing"
+    },
+    {
+      "slug": "processing/lactic-fermentation",
+      "url": "/processing/lactic-fermentation/",
+      "title": "Lactic Fermentation",
+      "category": "processing"
     },
     {
       "slug": "varietals/robusta",
       "url": "/varietals/robusta/",
       "title": "Robusta",
-      "category": "varietals",
-      "roast_tier": "Coal",
-      "roast_points": 10
+      "category": "varietals"
+    },
+    {
+      "slug": "varietals/sidra",
+      "url": "/varietals/sidra/",
+      "title": "Sidra",
+      "category": "varietals"
+    },
+    {
+      "slug": "processing/thermal-shock",
+      "url": "/processing/thermal-shock/",
+      "title": "Thermal Shock",
+      "category": "processing"
+    },
+    {
+      "slug": "roasters/tim-wendelboe",
+      "url": "/roasters/tim-wendelboe/",
+      "title": "Tim Wendelboe",
+      "category": "roasters"
     },
     {
       "slug": "processing/washed",
       "url": "/processing/washed/",
       "title": "Washed Process",
-      "category": "processing",
-      "roast_tier": "Coal",
-      "roast_points": 10
+      "category": "processing"
+    },
+    {
+      "slug": "science/water-activity",
+      "url": "/science/water-activity/",
+      "title": "Water Activity",
+      "category": "science"
+    },
+    {
+      "slug": "varietals/wush-wush",
+      "url": "/varietals/wush-wush/",
+      "title": "Wush Wush",
+      "category": "varietals"
     }
   ],
   "processing/carbonic-maceration": [
     {
-      "slug": "varietals/sudan-rume",
-      "url": "/varietals/sudan-rume/",
-      "title": "Sudan Rume",
-      "category": "varietals",
-      "roast_tier": "Nordic",
-      "roast_points": 85
-    },
-    {
       "slug": "origins/boquete",
       "url": "/origins/boquete/",
       "title": "Boquete",
-      "category": "origins",
-      "roast_tier": "City",
-      "roast_points": 60
+      "category": "origins"
     },
     {
       "slug": "brewing/origami-dripper",
       "url": "/brewing/origami-dripper/",
       "title": "Origami Dripper",
-      "category": "brewing",
-      "roast_tier": "City",
-      "roast_points": 60
+      "category": "brewing"
+    },
+    {
+      "slug": "varietals/sudan-rume",
+      "url": "/varietals/sudan-rume/",
+      "title": "Sudan Rume",
+      "category": "varietals"
     }
   ],
   "processing/cryo-maceration": [],
@@ -1465,125 +1109,95 @@
       "slug": "varietals/sl34",
       "url": "/varietals/sl34/",
       "title": "SL34",
-      "category": "varietals",
-      "roast_tier": "Full City",
-      "roast_points": 30
+      "category": "varietals"
     }
   ],
   "processing/honey-process": [
     {
-      "slug": "brewing/osmatic-flow",
-      "url": "/brewing/osmatic-flow/",
-      "title": "Osmatic Flow",
-      "category": "brewing",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
-    },
-    {
-      "slug": "science/water-activity",
-      "url": "/science/water-activity/",
-      "title": "Water Activity",
-      "category": "science",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
-    },
-    {
       "slug": "processing/anaerobic-fermentation",
       "url": "/processing/anaerobic-fermentation/",
       "title": "Anaerobic Fermentation",
-      "category": "processing",
-      "roast_tier": "City",
-      "roast_points": 60
+      "category": "processing"
     },
     {
       "slug": "varietals/bourbon",
       "url": "/varietals/bourbon/",
       "title": "Bourbon",
-      "category": "varietals",
-      "roast_tier": "Full City",
-      "roast_points": 30
+      "category": "varietals"
     },
     {
       "slug": "varietals/catuai",
       "url": "/varietals/catuai/",
       "title": "Catuai",
-      "category": "varietals",
-      "roast_tier": "Full City",
-      "roast_points": 30
+      "category": "varietals"
     },
     {
       "slug": "varietals/caturra",
       "url": "/varietals/caturra/",
       "title": "Caturra",
-      "category": "varietals",
-      "roast_tier": "Full City",
-      "roast_points": 30
+      "category": "varietals"
     },
     {
       "slug": "brewing/kalita-wave",
       "url": "/brewing/kalita-wave/",
       "title": "Kalita Wave",
-      "category": "brewing",
-      "roast_tier": "Full City",
-      "roast_points": 30
+      "category": "brewing"
     },
     {
-      "slug": "processing/pulped-natural",
-      "url": "/processing/pulped-natural/",
-      "title": "Pulped Natural",
-      "category": "processing",
-      "roast_tier": "Full City",
-      "roast_points": 30
+      "slug": "brewing/osmatic-flow",
+      "url": "/brewing/osmatic-flow/",
+      "title": "Osmatic Flow",
+      "category": "brewing"
     },
     {
       "slug": "varietals/pacamara",
       "url": "/varietals/pacamara/",
       "title": "Pacamara",
-      "category": "varietals",
-      "roast_tier": "French / Vienna",
-      "roast_points": 15
+      "category": "varietals"
     },
     {
-      "slug": "processing/wet-hulled",
-      "url": "/processing/wet-hulled/",
-      "title": "Wet-Hulled",
-      "category": "processing",
-      "roast_tier": "French / Vienna",
-      "roast_points": 15
+      "slug": "processing/pulped-natural",
+      "url": "/processing/pulped-natural/",
+      "title": "Pulped Natural",
+      "category": "processing"
     },
     {
       "slug": "processing/washed",
       "url": "/processing/washed/",
       "title": "Washed Process",
-      "category": "processing",
-      "roast_tier": "Coal",
-      "roast_points": 10
+      "category": "processing"
+    },
+    {
+      "slug": "science/water-activity",
+      "url": "/science/water-activity/",
+      "title": "Water Activity",
+      "category": "science"
+    },
+    {
+      "slug": "processing/wet-hulled",
+      "url": "/processing/wet-hulled/",
+      "title": "Wet-Hulled",
+      "category": "processing"
     }
   ],
   "processing/koji-fermentation": [
     {
+      "slug": "processing/anaerobic-fermentation",
+      "url": "/processing/anaerobic-fermentation/",
+      "title": "Anaerobic Fermentation",
+      "category": "processing"
+    },
+    {
       "slug": "varietals/eugenioides",
       "url": "/varietals/eugenioides/",
       "title": "Eugenioides",
-      "category": "varietals",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
+      "category": "varietals"
     },
     {
       "slug": "brewing/tricolate",
       "url": "/brewing/tricolate/",
       "title": "Tricolate",
-      "category": "brewing",
-      "roast_tier": "Nordic",
-      "roast_points": 85
-    },
-    {
-      "slug": "processing/anaerobic-fermentation",
-      "url": "/processing/anaerobic-fermentation/",
-      "title": "Anaerobic Fermentation",
-      "category": "processing",
-      "roast_tier": "City",
-      "roast_points": 60
+      "category": "brewing"
     }
   ],
   "processing/lactic-fermentation": [
@@ -1591,27 +1205,21 @@
       "slug": "varietals/castillo",
       "url": "/varietals/castillo/",
       "title": "Castillo",
-      "category": "varietals",
-      "roast_tier": "City",
-      "roast_points": 60
+      "category": "varietals"
     }
   ],
   "processing/monsooned-malabar": [
     {
-      "slug": "varietals/sln-795",
-      "url": "/varietals/sln-795/",
-      "title": "SLN 795",
-      "category": "varietals",
-      "roast_tier": "City",
-      "roast_points": 60
-    },
-    {
       "slug": "origins/chikmagalur",
       "url": "/origins/chikmagalur/",
       "title": "Chikmagalur",
-      "category": "origins",
-      "roast_tier": "Full City",
-      "roast_points": 30
+      "category": "origins"
+    },
+    {
+      "slug": "varietals/sln-795",
+      "url": "/varietals/sln-795/",
+      "title": "SLN 795",
+      "category": "varietals"
     }
   ],
   "processing/mosto-fermentation": [
@@ -1619,385 +1227,291 @@
       "slug": "brewing/origami-dripper",
       "url": "/brewing/origami-dripper/",
       "title": "Origami Dripper",
-      "category": "brewing",
-      "roast_tier": "City",
-      "roast_points": 60
+      "category": "brewing"
     }
   ],
   "processing/natural-process": [
     {
-      "slug": "science/water-activity",
-      "url": "/science/water-activity/",
-      "title": "Water Activity",
-      "category": "science",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
-    },
-    {
-      "slug": "processing/yeast-inoculation",
-      "url": "/processing/yeast-inoculation/",
-      "title": "Yeast Inoculation",
-      "category": "processing",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
-    },
-    {
       "slug": "origins/boquete",
       "url": "/origins/boquete/",
       "title": "Boquete",
-      "category": "origins",
-      "roast_tier": "City",
-      "roast_points": 60
-    },
-    {
-      "slug": "processing/carbonic-maceration",
-      "url": "/processing/carbonic-maceration/",
-      "title": "Carbonic Maceration",
-      "category": "processing",
-      "roast_tier": "City",
-      "roast_points": 60
-    },
-    {
-      "slug": "brewing/hario-switch",
-      "url": "/brewing/hario-switch/",
-      "title": "Hario Switch",
-      "category": "brewing",
-      "roast_tier": "City",
-      "roast_points": 60
-    },
-    {
-      "slug": "processing/monsooned-malabar",
-      "url": "/processing/monsooned-malabar/",
-      "title": "Monsooned Malabar",
-      "category": "processing",
-      "roast_tier": "City",
-      "roast_points": 60
+      "category": "origins"
     },
     {
       "slug": "science/bypass-brewing",
       "url": "/science/bypass-brewing/",
       "title": "Bypass Brewing",
-      "category": "science",
-      "roast_tier": "Full City",
-      "roast_points": 30
+      "category": "science"
+    },
+    {
+      "slug": "processing/carbonic-maceration",
+      "url": "/processing/carbonic-maceration/",
+      "title": "Carbonic Maceration",
+      "category": "processing"
     },
     {
       "slug": "brewing/clever-dripper",
       "url": "/brewing/clever-dripper/",
       "title": "Clever Dripper",
-      "category": "brewing",
-      "roast_tier": "Full City",
-      "roast_points": 30
-    },
-    {
-      "slug": "processing/pulped-natural",
-      "url": "/processing/pulped-natural/",
-      "title": "Pulped Natural",
-      "category": "processing",
-      "roast_tier": "Full City",
-      "roast_points": 30
-    }
-  ],
-  "processing/pulped-natural": [
-    {
-      "slug": "brewing/osmatic-flow",
-      "url": "/brewing/osmatic-flow/",
-      "title": "Osmatic Flow",
-      "category": "brewing",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
-    },
-    {
-      "slug": "varietals/catuai",
-      "url": "/varietals/catuai/",
-      "title": "Catuai",
-      "category": "varietals",
-      "roast_tier": "Full City",
-      "roast_points": 30
-    },
-    {
-      "slug": "origins/chikmagalur",
-      "url": "/origins/chikmagalur/",
-      "title": "Chikmagalur",
-      "category": "origins",
-      "roast_tier": "Full City",
-      "roast_points": 30
-    },
-    {
-      "slug": "brewing/moka-pot",
-      "url": "/brewing/moka-pot/",
-      "title": "Moka Pot",
-      "category": "brewing",
-      "roast_tier": "Coal",
-      "roast_points": 10
-    }
-  ],
-  "processing/thermal-shock": [
-    {
-      "slug": "processing/koji-fermentation",
-      "url": "/processing/koji-fermentation/",
-      "title": "Koji Fermentation",
-      "category": "processing",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
-    },
-    {
-      "slug": "processing/mosto-fermentation",
-      "url": "/processing/mosto-fermentation/",
-      "title": "Mosto Fermentation",
-      "category": "processing",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
-    },
-    {
-      "slug": "brewing/april-brewer",
-      "url": "/brewing/april-brewer/",
-      "title": "April Brewer",
-      "category": "brewing",
-      "roast_tier": "Nordic",
-      "roast_points": 85
-    },
-    {
-      "slug": "roasters/sample-featured-roaster",
-      "url": "/roasters/sample-featured-roaster/",
-      "title": "Sample Featured Roaster",
-      "category": "roasters",
-      "roast_tier": "Nordic",
-      "roast_points": 85
-    },
-    {
-      "slug": "varietals/sudan-rume",
-      "url": "/varietals/sudan-rume/",
-      "title": "Sudan Rume",
-      "category": "varietals",
-      "roast_tier": "Nordic",
-      "roast_points": 85
-    },
-    {
-      "slug": "varietals/wush-wush",
-      "url": "/varietals/wush-wush/",
-      "title": "Wush Wush",
-      "category": "varietals",
-      "roast_tier": "Nordic",
-      "roast_points": 85
-    },
-    {
-      "slug": "processing/anaerobic-fermentation",
-      "url": "/processing/anaerobic-fermentation/",
-      "title": "Anaerobic Fermentation",
-      "category": "processing",
-      "roast_tier": "City",
-      "roast_points": 60
-    }
-  ],
-  "processing/washed": [
-    {
-      "slug": "processing/mosto-fermentation",
-      "url": "/processing/mosto-fermentation/",
-      "title": "Mosto Fermentation",
-      "category": "processing",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
-    },
-    {
-      "slug": "brewing/osmatic-flow",
-      "url": "/brewing/osmatic-flow/",
-      "title": "Osmatic Flow",
-      "category": "brewing",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
-    },
-    {
-      "slug": "science/rotational-speed-rpm",
-      "url": "/science/rotational-speed-rpm/",
-      "title": "Rotational Speed (RPM)",
-      "category": "science",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
-    },
-    {
-      "slug": "roasters/sey-coffee",
-      "url": "/roasters/sey-coffee/",
-      "title": "SEY Coffee",
-      "category": "roasters",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
-    },
-    {
-      "slug": "processing/double-fermentation",
-      "url": "/processing/double-fermentation/",
-      "title": "Double Fermentation",
-      "category": "processing",
-      "roast_tier": "Nordic",
-      "roast_points": 85
-    },
-    {
-      "slug": "varietals/sudan-rume",
-      "url": "/varietals/sudan-rume/",
-      "title": "Sudan Rume",
-      "category": "varietals",
-      "roast_tier": "Nordic",
-      "roast_points": 85
-    },
-    {
-      "slug": "roasters/tim-wendelboe",
-      "url": "/roasters/tim-wendelboe/",
-      "title": "Tim Wendelboe",
-      "category": "roasters",
-      "roast_tier": "Nordic",
-      "roast_points": 85
-    },
-    {
-      "slug": "origins/boquete",
-      "url": "/origins/boquete/",
-      "title": "Boquete",
-      "category": "origins",
-      "roast_tier": "City",
-      "roast_points": 60
+      "category": "brewing"
     },
     {
       "slug": "brewing/hario-switch",
       "url": "/brewing/hario-switch/",
       "title": "Hario Switch",
-      "category": "brewing",
-      "roast_tier": "City",
-      "roast_points": 60
+      "category": "brewing"
     },
     {
-      "slug": "varietals/maragogipe",
-      "url": "/varietals/maragogipe/",
-      "title": "Maragogipe",
-      "category": "varietals",
-      "roast_tier": "City",
-      "roast_points": 60
-    },
-    {
-      "slug": "varietals/sl28",
-      "url": "/varietals/sl28/",
-      "title": "SL28",
-      "category": "varietals",
-      "roast_tier": "City",
-      "roast_points": 60
-    },
-    {
-      "slug": "varietals/sln-795",
-      "url": "/varietals/sln-795/",
-      "title": "SLN 795",
-      "category": "varietals",
-      "roast_tier": "City",
-      "roast_points": 60
-    },
-    {
-      "slug": "science/water-alkalinity",
-      "url": "/science/water-alkalinity/",
-      "title": "Water Alkalinity",
-      "category": "science",
-      "roast_tier": "City",
-      "roast_points": 60
-    },
-    {
-      "slug": "origins/chikmagalur",
-      "url": "/origins/chikmagalur/",
-      "title": "Chikmagalur",
-      "category": "origins",
-      "roast_tier": "Full City",
-      "roast_points": 30
-    },
-    {
-      "slug": "brewing/v60",
-      "url": "/brewing/v60/",
-      "title": "Hario V60",
-      "category": "brewing",
-      "roast_tier": "Full City",
-      "roast_points": 30
-    },
-    {
-      "slug": "processing/honey-process",
-      "url": "/processing/honey-process/",
-      "title": "Honey Process",
-      "category": "processing",
-      "roast_tier": "Full City",
-      "roast_points": 30
+      "slug": "processing/monsooned-malabar",
+      "url": "/processing/monsooned-malabar/",
+      "title": "Monsooned Malabar",
+      "category": "processing"
     },
     {
       "slug": "processing/pulped-natural",
       "url": "/processing/pulped-natural/",
       "title": "Pulped Natural",
-      "category": "processing",
-      "roast_tier": "Full City",
-      "roast_points": 30
+      "category": "processing"
     },
     {
-      "slug": "varietals/typica",
-      "url": "/varietals/typica/",
-      "title": "Typica",
-      "category": "varietals",
-      "roast_tier": "Full City",
-      "roast_points": 30
+      "slug": "science/water-activity",
+      "url": "/science/water-activity/",
+      "title": "Water Activity",
+      "category": "science"
+    },
+    {
+      "slug": "processing/yeast-inoculation",
+      "url": "/processing/yeast-inoculation/",
+      "title": "Yeast Inoculation",
+      "category": "processing"
+    }
+  ],
+  "processing/pulped-natural": [
+    {
+      "slug": "varietals/catuai",
+      "url": "/varietals/catuai/",
+      "title": "Catuai",
+      "category": "varietals"
+    },
+    {
+      "slug": "origins/chikmagalur",
+      "url": "/origins/chikmagalur/",
+      "title": "Chikmagalur",
+      "category": "origins"
+    },
+    {
+      "slug": "brewing/moka-pot",
+      "url": "/brewing/moka-pot/",
+      "title": "Moka Pot",
+      "category": "brewing"
+    },
+    {
+      "slug": "brewing/osmatic-flow",
+      "url": "/brewing/osmatic-flow/",
+      "title": "Osmatic Flow",
+      "category": "brewing"
+    }
+  ],
+  "processing/thermal-shock": [
+    {
+      "slug": "processing/anaerobic-fermentation",
+      "url": "/processing/anaerobic-fermentation/",
+      "title": "Anaerobic Fermentation",
+      "category": "processing"
+    },
+    {
+      "slug": "brewing/april-brewer",
+      "url": "/brewing/april-brewer/",
+      "title": "April Brewer",
+      "category": "brewing"
+    },
+    {
+      "slug": "processing/koji-fermentation",
+      "url": "/processing/koji-fermentation/",
+      "title": "Koji Fermentation",
+      "category": "processing"
+    },
+    {
+      "slug": "processing/mosto-fermentation",
+      "url": "/processing/mosto-fermentation/",
+      "title": "Mosto Fermentation",
+      "category": "processing"
+    },
+    {
+      "slug": "roasters/sample-featured-roaster",
+      "url": "/roasters/sample-featured-roaster/",
+      "title": "Sample Featured Roaster",
+      "category": "roasters"
+    },
+    {
+      "slug": "varietals/sudan-rume",
+      "url": "/varietals/sudan-rume/",
+      "title": "Sudan Rume",
+      "category": "varietals"
+    },
+    {
+      "slug": "varietals/wush-wush",
+      "url": "/varietals/wush-wush/",
+      "title": "Wush Wush",
+      "category": "varietals"
+    }
+  ],
+  "processing/washed": [
+    {
+      "slug": "varietals/arabica",
+      "url": "/varietals/arabica/",
+      "title": "Arabica",
+      "category": "varietals"
+    },
+    {
+      "slug": "origins/boquete",
+      "url": "/origins/boquete/",
+      "title": "Boquete",
+      "category": "origins"
     },
     {
       "slug": "brewing/chemex",
       "url": "/brewing/chemex/",
       "title": "Chemex",
-      "category": "brewing",
-      "roast_tier": "French / Vienna",
-      "roast_points": 15
+      "category": "brewing"
+    },
+    {
+      "slug": "origins/chikmagalur",
+      "url": "/origins/chikmagalur/",
+      "title": "Chikmagalur",
+      "category": "origins"
+    },
+    {
+      "slug": "processing/double-fermentation",
+      "url": "/processing/double-fermentation/",
+      "title": "Double Fermentation",
+      "category": "processing"
     },
     {
       "slug": "varietals/geisha",
       "url": "/varietals/geisha/",
       "title": "Geisha",
-      "category": "varietals",
-      "roast_tier": "French / Vienna",
-      "roast_points": 15
+      "category": "varietals"
     },
     {
-      "slug": "varietals/pacamara",
-      "url": "/varietals/pacamara/",
-      "title": "Pacamara",
-      "category": "varietals",
-      "roast_tier": "French / Vienna",
-      "roast_points": 15
+      "slug": "brewing/hario-switch",
+      "url": "/brewing/hario-switch/",
+      "title": "Hario Switch",
+      "category": "brewing"
     },
     {
-      "slug": "varietals/pink-bourbon",
-      "url": "/varietals/pink-bourbon/",
-      "title": "Pink Bourbon",
-      "category": "varietals",
-      "roast_tier": "French / Vienna",
-      "roast_points": 15
+      "slug": "brewing/v60",
+      "url": "/brewing/v60/",
+      "title": "Hario V60",
+      "category": "brewing"
     },
     {
-      "slug": "processing/wet-hulled",
-      "url": "/processing/wet-hulled/",
-      "title": "Wet-Hulled",
-      "category": "processing",
-      "roast_tier": "French / Vienna",
-      "roast_points": 15
+      "slug": "processing/honey-process",
+      "url": "/processing/honey-process/",
+      "title": "Honey Process",
+      "category": "processing"
     },
     {
-      "slug": "varietals/arabica",
-      "url": "/varietals/arabica/",
-      "title": "Arabica",
-      "category": "varietals",
-      "roast_tier": "Coal",
-      "roast_points": 10
+      "slug": "varietals/maragogipe",
+      "url": "/varietals/maragogipe/",
+      "title": "Maragogipe",
+      "category": "varietals"
+    },
+    {
+      "slug": "processing/mosto-fermentation",
+      "url": "/processing/mosto-fermentation/",
+      "title": "Mosto Fermentation",
+      "category": "processing"
     },
     {
       "slug": "processing/natural-process",
       "url": "/processing/natural-process/",
       "title": "Natural Process",
-      "category": "processing",
-      "roast_tier": "Coal",
-      "roast_points": 10
+      "category": "processing"
+    },
+    {
+      "slug": "brewing/osmatic-flow",
+      "url": "/brewing/osmatic-flow/",
+      "title": "Osmatic Flow",
+      "category": "brewing"
+    },
+    {
+      "slug": "varietals/pacamara",
+      "url": "/varietals/pacamara/",
+      "title": "Pacamara",
+      "category": "varietals"
+    },
+    {
+      "slug": "varietals/pink-bourbon",
+      "url": "/varietals/pink-bourbon/",
+      "title": "Pink Bourbon",
+      "category": "varietals"
+    },
+    {
+      "slug": "processing/pulped-natural",
+      "url": "/processing/pulped-natural/",
+      "title": "Pulped Natural",
+      "category": "processing"
     },
     {
       "slug": "varietals/robusta",
       "url": "/varietals/robusta/",
       "title": "Robusta",
-      "category": "varietals",
-      "roast_tier": "Coal",
-      "roast_points": 10
+      "category": "varietals"
+    },
+    {
+      "slug": "science/rotational-speed-rpm",
+      "url": "/science/rotational-speed-rpm/",
+      "title": "Rotational Speed (RPM)",
+      "category": "science"
+    },
+    {
+      "slug": "roasters/sey-coffee",
+      "url": "/roasters/sey-coffee/",
+      "title": "SEY Coffee",
+      "category": "roasters"
+    },
+    {
+      "slug": "varietals/sl28",
+      "url": "/varietals/sl28/",
+      "title": "SL28",
+      "category": "varietals"
+    },
+    {
+      "slug": "varietals/sln-795",
+      "url": "/varietals/sln-795/",
+      "title": "SLN 795",
+      "category": "varietals"
+    },
+    {
+      "slug": "varietals/sudan-rume",
+      "url": "/varietals/sudan-rume/",
+      "title": "Sudan Rume",
+      "category": "varietals"
+    },
+    {
+      "slug": "roasters/tim-wendelboe",
+      "url": "/roasters/tim-wendelboe/",
+      "title": "Tim Wendelboe",
+      "category": "roasters"
+    },
+    {
+      "slug": "varietals/typica",
+      "url": "/varietals/typica/",
+      "title": "Typica",
+      "category": "varietals"
+    },
+    {
+      "slug": "science/water-alkalinity",
+      "url": "/science/water-alkalinity/",
+      "title": "Water Alkalinity",
+      "category": "science"
+    },
+    {
+      "slug": "processing/wet-hulled",
+      "url": "/processing/wet-hulled/",
+      "title": "Wet-Hulled",
+      "category": "processing"
     }
   ],
   "processing/wet-hulled": [
@@ -2005,69 +1519,53 @@
       "slug": "science/water-activity",
       "url": "/science/water-activity/",
       "title": "Water Activity",
-      "category": "science",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
+      "category": "science"
     }
   ],
   "processing/yeast-inoculation": [
     {
-      "slug": "varietals/sidra",
-      "url": "/varietals/sidra/",
-      "title": "Sidra",
-      "category": "varietals",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
-    },
-    {
       "slug": "origins/chikmagalur",
       "url": "/origins/chikmagalur/",
       "title": "Chikmagalur",
-      "category": "origins",
-      "roast_tier": "Full City",
-      "roast_points": 30
+      "category": "origins"
+    },
+    {
+      "slug": "varietals/sidra",
+      "url": "/varietals/sidra/",
+      "title": "Sidra",
+      "category": "varietals"
     }
   ],
   "roasters/sample-featured-roaster": [
     {
+      "slug": "varietals/geisha",
+      "url": "/varietals/geisha/",
+      "title": "Geisha",
+      "category": "varietals"
+    },
+    {
       "slug": "processing/thermal-shock",
       "url": "/processing/thermal-shock/",
       "title": "Thermal Shock",
-      "category": "processing",
-      "roast_tier": "Nordic",
-      "roast_points": 85
+      "category": "processing"
     },
     {
       "slug": "brewing/tricolate",
       "url": "/brewing/tricolate/",
       "title": "Tricolate",
-      "category": "brewing",
-      "roast_tier": "Nordic",
-      "roast_points": 85
-    },
-    {
-      "slug": "varietals/wush-wush",
-      "url": "/varietals/wush-wush/",
-      "title": "Wush Wush",
-      "category": "varietals",
-      "roast_tier": "Nordic",
-      "roast_points": 85
+      "category": "brewing"
     },
     {
       "slug": "science/water-alkalinity",
       "url": "/science/water-alkalinity/",
       "title": "Water Alkalinity",
-      "category": "science",
-      "roast_tier": "City",
-      "roast_points": 60
+      "category": "science"
     },
     {
-      "slug": "varietals/geisha",
-      "url": "/varietals/geisha/",
-      "title": "Geisha",
-      "category": "varietals",
-      "roast_tier": "French / Vienna",
-      "roast_points": 15
+      "slug": "varietals/wush-wush",
+      "url": "/varietals/wush-wush/",
+      "title": "Wush Wush",
+      "category": "varietals"
     }
   ],
   "roasters/sey-coffee": [
@@ -2075,119 +1573,91 @@
       "slug": "science/agtron-scale",
       "url": "/science/agtron-scale/",
       "title": "Agtron Scale",
-      "category": "science",
-      "roast_tier": "Nordic",
-      "roast_points": 85
+      "category": "science"
     },
     {
       "slug": "science/first-crack",
       "url": "/science/first-crack/",
       "title": "First Crack",
-      "category": "science",
-      "roast_tier": "City",
-      "roast_points": 60
+      "category": "science"
     }
   ],
   "roasters/tim-wendelboe": [
     {
-      "slug": "roasters/sey-coffee",
-      "url": "/roasters/sey-coffee/",
-      "title": "SEY Coffee",
-      "category": "roasters",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
-    },
-    {
       "slug": "science/agtron-scale",
       "url": "/science/agtron-scale/",
       "title": "Agtron Scale",
-      "category": "science",
-      "roast_tier": "Nordic",
-      "roast_points": 85
+      "category": "science"
     },
     {
       "slug": "science/first-crack",
       "url": "/science/first-crack/",
       "title": "First Crack",
-      "category": "science",
-      "roast_tier": "City",
-      "roast_points": 60
+      "category": "science"
+    },
+    {
+      "slug": "roasters/sey-coffee",
+      "url": "/roasters/sey-coffee/",
+      "title": "SEY Coffee",
+      "category": "roasters"
     }
   ],
   "science/agtron-scale": [
     {
-      "slug": "roasters/sey-coffee",
-      "url": "/roasters/sey-coffee/",
-      "title": "SEY Coffee",
-      "category": "roasters",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
-    },
-    {
-      "slug": "roasters/tim-wendelboe",
-      "url": "/roasters/tim-wendelboe/",
-      "title": "Tim Wendelboe",
-      "category": "roasters",
-      "roast_tier": "Nordic",
-      "roast_points": 85
-    },
-    {
       "slug": "science/first-crack",
       "url": "/science/first-crack/",
       "title": "First Crack",
-      "category": "science",
-      "roast_tier": "City",
-      "roast_points": 60
+      "category": "science"
     },
     {
       "slug": "science/maillard-reaction",
       "url": "/science/maillard-reaction/",
       "title": "Maillard Reaction",
-      "category": "science",
-      "roast_tier": "City",
-      "roast_points": 60
+      "category": "science"
+    },
+    {
+      "slug": "roasters/sey-coffee",
+      "url": "/roasters/sey-coffee/",
+      "title": "SEY Coffee",
+      "category": "roasters"
+    },
+    {
+      "slug": "roasters/tim-wendelboe",
+      "url": "/roasters/tim-wendelboe/",
+      "title": "Tim Wendelboe",
+      "category": "roasters"
     }
   ],
   "science/bypass-brewing": [
     {
-      "slug": "processing/yeast-inoculation",
-      "url": "/processing/yeast-inoculation/",
-      "title": "Yeast Inoculation",
-      "category": "processing",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
+      "slug": "brewing/aeropress",
+      "url": "/brewing/aeropress/",
+      "title": "AeroPress",
+      "category": "brewing"
     },
     {
       "slug": "processing/carbonic-maceration",
       "url": "/processing/carbonic-maceration/",
       "title": "Carbonic Maceration",
-      "category": "processing",
-      "roast_tier": "City",
-      "roast_points": 60
+      "category": "processing"
     },
     {
       "slug": "science/extraction-yield",
       "url": "/science/extraction-yield/",
       "title": "Extraction Yield",
-      "category": "science",
-      "roast_tier": "Full City",
-      "roast_points": 30
+      "category": "science"
     },
     {
       "slug": "science/total-dissolved-solids",
       "url": "/science/total-dissolved-solids/",
       "title": "Total Dissolved Solids",
-      "category": "science",
-      "roast_tier": "Full City",
-      "roast_points": 30
+      "category": "science"
     },
     {
-      "slug": "brewing/aeropress",
-      "url": "/brewing/aeropress/",
-      "title": "AeroPress",
-      "category": "brewing",
-      "roast_tier": "French / Vienna",
-      "roast_points": 15
+      "slug": "processing/yeast-inoculation",
+      "url": "/processing/yeast-inoculation/",
+      "title": "Yeast Inoculation",
+      "category": "processing"
     }
   ],
   "science/channeling": [
@@ -2195,359 +1665,273 @@
       "slug": "brewing/espresso",
       "url": "/brewing/espresso/",
       "title": "Espresso",
-      "category": "brewing",
-      "roast_tier": "Coal",
-      "roast_points": 10
+      "category": "brewing"
     }
   ],
   "science/extraction-yield": [
     {
-      "slug": "processing/cryo-maceration",
-      "url": "/processing/cryo-maceration/",
-      "title": "Cryo-Maceration",
-      "category": "processing",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
-    },
-    {
-      "slug": "science/rotational-speed-rpm",
-      "url": "/science/rotational-speed-rpm/",
-      "title": "Rotational Speed (RPM)",
-      "category": "science",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
-    },
-    {
-      "slug": "roasters/sey-coffee",
-      "url": "/roasters/sey-coffee/",
-      "title": "SEY Coffee",
-      "category": "roasters",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
-    },
-    {
-      "slug": "varietals/sidra",
-      "url": "/varietals/sidra/",
-      "title": "Sidra",
-      "category": "varietals",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
-    },
-    {
-      "slug": "processing/double-fermentation",
-      "url": "/processing/double-fermentation/",
-      "title": "Double Fermentation",
-      "category": "processing",
-      "roast_tier": "Nordic",
-      "roast_points": 85
-    },
-    {
-      "slug": "roasters/tim-wendelboe",
-      "url": "/roasters/tim-wendelboe/",
-      "title": "Tim Wendelboe",
-      "category": "roasters",
-      "roast_tier": "Nordic",
-      "roast_points": 85
-    },
-    {
       "slug": "science/bypass-brewing",
       "url": "/science/bypass-brewing/",
       "title": "Bypass Brewing",
-      "category": "science",
-      "roast_tier": "Full City",
-      "roast_points": 30
+      "category": "science"
     },
     {
       "slug": "varietals/caturra",
       "url": "/varietals/caturra/",
       "title": "Caturra",
-      "category": "varietals",
-      "roast_tier": "Full City",
-      "roast_points": 30
+      "category": "varietals"
+    },
+    {
+      "slug": "processing/cryo-maceration",
+      "url": "/processing/cryo-maceration/",
+      "title": "Cryo-Maceration",
+      "category": "processing"
+    },
+    {
+      "slug": "processing/double-fermentation",
+      "url": "/processing/double-fermentation/",
+      "title": "Double Fermentation",
+      "category": "processing"
+    },
+    {
+      "slug": "science/rotational-speed-rpm",
+      "url": "/science/rotational-speed-rpm/",
+      "title": "Rotational Speed (RPM)",
+      "category": "science"
+    },
+    {
+      "slug": "roasters/sey-coffee",
+      "url": "/roasters/sey-coffee/",
+      "title": "SEY Coffee",
+      "category": "roasters"
+    },
+    {
+      "slug": "varietals/sidra",
+      "url": "/varietals/sidra/",
+      "title": "Sidra",
+      "category": "varietals"
     },
     {
       "slug": "varietals/sl34",
       "url": "/varietals/sl34/",
       "title": "SL34",
-      "category": "varietals",
-      "roast_tier": "Full City",
-      "roast_points": 30
-    },
-    {
-      "slug": "science/total-dissolved-solids",
-      "url": "/science/total-dissolved-solids/",
-      "title": "Total Dissolved Solids",
-      "category": "science",
-      "roast_tier": "Full City",
-      "roast_points": 30
-    }
-  ],
-  "science/fines-migration": [
-    {
-      "slug": "science/rotational-speed-rpm",
-      "url": "/science/rotational-speed-rpm/",
-      "title": "Rotational Speed (RPM)",
-      "category": "science",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
-    },
-    {
-      "slug": "varietals/stenophylla",
-      "url": "/varietals/stenophylla/",
-      "title": "Stenophylla",
-      "category": "varietals",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
-    },
-    {
-      "slug": "brewing/clever-dripper",
-      "url": "/brewing/clever-dripper/",
-      "title": "Clever Dripper",
-      "category": "brewing",
-      "roast_tier": "Full City",
-      "roast_points": 30
-    },
-    {
-      "slug": "origins/yirgacheffe",
-      "url": "/origins/yirgacheffe/",
-      "title": "Yirgacheffe",
-      "category": "origins",
-      "roast_tier": "Full City",
-      "roast_points": 30
-    },
-    {
-      "slug": "brewing/aeropress",
-      "url": "/brewing/aeropress/",
-      "title": "AeroPress",
-      "category": "brewing",
-      "roast_tier": "French / Vienna",
-      "roast_points": 15
-    }
-  ],
-  "science/first-crack": [
-    {
-      "slug": "roasters/sey-coffee",
-      "url": "/roasters/sey-coffee/",
-      "title": "SEY Coffee",
-      "category": "roasters",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
-    },
-    {
-      "slug": "varietals/laurina",
-      "url": "/varietals/laurina/",
-      "title": "Laurina",
-      "category": "varietals",
-      "roast_tier": "Nordic",
-      "roast_points": 85
-    },
-    {
-      "slug": "science/maillard-reaction",
-      "url": "/science/maillard-reaction/",
-      "title": "Maillard Reaction",
-      "category": "science",
-      "roast_tier": "City",
-      "roast_points": 60
-    },
-    {
-      "slug": "varietals/maragogipe",
-      "url": "/varietals/maragogipe/",
-      "title": "Maragogipe",
-      "category": "varietals",
-      "roast_tier": "City",
-      "roast_points": 60
-    },
-    {
-      "slug": "origins/nyeri",
-      "url": "/origins/nyeri/",
-      "title": "Nyeri",
-      "category": "origins",
-      "roast_tier": "City",
-      "roast_points": 60
-    },
-    {
-      "slug": "origins/yirgacheffe",
-      "url": "/origins/yirgacheffe/",
-      "title": "Yirgacheffe",
-      "category": "origins",
-      "roast_tier": "Full City",
-      "roast_points": 30
-    },
-    {
-      "slug": "processing/wet-hulled",
-      "url": "/processing/wet-hulled/",
-      "title": "Wet-Hulled",
-      "category": "processing",
-      "roast_tier": "French / Vienna",
-      "roast_points": 15
-    }
-  ],
-  "science/general-hardness": [
-    {
-      "slug": "processing/mosto-fermentation",
-      "url": "/processing/mosto-fermentation/",
-      "title": "Mosto Fermentation",
-      "category": "processing",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
-    },
-    {
-      "slug": "varietals/laurina",
-      "url": "/varietals/laurina/",
-      "title": "Laurina",
-      "category": "varietals",
-      "roast_tier": "Nordic",
-      "roast_points": 85
+      "category": "varietals"
     },
     {
       "slug": "roasters/tim-wendelboe",
       "url": "/roasters/tim-wendelboe/",
       "title": "Tim Wendelboe",
-      "category": "roasters",
-      "roast_tier": "Nordic",
-      "roast_points": 85
-    },
-    {
-      "slug": "processing/pulped-natural",
-      "url": "/processing/pulped-natural/",
-      "title": "Pulped Natural",
-      "category": "processing",
-      "roast_tier": "Full City",
-      "roast_points": 30
+      "category": "roasters"
     },
     {
       "slug": "science/total-dissolved-solids",
       "url": "/science/total-dissolved-solids/",
       "title": "Total Dissolved Solids",
-      "category": "science",
-      "roast_tier": "Full City",
-      "roast_points": 30
+      "category": "science"
+    }
+  ],
+  "science/fines-migration": [
+    {
+      "slug": "brewing/aeropress",
+      "url": "/brewing/aeropress/",
+      "title": "AeroPress",
+      "category": "brewing"
+    },
+    {
+      "slug": "brewing/clever-dripper",
+      "url": "/brewing/clever-dripper/",
+      "title": "Clever Dripper",
+      "category": "brewing"
+    },
+    {
+      "slug": "science/rotational-speed-rpm",
+      "url": "/science/rotational-speed-rpm/",
+      "title": "Rotational Speed (RPM)",
+      "category": "science"
+    },
+    {
+      "slug": "varietals/stenophylla",
+      "url": "/varietals/stenophylla/",
+      "title": "Stenophylla",
+      "category": "varietals"
     },
     {
       "slug": "origins/yirgacheffe",
       "url": "/origins/yirgacheffe/",
       "title": "Yirgacheffe",
-      "category": "origins",
-      "roast_tier": "Full City",
-      "roast_points": 30
+      "category": "origins"
     }
   ],
-  "science/maillard-reaction": [
-    {
-      "slug": "science/water-activity",
-      "url": "/science/water-activity/",
-      "title": "Water Activity",
-      "category": "science",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
-    },
-    {
-      "slug": "science/agtron-scale",
-      "url": "/science/agtron-scale/",
-      "title": "Agtron Scale",
-      "category": "science",
-      "roast_tier": "Nordic",
-      "roast_points": 85
-    },
+  "science/first-crack": [
     {
       "slug": "varietals/laurina",
       "url": "/varietals/laurina/",
       "title": "Laurina",
-      "category": "varietals",
-      "roast_tier": "Nordic",
-      "roast_points": 85
+      "category": "varietals"
     },
     {
-      "slug": "varietals/castillo",
-      "url": "/varietals/castillo/",
-      "title": "Castillo",
-      "category": "varietals",
-      "roast_tier": "City",
-      "roast_points": 60
+      "slug": "science/maillard-reaction",
+      "url": "/science/maillard-reaction/",
+      "title": "Maillard Reaction",
+      "category": "science"
     },
     {
-      "slug": "science/first-crack",
-      "url": "/science/first-crack/",
-      "title": "First Crack",
-      "category": "science",
-      "roast_tier": "City",
-      "roast_points": 60
+      "slug": "varietals/maragogipe",
+      "url": "/varietals/maragogipe/",
+      "title": "Maragogipe",
+      "category": "varietals"
     },
     {
       "slug": "origins/nyeri",
       "url": "/origins/nyeri/",
       "title": "Nyeri",
-      "category": "origins",
-      "roast_tier": "City",
-      "roast_points": 60
+      "category": "origins"
     },
-    {
-      "slug": "origins/yirgacheffe",
-      "url": "/origins/yirgacheffe/",
-      "title": "Yirgacheffe",
-      "category": "origins",
-      "roast_tier": "Full City",
-      "roast_points": 30
-    }
-  ],
-  "science/rotational-speed-rpm": [
     {
       "slug": "roasters/sey-coffee",
       "url": "/roasters/sey-coffee/",
       "title": "SEY Coffee",
-      "category": "roasters",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
+      "category": "roasters"
     },
     {
-      "slug": "science/fines-migration",
-      "url": "/science/fines-migration/",
-      "title": "Fines Migration",
-      "category": "science",
-      "roast_tier": "City",
-      "roast_points": 60
+      "slug": "processing/wet-hulled",
+      "url": "/processing/wet-hulled/",
+      "title": "Wet-Hulled",
+      "category": "processing"
     },
     {
       "slug": "origins/yirgacheffe",
       "url": "/origins/yirgacheffe/",
       "title": "Yirgacheffe",
-      "category": "origins",
-      "roast_tier": "Full City",
-      "roast_points": 30
+      "category": "origins"
     }
   ],
-  "science/total-dissolved-solids": [
+  "science/general-hardness": [
+    {
+      "slug": "varietals/laurina",
+      "url": "/varietals/laurina/",
+      "title": "Laurina",
+      "category": "varietals"
+    },
+    {
+      "slug": "processing/mosto-fermentation",
+      "url": "/processing/mosto-fermentation/",
+      "title": "Mosto Fermentation",
+      "category": "processing"
+    },
+    {
+      "slug": "processing/pulped-natural",
+      "url": "/processing/pulped-natural/",
+      "title": "Pulped Natural",
+      "category": "processing"
+    },
+    {
+      "slug": "roasters/tim-wendelboe",
+      "url": "/roasters/tim-wendelboe/",
+      "title": "Tim Wendelboe",
+      "category": "roasters"
+    },
+    {
+      "slug": "science/total-dissolved-solids",
+      "url": "/science/total-dissolved-solids/",
+      "title": "Total Dissolved Solids",
+      "category": "science"
+    },
+    {
+      "slug": "origins/yirgacheffe",
+      "url": "/origins/yirgacheffe/",
+      "title": "Yirgacheffe",
+      "category": "origins"
+    }
+  ],
+  "science/maillard-reaction": [
+    {
+      "slug": "science/agtron-scale",
+      "url": "/science/agtron-scale/",
+      "title": "Agtron Scale",
+      "category": "science"
+    },
     {
       "slug": "varietals/castillo",
       "url": "/varietals/castillo/",
       "title": "Castillo",
-      "category": "varietals",
-      "roast_tier": "City",
-      "roast_points": 60
+      "category": "varietals"
     },
+    {
+      "slug": "science/first-crack",
+      "url": "/science/first-crack/",
+      "title": "First Crack",
+      "category": "science"
+    },
+    {
+      "slug": "varietals/laurina",
+      "url": "/varietals/laurina/",
+      "title": "Laurina",
+      "category": "varietals"
+    },
+    {
+      "slug": "origins/nyeri",
+      "url": "/origins/nyeri/",
+      "title": "Nyeri",
+      "category": "origins"
+    },
+    {
+      "slug": "science/water-activity",
+      "url": "/science/water-activity/",
+      "title": "Water Activity",
+      "category": "science"
+    },
+    {
+      "slug": "origins/yirgacheffe",
+      "url": "/origins/yirgacheffe/",
+      "title": "Yirgacheffe",
+      "category": "origins"
+    }
+  ],
+  "science/rotational-speed-rpm": [
+    {
+      "slug": "science/fines-migration",
+      "url": "/science/fines-migration/",
+      "title": "Fines Migration",
+      "category": "science"
+    },
+    {
+      "slug": "roasters/sey-coffee",
+      "url": "/roasters/sey-coffee/",
+      "title": "SEY Coffee",
+      "category": "roasters"
+    },
+    {
+      "slug": "origins/yirgacheffe",
+      "url": "/origins/yirgacheffe/",
+      "title": "Yirgacheffe",
+      "category": "origins"
+    }
+  ],
+  "science/total-dissolved-solids": [
     {
       "slug": "science/bypass-brewing",
       "url": "/science/bypass-brewing/",
       "title": "Bypass Brewing",
-      "category": "science",
-      "roast_tier": "Full City",
-      "roast_points": 30
+      "category": "science"
+    },
+    {
+      "slug": "varietals/castillo",
+      "url": "/varietals/castillo/",
+      "title": "Castillo",
+      "category": "varietals"
     },
     {
       "slug": "science/extraction-yield",
       "url": "/science/extraction-yield/",
       "title": "Extraction Yield",
-      "category": "science",
-      "roast_tier": "Full City",
-      "roast_points": 30
+      "category": "science"
     },
     {
       "slug": "brewing/moka-pot",
       "url": "/brewing/moka-pot/",
       "title": "Moka Pot",
-      "category": "brewing",
-      "roast_tier": "Coal",
-      "roast_points": 10
+      "category": "brewing"
     }
   ],
   "science/water-activity": [
@@ -2555,849 +1939,641 @@
       "slug": "roasters/sey-coffee",
       "url": "/roasters/sey-coffee/",
       "title": "SEY Coffee",
-      "category": "roasters",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
+      "category": "roasters"
     },
     {
       "slug": "origins/yirgacheffe",
       "url": "/origins/yirgacheffe/",
       "title": "Yirgacheffe",
-      "category": "origins",
-      "roast_tier": "Full City",
-      "roast_points": 30
+      "category": "origins"
     }
   ],
   "science/water-alkalinity": [
     {
-      "slug": "processing/cryo-maceration",
-      "url": "/processing/cryo-maceration/",
-      "title": "Cryo-Maceration",
-      "category": "processing",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
-    },
-    {
-      "slug": "varietals/eugenioides",
-      "url": "/varietals/eugenioides/",
-      "title": "Eugenioides",
-      "category": "varietals",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
-    },
-    {
-      "slug": "processing/koji-fermentation",
-      "url": "/processing/koji-fermentation/",
-      "title": "Koji Fermentation",
-      "category": "processing",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
-    },
-    {
-      "slug": "roasters/sey-coffee",
-      "url": "/roasters/sey-coffee/",
-      "title": "SEY Coffee",
-      "category": "roasters",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
-    },
-    {
-      "slug": "varietals/stenophylla",
-      "url": "/varietals/stenophylla/",
-      "title": "Stenophylla",
-      "category": "varietals",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
-    },
-    {
       "slug": "science/agtron-scale",
       "url": "/science/agtron-scale/",
       "title": "Agtron Scale",
-      "category": "science",
-      "roast_tier": "Nordic",
-      "roast_points": 85
-    },
-    {
-      "slug": "processing/double-fermentation",
-      "url": "/processing/double-fermentation/",
-      "title": "Double Fermentation",
-      "category": "processing",
-      "roast_tier": "Nordic",
-      "roast_points": 85
-    },
-    {
-      "slug": "science/general-hardness",
-      "url": "/science/general-hardness/",
-      "title": "General Hardness",
-      "category": "science",
-      "roast_tier": "Nordic",
-      "roast_points": 85
-    },
-    {
-      "slug": "processing/lactic-fermentation",
-      "url": "/processing/lactic-fermentation/",
-      "title": "Lactic Fermentation",
-      "category": "processing",
-      "roast_tier": "Nordic",
-      "roast_points": 85
-    },
-    {
-      "slug": "roasters/sample-featured-roaster",
-      "url": "/roasters/sample-featured-roaster/",
-      "title": "Sample Featured Roaster",
-      "category": "roasters",
-      "roast_tier": "Nordic",
-      "roast_points": 85
-    },
-    {
-      "slug": "roasters/tim-wendelboe",
-      "url": "/roasters/tim-wendelboe/",
-      "title": "Tim Wendelboe",
-      "category": "roasters",
-      "roast_tier": "Nordic",
-      "roast_points": 85
-    },
-    {
-      "slug": "brewing/tricolate",
-      "url": "/brewing/tricolate/",
-      "title": "Tricolate",
-      "category": "brewing",
-      "roast_tier": "Nordic",
-      "roast_points": 85
-    },
-    {
-      "slug": "origins/nyeri",
-      "url": "/origins/nyeri/",
-      "title": "Nyeri",
-      "category": "origins",
-      "roast_tier": "City",
-      "roast_points": 60
-    },
-    {
-      "slug": "varietals/sl28",
-      "url": "/varietals/sl28/",
-      "title": "SL28",
-      "category": "varietals",
-      "roast_tier": "City",
-      "roast_points": 60
+      "category": "science"
     },
     {
       "slug": "varietals/bourbon",
       "url": "/varietals/bourbon/",
       "title": "Bourbon",
-      "category": "varietals",
-      "roast_tier": "Full City",
-      "roast_points": 30
+      "category": "varietals"
+    },
+    {
+      "slug": "brewing/chemex",
+      "url": "/brewing/chemex/",
+      "title": "Chemex",
+      "category": "brewing"
     },
     {
       "slug": "origins/chikmagalur",
       "url": "/origins/chikmagalur/",
       "title": "Chikmagalur",
-      "category": "origins",
-      "roast_tier": "Full City",
-      "roast_points": 30
+      "category": "origins"
+    },
+    {
+      "slug": "processing/cryo-maceration",
+      "url": "/processing/cryo-maceration/",
+      "title": "Cryo-Maceration",
+      "category": "processing"
+    },
+    {
+      "slug": "processing/double-fermentation",
+      "url": "/processing/double-fermentation/",
+      "title": "Double Fermentation",
+      "category": "processing"
+    },
+    {
+      "slug": "varietals/eugenioides",
+      "url": "/varietals/eugenioides/",
+      "title": "Eugenioides",
+      "category": "varietals"
+    },
+    {
+      "slug": "brewing/french-press",
+      "url": "/brewing/french-press/",
+      "title": "French Press",
+      "category": "brewing"
+    },
+    {
+      "slug": "varietals/geisha",
+      "url": "/varietals/geisha/",
+      "title": "Geisha",
+      "category": "varietals"
+    },
+    {
+      "slug": "science/general-hardness",
+      "url": "/science/general-hardness/",
+      "title": "General Hardness",
+      "category": "science"
     },
     {
       "slug": "brewing/v60",
       "url": "/brewing/v60/",
       "title": "Hario V60",
-      "category": "brewing",
-      "roast_tier": "Full City",
-      "roast_points": 30
+      "category": "brewing"
     },
-    {
-      "slug": "varietals/sl34",
-      "url": "/varietals/sl34/",
-      "title": "SL34",
-      "category": "varietals",
-      "roast_tier": "Full City",
-      "roast_points": 30
-    },
-    {
-      "slug": "science/total-dissolved-solids",
-      "url": "/science/total-dissolved-solids/",
-      "title": "Total Dissolved Solids",
-      "category": "science",
-      "roast_tier": "Full City",
-      "roast_points": 30
-    },
-    {
-      "slug": "brewing/chemex",
-      "url": "/brewing/chemex/",
-      "title": "Chemex",
-      "category": "brewing",
-      "roast_tier": "French / Vienna",
-      "roast_points": 15
-    },
-    {
-      "slug": "varietals/geisha",
-      "url": "/varietals/geisha/",
-      "title": "Geisha",
-      "category": "varietals",
-      "roast_tier": "French / Vienna",
-      "roast_points": 15
-    },
-    {
-      "slug": "varietals/pink-bourbon",
-      "url": "/varietals/pink-bourbon/",
-      "title": "Pink Bourbon",
-      "category": "varietals",
-      "roast_tier": "French / Vienna",
-      "roast_points": 15
-    },
-    {
-      "slug": "processing/wet-hulled",
-      "url": "/processing/wet-hulled/",
-      "title": "Wet-Hulled",
-      "category": "processing",
-      "roast_tier": "French / Vienna",
-      "roast_points": 15
-    },
-    {
-      "slug": "brewing/french-press",
-      "url": "/brewing/french-press/",
-      "title": "French Press",
-      "category": "brewing",
-      "roast_tier": "Coal",
-      "roast_points": 10
-    },
-    {
-      "slug": "processing/washed",
-      "url": "/processing/washed/",
-      "title": "Washed Process",
-      "category": "processing",
-      "roast_tier": "Coal",
-      "roast_points": 10
-    }
-  ],
-  "varietals/arabica": [
-    {
-      "slug": "varietals/eugenioides",
-      "url": "/varietals/eugenioides/",
-      "title": "Eugenioides",
-      "category": "varietals",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
-    },
-    {
-      "slug": "varietals/stenophylla",
-      "url": "/varietals/stenophylla/",
-      "title": "Stenophylla",
-      "category": "varietals",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
-    },
-    {
-      "slug": "varietals/laurina",
-      "url": "/varietals/laurina/",
-      "title": "Laurina",
-      "category": "varietals",
-      "roast_tier": "Nordic",
-      "roast_points": 85
-    },
-    {
-      "slug": "varietals/sudan-rume",
-      "url": "/varietals/sudan-rume/",
-      "title": "Sudan Rume",
-      "category": "varietals",
-      "roast_tier": "Nordic",
-      "roast_points": 85
-    },
-    {
-      "slug": "varietals/castillo",
-      "url": "/varietals/castillo/",
-      "title": "Castillo",
-      "category": "varietals",
-      "roast_tier": "City",
-      "roast_points": 60
-    },
-    {
-      "slug": "varietals/bourbon",
-      "url": "/varietals/bourbon/",
-      "title": "Bourbon",
-      "category": "varietals",
-      "roast_tier": "Full City",
-      "roast_points": 30
-    },
-    {
-      "slug": "varietals/typica",
-      "url": "/varietals/typica/",
-      "title": "Typica",
-      "category": "varietals",
-      "roast_tier": "Full City",
-      "roast_points": 30
-    },
-    {
-      "slug": "varietals/geisha",
-      "url": "/varietals/geisha/",
-      "title": "Geisha",
-      "category": "varietals",
-      "roast_tier": "French / Vienna",
-      "roast_points": 15
-    },
-    {
-      "slug": "brewing/french-press",
-      "url": "/brewing/french-press/",
-      "title": "French Press",
-      "category": "brewing",
-      "roast_tier": "Coal",
-      "roast_points": 10
-    },
-    {
-      "slug": "varietals/robusta",
-      "url": "/varietals/robusta/",
-      "title": "Robusta",
-      "category": "varietals",
-      "roast_tier": "Coal",
-      "roast_points": 10
-    }
-  ],
-  "varietals/bourbon": [
-    {
-      "slug": "science/rotational-speed-rpm",
-      "url": "/science/rotational-speed-rpm/",
-      "title": "Rotational Speed (RPM)",
-      "category": "science",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
-    },
-    {
-      "slug": "varietals/sidra",
-      "url": "/varietals/sidra/",
-      "title": "Sidra",
-      "category": "varietals",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
-    },
-    {
-      "slug": "brewing/april-brewer",
-      "url": "/brewing/april-brewer/",
-      "title": "April Brewer",
-      "category": "brewing",
-      "roast_tier": "Nordic",
-      "roast_points": 85
-    },
-    {
-      "slug": "science/general-hardness",
-      "url": "/science/general-hardness/",
-      "title": "General Hardness",
-      "category": "science",
-      "roast_tier": "Nordic",
-      "roast_points": 85
-    },
-    {
-      "slug": "varietals/laurina",
-      "url": "/varietals/laurina/",
-      "title": "Laurina",
-      "category": "varietals",
-      "roast_tier": "Nordic",
-      "roast_points": 85
-    },
-    {
-      "slug": "roasters/tim-wendelboe",
-      "url": "/roasters/tim-wendelboe/",
-      "title": "Tim Wendelboe",
-      "category": "roasters",
-      "roast_tier": "Nordic",
-      "roast_points": 85
-    },
-    {
-      "slug": "science/maillard-reaction",
-      "url": "/science/maillard-reaction/",
-      "title": "Maillard Reaction",
-      "category": "science",
-      "roast_tier": "City",
-      "roast_points": 60
-    },
-    {
-      "slug": "brewing/origami-dripper",
-      "url": "/brewing/origami-dripper/",
-      "title": "Origami Dripper",
-      "category": "brewing",
-      "roast_tier": "City",
-      "roast_points": 60
-    },
-    {
-      "slug": "varietals/sl28",
-      "url": "/varietals/sl28/",
-      "title": "SL28",
-      "category": "varietals",
-      "roast_tier": "City",
-      "roast_points": 60
-    },
-    {
-      "slug": "science/water-alkalinity",
-      "url": "/science/water-alkalinity/",
-      "title": "Water Alkalinity",
-      "category": "science",
-      "roast_tier": "City",
-      "roast_points": 60
-    },
-    {
-      "slug": "varietals/caturra",
-      "url": "/varietals/caturra/",
-      "title": "Caturra",
-      "category": "varietals",
-      "roast_tier": "Full City",
-      "roast_points": 30
-    },
-    {
-      "slug": "processing/honey-process",
-      "url": "/processing/honey-process/",
-      "title": "Honey Process",
-      "category": "processing",
-      "roast_tier": "Full City",
-      "roast_points": 30
-    },
-    {
-      "slug": "processing/pulped-natural",
-      "url": "/processing/pulped-natural/",
-      "title": "Pulped Natural",
-      "category": "processing",
-      "roast_tier": "Full City",
-      "roast_points": 30
-    },
-    {
-      "slug": "varietals/sl34",
-      "url": "/varietals/sl34/",
-      "title": "SL34",
-      "category": "varietals",
-      "roast_tier": "Full City",
-      "roast_points": 30
-    },
-    {
-      "slug": "varietals/typica",
-      "url": "/varietals/typica/",
-      "title": "Typica",
-      "category": "varietals",
-      "roast_tier": "Full City",
-      "roast_points": 30
-    },
-    {
-      "slug": "brewing/aeropress",
-      "url": "/brewing/aeropress/",
-      "title": "AeroPress",
-      "category": "brewing",
-      "roast_tier": "French / Vienna",
-      "roast_points": 15
-    },
-    {
-      "slug": "varietals/pacamara",
-      "url": "/varietals/pacamara/",
-      "title": "Pacamara",
-      "category": "varietals",
-      "roast_tier": "French / Vienna",
-      "roast_points": 15
-    },
-    {
-      "slug": "varietals/pink-bourbon",
-      "url": "/varietals/pink-bourbon/",
-      "title": "Pink Bourbon",
-      "category": "varietals",
-      "roast_tier": "French / Vienna",
-      "roast_points": 15
-    },
-    {
-      "slug": "varietals/arabica",
-      "url": "/varietals/arabica/",
-      "title": "Arabica",
-      "category": "varietals",
-      "roast_tier": "Coal",
-      "roast_points": 10
-    },
-    {
-      "slug": "brewing/espresso",
-      "url": "/brewing/espresso/",
-      "title": "Espresso",
-      "category": "brewing",
-      "roast_tier": "Coal",
-      "roast_points": 10
-    },
-    {
-      "slug": "brewing/french-press",
-      "url": "/brewing/french-press/",
-      "title": "French Press",
-      "category": "brewing",
-      "roast_tier": "Coal",
-      "roast_points": 10
-    },
-    {
-      "slug": "varietals/robusta",
-      "url": "/varietals/robusta/",
-      "title": "Robusta",
-      "category": "varietals",
-      "roast_tier": "Coal",
-      "roast_points": 10
-    }
-  ],
-  "varietals/castillo": [
-    {
-      "slug": "processing/lactic-fermentation",
-      "url": "/processing/lactic-fermentation/",
-      "title": "Lactic Fermentation",
-      "category": "processing",
-      "roast_tier": "Nordic",
-      "roast_points": 85
-    },
-    {
-      "slug": "varietals/caturra",
-      "url": "/varietals/caturra/",
-      "title": "Caturra",
-      "category": "varietals",
-      "roast_tier": "Full City",
-      "roast_points": 30
-    }
-  ],
-  "varietals/catuai": [
-    {
-      "slug": "brewing/turbo-shot",
-      "url": "/brewing/turbo-shot/",
-      "title": "Turbo Shot",
-      "category": "brewing",
-      "roast_tier": "Nordic",
-      "roast_points": 85
-    },
-    {
-      "slug": "origins/boquete",
-      "url": "/origins/boquete/",
-      "title": "Boquete",
-      "category": "origins",
-      "roast_tier": "City",
-      "roast_points": 60
-    },
-    {
-      "slug": "science/fines-migration",
-      "url": "/science/fines-migration/",
-      "title": "Fines Migration",
-      "category": "science",
-      "roast_tier": "City",
-      "roast_points": 60
-    },
-    {
-      "slug": "varietals/caturra",
-      "url": "/varietals/caturra/",
-      "title": "Caturra",
-      "category": "varietals",
-      "roast_tier": "Full City",
-      "roast_points": 30
-    },
-    {
-      "slug": "brewing/kalita-wave",
-      "url": "/brewing/kalita-wave/",
-      "title": "Kalita Wave",
-      "category": "brewing",
-      "roast_tier": "Full City",
-      "roast_points": 30
-    },
-    {
-      "slug": "processing/pulped-natural",
-      "url": "/processing/pulped-natural/",
-      "title": "Pulped Natural",
-      "category": "processing",
-      "roast_tier": "Full City",
-      "roast_points": 30
-    },
-    {
-      "slug": "varietals/typica",
-      "url": "/varietals/typica/",
-      "title": "Typica",
-      "category": "varietals",
-      "roast_tier": "Full City",
-      "roast_points": 30
-    },
-    {
-      "slug": "brewing/moka-pot",
-      "url": "/brewing/moka-pot/",
-      "title": "Moka Pot",
-      "category": "brewing",
-      "roast_tier": "Coal",
-      "roast_points": 10
-    }
-  ],
-  "varietals/caturra": [
-    {
-      "slug": "roasters/tim-wendelboe",
-      "url": "/roasters/tim-wendelboe/",
-      "title": "Tim Wendelboe",
-      "category": "roasters",
-      "roast_tier": "Nordic",
-      "roast_points": 85
-    },
-    {
-      "slug": "varietals/castillo",
-      "url": "/varietals/castillo/",
-      "title": "Castillo",
-      "category": "varietals",
-      "roast_tier": "City",
-      "roast_points": 60
-    },
-    {
-      "slug": "varietals/catuai",
-      "url": "/varietals/catuai/",
-      "title": "Catuai",
-      "category": "varietals",
-      "roast_tier": "Full City",
-      "roast_points": 30
-    },
-    {
-      "slug": "varietals/typica",
-      "url": "/varietals/typica/",
-      "title": "Typica",
-      "category": "varietals",
-      "roast_tier": "Full City",
-      "roast_points": 30
-    },
-    {
-      "slug": "varietals/pacamara",
-      "url": "/varietals/pacamara/",
-      "title": "Pacamara",
-      "category": "varietals",
-      "roast_tier": "French / Vienna",
-      "roast_points": 15
-    }
-  ],
-  "varietals/eugenioides": [
     {
       "slug": "processing/koji-fermentation",
       "url": "/processing/koji-fermentation/",
       "title": "Koji Fermentation",
-      "category": "processing",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
+      "category": "processing"
     },
     {
-      "slug": "varietals/stenophylla",
-      "url": "/varietals/stenophylla/",
-      "title": "Stenophylla",
-      "category": "varietals",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
+      "slug": "processing/lactic-fermentation",
+      "url": "/processing/lactic-fermentation/",
+      "title": "Lactic Fermentation",
+      "category": "processing"
     },
     {
-      "slug": "varietals/laurina",
-      "url": "/varietals/laurina/",
-      "title": "Laurina",
-      "category": "varietals",
-      "roast_tier": "Nordic",
-      "roast_points": 85
+      "slug": "origins/nyeri",
+      "url": "/origins/nyeri/",
+      "title": "Nyeri",
+      "category": "origins"
     },
     {
-      "slug": "brewing/tricolate",
-      "url": "/brewing/tricolate/",
-      "title": "Tricolate",
-      "category": "brewing",
-      "roast_tier": "Nordic",
-      "roast_points": 85
-    },
-    {
-      "slug": "varietals/wush-wush",
-      "url": "/varietals/wush-wush/",
-      "title": "Wush Wush",
-      "category": "varietals",
-      "roast_tier": "Nordic",
-      "roast_points": 85
-    },
-    {
-      "slug": "science/water-alkalinity",
-      "url": "/science/water-alkalinity/",
-      "title": "Water Alkalinity",
-      "category": "science",
-      "roast_tier": "City",
-      "roast_points": 60
-    },
-    {
-      "slug": "varietals/geisha",
-      "url": "/varietals/geisha/",
-      "title": "Geisha",
-      "category": "varietals",
-      "roast_tier": "French / Vienna",
-      "roast_points": 15
-    },
-    {
-      "slug": "varietals/arabica",
-      "url": "/varietals/arabica/",
-      "title": "Arabica",
-      "category": "varietals",
-      "roast_tier": "Coal",
-      "roast_points": 10
-    },
-    {
-      "slug": "varietals/robusta",
-      "url": "/varietals/robusta/",
-      "title": "Robusta",
-      "category": "varietals",
-      "roast_tier": "Coal",
-      "roast_points": 10
-    }
-  ],
-  "varietals/geisha": [
-    {
-      "slug": "processing/cryo-maceration",
-      "url": "/processing/cryo-maceration/",
-      "title": "Cryo-Maceration",
-      "category": "processing",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
-    },
-    {
-      "slug": "science/rotational-speed-rpm",
-      "url": "/science/rotational-speed-rpm/",
-      "title": "Rotational Speed (RPM)",
-      "category": "science",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
-    },
-    {
-      "slug": "roasters/sey-coffee",
-      "url": "/roasters/sey-coffee/",
-      "title": "SEY Coffee",
-      "category": "roasters",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
-    },
-    {
-      "slug": "science/water-activity",
-      "url": "/science/water-activity/",
-      "title": "Water Activity",
-      "category": "science",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
-    },
-    {
-      "slug": "science/general-hardness",
-      "url": "/science/general-hardness/",
-      "title": "General Hardness",
-      "category": "science",
-      "roast_tier": "Nordic",
-      "roast_points": 85
+      "slug": "varietals/pink-bourbon",
+      "url": "/varietals/pink-bourbon/",
+      "title": "Pink Bourbon",
+      "category": "varietals"
     },
     {
       "slug": "roasters/sample-featured-roaster",
       "url": "/roasters/sample-featured-roaster/",
       "title": "Sample Featured Roaster",
-      "category": "roasters",
-      "roast_tier": "Nordic",
-      "roast_points": 85
+      "category": "roasters"
     },
     {
-      "slug": "varietals/sudan-rume",
-      "url": "/varietals/sudan-rume/",
-      "title": "Sudan Rume",
-      "category": "varietals",
-      "roast_tier": "Nordic",
-      "roast_points": 85
+      "slug": "roasters/sey-coffee",
+      "url": "/roasters/sey-coffee/",
+      "title": "SEY Coffee",
+      "category": "roasters"
     },
     {
-      "slug": "brewing/turbo-shot",
-      "url": "/brewing/turbo-shot/",
-      "title": "Turbo Shot",
-      "category": "brewing",
-      "roast_tier": "Nordic",
-      "roast_points": 85
+      "slug": "varietals/sl28",
+      "url": "/varietals/sl28/",
+      "title": "SL28",
+      "category": "varietals"
     },
     {
-      "slug": "varietals/wush-wush",
-      "url": "/varietals/wush-wush/",
-      "title": "Wush Wush",
-      "category": "varietals",
-      "roast_tier": "Nordic",
-      "roast_points": 85
+      "slug": "varietals/sl34",
+      "url": "/varietals/sl34/",
+      "title": "SL34",
+      "category": "varietals"
     },
     {
-      "slug": "origins/boquete",
-      "url": "/origins/boquete/",
-      "title": "Boquete",
-      "category": "origins",
-      "roast_tier": "City",
-      "roast_points": 60
+      "slug": "varietals/stenophylla",
+      "url": "/varietals/stenophylla/",
+      "title": "Stenophylla",
+      "category": "varietals"
     },
     {
-      "slug": "science/first-crack",
-      "url": "/science/first-crack/",
-      "title": "First Crack",
-      "category": "science",
-      "roast_tier": "City",
-      "roast_points": 60
-    },
-    {
-      "slug": "brewing/hario-switch",
-      "url": "/brewing/hario-switch/",
-      "title": "Hario Switch",
-      "category": "brewing",
-      "roast_tier": "City",
-      "roast_points": 60
-    },
-    {
-      "slug": "science/maillard-reaction",
-      "url": "/science/maillard-reaction/",
-      "title": "Maillard Reaction",
-      "category": "science",
-      "roast_tier": "City",
-      "roast_points": 60
-    },
-    {
-      "slug": "brewing/siphon-brewer",
-      "url": "/brewing/siphon-brewer/",
-      "title": "Siphon Brewer",
-      "category": "brewing",
-      "roast_tier": "City",
-      "roast_points": 60
-    },
-    {
-      "slug": "varietals/catuai",
-      "url": "/varietals/catuai/",
-      "title": "Catuai",
-      "category": "varietals",
-      "roast_tier": "Full City",
-      "roast_points": 30
-    },
-    {
-      "slug": "brewing/v60",
-      "url": "/brewing/v60/",
-      "title": "Hario V60",
-      "category": "brewing",
-      "roast_tier": "Full City",
-      "roast_points": 30
+      "slug": "roasters/tim-wendelboe",
+      "url": "/roasters/tim-wendelboe/",
+      "title": "Tim Wendelboe",
+      "category": "roasters"
     },
     {
       "slug": "science/total-dissolved-solids",
       "url": "/science/total-dissolved-solids/",
       "title": "Total Dissolved Solids",
-      "category": "science",
-      "roast_tier": "Full City",
-      "roast_points": 30
+      "category": "science"
     },
     {
-      "slug": "brewing/chemex",
-      "url": "/brewing/chemex/",
-      "title": "Chemex",
-      "category": "brewing",
-      "roast_tier": "French / Vienna",
-      "roast_points": 15
-    },
-    {
-      "slug": "varietals/pink-bourbon",
-      "url": "/varietals/pink-bourbon/",
-      "title": "Pink Bourbon",
-      "category": "varietals",
-      "roast_tier": "French / Vienna",
-      "roast_points": 15
-    },
-    {
-      "slug": "varietals/arabica",
-      "url": "/varietals/arabica/",
-      "title": "Arabica",
-      "category": "varietals",
-      "roast_tier": "Coal",
-      "roast_points": 10
+      "slug": "brewing/tricolate",
+      "url": "/brewing/tricolate/",
+      "title": "Tricolate",
+      "category": "brewing"
     },
     {
       "slug": "processing/washed",
       "url": "/processing/washed/",
       "title": "Washed Process",
-      "category": "processing",
-      "roast_tier": "Coal",
-      "roast_points": 10
+      "category": "processing"
+    },
+    {
+      "slug": "processing/wet-hulled",
+      "url": "/processing/wet-hulled/",
+      "title": "Wet-Hulled",
+      "category": "processing"
+    }
+  ],
+  "varietals/arabica": [
+    {
+      "slug": "varietals/bourbon",
+      "url": "/varietals/bourbon/",
+      "title": "Bourbon",
+      "category": "varietals"
+    },
+    {
+      "slug": "varietals/castillo",
+      "url": "/varietals/castillo/",
+      "title": "Castillo",
+      "category": "varietals"
+    },
+    {
+      "slug": "varietals/eugenioides",
+      "url": "/varietals/eugenioides/",
+      "title": "Eugenioides",
+      "category": "varietals"
+    },
+    {
+      "slug": "brewing/french-press",
+      "url": "/brewing/french-press/",
+      "title": "French Press",
+      "category": "brewing"
+    },
+    {
+      "slug": "varietals/geisha",
+      "url": "/varietals/geisha/",
+      "title": "Geisha",
+      "category": "varietals"
+    },
+    {
+      "slug": "varietals/laurina",
+      "url": "/varietals/laurina/",
+      "title": "Laurina",
+      "category": "varietals"
+    },
+    {
+      "slug": "varietals/robusta",
+      "url": "/varietals/robusta/",
+      "title": "Robusta",
+      "category": "varietals"
+    },
+    {
+      "slug": "varietals/stenophylla",
+      "url": "/varietals/stenophylla/",
+      "title": "Stenophylla",
+      "category": "varietals"
+    },
+    {
+      "slug": "varietals/sudan-rume",
+      "url": "/varietals/sudan-rume/",
+      "title": "Sudan Rume",
+      "category": "varietals"
+    },
+    {
+      "slug": "varietals/typica",
+      "url": "/varietals/typica/",
+      "title": "Typica",
+      "category": "varietals"
+    }
+  ],
+  "varietals/bourbon": [
+    {
+      "slug": "brewing/aeropress",
+      "url": "/brewing/aeropress/",
+      "title": "AeroPress",
+      "category": "brewing"
+    },
+    {
+      "slug": "brewing/april-brewer",
+      "url": "/brewing/april-brewer/",
+      "title": "April Brewer",
+      "category": "brewing"
+    },
+    {
+      "slug": "varietals/arabica",
+      "url": "/varietals/arabica/",
+      "title": "Arabica",
+      "category": "varietals"
+    },
+    {
+      "slug": "varietals/caturra",
+      "url": "/varietals/caturra/",
+      "title": "Caturra",
+      "category": "varietals"
+    },
+    {
+      "slug": "brewing/espresso",
+      "url": "/brewing/espresso/",
+      "title": "Espresso",
+      "category": "brewing"
+    },
+    {
+      "slug": "brewing/french-press",
+      "url": "/brewing/french-press/",
+      "title": "French Press",
+      "category": "brewing"
+    },
+    {
+      "slug": "science/general-hardness",
+      "url": "/science/general-hardness/",
+      "title": "General Hardness",
+      "category": "science"
+    },
+    {
+      "slug": "processing/honey-process",
+      "url": "/processing/honey-process/",
+      "title": "Honey Process",
+      "category": "processing"
+    },
+    {
+      "slug": "varietals/laurina",
+      "url": "/varietals/laurina/",
+      "title": "Laurina",
+      "category": "varietals"
+    },
+    {
+      "slug": "science/maillard-reaction",
+      "url": "/science/maillard-reaction/",
+      "title": "Maillard Reaction",
+      "category": "science"
+    },
+    {
+      "slug": "brewing/origami-dripper",
+      "url": "/brewing/origami-dripper/",
+      "title": "Origami Dripper",
+      "category": "brewing"
+    },
+    {
+      "slug": "varietals/pacamara",
+      "url": "/varietals/pacamara/",
+      "title": "Pacamara",
+      "category": "varietals"
+    },
+    {
+      "slug": "varietals/pink-bourbon",
+      "url": "/varietals/pink-bourbon/",
+      "title": "Pink Bourbon",
+      "category": "varietals"
+    },
+    {
+      "slug": "processing/pulped-natural",
+      "url": "/processing/pulped-natural/",
+      "title": "Pulped Natural",
+      "category": "processing"
+    },
+    {
+      "slug": "varietals/robusta",
+      "url": "/varietals/robusta/",
+      "title": "Robusta",
+      "category": "varietals"
+    },
+    {
+      "slug": "science/rotational-speed-rpm",
+      "url": "/science/rotational-speed-rpm/",
+      "title": "Rotational Speed (RPM)",
+      "category": "science"
+    },
+    {
+      "slug": "varietals/sidra",
+      "url": "/varietals/sidra/",
+      "title": "Sidra",
+      "category": "varietals"
+    },
+    {
+      "slug": "varietals/sl28",
+      "url": "/varietals/sl28/",
+      "title": "SL28",
+      "category": "varietals"
+    },
+    {
+      "slug": "varietals/sl34",
+      "url": "/varietals/sl34/",
+      "title": "SL34",
+      "category": "varietals"
+    },
+    {
+      "slug": "roasters/tim-wendelboe",
+      "url": "/roasters/tim-wendelboe/",
+      "title": "Tim Wendelboe",
+      "category": "roasters"
+    },
+    {
+      "slug": "varietals/typica",
+      "url": "/varietals/typica/",
+      "title": "Typica",
+      "category": "varietals"
+    },
+    {
+      "slug": "science/water-alkalinity",
+      "url": "/science/water-alkalinity/",
+      "title": "Water Alkalinity",
+      "category": "science"
+    }
+  ],
+  "varietals/castillo": [
+    {
+      "slug": "varietals/caturra",
+      "url": "/varietals/caturra/",
+      "title": "Caturra",
+      "category": "varietals"
+    },
+    {
+      "slug": "processing/lactic-fermentation",
+      "url": "/processing/lactic-fermentation/",
+      "title": "Lactic Fermentation",
+      "category": "processing"
+    }
+  ],
+  "varietals/catuai": [
+    {
+      "slug": "origins/boquete",
+      "url": "/origins/boquete/",
+      "title": "Boquete",
+      "category": "origins"
+    },
+    {
+      "slug": "varietals/caturra",
+      "url": "/varietals/caturra/",
+      "title": "Caturra",
+      "category": "varietals"
+    },
+    {
+      "slug": "science/fines-migration",
+      "url": "/science/fines-migration/",
+      "title": "Fines Migration",
+      "category": "science"
+    },
+    {
+      "slug": "brewing/kalita-wave",
+      "url": "/brewing/kalita-wave/",
+      "title": "Kalita Wave",
+      "category": "brewing"
+    },
+    {
+      "slug": "brewing/moka-pot",
+      "url": "/brewing/moka-pot/",
+      "title": "Moka Pot",
+      "category": "brewing"
+    },
+    {
+      "slug": "processing/pulped-natural",
+      "url": "/processing/pulped-natural/",
+      "title": "Pulped Natural",
+      "category": "processing"
+    },
+    {
+      "slug": "brewing/turbo-shot",
+      "url": "/brewing/turbo-shot/",
+      "title": "Turbo Shot",
+      "category": "brewing"
+    },
+    {
+      "slug": "varietals/typica",
+      "url": "/varietals/typica/",
+      "title": "Typica",
+      "category": "varietals"
+    }
+  ],
+  "varietals/caturra": [
+    {
+      "slug": "varietals/castillo",
+      "url": "/varietals/castillo/",
+      "title": "Castillo",
+      "category": "varietals"
+    },
+    {
+      "slug": "varietals/catuai",
+      "url": "/varietals/catuai/",
+      "title": "Catuai",
+      "category": "varietals"
+    },
+    {
+      "slug": "varietals/pacamara",
+      "url": "/varietals/pacamara/",
+      "title": "Pacamara",
+      "category": "varietals"
+    },
+    {
+      "slug": "roasters/tim-wendelboe",
+      "url": "/roasters/tim-wendelboe/",
+      "title": "Tim Wendelboe",
+      "category": "roasters"
+    },
+    {
+      "slug": "varietals/typica",
+      "url": "/varietals/typica/",
+      "title": "Typica",
+      "category": "varietals"
+    }
+  ],
+  "varietals/eugenioides": [
+    {
+      "slug": "varietals/arabica",
+      "url": "/varietals/arabica/",
+      "title": "Arabica",
+      "category": "varietals"
+    },
+    {
+      "slug": "varietals/geisha",
+      "url": "/varietals/geisha/",
+      "title": "Geisha",
+      "category": "varietals"
+    },
+    {
+      "slug": "processing/koji-fermentation",
+      "url": "/processing/koji-fermentation/",
+      "title": "Koji Fermentation",
+      "category": "processing"
+    },
+    {
+      "slug": "varietals/laurina",
+      "url": "/varietals/laurina/",
+      "title": "Laurina",
+      "category": "varietals"
+    },
+    {
+      "slug": "varietals/robusta",
+      "url": "/varietals/robusta/",
+      "title": "Robusta",
+      "category": "varietals"
+    },
+    {
+      "slug": "varietals/stenophylla",
+      "url": "/varietals/stenophylla/",
+      "title": "Stenophylla",
+      "category": "varietals"
+    },
+    {
+      "slug": "brewing/tricolate",
+      "url": "/brewing/tricolate/",
+      "title": "Tricolate",
+      "category": "brewing"
+    },
+    {
+      "slug": "science/water-alkalinity",
+      "url": "/science/water-alkalinity/",
+      "title": "Water Alkalinity",
+      "category": "science"
+    },
+    {
+      "slug": "varietals/wush-wush",
+      "url": "/varietals/wush-wush/",
+      "title": "Wush Wush",
+      "category": "varietals"
+    }
+  ],
+  "varietals/geisha": [
+    {
+      "slug": "varietals/arabica",
+      "url": "/varietals/arabica/",
+      "title": "Arabica",
+      "category": "varietals"
+    },
+    {
+      "slug": "origins/boquete",
+      "url": "/origins/boquete/",
+      "title": "Boquete",
+      "category": "origins"
+    },
+    {
+      "slug": "varietals/catuai",
+      "url": "/varietals/catuai/",
+      "title": "Catuai",
+      "category": "varietals"
+    },
+    {
+      "slug": "brewing/chemex",
+      "url": "/brewing/chemex/",
+      "title": "Chemex",
+      "category": "brewing"
+    },
+    {
+      "slug": "processing/cryo-maceration",
+      "url": "/processing/cryo-maceration/",
+      "title": "Cryo-Maceration",
+      "category": "processing"
+    },
+    {
+      "slug": "science/first-crack",
+      "url": "/science/first-crack/",
+      "title": "First Crack",
+      "category": "science"
+    },
+    {
+      "slug": "science/general-hardness",
+      "url": "/science/general-hardness/",
+      "title": "General Hardness",
+      "category": "science"
+    },
+    {
+      "slug": "brewing/hario-switch",
+      "url": "/brewing/hario-switch/",
+      "title": "Hario Switch",
+      "category": "brewing"
+    },
+    {
+      "slug": "brewing/v60",
+      "url": "/brewing/v60/",
+      "title": "Hario V60",
+      "category": "brewing"
+    },
+    {
+      "slug": "science/maillard-reaction",
+      "url": "/science/maillard-reaction/",
+      "title": "Maillard Reaction",
+      "category": "science"
+    },
+    {
+      "slug": "varietals/pink-bourbon",
+      "url": "/varietals/pink-bourbon/",
+      "title": "Pink Bourbon",
+      "category": "varietals"
+    },
+    {
+      "slug": "science/rotational-speed-rpm",
+      "url": "/science/rotational-speed-rpm/",
+      "title": "Rotational Speed (RPM)",
+      "category": "science"
+    },
+    {
+      "slug": "roasters/sample-featured-roaster",
+      "url": "/roasters/sample-featured-roaster/",
+      "title": "Sample Featured Roaster",
+      "category": "roasters"
+    },
+    {
+      "slug": "roasters/sey-coffee",
+      "url": "/roasters/sey-coffee/",
+      "title": "SEY Coffee",
+      "category": "roasters"
+    },
+    {
+      "slug": "brewing/siphon-brewer",
+      "url": "/brewing/siphon-brewer/",
+      "title": "Siphon Brewer",
+      "category": "brewing"
+    },
+    {
+      "slug": "varietals/sudan-rume",
+      "url": "/varietals/sudan-rume/",
+      "title": "Sudan Rume",
+      "category": "varietals"
+    },
+    {
+      "slug": "science/total-dissolved-solids",
+      "url": "/science/total-dissolved-solids/",
+      "title": "Total Dissolved Solids",
+      "category": "science"
+    },
+    {
+      "slug": "brewing/turbo-shot",
+      "url": "/brewing/turbo-shot/",
+      "title": "Turbo Shot",
+      "category": "brewing"
+    },
+    {
+      "slug": "processing/washed",
+      "url": "/processing/washed/",
+      "title": "Washed Process",
+      "category": "processing"
+    },
+    {
+      "slug": "science/water-activity",
+      "url": "/science/water-activity/",
+      "title": "Water Activity",
+      "category": "science"
+    },
+    {
+      "slug": "varietals/wush-wush",
+      "url": "/varietals/wush-wush/",
+      "title": "Wush Wush",
+      "category": "varietals"
     }
   ],
   "varietals/laurina": [],
@@ -3406,103 +2582,79 @@
       "slug": "varietals/pacamara",
       "url": "/varietals/pacamara/",
       "title": "Pacamara",
-      "category": "varietals",
-      "roast_tier": "French / Vienna",
-      "roast_points": 15
+      "category": "varietals"
     }
   ],
   "varietals/pacamara": [
     {
-      "slug": "roasters/tim-wendelboe",
-      "url": "/roasters/tim-wendelboe/",
-      "title": "Tim Wendelboe",
-      "category": "roasters",
-      "roast_tier": "Nordic",
-      "roast_points": 85
-    },
-    {
       "slug": "varietals/maragogipe",
       "url": "/varietals/maragogipe/",
       "title": "Maragogipe",
-      "category": "varietals",
-      "roast_tier": "City",
-      "roast_points": 60
+      "category": "varietals"
+    },
+    {
+      "slug": "roasters/tim-wendelboe",
+      "url": "/roasters/tim-wendelboe/",
+      "title": "Tim Wendelboe",
+      "category": "roasters"
     }
   ],
   "varietals/pink-bourbon": [
     {
-      "slug": "roasters/sey-coffee",
-      "url": "/roasters/sey-coffee/",
-      "title": "SEY Coffee",
-      "category": "roasters",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
-    },
-    {
-      "slug": "science/water-activity",
-      "url": "/science/water-activity/",
-      "title": "Water Activity",
-      "category": "science",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
-    },
-    {
-      "slug": "processing/yeast-inoculation",
-      "url": "/processing/yeast-inoculation/",
-      "title": "Yeast Inoculation",
-      "category": "processing",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
+      "slug": "brewing/aeropress",
+      "url": "/brewing/aeropress/",
+      "title": "AeroPress",
+      "category": "brewing"
     },
     {
       "slug": "processing/lactic-fermentation",
       "url": "/processing/lactic-fermentation/",
       "title": "Lactic Fermentation",
-      "category": "processing",
-      "roast_tier": "Nordic",
-      "roast_points": 85
+      "category": "processing"
+    },
+    {
+      "slug": "roasters/sey-coffee",
+      "url": "/roasters/sey-coffee/",
+      "title": "SEY Coffee",
+      "category": "roasters"
     },
     {
       "slug": "brewing/turbo-shot",
       "url": "/brewing/turbo-shot/",
       "title": "Turbo Shot",
-      "category": "brewing",
-      "roast_tier": "Nordic",
-      "roast_points": 85
+      "category": "brewing"
     },
     {
-      "slug": "brewing/aeropress",
-      "url": "/brewing/aeropress/",
-      "title": "AeroPress",
-      "category": "brewing",
-      "roast_tier": "French / Vienna",
-      "roast_points": 15
+      "slug": "science/water-activity",
+      "url": "/science/water-activity/",
+      "title": "Water Activity",
+      "category": "science"
+    },
+    {
+      "slug": "processing/yeast-inoculation",
+      "url": "/processing/yeast-inoculation/",
+      "title": "Yeast Inoculation",
+      "category": "processing"
     }
   ],
   "varietals/robusta": [
     {
-      "slug": "varietals/stenophylla",
-      "url": "/varietals/stenophylla/",
-      "title": "Stenophylla",
-      "category": "varietals",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
-    },
-    {
       "slug": "varietals/castillo",
       "url": "/varietals/castillo/",
       "title": "Castillo",
-      "category": "varietals",
-      "roast_tier": "City",
-      "roast_points": 60
+      "category": "varietals"
     },
     {
       "slug": "brewing/espresso",
       "url": "/brewing/espresso/",
       "title": "Espresso",
-      "category": "brewing",
-      "roast_tier": "Coal",
-      "roast_points": 10
+      "category": "brewing"
+    },
+    {
+      "slug": "varietals/stenophylla",
+      "url": "/varietals/stenophylla/",
+      "title": "Stenophylla",
+      "category": "varietals"
     }
   ],
   "varietals/sidra": [
@@ -3510,33 +2662,25 @@
       "slug": "processing/cryo-maceration",
       "url": "/processing/cryo-maceration/",
       "title": "Cryo-Maceration",
-      "category": "processing",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
+      "category": "processing"
     },
     {
       "slug": "roasters/sey-coffee",
       "url": "/roasters/sey-coffee/",
       "title": "SEY Coffee",
-      "category": "roasters",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
+      "category": "roasters"
     },
     {
       "slug": "brewing/soup-shot",
       "url": "/brewing/soup-shot/",
       "title": "Soup Shot",
-      "category": "brewing",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
+      "category": "brewing"
     },
     {
       "slug": "processing/yeast-inoculation",
       "url": "/processing/yeast-inoculation/",
       "title": "Yeast Inoculation",
-      "category": "processing",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
+      "category": "processing"
     }
   ],
   "varietals/sl28": [
@@ -3544,137 +2688,103 @@
       "slug": "brewing/april-brewer",
       "url": "/brewing/april-brewer/",
       "title": "April Brewer",
-      "category": "brewing",
-      "roast_tier": "Nordic",
-      "roast_points": 85
-    },
-    {
-      "slug": "processing/double-fermentation",
-      "url": "/processing/double-fermentation/",
-      "title": "Double Fermentation",
-      "category": "processing",
-      "roast_tier": "Nordic",
-      "roast_points": 85
-    },
-    {
-      "slug": "science/general-hardness",
-      "url": "/science/general-hardness/",
-      "title": "General Hardness",
-      "category": "science",
-      "roast_tier": "Nordic",
-      "roast_points": 85
-    },
-    {
-      "slug": "brewing/turbo-shot",
-      "url": "/brewing/turbo-shot/",
-      "title": "Turbo Shot",
-      "category": "brewing",
-      "roast_tier": "Nordic",
-      "roast_points": 85
-    },
-    {
-      "slug": "processing/carbonic-maceration",
-      "url": "/processing/carbonic-maceration/",
-      "title": "Carbonic Maceration",
-      "category": "processing",
-      "roast_tier": "City",
-      "roast_points": 60
-    },
-    {
-      "slug": "brewing/hario-switch",
-      "url": "/brewing/hario-switch/",
-      "title": "Hario Switch",
-      "category": "brewing",
-      "roast_tier": "City",
-      "roast_points": 60
-    },
-    {
-      "slug": "science/maillard-reaction",
-      "url": "/science/maillard-reaction/",
-      "title": "Maillard Reaction",
-      "category": "science",
-      "roast_tier": "City",
-      "roast_points": 60
-    },
-    {
-      "slug": "origins/nyeri",
-      "url": "/origins/nyeri/",
-      "title": "Nyeri",
-      "category": "origins",
-      "roast_tier": "City",
-      "roast_points": 60
-    },
-    {
-      "slug": "brewing/origami-dripper",
-      "url": "/brewing/origami-dripper/",
-      "title": "Origami Dripper",
-      "category": "brewing",
-      "roast_tier": "City",
-      "roast_points": 60
-    },
-    {
-      "slug": "science/water-alkalinity",
-      "url": "/science/water-alkalinity/",
-      "title": "Water Alkalinity",
-      "category": "science",
-      "roast_tier": "City",
-      "roast_points": 60
-    },
-    {
-      "slug": "varietals/bourbon",
-      "url": "/varietals/bourbon/",
-      "title": "Bourbon",
-      "category": "varietals",
-      "roast_tier": "Full City",
-      "roast_points": 30
-    },
-    {
-      "slug": "brewing/v60",
-      "url": "/brewing/v60/",
-      "title": "Hario V60",
-      "category": "brewing",
-      "roast_tier": "Full City",
-      "roast_points": 30
-    },
-    {
-      "slug": "varietals/sl34",
-      "url": "/varietals/sl34/",
-      "title": "SL34",
-      "category": "varietals",
-      "roast_tier": "Full City",
-      "roast_points": 30
-    },
-    {
-      "slug": "science/total-dissolved-solids",
-      "url": "/science/total-dissolved-solids/",
-      "title": "Total Dissolved Solids",
-      "category": "science",
-      "roast_tier": "Full City",
-      "roast_points": 30
-    },
-    {
-      "slug": "varietals/pink-bourbon",
-      "url": "/varietals/pink-bourbon/",
-      "title": "Pink Bourbon",
-      "category": "varietals",
-      "roast_tier": "French / Vienna",
-      "roast_points": 15
+      "category": "brewing"
     },
     {
       "slug": "varietals/arabica",
       "url": "/varietals/arabica/",
       "title": "Arabica",
-      "category": "varietals",
-      "roast_tier": "Coal",
-      "roast_points": 10
+      "category": "varietals"
+    },
+    {
+      "slug": "varietals/bourbon",
+      "url": "/varietals/bourbon/",
+      "title": "Bourbon",
+      "category": "varietals"
+    },
+    {
+      "slug": "processing/carbonic-maceration",
+      "url": "/processing/carbonic-maceration/",
+      "title": "Carbonic Maceration",
+      "category": "processing"
+    },
+    {
+      "slug": "processing/double-fermentation",
+      "url": "/processing/double-fermentation/",
+      "title": "Double Fermentation",
+      "category": "processing"
+    },
+    {
+      "slug": "science/general-hardness",
+      "url": "/science/general-hardness/",
+      "title": "General Hardness",
+      "category": "science"
+    },
+    {
+      "slug": "brewing/hario-switch",
+      "url": "/brewing/hario-switch/",
+      "title": "Hario Switch",
+      "category": "brewing"
+    },
+    {
+      "slug": "brewing/v60",
+      "url": "/brewing/v60/",
+      "title": "Hario V60",
+      "category": "brewing"
+    },
+    {
+      "slug": "science/maillard-reaction",
+      "url": "/science/maillard-reaction/",
+      "title": "Maillard Reaction",
+      "category": "science"
+    },
+    {
+      "slug": "origins/nyeri",
+      "url": "/origins/nyeri/",
+      "title": "Nyeri",
+      "category": "origins"
+    },
+    {
+      "slug": "brewing/origami-dripper",
+      "url": "/brewing/origami-dripper/",
+      "title": "Origami Dripper",
+      "category": "brewing"
+    },
+    {
+      "slug": "varietals/pink-bourbon",
+      "url": "/varietals/pink-bourbon/",
+      "title": "Pink Bourbon",
+      "category": "varietals"
+    },
+    {
+      "slug": "varietals/sl34",
+      "url": "/varietals/sl34/",
+      "title": "SL34",
+      "category": "varietals"
+    },
+    {
+      "slug": "science/total-dissolved-solids",
+      "url": "/science/total-dissolved-solids/",
+      "title": "Total Dissolved Solids",
+      "category": "science"
+    },
+    {
+      "slug": "brewing/turbo-shot",
+      "url": "/brewing/turbo-shot/",
+      "title": "Turbo Shot",
+      "category": "brewing"
     },
     {
       "slug": "processing/washed",
       "url": "/processing/washed/",
       "title": "Washed Process",
-      "category": "processing",
-      "roast_tier": "Coal",
-      "roast_points": 10
+      "category": "processing"
+    },
+    {
+      "slug": "science/water-alkalinity",
+      "url": "/science/water-alkalinity/",
+      "title": "Water Alkalinity",
+      "category": "science"
     }
   ],
   "varietals/sl34": [
@@ -3682,43 +2792,33 @@
       "slug": "processing/double-fermentation",
       "url": "/processing/double-fermentation/",
       "title": "Double Fermentation",
-      "category": "processing",
-      "roast_tier": "Nordic",
-      "roast_points": 85
+      "category": "processing"
     },
     {
       "slug": "origins/nyeri",
       "url": "/origins/nyeri/",
       "title": "Nyeri",
-      "category": "origins",
-      "roast_tier": "City",
-      "roast_points": 60
+      "category": "origins"
     }
   ],
   "varietals/sln-795": [
     {
-      "slug": "processing/monsooned-malabar",
-      "url": "/processing/monsooned-malabar/",
-      "title": "Monsooned Malabar",
-      "category": "processing",
-      "roast_tier": "City",
-      "roast_points": 60
-    },
-    {
       "slug": "origins/chikmagalur",
       "url": "/origins/chikmagalur/",
       "title": "Chikmagalur",
-      "category": "origins",
-      "roast_tier": "Full City",
-      "roast_points": 30
+      "category": "origins"
     },
     {
       "slug": "brewing/moka-pot",
       "url": "/brewing/moka-pot/",
       "title": "Moka Pot",
-      "category": "brewing",
-      "roast_tier": "Coal",
-      "roast_points": 10
+      "category": "brewing"
+    },
+    {
+      "slug": "processing/monsooned-malabar",
+      "url": "/processing/monsooned-malabar/",
+      "title": "Monsooned Malabar",
+      "category": "processing"
     }
   ],
   "varietals/stenophylla": [
@@ -3726,17 +2826,13 @@
       "slug": "science/rotational-speed-rpm",
       "url": "/science/rotational-speed-rpm/",
       "title": "Rotational Speed (RPM)",
-      "category": "science",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
+      "category": "science"
     },
     {
       "slug": "brewing/soup-shot",
       "url": "/brewing/soup-shot/",
       "title": "Soup Shot",
-      "category": "brewing",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
+      "category": "brewing"
     }
   ],
   "varietals/sudan-rume": [
@@ -3744,157 +2840,119 @@
       "slug": "processing/carbonic-maceration",
       "url": "/processing/carbonic-maceration/",
       "title": "Carbonic Maceration",
-      "category": "processing",
-      "roast_tier": "City",
-      "roast_points": 60
+      "category": "processing"
     }
   ],
   "varietals/typica": [
     {
-      "slug": "varietals/sidra",
-      "url": "/varietals/sidra/",
-      "title": "Sidra",
-      "category": "varietals",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
-    },
-    {
       "slug": "origins/boquete",
       "url": "/origins/boquete/",
       "title": "Boquete",
-      "category": "origins",
-      "roast_tier": "City",
-      "roast_points": 60
-    },
-    {
-      "slug": "varietals/maragogipe",
-      "url": "/varietals/maragogipe/",
-      "title": "Maragogipe",
-      "category": "varietals",
-      "roast_tier": "City",
-      "roast_points": 60
-    },
-    {
-      "slug": "brewing/siphon-brewer",
-      "url": "/brewing/siphon-brewer/",
-      "title": "Siphon Brewer",
-      "category": "brewing",
-      "roast_tier": "City",
-      "roast_points": 60
-    },
-    {
-      "slug": "varietals/sln-795",
-      "url": "/varietals/sln-795/",
-      "title": "SLN 795",
-      "category": "varietals",
-      "roast_tier": "City",
-      "roast_points": 60
+      "category": "origins"
     },
     {
       "slug": "varietals/caturra",
       "url": "/varietals/caturra/",
       "title": "Caturra",
-      "category": "varietals",
-      "roast_tier": "Full City",
-      "roast_points": 30
+      "category": "varietals"
     },
     {
       "slug": "origins/chikmagalur",
       "url": "/origins/chikmagalur/",
       "title": "Chikmagalur",
-      "category": "origins",
-      "roast_tier": "Full City",
-      "roast_points": 30
+      "category": "origins"
     },
     {
       "slug": "brewing/clever-dripper",
       "url": "/brewing/clever-dripper/",
       "title": "Clever Dripper",
-      "category": "brewing",
-      "roast_tier": "Full City",
-      "roast_points": 30
+      "category": "brewing"
     },
     {
       "slug": "science/extraction-yield",
       "url": "/science/extraction-yield/",
       "title": "Extraction Yield",
-      "category": "science",
-      "roast_tier": "Full City",
-      "roast_points": 30
+      "category": "science"
+    },
+    {
+      "slug": "varietals/maragogipe",
+      "url": "/varietals/maragogipe/",
+      "title": "Maragogipe",
+      "category": "varietals"
+    },
+    {
+      "slug": "varietals/sidra",
+      "url": "/varietals/sidra/",
+      "title": "Sidra",
+      "category": "varietals"
+    },
+    {
+      "slug": "brewing/siphon-brewer",
+      "url": "/brewing/siphon-brewer/",
+      "title": "Siphon Brewer",
+      "category": "brewing"
+    },
+    {
+      "slug": "varietals/sln-795",
+      "url": "/varietals/sln-795/",
+      "title": "SLN 795",
+      "category": "varietals"
     }
   ],
   "varietals/wush-wush": [
     {
-      "slug": "varietals/eugenioides",
-      "url": "/varietals/eugenioides/",
-      "title": "Eugenioides",
-      "category": "varietals",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
-    },
-    {
-      "slug": "brewing/soup-shot",
-      "url": "/brewing/soup-shot/",
-      "title": "Soup Shot",
-      "category": "brewing",
-      "roast_tier": "Ultralight",
-      "roast_points": 100
-    },
-    {
-      "slug": "roasters/sample-featured-roaster",
-      "url": "/roasters/sample-featured-roaster/",
-      "title": "Sample Featured Roaster",
-      "category": "roasters",
-      "roast_tier": "Nordic",
-      "roast_points": 85
-    },
-    {
-      "slug": "processing/thermal-shock",
-      "url": "/processing/thermal-shock/",
-      "title": "Thermal Shock",
-      "category": "processing",
-      "roast_tier": "Nordic",
-      "roast_points": 85
-    },
-    {
-      "slug": "brewing/tricolate",
-      "url": "/brewing/tricolate/",
-      "title": "Tricolate",
-      "category": "brewing",
-      "roast_tier": "Nordic",
-      "roast_points": 85
-    },
-    {
       "slug": "processing/anaerobic-fermentation",
       "url": "/processing/anaerobic-fermentation/",
       "title": "Anaerobic Fermentation",
-      "category": "processing",
-      "roast_tier": "City",
-      "roast_points": 60
-    },
-    {
-      "slug": "science/fines-migration",
-      "url": "/science/fines-migration/",
-      "title": "Fines Migration",
-      "category": "science",
-      "roast_tier": "City",
-      "roast_points": 60
-    },
-    {
-      "slug": "varietals/geisha",
-      "url": "/varietals/geisha/",
-      "title": "Geisha",
-      "category": "varietals",
-      "roast_tier": "French / Vienna",
-      "roast_points": 15
+      "category": "processing"
     },
     {
       "slug": "varietals/arabica",
       "url": "/varietals/arabica/",
       "title": "Arabica",
-      "category": "varietals",
-      "roast_tier": "Coal",
-      "roast_points": 10
+      "category": "varietals"
+    },
+    {
+      "slug": "varietals/eugenioides",
+      "url": "/varietals/eugenioides/",
+      "title": "Eugenioides",
+      "category": "varietals"
+    },
+    {
+      "slug": "science/fines-migration",
+      "url": "/science/fines-migration/",
+      "title": "Fines Migration",
+      "category": "science"
+    },
+    {
+      "slug": "varietals/geisha",
+      "url": "/varietals/geisha/",
+      "title": "Geisha",
+      "category": "varietals"
+    },
+    {
+      "slug": "roasters/sample-featured-roaster",
+      "url": "/roasters/sample-featured-roaster/",
+      "title": "Sample Featured Roaster",
+      "category": "roasters"
+    },
+    {
+      "slug": "brewing/soup-shot",
+      "url": "/brewing/soup-shot/",
+      "title": "Soup Shot",
+      "category": "brewing"
+    },
+    {
+      "slug": "processing/thermal-shock",
+      "url": "/processing/thermal-shock/",
+      "title": "Thermal Shock",
+      "category": "processing"
+    },
+    {
+      "slug": "brewing/tricolate",
+      "url": "/brewing/tricolate/",
+      "title": "Tricolate",
+      "category": "brewing"
     }
   ]
 }

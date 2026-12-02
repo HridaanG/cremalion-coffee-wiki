@@ -9,6 +9,7 @@ const isPlayPage = normalizedId === 'play';
 const {
 	title,
 	category,
+	tags,
 	aliases,
 	specs,
 	sponsored,
@@ -16,7 +17,7 @@ const {
 	description,
 } = entry.data;
 
-const showSpecCard = !isPlayPage && Boolean(specs || sponsored || category);
+const showSpecCard = !isPlayPage && Boolean(specs || sponsored || category || (tags && tags.length > 0));
 ---
 
 {!isPlayPage && (
@@ -26,6 +27,7 @@ const showSpecCard = !isPlayPage && Boolean(specs || sponsored || category);
 			<WikiSpecCard
 				title={title}
 				category={category}
+				tags={tags}
 				aliases={aliases}
 				specs={specs}
 				sponsored={sponsored}

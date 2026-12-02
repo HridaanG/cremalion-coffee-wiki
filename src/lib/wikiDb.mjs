@@ -1,0 +1,307 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import { DatabaseSync } from 'node:sqlite';
+
+export const WIKI_CATEGORIES = [
+	'varietals',
+	'processing',
+	'brewing',
+	'science',
+	'origins',
+	'roasters',
+	'notes',
+];
+
+export const DB_RELATIVE_PATH = path.join('src', 'data', 'wiki.db');
+export const SNAPSHOT_RELATIVE_PATH = path.join('src', 'data', 'wiki-db.snapshot.json');
+export const PROSE_RELATIVE_DIR = path.join('src', 'content', 'prose');
+
+export function getDbPath(projectRoot = process.cwd()) {
+	return path.join(projectRoot, DB_RELATIVE_PATH);
+}
+
+export function getSnapshotPath(projectRoot = process.cwd()) {
+	return path.join(projectRoot, SNAPSHOT_RELATIVE_PATH);
+}
+
+export function getProseDir(projectRoot = process.cwd()) {
+	return path.join(projectRoot, PROSE_RELATIVE_DIR);
+}
+
+export function writeJsonIfChanged(filePath, payload) {
+	const dir = path.dirname(filePath);
+	if (!fs.existsSync(dir)) {
+		fs.mkdirSync(dir, { recursive: true });
+	}
+	const nextContent = JSON.stringify(payload, null, 2) + '\n';
+	if (fs.existsSync(filePath)) {
+		const prevContent = fs.readFileSync(filePath, 'utf8');
+		if (prevContent === nextContent) {
+			return false;
+		}
+	}
+	fs.writeFileSync(filePath, nextContent, 'utf8');
+	return true;
+}
+
+export function ensureSchema(db) {
+	db.exec('PRAGMA foreign_keys = ON;');
+	db.exec(`
+		CREATE TABLE IF NOT EXISTS entries (
+			slug TEXT PRIMARY KEY,
+			title TEXT NOT NULL,
+			description TEXT DEFAULT '',
+			category TEXT NOT NULL CHECK (
+				category IN ('varietals', 'processing', 'brewing', 'science', 'origins', 'roasters', 'notes')
+			),
+			roast_tier TEXT NOT NULL,
+			roast_points INTEGER NOT NULL,
+			sponsored INTEGER DEFAULT 0,
+			shop_url TEXT,
+			updated_at TEXT DEFAULT (datetime('now'))
+		);
+
+		CREATE TABLE IF NOT EXISTS entry_tags (
+			slug TEXT NOT NULL,
+			tag TEXT NOT NULL,
+			PRIMARY KEY (slug, tag),
+			FOREIGN KEY (slug) REFERENCES entries(slug) ON DELETE CASCADE
+		);
+
+		CREATE TABLE IF NOT EXISTS aliases (
+			slug TEXT NOT NULL,
+			alias TEXT NOT NULL,
+			PRIMARY KEY (slug, alias),
+			FOREIGN KEY (slug) REFERENCES entries(slug) ON DELETE CASCADE
+		);
+
+		CREATE TABLE IF NOT EXISTS specs (
+			slug TEXT NOT NULL,
+			spec_key TEXT NOT NULL,
+			spec_value TEXT NOT NULL,
+			PRIMARY KEY (slug, spec_key),
+			FOREIGN KEY (slug) REFERENCES entries(slug) ON DELETE CASCADE
+		);
+
+		CREATE TABLE IF NOT EXISTS game_prompts (
+			slug TEXT NOT NULL,
+			prompt TEXT NOT NULL,
+			PRIMARY KEY (slug, prompt),
+			FOREIGN KEY (slug) REFERENCES entries(slug) ON DELETE CASCADE
+		);
+
+		CREATE INDEX IF NOT EXISTS idx_entries_category ON entries(category);
+		CREATE INDEX IF NOT EXISTS idx_entries_roast_tier ON entries(roast_tier);
+		CREATE INDEX IF NOT EXISTS idx_entry_tags_tag ON entry_tags(tag);
+		CREATE INDEX IF NOT EXISTS idx_game_prompts_prompt ON game_prompts(prompt);
+	`);
+}
+
+export function openWikiDb(projectRoot = process.cwd(), { initialize = false, readonly = false } = {}) {
+	const dbPath = getDbPath(projectRoot);
+	if (!initialize && !fs.existsSync(dbPath)) {
+		return null;
+	}
+	const dir = path.dirname(dbPath);
+	if (!fs.existsSync(dir)) {
+		fs.mkdirSync(dir, { recursive: true });
+	}
+	const db = readonly
+		? new DatabaseSync(dbPath, { readOnly: true })
+		: new DatabaseSync(dbPath);
+	db.exec('PRAGMA foreign_keys = ON;');
+	if (!readonly) {
+		ensureSchema(db);
+	}
+	return db;
+}
+
+export function stripYamlFrontmatter(raw) {
+	const normalized = raw.replace(/\r\n/g, '\n');
+	if (!normalized.startsWith('---\n')) {
+		return normalized.replace(/^\n+/, '');
+	}
+	const endIdx = normalized.indexOf('\n---\n', 4);
+	if (endIdx === -1) {
+		return normalized.replace(/^\n+/, '');
+	}
+	return normalized.slice(endIdx + 5).replace(/^\n+/, '');
+}
+
+/**
+ * Generates clean, spoiler-free fallback Markdown when a DB record has no prose file yet.
+ */
+export function buildSpecFallbackMarkdown(entry) {
+	const lines = [];
+	const intro = entry.description && entry.description.trim()
+		? entry.description.trim()
+		: `${entry.title} is an indexed technical entry in the Specialty Coffee Compendium.`;
+
+	lines.push(intro, '');
+	lines.push('## Technical Specification Sheet', '');
+
+	const specEntries = Object.entries(entry.specs || {});
+	if (specEntries.length > 0) {
+		for (const [key, value] of specEntries) {
+			lines.push(`- **${key}:** ${value}`);
+		}
+		lines.push('');
+	} else {
+		lines.push(
+			`This compendium record is currently backed by structured database metadata under the **${entry.category}** catalog.`
+		);
+		lines.push('');
+	}
+
+	if (Array.isArray(entry.aliases) && entry.aliases.length > 0) {
+		lines.push(`- **Known Aliases:** ${entry.aliases.join(', ')}`);
+	}
+	if (Array.isArray(entry.tags) && entry.tags.length > 0) {
+		lines.push(`- **Catalog Tags:** ${entry.tags.map((t) => `#${t}`).join(' ')}`);
+	}
+	if ((entry.aliases?.length || 0) > 0 || (entry.tags?.length || 0) > 0) {
+		lines.push('');
+	}
+
+	lines.push(
+		`> *Extended field notes for **${entry.title}** have not been authored yet in \`src/content/prose/${entry.slug}.md\`. Use **Suggest an Edit** below to contribute mechanism, sensory notes, and dial-in protocols.*`
+	);
+
+	return lines.join('\n') + '\n';
+}
+
+export function readProseOrFallback(projectRoot, entry) {
+	const prosePath = path.join(getProseDir(projectRoot), `${entry.slug}.md`);
+	if (fs.existsSync(prosePath)) {
+		const raw = fs.readFileSync(prosePath, 'utf8');
+		const cleaned = stripYamlFrontmatter(raw).trimEnd();
+		if (cleaned.length > 0) {
+			return {
+				body: `${cleaned}\n`,
+				hasProseFile: true,
+				prosePath,
+			};
+		}
+	}
+	return {
+		body: buildSpecFallbackMarkdown(entry),
+		hasProseFile: false,
+		prosePath,
+	};
+}
+
+/**
+ * Bulk-loads all entries and relational child records using 5 O(N) queries (zero N+1 queries).
+ */
+export function loadAllWikiEntriesFromDb(db, { sortForSnapshot = false } = {}) {
+	const entryOrder = sortForSnapshot ? 'slug ASC' : 'category ASC, slug ASC';
+	const entriesRows = db
+		.prepare(
+			`SELECT slug, title, description, category, roast_tier, roast_points, sponsored, shop_url, updated_at
+			 FROM entries
+			 ORDER BY ${entryOrder}`
+		)
+		.all();
+
+	const tagsMap = new Map();
+	for (const row of db.prepare('SELECT slug, tag FROM entry_tags ORDER BY slug ASC, tag ASC').all()) {
+		let list = tagsMap.get(row.slug);
+		if (!list) {
+			list = [];
+			tagsMap.set(row.slug, list);
+		}
+		list.push(row.tag);
+	}
+
+	const aliasOrder = sortForSnapshot ? 'slug ASC, alias ASC' : 'slug ASC, rowid ASC';
+	const aliasesMap = new Map();
+	for (const row of db.prepare(`SELECT slug, alias FROM aliases ORDER BY ${aliasOrder}`).all()) {
+		let list = aliasesMap.get(row.slug);
+		if (!list) {
+			list = [];
+			aliasesMap.set(row.slug, list);
+		}
+		list.push(row.alias);
+	}
+
+	const specOrder = sortForSnapshot ? 'slug ASC, spec_key ASC' : 'slug ASC, rowid ASC';
+	const specsMap = new Map();
+	for (const row of db
+		.prepare(`SELECT slug, spec_key, spec_value FROM specs ORDER BY ${specOrder}`)
+		.all()) {
+		let obj = specsMap.get(row.slug);
+		if (!obj) {
+			obj = {};
+			specsMap.set(row.slug, obj);
+		}
+		obj[row.spec_key] = row.spec_value;
+	}
+
+	const promptOrder = sortForSnapshot ? 'slug ASC, prompt ASC' : 'slug ASC, rowid ASC';
+	const promptsMap = new Map();
+	for (const row of db.prepare(`SELECT slug, prompt FROM game_prompts ORDER BY ${promptOrder}`).all()) {
+		let list = promptsMap.get(row.slug);
+		if (!list) {
+			list = [];
+			promptsMap.set(row.slug, list);
+		}
+		list.push(row.prompt);
+	}
+
+	return entriesRows.map((row) => ({
+		slug: String(row.slug),
+		title: String(row.title),
+		description: row.description ? String(row.description) : '',
+		category: String(row.category),
+		roast_tier: String(row.roast_tier),
+		roast_points: Number(row.roast_points),
+		sponsored: Boolean(row.sponsored),
+		shop_url: row.shop_url ? String(row.shop_url) : undefined,
+		updated_at: row.updated_at ? String(row.updated_at) : null,
+		tags: tagsMap.get(row.slug) || [],
+		aliases: aliasesMap.get(row.slug) || [],
+		specs: specsMap.get(row.slug) || {},
+		prompts: promptsMap.get(row.slug) || [],
+	}));
+}
+
+export function loadAllWikiEntries(projectRoot = process.cwd(), options = {}) {
+	const db = openWikiDb(projectRoot, { initialize: false, readonly: true });
+	if (!db) {
+		return { dbExists: false, entries: [] };
+	}
+	try {
+		const entries = loadAllWikiEntriesFromDb(db, options);
+		return { dbExists: true, entries };
+	} finally {
+		db.close();
+	}
+}
+
+export function exportDbSnapshot(db, projectRoot = process.cwd()) {
+	const entries = loadAllWikiEntriesFromDb(db, { sortForSnapshot: true }).map((entry) => ({
+		slug: entry.slug,
+		title: entry.title,
+		description: entry.description,
+		category: entry.category,
+		roast_tier: entry.roast_tier,
+		roast_points: entry.roast_points,
+		sponsored: entry.sponsored,
+		shop_url: entry.shop_url ?? null,
+		updated_at: entry.updated_at,
+		tags: entry.tags,
+		aliases: entry.aliases,
+		specs: entry.specs,
+		prompts: entry.prompts,
+	}));
+
+	const snapshot = {
+		version: 1,
+		entryCount: entries.length,
+		entries,
+	};
+
+	const snapshotPath = getSnapshotPath(projectRoot);
+	const changed = writeJsonIfChanged(snapshotPath, snapshot);
+	return { snapshotPath, changed, entryCount: entries.length };
+}

@@ -45,6 +45,11 @@ const categoryGroups: {
 		heading: 'Roasters',
 		blurb: 'Independent micro-roasteries and featured technical profiles.',
 	},
+	{
+		id: 'notes',
+		heading: 'Tasting Notes',
+		blurb: 'Sensory descriptors, aroma chemistry compounds, and cupping families.',
+	},
 ];
 
 const byCategory = Object.fromEntries(
@@ -63,7 +68,7 @@ const featuredUrl = featured ? withBase(`/${featured.id.replace(/\/index$/, '')}
 const suggestEntryMailto = `mailto:compendium@cremalion.coffee?subject=${encodeURIComponent(
 	'[Coffee Compendium] New Wiki Entry Suggestion'
 )}&body=${encodeURIComponent(
-	`Title:\nCategory (varietals | processing | brewing | science | roasters):\nAliases:\nKey Specs (Origin / Altitude / Process / Ratio):\nField Notes & References:\n`
+	`Title:\nCategory (varietals | processing | brewing | science | origins | roasters | notes):\nAliases:\nKey Specs (Origin / Altitude / Process / Ratio):\nField Notes & References:\n`
 )}`;
 ---
 
@@ -175,19 +180,26 @@ const suggestEntryMailto = `mailto:compendium@cremalion.coffee?subject=${encodeU
 						</header>
 
 						<ul class="encyc-article-list">
-							{list.map((item) => {
-								const href = withBase(`/${item.id.replace(/\/index$/, '')}/`);
-								return (
-									<li>
-										<a href={href} class="encyc-article-link">
-											<span class="encyc-article-title">{item.data.title}</span>
-											{item.data.description && (
-												<span class="encyc-article-desc">{item.data.description}</span>
-											)}
-										</a>
-									</li>
-								);
-							})}
+							{list.length > 0 ? (
+								list.map((item) => {
+									const href = withBase(`/${item.id.replace(/\/index$/, '')}/`);
+									return (
+										<li>
+											<a href={href} class="encyc-article-link">
+												<span class="encyc-article-title">{item.data.title}</span>
+												{item.data.description && (
+													<span class="encyc-article-desc">{item.data.description}</span>
+												)}
+											</a>
+										</li>
+									);
+								})
+							) : (
+								<li class="encyc-article-empty">
+									Catalog slot ready — add entries to <code>src/data/wiki.db</code> via{' '}
+									<code>npm run db</code>.
+								</li>
+							)}
 						</ul>
 					</article>
 				);
@@ -440,6 +452,13 @@ const suggestEntryMailto = `mailto:compendium@cremalion.coffee?subject=${encodeU
 		font-size: 0.84rem;
 		line-height: 1.45;
 		color: var(--cr-ink);
+	}
+	.encyc-article-empty {
+		padding: 0.65rem 0.75rem;
+		background: var(--cr-canvas);
+		border: 1px dashed #9f8a77;
+		font-size: 0.84rem;
+		color: var(--cr-ink-muted);
 	}
 
 	.encyc-suggest-box {

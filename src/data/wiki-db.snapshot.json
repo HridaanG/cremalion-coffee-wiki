@@ -1,0 +1,2386 @@
+{
+  "version": 1,
+  "entryCount": 70,
+  "entries": [
+    {
+      "slug": "brewing/aeropress",
+      "title": "AeroPress",
+      "description": "Portable cylindrical immersion-and-air-pressure brewer offering fast, clean, endlessly adaptable single-cup extraction.",
+      "category": "brewing",
+      "roast_tier": "French / Vienna",
+      "roast_points": 15,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-02T19:22:56.402Z",
+      "tags": [
+        "espresso",
+        "immersion",
+        "paper-filter"
+      ],
+      "aliases": [
+        "Aero Press",
+        "AeroPress",
+        "Aeropress",
+        "Inverted AeroPress"
+      ],
+      "specs": {
+        "Filter Options": "Paper micro-filter (clean) or metal mesh (oily)",
+        "Grind Size": "Medium-Fine (450–600 µm)",
+        "Inventor": "Alan Adler (USA, 2005)",
+        "Mechanism": "Full immersion + manual pneumatic plunge (~0.5 bar)",
+        "Standard Ratio": "1:15 to 1:16.5 (15g : 240g)",
+        "Steep + Plunge": "2:00 total (1:30 steep + 30s gentle press)"
+      },
+      "prompts": [
+        "brewing-science",
+        "classic-varietal-brewer"
+      ]
+    },
+    {
+      "slug": "brewing/april-brewer",
+      "title": "April Brewer",
+      "description": "Scandinavian flat-bottom dripper engineered by Patrik Rolf to maximize sweetness and clarity with low-agitation pouring.",
+      "category": "brewing",
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-02T19:22:56.402Z",
+      "tags": [
+        "flat-bottom-geometry",
+        "percolation"
+      ],
+      "aliases": [
+        "April",
+        "April Brewer",
+        "April Ceramic",
+        "April Glass",
+        "April Plastic Brewer"
+      ],
+      "specs": {
+        "Cup Character": "Sweet, rounded, transparent Nordic clarity",
+        "Drawdown Target": "2:10–2:30",
+        "Filter Type": "April Paper Filters or Kalita Wave 185",
+        "Geometry": "Flat-bottom cylinder with 3 raised base supports",
+        "Origin": "Copenhagen, Denmark (April Coffee)",
+        "Standard Ratio": "1:16.7 (12g : 200g)"
+      },
+      "prompts": [
+        "brewing-science",
+        "classic-varietal-brewer"
+      ]
+    },
+    {
+      "slug": "brewing/chemex",
+      "title": "Chemex",
+      "description": "Mid-century hourglass carafe pairing borosilicate glass with thick bonded paper filters for tea-like clarity.",
+      "category": "brewing",
+      "roast_tier": "French / Vienna",
+      "roast_points": 15,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-02T19:22:56.402Z",
+      "tags": [
+        "conical-geometry",
+        "immersion",
+        "paper-filter",
+        "zero-bypass"
+      ],
+      "aliases": [
+        "Bonded Paper Pour-Over",
+        "Chemex Carafe",
+        "Chemex Wood Collar"
+      ],
+      "specs": {
+        "Brewer Geometry": "60° Unribbed Glass Cone + Thick Bonded Filter",
+        "Cup Character": "Ultra-clean, stripped oils, sparkling high clarity",
+        "Drawdown Target": "4:00–4:45",
+        "Inventor": "Dr. Peter Schlumbohm (1941, New York)",
+        "Paper Thickness": "~20–30% heavier than standard drip paper",
+        "Standard Ratio": "1:16 (30g : 480g) or 1:16.5"
+      },
+      "prompts": [
+        "brewing-science",
+        "classic-varietal-brewer"
+      ]
+    },
+    {
+      "slug": "brewing/clever-dripper",
+      "title": "Clever Dripper",
+      "description": "Gravity-activated steep-and-release immersion brewer combining French Press consistency with clean paper filtration.",
+      "category": "brewing",
+      "roast_tier": "Full City",
+      "roast_points": 30,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-02T19:22:56.402Z",
+      "tags": [
+        "conical-geometry",
+        "immersion",
+        "percolation"
+      ],
+      "aliases": [
+        "Abid Clever",
+        "Clever",
+        "Clever Dripper"
+      ],
+      "specs": {
+        "Brew Style": "Full immersion followed by paper-filtered drawdown",
+        "Cup Character": "Ultra-consistent, sweet, clean body, zero sediment",
+        "Grind Size": "Medium-Fine (500–650 µm)",
+        "Mechanism": "Silicone bottom shutoff valve + #4 Melitta cone filter",
+        "Standard Ratio": "1:16 (15g : 240g or 18g : 288g)",
+        "Steep + Drain": "2:00–2:30 steep + 0:45 drawdown"
+      },
+      "prompts": [
+        "brewing-science",
+        "classic-varietal-brewer"
+      ]
+    },
+    {
+      "slug": "brewing/espresso",
+      "title": "Espresso",
+      "description": "High-pressure 9-bar percolation through a finely ground, tamped coffee puck yielding emulsified crema and intense syrupy body.",
+      "category": "brewing",
+      "roast_tier": "Coal",
+      "roast_points": 10,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-02T19:22:56.402Z",
+      "tags": [
+        "conical-geometry",
+        "espresso",
+        "low-pressure",
+        "percolation"
+      ],
+      "aliases": [
+        "9-Bar Espresso",
+        "Espresso",
+        "Pulled Shot"
+      ],
+      "specs": {
+        "Classic Ratio": "1:2 (18g in → 36g out in 26–32s)",
+        "Key Threat": "Puck channeling & uneven grind distribution",
+        "Operating Pressure": "8–9 bar hydraulic pump / lever",
+        "Output Strength": "8–12% TDS (emulsified oils + crema)",
+        "Standard Dose": "18–20g finely ground (200–300 µm)",
+        "Water Temperature": "90–94 °C PID-stabilized"
+      },
+      "prompts": [
+        "brewing-science"
+      ]
+    },
+    {
+      "slug": "brewing/french-press",
+      "title": "French Press",
+      "description": "Classic metal-mesh full-immersion brewer delivering heavy body, suspended lipids, and velvety mouthfeel.",
+      "category": "brewing",
+      "roast_tier": "Coal",
+      "roast_points": 10,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-02T19:22:56.402Z",
+      "tags": [
+        "conical-geometry",
+        "immersion"
+      ],
+      "aliases": [
+        "Bodum Press",
+        "Cafetiere",
+        "Plunger Pot",
+        "Press Pot"
+      ],
+      "specs": {
+        "Brewer Type": "Full Immersion + Stainless Mesh Filter",
+        "Grind Size": "Medium (650–800 µm) — finer than old-school coarse",
+        "Mouthfeel": "Full, oily, suspended micro-fines",
+        "Standard Ratio": "1:15 to 1:16 (30g : 480g)",
+        "Steep Time": "4 min steep + 5 min settle (Hoffmann method)",
+        "Water Temp": "94–96 °C"
+      },
+      "prompts": [
+        "brewing-science",
+        "classic-varietal-brewer"
+      ]
+    },
+    {
+      "slug": "brewing/hario-switch",
+      "title": "Hario Switch",
+      "description": "Hybrid glass immersion-percolation dripper with a steel-ball silicone valve for effortless steep-and-release clarity.",
+      "category": "brewing",
+      "roast_tier": "City",
+      "roast_points": 60,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-02T19:22:56.402Z",
+      "tags": [
+        "conical-geometry",
+        "immersion",
+        "paper-filter",
+        "percolation"
+      ],
+      "aliases": [
+        "Hario Immersion Dripper",
+        "Hario Switch",
+        "SSD-200",
+        "SSD-360",
+        "Switch"
+      ],
+      "specs": {
+        "Brew Time": "2:45–3:30 (hybrid or full immersion)",
+        "Cup Character": "Syrupy sweetness + crisp V60 clarity",
+        "Filter Type": "Conical V60 02 or 03 paper",
+        "Geometry": "60° spiral-ribbed borosilicate V60 cone + silicone ball valve",
+        "Origin": "Tokyo, Japan (Hario Glass)",
+        "Standard Ratio": "1:15.5 to 1:16 (15g : 240g)"
+      },
+      "prompts": [
+        "brewing-science",
+        "classic-varietal-brewer"
+      ]
+    },
+    {
+      "slug": "brewing/kalita-wave",
+      "title": "Kalita Wave",
+      "description": "Flat-bottomed 3-hole dripper with pleated wave filters promoting even bed depth and rounded sweetness.",
+      "category": "brewing",
+      "roast_tier": "Full City",
+      "roast_points": 30,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-02T19:22:56.402Z",
+      "tags": [
+        "conical-geometry",
+        "flat-bottom-geometry",
+        "paper-filter",
+        "percolation"
+      ],
+      "aliases": [
+        "Kalita 155",
+        "Kalita 185",
+        "Kalita Wave",
+        "Wave Dripper"
+      ],
+      "specs": {
+        "Cup Character": "Balanced, syrupy sweetness, forgiving extraction",
+        "Geometry": "Flat cylinder + 3 small drain holes + pleated wave paper",
+        "Manufacturer": "Kalita (Japan, 2010)",
+        "Sizes": "155 (12–18g) & 185 (18–32g)",
+        "Standard Ratio": "1:16 (15g : 240g or 20g : 320g)",
+        "Target Drawdown": "2:45–3:15"
+      },
+      "prompts": [
+        "brewing-science",
+        "classic-varietal-brewer"
+      ]
+    },
+    {
+      "slug": "brewing/moka-pot",
+      "title": "Moka Pot",
+      "description": "Bialetti stovetop vapor-pressure brewer producing concentrated, syrupy coffee without 9-bar espresso hydraulics.",
+      "category": "brewing",
+      "roast_tier": "Coal",
+      "roast_points": 10,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-02T19:22:56.402Z",
+      "tags": [
+        "espresso",
+        "paper-filter"
+      ],
+      "aliases": [
+        "Bialetti",
+        "Macchinetta",
+        "Moka Express",
+        "Moka Pot",
+        "Stovetop Espresso"
+      ],
+      "specs": {
+        "Grind Size": "Fine-Medium (300–450 µm, coarser than espresso)",
+        "Ideal Coffees": "Bourbon, Catuai, SLN 795, Pulped Natural",
+        "Inventor": "Alfonso Bialetti (Italy, 1933)",
+        "Mechanism": "Steam-pressurized bottom chamber (~1.5–2.0 bar)",
+        "Output TDS": "3.5–5.5% (between filter and espresso)",
+        "Standard Ratio": "1:7 to 1:10 (e.g., 18g : 150mL)"
+      },
+      "prompts": [
+        "brewing-science",
+        "classic-varietal-brewer"
+      ]
+    },
+    {
+      "slug": "brewing/origami-dripper",
+      "title": "Origami Dripper",
+      "description": "20-rib Japanese porcelain cone accepting both conical V60 and flat-bottom Kalita Wave filters with ultra-fast airflow.",
+      "category": "brewing",
+      "roast_tier": "City",
+      "roast_points": 60,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-02T19:22:56.402Z",
+      "tags": [
+        "conical-geometry",
+        "flat-bottom-geometry",
+        "paper-filter",
+        "percolation"
+      ],
+      "aliases": [
+        "Origami",
+        "Origami Dripper",
+        "Origami M",
+        "Origami S"
+      ],
+      "specs": {
+        "Cup Character": "High clarity, vibrant florals, zero filter stalling",
+        "Drawdown Speed": "Very fast (2:00–2:30)",
+        "Filter Compatibility": "Conical (V60 01/02) AND Flat-Bottom (Kalita 155/185)",
+        "Geometry": "20 deep vertical origami pleats + wide open base",
+        "Origin": "Gifu Prefecture, Japan (Mino-ware porcelain)",
+        "Standard Ratio": "1:16 (15g : 240g)"
+      },
+      "prompts": [
+        "brewing-science",
+        "classic-varietal-brewer"
+      ]
+    },
+    {
+      "slug": "brewing/osmatic-flow",
+      "title": "Osmatic Flow",
+      "description": "Traditional Japanese slow center-pour technique using osmotic water movement to brew syrupy, sweet, low-bitterness filter coffee.",
+      "category": "brewing",
+      "roast_tier": "Ultralight",
+      "roast_points": 100,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-02T19:22:56.402Z",
+      "tags": [
+        "conical-geometry",
+        "flat-bottom-geometry",
+        "percolation",
+        "zero-bypass"
+      ],
+      "aliases": [
+        "Japanese Center Pour",
+        "Kono Pour",
+        "Osmatic Flow",
+        "Osmotic Flow",
+        "Osmotic Pour"
+      ],
+      "specs": {
+        "Brewer Compatibility": "Conical drippers (V60, Kono Meimon)",
+        "Cup Character": "Velvety body, deep sweetness, suppressed astringency",
+        "Grind Size": "Coarse (750–900 µm)",
+        "Origin": "Japan (Cafe de L'Ambre / Kono tradition)",
+        "Pour Style": "Ultra-slow, continuous thin center stream",
+        "Water Temp": "83–88 °C (traditionally lower) or 90–92 °C for light roasts"
+      },
+      "prompts": [
+        "brewing-science"
+      ]
+    },
+    {
+      "slug": "brewing/siphon-brewer",
+      "title": "Siphon Brewer",
+      "description": "Dual-chamber vacuum coffee brewer using vapor pressure and cloth filtration for intensely aromatic, silky, tea-like cups.",
+      "category": "brewing",
+      "roast_tier": "City",
+      "roast_points": 60,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-02T19:22:56.402Z",
+      "tags": [
+        "cloth-filter",
+        "immersion"
+      ],
+      "aliases": [
+        "Hario Technica",
+        "Siphon",
+        "Siphon Brewer",
+        "Syphon",
+        "Vacuum Pot"
+      ],
+      "specs": {
+        "Brew Temperature": "92–96 °C in upper bulb",
+        "Cup Character": "Sparkling clarity, silky mouthfeel, explosive aromatics",
+        "Filter Type": "Reusable flannel cloth, paper, or ceramic/metal",
+        "Mechanism": "Thermal vapor pressure + vacuum drawdown",
+        "Origin": "1830s Germany/France (modernized in Japan)",
+        "Standard Ratio": "1:15 to 1:16 (20g : 300g)"
+      },
+      "prompts": [
+        "brewing-science",
+        "classic-varietal-brewer"
+      ]
+    },
+    {
+      "slug": "brewing/soup-shot",
+      "title": "Soup Shot",
+      "description": "Ultra-low-pressure 1–2 bar espresso extraction using a saturated zero-headspace puck for explosive fruit clarity and syrupy sweetness.",
+      "category": "brewing",
+      "roast_tier": "Ultralight",
+      "roast_points": 100,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-02T19:22:56.402Z",
+      "tags": [
+        "espresso",
+        "low-pressure",
+        "paper-filter",
+        "percolation",
+        "zero-bypass"
+      ],
+      "aliases": [
+        "1-Bar Shot",
+        "Allonge",
+        "Lance Hedrick Soup",
+        "Soup",
+        "Soup Shot"
+      ],
+      "specs": {
+        "Cup Character": "Concentrated juice-like clarity, zero harshness",
+        "Grind Size": "Filter-to-coarse-espresso range (450–600 µm)",
+        "Headspace": "Minimal / zero headspace + top & bottom paper filters",
+        "Origin": "Modern pressure-profiling & lever espresso community",
+        "Peak Pressure": "0.5–2.0 bar (ultra-low pressure)",
+        "Ratio & Time": "1:2.5 to 1:4 in 10–18 seconds"
+      },
+      "prompts": [
+        "brewing-science"
+      ]
+    },
+    {
+      "slug": "brewing/tricolate",
+      "title": "Tricolate",
+      "description": "Flat-bottom zero-bypass cylindrical brewer unlocking 23–25% sweet extraction yields for ultralight Nordic coffees.",
+      "category": "brewing",
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-02T19:22:56.402Z",
+      "tags": [
+        "flat-bottom-geometry",
+        "paper-filter",
+        "zero-bypass"
+      ],
+      "aliases": [
+        "No-Bypass Brewer",
+        "Tricolate Brewer",
+        "Zero Bypass"
+      ],
+      "specs": {
+        "Best Match": "Nordic & Ultralight roasts (Agtron 75–90+)",
+        "Bypass Rate": "0% (all water passes through the coffee bed)",
+        "Geometry": "Flat cylindrical chamber + shower dispersion screen",
+        "Origin": "Australia (2020)",
+        "Standard Ratio": "1:18 to 1:20 (12g : 228g)",
+        "Target Extraction": "22.5–25% EY"
+      },
+      "prompts": [
+        "brewing-science",
+        "classic-varietal-brewer"
+      ]
+    },
+    {
+      "slug": "brewing/turbo-shot",
+      "title": "Turbo Shot",
+      "description": "High-flow, low-pressure 6-bar coarse-grind espresso profile delivering higher extraction yield with zero channeling.",
+      "category": "brewing",
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-02T19:22:56.402Z",
+      "tags": [
+        "conical-geometry",
+        "espresso",
+        "low-pressure"
+      ],
+      "aliases": [
+        "6-bar Espresso",
+        "Coarse Espresso",
+        "Fast Shot",
+        "Turbo",
+        "Turbo Shot"
+      ],
+      "specs": {
+        "Cup Character": "Juicy, sweet, clean, remarkably consistent",
+        "Grind Size": "Significantly coarser than 9-bar espresso",
+        "Origin": "University of Oregon / Hendon Lab (2020)",
+        "Peak Pressure": "6.0 bar (vs. traditional 9.0 bar)",
+        "Ratio & Yield": "1:2.5 to 1:3 (e.g., 18g in -> 45–54g out)",
+        "Shot Time": "12–18 seconds total"
+      },
+      "prompts": [
+        "brewing-science"
+      ]
+    },
+    {
+      "slug": "brewing/v60",
+      "title": "Hario V60",
+      "description": "Iconic 60° spiral-ribbed conical dripper balancing fast flow, agitation control, and bright filter clarity.",
+      "category": "brewing",
+      "roast_tier": "Full City",
+      "roast_points": 30,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-02T19:22:56.402Z",
+      "tags": [
+        "conical-geometry",
+        "immersion",
+        "paper-filter",
+        "percolation",
+        "zero-bypass"
+      ],
+      "aliases": [
+        "Conical Pour Over",
+        "Hario V60",
+        "Plastic V60",
+        "V60",
+        "V60 02"
+      ],
+      "specs": {
+        "Best Material": "Polypropylene Plastic (lowest thermal mass)",
+        "Extraction Yield": "19.5–21.5% EY",
+        "Geometry": "60° Cone + Spiral Air-Release Ribs + Wide Opening",
+        "Manufacturer": "Hario (Japan, 2004)",
+        "Standard Ratio": "1:16 (15g : 240g)",
+        "Target Drawdown": "2:30–3:05"
+      },
+      "prompts": [
+        "brewing-science",
+        "classic-varietal-brewer"
+      ]
+    },
+    {
+      "slug": "origins/boquete",
+      "title": "Boquete",
+      "description": "Volcanic highland valley on Panama's Volcan Baru slopes, famed for world-record Geisha lots and microclimate terroir.",
+      "category": "origins",
+      "roast_tier": "City",
+      "roast_points": 60,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-02T19:22:56.402Z",
+      "tags": [
+        "latin-america",
+        "panama",
+        "volcanic-soil"
+      ],
+      "aliases": [
+        "Boquete",
+        "Boquete Valley",
+        "Chiriqui",
+        "Panama Boquete",
+        "Volcan Baru"
+      ],
+      "specs": {
+        "Country & Province": "Panama (Chiriqui Province, Volcan Baru slopes)",
+        "Cup Profile": "Jasmine, orange blossom, honeyed peach, silky bergamot",
+        "Dominant Cultivars": "Geisha, Catuai, Bourbon, Typica, Pacamara",
+        "Elevation": "1,400–2,000+ masl",
+        "Harvest Window": "December – March",
+        "Microclimate": "Bajareque mist + colliding Pacific & Caribbean winds"
+      },
+      "prompts": []
+    },
+    {
+      "slug": "origins/chikmagalur",
+      "title": "Chikmagalur",
+      "description": "Historic birthplace of Indian coffee in Karnataka's Western Ghats, prized for shade-grown Arabica, SLN 795, and syrupy spice.",
+      "category": "origins",
+      "roast_tier": "Full City",
+      "roast_points": 30,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-02T19:22:56.402Z",
+      "tags": [
+        "india",
+        "south-asia"
+      ],
+      "aliases": [
+        "Baba Budangiri",
+        "Chikkamagaluru",
+        "Chikmagalur",
+        "Indian Arabica",
+        "Karnataka Coffee"
+      ],
+      "specs": {
+        "Climate & Canopy": "100% shade-grown under silver oak, pepper & cardamom",
+        "Country & State": "India (Karnataka, Western Ghats)",
+        "Cup Profile": "Roasted hazelnut, dark cocoa, cardamom spice, gentle stone fruit",
+        "Dominant Cultivars": "SLN 795, Kent, S.288, Selection 9, Robusta",
+        "Elevation": "1,000–1,600 masl",
+        "Harvest Window": "November – February"
+      },
+      "prompts": []
+    },
+    {
+      "slug": "origins/nyeri",
+      "title": "Nyeri",
+      "description": "Central Kenyan volcanic highland renowned for blackcurrant, ruby grapefruit, and phosphoric-acid intensity in SL28 and SL34.",
+      "category": "origins",
+      "roast_tier": "City",
+      "roast_points": 60,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-02T19:22:56.402Z",
+      "tags": [
+        "east-africa",
+        "kenya",
+        "volcanic-soil"
+      ],
+      "aliases": [
+        "Karatina",
+        "Kenya Nyeri",
+        "Mount Kenya Coffee",
+        "Nyeri",
+        "Nyeri AA"
+      ],
+      "specs": {
+        "Country & Region": "Kenya (Central Highlands, between Mt. Kenya & Aberdare Range)",
+        "Cup Profile": "Blackcurrant, cranberry, ruby grapefruit, hibiscus, cane sugar",
+        "Dominant Cultivars": "SL28, SL34, Ruiru 11, Batian",
+        "Elevation": "1,600–2,100 masl",
+        "Processing": "Kenyan Double Fermentation (72-hour soak)",
+        "Soil Type": "Deep red volcanic Kikuyu loam (high phosphorus)"
+      },
+      "prompts": []
+    },
+    {
+      "slug": "origins/yirgacheffe",
+      "title": "Yirgacheffe",
+      "description": "High-altitude Ethiopian birthplace of floral jasmine, bergamot, and white-peach washed heirloom coffees.",
+      "category": "origins",
+      "roast_tier": "Full City",
+      "roast_points": 30,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-02T19:22:56.402Z",
+      "tags": [
+        "east-africa",
+        "ethiopia"
+      ],
+      "aliases": [
+        "Ethiopia Yirgacheffe",
+        "Gedeb Yirgacheffe",
+        "Kochere",
+        "Worka",
+        "Yirgacheffe"
+      ],
+      "specs": {
+        "Country & Zone": "Ethiopia (Gedeo Zone, Southern Nations)",
+        "Cup Profile": "Jasmine blossom, Earl Grey bergamot, lemon verbena, white peach",
+        "Dominant Cultivars": "Ethiopian Heirloom / Landraces (74110, 74112, Kurume)",
+        "Elevation": "1,750–2,250 masl",
+        "Harvest Window": "October – January",
+        "Primary Processing": "Washed & Natural (raised-bed sun drying)"
+      },
+      "prompts": []
+    },
+    {
+      "slug": "processing/anaerobic-fermentation",
+      "title": "Anaerobic Fermentation",
+      "description": "Oxygen-free sealed tank fermentation creating lactic creaminess, tropical esters, and spiced wine complexity.",
+      "category": "processing",
+      "roast_tier": "City",
+      "roast_points": 60,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-02T19:22:56.402Z",
+      "tags": [
+        "anaerobic",
+        "dry-process",
+        "fermentation",
+        "microbial-inoculation",
+        "mucilage-retained",
+        "thermal-protocol",
+        "washed-process"
+      ],
+      "aliases": [
+        "Anaerobic",
+        "Anaerobic Natural",
+        "Anaerobic Washed",
+        "Carbonic Maceration"
+      ],
+      "specs": {
+        "Cup Profile": "Passionfruit, cinnamon, yogurt, hibiscus wine",
+        "Dominant Acids": "Lactic, acetic (controlled), succinic",
+        "Duration": "48–160 hours",
+        "Temperature": "18–24 °C controlled cellar",
+        "Vessel": "Hermetically sealed stainless tank + CO₂ airlock",
+        "pH Target Drop": "pH 5.6 down to pH 3.8–4.0"
+      },
+      "prompts": [
+        "processing",
+        "rare-cultivar-ferment"
+      ]
+    },
+    {
+      "slug": "processing/carbonic-maceration",
+      "title": "Carbonic Maceration",
+      "description": "Beaujolais wine technique adapted to intact coffee cherries inside CO₂-pressurized tanks for vibrant red-berry esters.",
+      "category": "processing",
+      "roast_tier": "City",
+      "roast_points": 60,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-02T19:22:56.402Z",
+      "tags": [
+        "anaerobic",
+        "dry-process",
+        "fermentation"
+      ],
+      "aliases": [
+        "CM",
+        "CO2 Maceration",
+        "Carbonic Macerated",
+        "Carbonic Maceration"
+      ],
+      "specs": {
+        "Cherry State": "Intact whole cherries (unpulped)",
+        "Cup Profile": "Bubblegum, cherry cordial, cinnamon, Pinot Noir spice",
+        "Duration": "72–140 hours at 18–22 °C",
+        "Key Metric": "Intracellular enzymatic fermentation before yeast takeover",
+        "Origin": "Beaujolais Wine → Sasa Sestic (2015 WBC)",
+        "Tank Atmosphere": "Purged & pressurized with food-grade CO₂"
+      },
+      "prompts": [
+        "processing",
+        "rare-cultivar-ferment"
+      ]
+    },
+    {
+      "slug": "processing/cryo-maceration",
+      "title": "Cryo-Maceration",
+      "description": "Sub-zero or near-freezing chilled coffee cherry maceration slowing microbial kinetics for pristine floral and stone-fruit aromatics.",
+      "category": "processing",
+      "roast_tier": "Ultralight",
+      "roast_points": 100,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-02T19:22:56.402Z",
+      "tags": [
+        "anaerobic",
+        "fermentation",
+        "thermal-protocol"
+      ],
+      "aliases": [
+        "Cold Maceration",
+        "Cryo Maceration",
+        "Cryo-Maceration",
+        "Cryogenic Coffee"
+      ],
+      "specs": {
+        "Cup Profile": "White peach, lychee, jasmine tea, clean candy sweetness",
+        "Duration": "5–14 days slow cold maceration",
+        "Infrastructure": "Walk-in blast freezers & refrigerated bioreactors",
+        "Mechanism": "Cell wall ice-crystal rupture + suppressed spoilage bacteria",
+        "Origin Inspiration": "Ice wine & cold-soak Pinot Noir winemaking",
+        "Temperature": "-4 °C to +4 °C (chilled or frozen cherry phase)"
+      },
+      "prompts": [
+        "processing",
+        "rare-cultivar-ferment"
+      ]
+    },
+    {
+      "slug": "processing/double-fermentation",
+      "title": "Double Fermentation",
+      "description": "Classic 72-hour Kenyan wet-mill protocol with two fermentation stages and a 24-hour clean water soak for phosphoric sparkle.",
+      "category": "processing",
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-02T19:22:56.402Z",
+      "tags": [
+        "fermentation",
+        "washed-process"
+      ],
+      "aliases": [
+        "72-Hour Washed",
+        "Double Fermentation",
+        "Double Washed",
+        "Kenyan Washed"
+      ],
+      "specs": {
+        "Cup Profile": "Blackcurrant, hibiscus, ruby grapefruit, crystalline finish",
+        "Final Soak": "24 hours submerged in cold mountain river water",
+        "Ideal Cultivars": "SL28, SL34, Ruiru 11",
+        "Origin Hub": "Nyeri, Kirinyaga & Murang'a (Kenya)",
+        "Stage 1 & 2": "12–24h dry ferment → wash → 12–24h dry ferment",
+        "Total Wet Time": "48–72 hours (2 ferments + clean soak)"
+      },
+      "prompts": [
+        "processing",
+        "rare-cultivar-ferment"
+      ]
+    },
+    {
+      "slug": "processing/honey-process",
+      "title": "Honey Process",
+      "description": "Depulped coffee dried with varying percentages of golden-to-black mucilage intact for stone-fruit sweetness.",
+      "category": "processing",
+      "roast_tier": "Full City",
+      "roast_points": 30,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-02T19:22:56.402Z",
+      "tags": [
+        "anaerobic",
+        "dry-process",
+        "fermentation",
+        "mucilage-retained",
+        "washed-process"
+      ],
+      "aliases": [
+        "Black Honey",
+        "Honey",
+        "Miel",
+        "Pulped Natural",
+        "Red Honey",
+        "Yellow Honey"
+      ],
+      "specs": {
+        "Agtron Range": "58–72",
+        "Best Cultivars": "Bourbon, Catuai, Villa Sarchí",
+        "Cup Profile": "Apricot jam, caramelized sugar, round body",
+        "Drying Window": "12–28 days on raised African beds",
+        "Mucilage Retained": "25% (White/Yellow) to 100% (Black)",
+        "Origin Hub": "Costa Rica / Brazil (Pulped Natural)"
+      },
+      "prompts": [
+        "processing"
+      ]
+    },
+    {
+      "slug": "processing/koji-fermentation",
+      "title": "Koji Fermentation",
+      "description": "Solid-state inoculation of green coffee with Aspergillus oryzae sake mold for buttery vanilla, papaya, and umami sweetness.",
+      "category": "processing",
+      "roast_tier": "Ultralight",
+      "roast_points": 100,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-02T19:22:56.402Z",
+      "tags": [
+        "anaerobic",
+        "fermentation",
+        "microbial-inoculation",
+        "thermal-protocol",
+        "washed-process"
+      ],
+      "aliases": [
+        "Aspergillus oryzae",
+        "Koji",
+        "Koji Coffee",
+        "Koji Process"
+      ],
+      "specs": {
+        "Agtron Target": "82–90 (Ultralight)",
+        "Application Stage": "Usually on rehydrated green seeds or parchment",
+        "Cup Profile": "White chocolate, papaya, sake lees, salted caramel, butterscotch",
+        "Duration": "36–60 hours at 28–34 °C, ~75% RH",
+        "Enzymatic Action": "Amylase & protease break starches/proteins into sugars & amino acids",
+        "Microorganism": "Aspergillus oryzae (food-safe koji spore)"
+      },
+      "prompts": [
+        "processing",
+        "rare-cultivar-ferment"
+      ]
+    },
+    {
+      "slug": "processing/lactic-fermentation",
+      "title": "Lactic Fermentation",
+      "description": "Anaerobic tank protocol favoring Lactobacillus bacteria to build yogurt creaminess, rounded acidity, and stone-fruit sweetness.",
+      "category": "processing",
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-02T19:22:56.402Z",
+      "tags": [
+        "anaerobic",
+        "fermentation",
+        "microbial-inoculation"
+      ],
+      "aliases": [
+        "Lactic",
+        "Lactic Process",
+        "Lactic Washed",
+        "Lactobacillus Fermentation"
+      ],
+      "specs": {
+        "Cup Profile": "Peach yogurt, mango lassi, vanilla cream, soft citrus",
+        "Dominant Microbe": "Lactobacillus spp. (lactic acid bacteria)",
+        "Environment": "Sealed anaerobic tank, low temperature (16–20 °C)",
+        "Key Acid": "Lactic acid (creamy, yogurt-like) vs. sharp acetic",
+        "Pioneer Farm": "La Palma y El Tucán (Zipacón, Colombia)",
+        "pH Target": "Drop from 5.5 down to 3.8–4.1"
+      },
+      "prompts": [
+        "processing",
+        "rare-cultivar-ferment"
+      ]
+    },
+    {
+      "slug": "processing/monsooned-malabar",
+      "title": "Monsooned Malabar",
+      "description": "Heritage Indian coastal process exposing dried beans to humid monsoon winds for swollen pale seeds and velvety low acidity.",
+      "category": "processing",
+      "roast_tier": "City",
+      "roast_points": 60,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-02T19:22:56.402Z",
+      "tags": [
+        "dry-process"
+      ],
+      "aliases": [
+        "Malabar Monsoon",
+        "Monsooned Coffee",
+        "Monsooned Malabar"
+      ],
+      "specs": {
+        "Base Cultivar": "Typically Kent or SLN 795",
+        "Cup Profile": "Dark chocolate, toasted walnut, spice, zero sharp acidity",
+        "Exposure Window": "12–16 weeks (June–September monsoon)",
+        "Moisture Swing": "Re-hydrates to ~14%, dried back to 11.5%",
+        "Origin": "Mangalore & Malabar Coast, India (GI Protected)",
+        "Seed Color": "Pale straw-gold, nearly doubled in volume"
+      },
+      "prompts": [
+        "processing"
+      ]
+    },
+    {
+      "slug": "processing/mosto-fermentation",
+      "title": "Mosto Fermentation",
+      "description": "Colombian 'leachate' fermentation bathing fresh coffee batches in nutrient-rich mosto juice pressed from prior harvests.",
+      "category": "processing",
+      "roast_tier": "Ultralight",
+      "roast_points": 100,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-02T19:22:56.402Z",
+      "tags": [
+        "fermentation",
+        "microbial-inoculation",
+        "thermal-protocol",
+        "washed-process"
+      ],
+      "aliases": [
+        "Leachate Fermentation",
+        "Mossto",
+        "Mosto",
+        "Mosto Fermentation"
+      ],
+      "specs": {
+        "Brix Range": "12–22° Brix concentrated sugar liquid",
+        "Cup Profile": "Concord grape, guava nectar, hibiscus syrup, intense sweetness",
+        "Duration": "48–110 hours submerged in sealed tanks",
+        "Key Substrate": "Mosto (concentrated cherry juice / tank leachate)",
+        "Origin Hub": "Huila, Cauca & Tolima (Colombia)",
+        "Related Protocol": "Often paired with Thermal Shock or Yeast Inoculation"
+      },
+      "prompts": [
+        "processing",
+        "rare-cultivar-ferment"
+      ]
+    },
+    {
+      "slug": "processing/natural-process",
+      "title": "Natural Process",
+      "description": "Traditional whole-cherry dry processing on raised beds or patios, delivering heavy berry jam sweetness and syrupy body.",
+      "category": "processing",
+      "roast_tier": "Coal",
+      "roast_points": 10,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-02T19:22:56.402Z",
+      "tags": [
+        "anaerobic",
+        "dry-process",
+        "fermentation",
+        "washed-process"
+      ],
+      "aliases": [
+        "Dry Process",
+        "Natural",
+        "Natural Coffee",
+        "Sun-Dried"
+      ],
+      "specs": {
+        "Cup Profile": "Blueberry jam, strawberry, cocoa nib, heavy winey body",
+        "Drying Duration": "18–35 days to 10.5–11.5% moisture",
+        "Drying Surface": "Raised African mesh beds or clay/concrete patios",
+        "Method": "Whole-cherry drying (skin + pulp + mucilage intact)",
+        "Primary Risk": "Uneven moisture, mold, or runaway acetic/boozy defects",
+        "Water Usage": "Minimal (zero wet-mill fermentation tanks)"
+      },
+      "prompts": [
+        "processing"
+      ]
+    },
+    {
+      "slug": "processing/pulped-natural",
+      "title": "Pulped Natural",
+      "description": "Brazilian mechanical-demucilaged drying bridging clean washed clarity and natural sweetness at scale.",
+      "category": "processing",
+      "roast_tier": "Full City",
+      "roast_points": 30,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-02T19:22:56.402Z",
+      "tags": [
+        "dry-process",
+        "fermentation",
+        "mucilage-retained",
+        "washed-process"
+      ],
+      "aliases": [
+        "Brazilian Pulped Natural",
+        "Cereja Descascada",
+        "Pulped Natural"
+      ],
+      "specs": {
+        "Contrast": "Precursor to Costa Rican Honey Process",
+        "Cup Profile": "Roasted hazelnut, milk chocolate, dried apricot, creamy body",
+        "Drying Window": "10–16 days on patios or mechanical guardiolas",
+        "Equipment": "Pinhalense eco-pulper + mechanical separator",
+        "Local Name": "Cereja Descascada ('peeled cherry')",
+        "Origin": "Minas Gerais & São Paulo, Brazil (1990s)"
+      },
+      "prompts": [
+        "processing"
+      ]
+    },
+    {
+      "slug": "processing/thermal-shock",
+      "title": "Thermal Shock",
+      "description": "Post-fermentation hot-and-cold water bath protocol locking volatile aromatics inside the coffee cell matrix.",
+      "category": "processing",
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-02T19:22:56.402Z",
+      "tags": [
+        "anaerobic",
+        "fermentation",
+        "thermal-protocol",
+        "washed-process"
+      ],
+      "aliases": [
+        "Choque Termico",
+        "Hot-Cold Shock",
+        "Thermal Shock Washed"
+      ],
+      "specs": {
+        "Cold Phase": "12–15 °C chilled shock bath",
+        "Cup Profile": "Strawberry yogurt, lychee, lemongrass, mint",
+        "Extraction Speed": "Very fast (porous cellular wall)",
+        "Hot Phase": "40–50 °C clean water rinse / soak",
+        "Origin Pioneer": "Diego Bermúdez (El Paraíso, Cauca, Colombia)",
+        "Pre-Step": "Multi-stage Anaerobic Fermentation (24–72h)"
+      },
+      "prompts": [
+        "processing",
+        "rare-cultivar-ferment"
+      ]
+    },
+    {
+      "slug": "processing/washed",
+      "title": "Washed Process",
+      "description": "Classic wet-mill fermentation stripping coffee mucilage cleanly for terroir and varietal transparency.",
+      "category": "processing",
+      "roast_tier": "Coal",
+      "roast_points": 10,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-02T19:22:56.402Z",
+      "tags": [
+        "anaerobic",
+        "fermentation",
+        "mucilage-retained",
+        "washed-process"
+      ],
+      "aliases": [
+        "Double Washed",
+        "Fully Washed",
+        "Kenyan Washed",
+        "Washed",
+        "Wet Process"
+      ],
+      "specs": {
+        "Best Cultivars": "SL28, Geisha, Bourbon",
+        "Cup Clarity": "Maximum terroir & varietal transparency",
+        "Defect Risk": "Over-ferment sourness / onion defect if tanks run hot",
+        "Fermentation Time": "12–36 hours (72h Kenyan double)",
+        "Moisture Target": "10.5–11.5% before resting",
+        "Water Usage": "1,500–3,000 L per 100 kg parchment (eco-pulpers lower)"
+      },
+      "prompts": [
+        "processing"
+      ]
+    },
+    {
+      "slug": "processing/wet-hulled",
+      "title": "Wet-Hulled",
+      "description": "Sumatran Giling Basah method hulling parchment at 30–35% moisture for low acidity, syrupy body, and earthy herbal spice.",
+      "category": "processing",
+      "roast_tier": "French / Vienna",
+      "roast_points": 15,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-02T19:22:56.402Z",
+      "tags": [
+        "mucilage-retained",
+        "washed-process"
+      ],
+      "aliases": [
+        "Giling Basah",
+        "Semi-Washed Sumatra",
+        "Wet Hulled",
+        "Wet-Hulled"
+      ],
+      "specs": {
+        "Acidity": "Very low, syrupy heavy body",
+        "Cup Profile": "Cedar, dark cocoa, damp earth, sweet tobacco, pipe spice",
+        "Hulling Moisture": "30–35% (vs. 11% in standard washed)",
+        "Local Name": "Giling Basah ('wet grinding')",
+        "Origin": "Aceh, North Sumatra & Sulawesi (Indonesia)",
+        "Seed Appearance": "Translucent jade-blue / bluish-green"
+      },
+      "prompts": [
+        "processing"
+      ]
+    },
+    {
+      "slug": "processing/yeast-inoculation",
+      "title": "Yeast Inoculation",
+      "description": "Precision coffee fermentation using selected Saccharomyces cerevisiae or wine yeast starter cultures for clean, repeatable fruit esters.",
+      "category": "processing",
+      "roast_tier": "Ultralight",
+      "roast_points": 100,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-02T19:22:56.402Z",
+      "tags": [
+        "dry-process",
+        "fermentation",
+        "microbial-inoculation"
+      ],
+      "aliases": [
+        "Inoculated",
+        "Wine Yeast Process",
+        "Yeast Fermented",
+        "Yeast Inoculation"
+      ],
+      "specs": {
+        "Cup Profile": "Tropical fruit punch, white peach, cotton candy, clean finish",
+        "Duration": "36–96 hours at 18–22 °C",
+        "Flavor Compounds": "Isoamyl acetate (banana/candy), ethyl hexanoate (pineapple)",
+        "Ideal Cultivars": "Sidra, Geisha, Pink Bourbon",
+        "Starter Cultures": "Saccharomyces cerevisiae, Torulaspora, Lalcafé",
+        "Target Control": "Outcompetes wild unpredictable microbes"
+      },
+      "prompts": [
+        "processing",
+        "rare-cultivar-ferment"
+      ]
+    },
+    {
+      "slug": "roasters/sample-featured-roaster",
+      "title": "Sample Featured Roaster",
+      "description": "CRT Roastery Spotlight — High-agtron Nordic micro-lot specialists profiling rare cultivars and thermal-shock fermentations.",
+      "category": "roasters",
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "sponsored": true,
+      "shop_url": "https://example.com/pixel-roast-lab",
+      "updated_at": "2026-12-02T19:22:56.402Z",
+      "tags": [
+        "convection-roasting",
+        "featured-spotlight",
+        "high-clarity-filter"
+      ],
+      "aliases": [
+        "Featured Roaster",
+        "Pixel Roast Lab"
+      ],
+      "specs": {
+        "Flagship Offerings": "Thermal Shock Wush Wush & Washed Geisha",
+        "House Profile": "Nordic / Ultralight (Agtron 76–86)",
+        "Location": "Portland, OR (Pacific Northwest)",
+        "Recommended Water": "30 ppm KH / 65 ppm GH",
+        "Resting Window": "14–21 days off roast",
+        "Roaster Hardware": "Loring S15 Falcon + Ikawa Sample Lab"
+      },
+      "prompts": []
+    },
+    {
+      "slug": "roasters/sey-coffee",
+      "title": "SEY Coffee",
+      "description": "Brooklyn micro-roastery pushing ultralight Agtron 85–95+ roasting to extract transparent floral sweetness from rare terroir lots.",
+      "category": "roasters",
+      "roast_tier": "Ultralight",
+      "roast_points": 100,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-02T19:22:56.402Z",
+      "tags": [
+        "convection-roasting",
+        "high-clarity-filter",
+        "scandinavian-style"
+      ],
+      "aliases": [
+        "Loftus & Michiels",
+        "SEY",
+        "SEY Coffee",
+        "Sey Brooklyn",
+        "Ultralight Roaster"
+      ],
+      "specs": {
+        "Focus Cultivars": "Pink Bourbon, Sidra, Geisha, SL28, Ethiopian Landraces",
+        "Location": "Bushwick, Brooklyn, New York (founded 2017)",
+        "Recommended Rest": "21–35 days post-roast before peak brewing",
+        "Roast Philosophy": "Ultralight, high-clarity, terroir-first",
+        "Roaster Hardware": "Loring S15 Falcon (100% recirculating convection)",
+        "Typical Agtron": "85–95+ Ground (among the lightest commercial roasts worldwide)"
+      },
+      "prompts": []
+    },
+    {
+      "slug": "roasters/tim-wendelboe",
+      "title": "Tim Wendelboe",
+      "description": "Oslo espresso bar and Nordic micro-roastery pioneering ultralight, terroir-transparent roasting and precision farm partnerships.",
+      "category": "roasters",
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-02T19:22:56.402Z",
+      "tags": [
+        "convection-roasting",
+        "high-clarity-filter",
+        "scandinavian-style"
+      ],
+      "aliases": [
+        "Finca Tamana",
+        "Nordic Roaster",
+        "TW Oslo",
+        "Tim Wendelboe",
+        "Wendelboe"
+      ],
+      "specs": {
+        "Location": "Grunerlokka, Oslo, Norway (founded 2007)",
+        "Recommended Brew": "High-temp filter (95–97 °C), soft water, 14+ days rest",
+        "Roast Philosophy": "Light Nordic style — zero roast taste, pure terroir",
+        "Roaster Hardware": "Loring S15 Falcon / S35 Kestrel (convection-dominant)",
+        "Signature Origins": "Finca Tamana (Colombia), Kapsokisio (Kenya), Nacimiento (Honduras)",
+        "Typical Agtron": "High 75–85+ Ground (short Maillard, clean 1C drop)"
+      },
+      "prompts": []
+    },
+    {
+      "slug": "science/agtron-scale",
+      "title": "Agtron Scale",
+      "description": "Near-infrared spectrophotometric scale (0–100+) measuring objective roast color for whole beans and ground coffee.",
+      "category": "science",
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-02T19:22:56.402Z",
+      "tags": [
+        "grinder-physics",
+        "qc-metrology",
+        "roast-chemistry",
+        "water-chemistry"
+      ],
+      "aliases": [
+        "Agtron",
+        "Agtron Gourmet",
+        "Agtron Scale",
+        "Agtron Score",
+        "Roast Color"
+      ],
+      "specs": {
+        "City / Medium-Light": "Ground ~60–72 (Whole ~50–62)",
+        "Dual Readings": "Whole Bean (exterior) vs. Ground (interior/bulk)",
+        "French / Coal": "Ground <40 (Whole <35)",
+        "Full City / Medium": "Ground ~48–58 (Whole ~40–48)",
+        "Measurement Physics": "Near-infrared (NIR) reflectance spectroscopy",
+        "Ultralight / Nordic": "Ground ~75–95+ (Whole ~65–80)"
+      },
+      "prompts": [
+        "brewing-science"
+      ]
+    },
+    {
+      "slug": "science/bypass-brewing",
+      "title": "Bypass Brewing",
+      "description": "Adding clean water after or around the coffee bed to decouple high extraction yield from overly intense beverage strength.",
+      "category": "science",
+      "roast_tier": "Full City",
+      "roast_points": 30,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-02T19:22:56.402Z",
+      "tags": [
+        "extraction-physics",
+        "water-chemistry"
+      ],
+      "aliases": [
+        "Bypass",
+        "Bypass Brewing",
+        "Filter Bypass",
+        "Post-Brew Dilution",
+        "Zero Bypass"
+      ],
+      "specs": {
+        "Cup Effect": "Higher clarity, brighter aromatics, reduced astringency",
+        "Intentional Bypass": "Adding clean hot water directly to the finished carafe",
+        "Mechanism": "Decouples Extraction Yield (EY) from Strength (TDS)",
+        "Typical Dilution Share": "10–35% of total brew water",
+        "Unintentional Bypass": "Water escaping through conical filter walls above the bed",
+        "Zero-Bypass Brewers": "Tricolate, AeroPress, Orea/NextLevel Pulsar"
+      },
+      "prompts": [
+        "brewing-science"
+      ]
+    },
+    {
+      "slug": "science/channeling",
+      "title": "Channeling",
+      "description": "Uneven hydraulic flow paths through a coffee bed or espresso puck causing simultaneous sour under-extraction and bitter astringency.",
+      "category": "science",
+      "roast_tier": "City",
+      "roast_points": 60,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-02T19:22:56.402Z",
+      "tags": [
+        "extraction-physics",
+        "water-chemistry"
+      ],
+      "aliases": [
+        "Bed Channeling",
+        "Channeling",
+        "Donut Extraction",
+        "Espresso Channeling",
+        "Puck Channeling"
+      ],
+      "specs": {
+        "Espresso Clues": "Spritzing jets, blonding streaks, uneven bottomless cone",
+        "Filter Clues": "Deep craters, tilted/uneven spent bed, slow/fast erratic drawdown",
+        "Key Fixes": "WDT distribution, level tamping, gentle pre-infusion, 6-bar Turbo profile",
+        "Physics": "Darcy's Law — water follows paths of lowest hydraulic resistance",
+        "Primary Symptoms": "Simultaneous sourness + dry astringency ('sour-bitter confusion')",
+        "Root Causes": "Clumping, uneven tamping, air pockets, high-pressure puck fracture"
+      },
+      "prompts": [
+        "brewing-science"
+      ]
+    },
+    {
+      "slug": "science/extraction-yield",
+      "title": "Extraction Yield",
+      "description": "Percentage of dry ground coffee mass dissolved into the cup, governing the balance between sour under-extraction and bitter astringency.",
+      "category": "science",
+      "roast_tier": "Full City",
+      "roast_points": 30,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-02T19:22:56.402Z",
+      "tags": [
+        "extraction-physics",
+        "refractometry",
+        "roast-chemistry",
+        "water-chemistry"
+      ],
+      "aliases": [
+        "Brew Yield",
+        "EY",
+        "Extraction %",
+        "Extraction Percentage",
+        "Extraction Yield"
+      ],
+      "specs": {
+        "Formula": "EY (%) = (Beverage Weight × TDS%) / Dry Dose Weight",
+        "Governing Factors": "Grind size, contact time, temperature, agitation, water chemistry",
+        "Ideal Espresso Range": "18.5%–24.0% (Turbo & Soup shots push higher)",
+        "Ideal Filter Range": "19.0%–22.5% (SCA Gold Cup: 18–22%)",
+        "Maximum Theoretical": "~28–30% (total water-soluble coffee mass)",
+        "Measurement Tool": "Optical refractometer + 0.1g scale"
+      },
+      "prompts": [
+        "brewing-science"
+      ]
+    },
+    {
+      "slug": "science/fines-migration",
+      "title": "Fines Migration",
+      "description": "Downward movement of sub-100 micron coffee dust during brewing that clogs paper pores and slows drawdown.",
+      "category": "science",
+      "roast_tier": "City",
+      "roast_points": 60,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-02T19:22:56.402Z",
+      "tags": [
+        "extraction-physics",
+        "grinder-physics",
+        "water-chemistry"
+      ],
+      "aliases": [
+        "Bimodal Grind",
+        "Coffee Fines",
+        "Filter Clogging",
+        "Fines Migration",
+        "Stalled Drawdown"
+      ],
+      "specs": {
+        "Brewing Impact": "Choked drawdown, bitter over-extraction, muddied clarity",
+        "Grinder Factor": "Flat burrs & slow-feeding reduce fines generation",
+        "High-Risk Origins": "Dense high-altitude Ethiopian heirlooms, decaf, ultralight roasts",
+        "Mitigation Tools": "Low-agitation pours, flat-bottom brewers, fast Abaca/Sibarist filters",
+        "Particle Size": "Fines typically <100 µm (sub-100 micron dust)",
+        "Primary Mechanism": "Turbulent water suspends fines, carrying them downward to the paper"
+      },
+      "prompts": [
+        "brewing-science"
+      ]
+    },
+    {
+      "slug": "science/first-crack",
+      "title": "First Crack",
+      "description": "Audible exothermic steam-pressure fracture of coffee seeds around 196 °C, marking the transition into drinkable specialty development.",
+      "category": "science",
+      "roast_tier": "City",
+      "roast_points": 60,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-02T19:22:56.402Z",
+      "tags": [
+        "roast-chemistry",
+        "water-chemistry"
+      ],
+      "aliases": [
+        "1C",
+        "DTR",
+        "Development Time Ratio",
+        "First Crack",
+        "First Pop"
+      ],
+      "specs": {
+        "Bean Expansion": "Volume increases ~40–60%, density drops sharply",
+        "Bean Temperature": "~195–201 °C (probe-dependent)",
+        "Development Time (DTR)": "10–22% of total roast time post-1C",
+        "Physical Cause": "Internal water vapor + CO2 pressure ruptures the cellulose seed wall",
+        "Preceded By": "Drying phase + Maillard Reaction (~150–195 °C)",
+        "Thermal Shift": "Endothermic -> brief exothermic release of heat & steam"
+      },
+      "prompts": [
+        "brewing-science"
+      ]
+    },
+    {
+      "slug": "science/general-hardness",
+      "title": "General Hardness",
+      "description": "Total dissolved calcium and magnesium ions (GH) in brew water that selectively bind and extract coffee flavor compounds.",
+      "category": "science",
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-02T19:22:56.402Z",
+      "tags": [
+        "water-chemistry"
+      ],
+      "aliases": [
+        "Calcium Magnesium",
+        "GH",
+        "General Hardness",
+        "Total Hardness",
+        "Water Hardness"
+      ],
+      "specs": {
+        "Calcium Role": "Larger ion; emphasizes creamy body, chocolate & rounded sweetness",
+        "Magnesium Role": "Small, charge-dense ion; highlights bright fruit & floral esters",
+        "Measurement Unit": "ppm (mg/L as CaCO3) or °dH",
+        "Partner Metric": "Water Alkalinity / Carbonate Hardness (KH)",
+        "Primary Ions": "Calcium (Ca2+) and Magnesium (Mg2+)",
+        "SCA Target Range": "50–175 ppm (ideal specialty sweet spot: 40–90 ppm)"
+      },
+      "prompts": [
+        "brewing-science"
+      ]
+    },
+    {
+      "slug": "science/maillard-reaction",
+      "title": "Maillard Reaction",
+      "description": "Non-enzymatic browning between amino acids and reducing sugars during roasting, creating coffee's body, sweetness, and roasted aromatics.",
+      "category": "science",
+      "roast_tier": "City",
+      "roast_points": 60,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-02T19:22:56.402Z",
+      "tags": [
+        "roast-chemistry"
+      ],
+      "aliases": [
+        "Maillard",
+        "Maillard Phase",
+        "Maillard Reaction",
+        "Non-Enzymatic Browning",
+        "Roast Browning"
+      ],
+      "specs": {
+        "Key Products": "Melanoidins (body/color), pyrazines, furans, Strecker aldehydes",
+        "Overlap With": "Caramelization (~170 °C+) and First Crack (~196 °C)",
+        "Reactants": "Free amino acids + reducing sugars (glucose, fructose)",
+        "Roaster Control": "Charge temp, airflow, and rate-of-rise (RoR) through yellowing",
+        "Sensory Impact": "Toasted bread, caramel, hazelnut, cocoa, syrupy mouthfeel",
+        "Trigger Temperature": "~140–165 °C bean temperature (end of drying phase)"
+      },
+      "prompts": [
+        "brewing-science"
+      ]
+    },
+    {
+      "slug": "science/rotational-speed-rpm",
+      "title": "Rotational Speed (RPM)",
+      "description": "Variable burr speed control in modern coffee grinders, altering particle size distribution, fines generation, and cup texture.",
+      "category": "science",
+      "roast_tier": "Ultralight",
+      "roast_points": 100,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-02T19:22:56.402Z",
+      "tags": [
+        "extraction-physics",
+        "grinder-physics"
+      ],
+      "aliases": [
+        "Burr Speed",
+        "Grinder RPM",
+        "RPM",
+        "Rotational Speed",
+        "Variable RPM"
+      ],
+      "specs": {
+        "Cup Impact": "Direct trade-off between clarity/separation and creamy viscosity",
+        "High RPM (1,200–1,600)": "More fines, wider bimodal distribution, heavier espresso body",
+        "Low RPM (300–600)": "Fewer fines, narrower unimodal peak, higher clarity & sweetness",
+        "Paired Technique": "Slow-feeding beans into spinning burrs",
+        "Typical Fixed Grinders": "1,200–1,600 RPM (commercial) / 300–600 RPM (low-speed)",
+        "Variable RPM Range": "200–1,800 RPM (modern single-dose grinders)"
+      },
+      "prompts": [
+        "brewing-science"
+      ]
+    },
+    {
+      "slug": "science/total-dissolved-solids",
+      "title": "Total Dissolved Solids",
+      "description": "Concentration of dissolved coffee solubles in a brewed cup, defining beverage strength, mouthfeel, and sensory intensity.",
+      "category": "science",
+      "roast_tier": "Full City",
+      "roast_points": 30,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-02T19:22:56.402Z",
+      "tags": [
+        "extraction-physics",
+        "refractometry",
+        "water-chemistry"
+      ],
+      "aliases": [
+        "Beverage Concentration",
+        "Coffee Strength",
+        "Refractometer TDS",
+        "TDS",
+        "Total Dissolved Solids"
+      ],
+      "specs": {
+        "Espresso Target": "8.0%–12.0% TDS (Turbo/Soup: 5.5–8.5%)",
+        "Filter Coffee Target": "1.25%–1.50% TDS (SCA Gold Cup: 1.15–1.35%)",
+        "Measurement Method": "Optical refractive index (refractometer) at 20 °C",
+        "Primary Driver": "Brew ratio (coffee-to-water mass)",
+        "Relationship to EY": "EY (%) = (Beverage Mass × TDS%) / Dry Dose",
+        "Water Baseline": "Brew water mineral TDS subtracted for coffee-only TDS"
+      },
+      "prompts": [
+        "brewing-science"
+      ]
+    },
+    {
+      "slug": "science/water-activity",
+      "title": "Water Activity",
+      "description": "Thermodynamic measure (aw) of unbound free water in green coffee beans, predicting shelf stability, aging, and roast heat transfer.",
+      "category": "science",
+      "roast_tier": "Ultralight",
+      "roast_points": 100,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-02T19:22:56.402Z",
+      "tags": [
+        "qc-metrology",
+        "roast-chemistry",
+        "water-chemistry"
+      ],
+      "aliases": [
+        "Free Water",
+        "Green Coffee Water Activity",
+        "Moisture vs Water Activity",
+        "Water Activity",
+        "aw"
+      ],
+      "specs": {
+        "Danger Threshold (Mold)": ">0.65–0.70 aw risks fungal/ochratoxin growth",
+        "Distinct From": "Moisture Content % (total water mass, typically 10–12%)",
+        "Fading Threshold": ">0.60 aw accelerates papery 'past-crop' staling",
+        "Measurement Tool": "Chilled-mirror dew point or capacitive hygrometer",
+        "Specialty Green Target": "0.45–0.60 aw (ideal safe range: 0.50–0.58 aw)",
+        "Symbol & Scale": "aw (0.00 pure dry to 1.00 pure distilled water)"
+      },
+      "prompts": [
+        "brewing-science"
+      ]
+    },
+    {
+      "slug": "science/water-alkalinity",
+      "title": "Water Alkalinity",
+      "description": "Carbonate buffer (KH) vs total hardness (GH)—the invisible 98.5% ingredient governing coffee acidity and sweetness.",
+      "category": "science",
+      "roast_tier": "City",
+      "roast_points": 60,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-02T19:22:56.402Z",
+      "tags": [
+        "extraction-physics",
+        "water-chemistry"
+      ],
+      "aliases": [
+        "Alkalinity",
+        "Bicarbonate Buffer",
+        "Brew Water",
+        "GH and KH",
+        "KH",
+        "SCA Water"
+      ],
+      "specs": {
+        "Ideal Alkalinity (KH)": "25–45 ppm as CaCO₃",
+        "Ideal Hardness (GH)": "50–85 ppm as CaCO₃",
+        "Key Ions": "Mg²⁺ (fruit clarity), Ca²⁺ (creamy body), HCO₃⁻ (acid buffer)",
+        "Sweet Spot TDS": "75–120 ppm total dissolved minerals",
+        "Target pH": "6.8–7.2",
+        "Zero-Scale Rule": "Keep KH < 50 ppm to protect espresso boilers"
+      },
+      "prompts": [
+        "brewing-science"
+      ]
+    },
+    {
+      "slug": "varietals/arabica",
+      "title": "Arabica",
+      "description": "Coffea arabica — the tetraploid botanical species forming the commercial and specialty foundation of coffee cultivation.",
+      "category": "varietals",
+      "roast_tier": "Coal",
+      "roast_points": 10,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-02T19:22:56.402Z",
+      "tags": [
+        "bourbon-lineage",
+        "ethiopia",
+        "heirloom-landrace",
+        "hybrid-cultivar",
+        "kenya",
+        "wild-species"
+      ],
+      "aliases": [
+        "100% Arabica",
+        "Arabica Coffee",
+        "Coffea arabica",
+        "Typica Arabica"
+      ],
+      "specs": {
+        "Agtron Sweet Spot": "45–75 depending on cultivar",
+        "Altitude": "1,100–2,200 masl",
+        "Caffeine": "~1.2% dry weight",
+        "Origin": "Southwestern Ethiopia / Boma Plateau",
+        "Species": "Coffea arabica (44 chromosomes)",
+        "Typical Yield": "High commercial baseline"
+      },
+      "prompts": [
+        "classic-varietal-brewer",
+        "varietal"
+      ]
+    },
+    {
+      "slug": "varietals/bourbon",
+      "title": "Bourbon",
+      "description": "Classic heirloom mutation of Coffea arabica prized for brown-sugar sweetness and velvety body.",
+      "category": "varietals",
+      "roast_tier": "Full City",
+      "roast_points": 30,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-02T19:22:56.402Z",
+      "tags": [
+        "arabica-cultivar",
+        "bourbon-lineage",
+        "heirloom-landrace",
+        "hybrid-cultivar",
+        "kenya",
+        "low-caffeine",
+        "typica-lineage"
+      ],
+      "aliases": [
+        "Bourbon Pointu",
+        "Pink Bourbon",
+        "Red Bourbon",
+        "Yellow Bourbon"
+      ],
+      "specs": {
+        "Agtron Range": "55–70",
+        "Altitude": "1,300–1,900 masl",
+        "Cherry Colors": "Red, Yellow, Orange, Pink (hybrid)",
+        "Cup Profile": "Toasted hazelnut, caramel, plum, cocoa",
+        "Ideal Processing": "Washed or Honey Process",
+        "Lineage": "Yemen → Île Bourbon (Réunion) → Americas / East Africa"
+      },
+      "prompts": [
+        "classic-varietal-brewer",
+        "varietal"
+      ]
+    },
+    {
+      "slug": "varietals/castillo",
+      "title": "Castillo",
+      "description": "Colombia's rust-resistant FNC composite cultivar uniting Timor Hybrid resilience with clean modern cup quality.",
+      "category": "varietals",
+      "roast_tier": "City",
+      "roast_points": 60,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-02T19:22:56.402Z",
+      "tags": [
+        "hybrid-cultivar",
+        "non-arabica",
+        "rust-resistant"
+      ],
+      "aliases": [
+        "Castillo",
+        "Colombian Castillo",
+        "Variedad Castillo"
+      ],
+      "specs": {
+        "Altitude": "1,350–2,000 masl",
+        "Breeder": "Cenicafé (Colombia, 2005)",
+        "Cup Profile": "Cherry, dark chocolate, tangerine, panela",
+        "Disease Resistance": "High (coffee leaf rust & CBD)",
+        "Ideal Process": "Washed or Lactic Fermentation",
+        "Parentage": "Caturra × Híbrido de Timor (5+ backcrosses)"
+      },
+      "prompts": [
+        "classic-varietal-brewer",
+        "varietal"
+      ]
+    },
+    {
+      "slug": "varietals/catuai",
+      "title": "Catuai",
+      "description": "Resilient cross of Mundo Novo and Caturra prized for nutty sweetness, balanced acidity, and Central American honey lots.",
+      "category": "varietals",
+      "roast_tier": "Full City",
+      "roast_points": 30,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-02T19:22:56.402Z",
+      "tags": [
+        "arabica-cultivar",
+        "ethiopia",
+        "hybrid-cultivar"
+      ],
+      "aliases": [
+        "Catuai",
+        "Catuaí",
+        "Red Catuai",
+        "Yellow Catuai"
+      ],
+      "specs": {
+        "Altitude": "1,100–1,850 masl",
+        "Breeder": "Instituto Agronômico (IAC, Brazil, 1949)",
+        "Cup Profile": "Roasted almond, honey, tangerine, cocoa",
+        "Ideal Process": "Honey Process or Natural",
+        "Parentage": "Mundo Novo × Yellow Caturra",
+        "Wind Resistance": "High (cherries cling tightly to branches)"
+      },
+      "prompts": [
+        "classic-varietal-brewer",
+        "varietal"
+      ]
+    },
+    {
+      "slug": "varietals/caturra",
+      "title": "Caturra",
+      "description": "Single-gene dwarf mutation of Red Bourbon discovered in Brazil, delivering crisp malic brightness across Latin America.",
+      "category": "varietals",
+      "roast_tier": "Full City",
+      "roast_points": 30,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-02T19:22:56.402Z",
+      "tags": [
+        "arabica-cultivar",
+        "bourbon-lineage",
+        "hybrid-cultivar",
+        "typica-lineage"
+      ],
+      "aliases": [
+        "Caturra",
+        "Caturra Rojo",
+        "Red Caturra",
+        "Yellow Caturra"
+      ],
+      "specs": {
+        "Altitude": "1,200–1,950 masl",
+        "Cup Profile": "Green apple, caramel, milk chocolate, bright citrus",
+        "Disease Resistance": "Low (susceptible to coffee leaf rust)",
+        "Famous Offspring": "Parent of Catuai (with Mundo Novo)",
+        "Lineage": "Natural dwarf mutation of Red Bourbon",
+        "Origin": "Minas Gerais, Brazil (1937)"
+      },
+      "prompts": [
+        "classic-varietal-brewer",
+        "varietal"
+      ]
+    },
+    {
+      "slug": "varietals/eugenioides",
+      "title": "Eugenioides",
+      "description": "Wild diploid parent species of Coffea arabica with almost zero bitterness and stevia-like natural sweetness.",
+      "category": "varietals",
+      "roast_tier": "Ultralight",
+      "roast_points": 100,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-02T19:22:56.402Z",
+      "tags": [
+        "bourbon-lineage",
+        "ethiopia",
+        "wild-species"
+      ],
+      "aliases": [
+        "Coffea eugenioides",
+        "Eugenioides",
+        "Inmaculada Eugenioides"
+      ],
+      "specs": {
+        "Agtron Target": "84–92 (Ultralight)",
+        "Caffeine": "~0.4% dry weight (very low)",
+        "Cup Profile": "Stevia sweetness, marshmallow, green pea, cereal milk",
+        "Origin": "East African Rift Highlands → Colombia (Inmaculada)",
+        "Species": "Coffea eugenioides (22 chromosomes)",
+        "Yield": "Tiny cherries, <20% of normal Arabica yield"
+      },
+      "prompts": [
+        "rare-cultivar-ferment",
+        "varietal"
+      ]
+    },
+    {
+      "slug": "varietals/geisha",
+      "title": "Geisha",
+      "description": "The bergamot-and-jasmine Ethiopian landrace popularized in Boquete, Panama for high floral clarity.",
+      "category": "varietals",
+      "roast_tier": "French / Vienna",
+      "roast_points": 15,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-02T19:22:56.402Z",
+      "tags": [
+        "ethiopia",
+        "heirloom-landrace",
+        "wild-species"
+      ],
+      "aliases": [
+        "Boquete Geisha",
+        "Esmeralda Geisha",
+        "Gesha",
+        "Panama Geisha"
+      ],
+      "specs": {
+        "Altitude": "1,650–2,100+ masl",
+        "Cup Profile": "Jasmine, bergamot, white peach, oolong",
+        "Optimal Ratio": "1:16.5 (V60 or Tricolate)",
+        "Origin": "Bench Maji, Ethiopia → Boquete, Panama",
+        "Recommended Roast": "Light / High-Clarity (Agtron 75–82)",
+        "Rest Window": "14–21 days off roast"
+      },
+      "prompts": [
+        "classic-varietal-brewer",
+        "rare-cultivar-ferment",
+        "varietal"
+      ]
+    },
+    {
+      "slug": "varietals/laurina",
+      "title": "Laurina",
+      "description": "Rare Bourbon Pointu dwarf mutation containing ~0.6% caffeine, celebrated for delicate pear sweetness and zero harsh bitterness.",
+      "category": "varietals",
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-02T19:22:56.402Z",
+      "tags": [
+        "bourbon-lineage",
+        "low-caffeine",
+        "wild-species"
+      ],
+      "aliases": [
+        "Bourbon Pointu",
+        "Coffea arabica var. laurina",
+        "Laurina"
+      ],
+      "specs": {
+        "Caffeine": "0.4–0.7% dry weight (half normal Arabica)",
+        "Cup Profile": "Poached pear, white tea, orange blossom, honey",
+        "Lineage": "Recessive dwarf mutation of Bourbon",
+        "Origin": "Île Bourbon (Réunion, 1810s)",
+        "Roast Sensitivity": "Extreme (high sucrose caramelizes rapidly)",
+        "Seed Shape": "Pointed, slender 'Pointu' silhouette"
+      },
+      "prompts": [
+        "rare-cultivar-ferment",
+        "varietal"
+      ]
+    },
+    {
+      "slug": "varietals/maragogipe",
+      "title": "Maragogipe",
+      "description": "Giant 'Elephant Bean' mutation of Typica discovered in Bahia, Brazil, prized for mild florals and gentle sweetness.",
+      "category": "varietals",
+      "roast_tier": "City",
+      "roast_points": 60,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-02T19:22:56.402Z",
+      "tags": [
+        "arabica-cultivar",
+        "hybrid-cultivar",
+        "typica-lineage"
+      ],
+      "aliases": [
+        "Elephant Bean",
+        "Marago",
+        "Maragogipe",
+        "Maragogype"
+      ],
+      "specs": {
+        "Altitude": "1,100–1,750 masl",
+        "Cup Profile": "Chamomile, mild pear, toasted cashew, honey",
+        "Famous Offspring": "Parent of Pacamara (with Pacas)",
+        "Lineage": "Natural gigantism mutation of Typica",
+        "Origin": "Maragogipe, Bahia, Brazil (1870)",
+        "Screen Size": "19–22 (largest commercial Arabica seed)"
+      },
+      "prompts": [
+        "rare-cultivar-ferment",
+        "varietal"
+      ]
+    },
+    {
+      "slug": "varietals/pacamara",
+      "title": "Pacamara",
+      "description": "El Salvadoran giant-bean hybrid of Pacas and Maragogipe delivering tropical fruit, savory herbs, and creamy body.",
+      "category": "varietals",
+      "roast_tier": "French / Vienna",
+      "roast_points": 15,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-02T19:22:56.402Z",
+      "tags": [
+        "arabica-cultivar",
+        "bourbon-lineage",
+        "hybrid-cultivar"
+      ],
+      "aliases": [
+        "El Salvador Pacamara",
+        "Pacamara"
+      ],
+      "specs": {
+        "Altitude": "1,300–1,800 masl",
+        "Breeder": "ISIC (El Salvador, 1958)",
+        "Cup Profile": "Mango, papaya, green peppercorn, buttercream",
+        "Ideal Process": "Washed or Honey Process",
+        "Parentage": "Pacas × Maragogipe",
+        "Screen Size": "18–20+ (Elephant screen)"
+      },
+      "prompts": [
+        "classic-varietal-brewer",
+        "varietal"
+      ]
+    },
+    {
+      "slug": "varietals/pink-bourbon",
+      "title": "Pink Bourbon",
+      "description": "Complex Colombian cultivar prized for blood orange acidity, jasmine aromatics, and candy-like sweetness.",
+      "category": "varietals",
+      "roast_tier": "French / Vienna",
+      "roast_points": 15,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-02T19:22:56.402Z",
+      "tags": [
+        "arabica-cultivar",
+        "bourbon-lineage",
+        "ethiopia",
+        "heirloom-landrace",
+        "hybrid-cultivar",
+        "kenya"
+      ],
+      "aliases": [
+        "Borbon Rosado",
+        "Borbón Rosado",
+        "Pink Bourbon"
+      ],
+      "specs": {
+        "Altitude": "1,650–2,050 masl",
+        "Cherry Color": "Salmon pink at peak ripeness",
+        "Cup Profile": "Blood orange, pink grapefruit, jasmine, cane sugar",
+        "Genetic Profile": "Ethiopian-introgressed Bourbon lineage",
+        "Ideal Process": "Washed or Light Anaerobic",
+        "Origin": "Huila, Colombia"
+      },
+      "prompts": [
+        "classic-varietal-brewer",
+        "rare-cultivar-ferment",
+        "varietal"
+      ]
+    },
+    {
+      "slug": "varietals/robusta",
+      "title": "Robusta",
+      "description": "Coffea canephora — the diploid, high-caffeine parent species prized for crema density and modern Fine Robusta fermentation.",
+      "category": "varietals",
+      "roast_tier": "Coal",
+      "roast_points": 10,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-02T19:22:56.402Z",
+      "tags": [
+        "bourbon-lineage",
+        "wild-species"
+      ],
+      "aliases": [
+        "Canephora",
+        "Coffea canephora",
+        "Conilon",
+        "Fine Robusta",
+        "Kouillou"
+      ],
+      "specs": {
+        "Altitude": "100–900 masl",
+        "Caffeine": "2.2–2.7% dry weight",
+        "Chlorogenic Acids": "~10% (nearly double Arabica)",
+        "Origin": "Central & West African Lowlands",
+        "Primary Use": "Italian Espresso Blends & Fine Robusta",
+        "Species": "Coffea canephora (22 chromosomes)"
+      },
+      "prompts": [
+        "classic-varietal-brewer",
+        "varietal"
+      ]
+    },
+    {
+      "slug": "varietals/sidra",
+      "title": "Sidra",
+      "description": "Competition-winning Ecuadorian cultivar blending Bourbon/Typica structure with Ethiopian floral and candied-berry intensity.",
+      "category": "varietals",
+      "roast_tier": "Ultralight",
+      "roast_points": 100,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-02T19:22:56.402Z",
+      "tags": [
+        "arabica-cultivar",
+        "bourbon-lineage",
+        "ethiopia",
+        "heirloom-landrace",
+        "hybrid-cultivar",
+        "typica-lineage"
+      ],
+      "aliases": [
+        "Borbón Sidra",
+        "Bourbon Sidra",
+        "Ecuador Sidra",
+        "Sidra"
+      ],
+      "specs": {
+        "Agtron Target": "78–88",
+        "Altitude": "1,650–2,100 masl",
+        "Cup Profile": "Candied strawberry, peach, hibiscus, silky milk chocolate",
+        "Genetic Profile": "Ethiopian-introgressed Bourbon/Typica hybrid",
+        "Ideal Process": "Washed or Yeast-Inoculated Natural",
+        "Origin": "Pichincha, Ecuador (Nestlé R&D / La Palma y El Tucán)"
+      },
+      "prompts": [
+        "rare-cultivar-ferment",
+        "varietal"
+      ]
+    },
+    {
+      "slug": "varietals/sl28",
+      "title": "SL28",
+      "description": "Drought-resistant Kenyan cultivar famous for electric blackcurrant acidity and phosphoric sparkle.",
+      "category": "varietals",
+      "roast_tier": "City",
+      "roast_points": 60,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-02T19:22:56.402Z",
+      "tags": [
+        "arabica-cultivar",
+        "bourbon-lineage",
+        "ethiopia",
+        "hybrid-cultivar",
+        "kenya"
+      ],
+      "aliases": [
+        "Kenyan SL28",
+        "SL 28",
+        "SL-28",
+        "Scott Labs 28"
+      ],
+      "specs": {
+        "Altitude": "1,500–2,100 masl",
+        "Breeder": "Scott Agricultural Laboratories (1930s)",
+        "Parentage": "Tanganyika Drought Resistant (Bourbon group)",
+        "Processing Match": "Double-fermented Kenyan Washed",
+        "Signature Notes": "Blackcurrant (Ribena), red currant, hibiscus, grapefruit",
+        "Target Extraction": "20.5–22% EY"
+      },
+      "prompts": [
+        "classic-varietal-brewer",
+        "rare-cultivar-ferment",
+        "varietal"
+      ]
+    },
+    {
+      "slug": "varietals/sl34",
+      "title": "SL34",
+      "description": "High-yielding Kenyan French Mission Bourbon selection pairing deep syrupy body with vibrant red-berry acidity.",
+      "category": "varietals",
+      "roast_tier": "Full City",
+      "roast_points": 30,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-02T19:22:56.402Z",
+      "tags": [
+        "arabica-cultivar",
+        "bourbon-lineage",
+        "kenya"
+      ],
+      "aliases": [
+        "SL 34",
+        "SL-34",
+        "SL34",
+        "Scott Labs 34"
+      ],
+      "specs": {
+        "Agronomy": "Higher yield & rainfall tolerance than SL28",
+        "Altitude": "1,500–2,100 masl",
+        "Breeder": "Scott Agricultural Laboratories (1930s)",
+        "Cup Profile": "Red currant, blood orange, dark caramel, winey body",
+        "Parentage": "French Mission Bourbon selection",
+        "Region Hub": "Nyeri, Kirinyaga, Murang'a (Kenya)"
+      },
+      "prompts": [
+        "classic-varietal-brewer",
+        "varietal"
+      ]
+    },
+    {
+      "slug": "varietals/sln-795",
+      "title": "SLN 795",
+      "description": "Iconic Indian specialty cultivar crossing Kent and S.288 for maple syrup sweetness, cardamom spice, and mild berry.",
+      "category": "varietals",
+      "roast_tier": "City",
+      "roast_points": 60,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-02T19:22:56.402Z",
+      "tags": [
+        "arabica-cultivar",
+        "hybrid-cultivar",
+        "kenya",
+        "typica-lineage"
+      ],
+      "aliases": [
+        "Indian S.795",
+        "S.795",
+        "S795",
+        "SLN 795",
+        "Selection 795"
+      ],
+      "specs": {
+        "Altitude": "1,000–1,600 masl (shade-grown)",
+        "Breeder": "Central Coffee Research Institute (India, 1940s)",
+        "Cup Profile": "Maple syrup, cardamom, roasted hazelnut, dried fig",
+        "Disease Resistance": "Strong resistance to coffee leaf rust races I & II",
+        "Origin Hub": "Chikmagalur, Coorg, Biligirirangan Hills (India)",
+        "Parentage": "Kent × S.288 (Coffea liberica introgression)"
+      },
+      "prompts": [
+        "classic-varietal-brewer",
+        "varietal"
+      ]
+    },
+    {
+      "slug": "varietals/stenophylla",
+      "title": "Stenophylla",
+      "description": "Rare heat-tolerant West African Coffea species rediscovered in Sierra Leone with Arabica-grade peach and floral cup quality.",
+      "category": "varietals",
+      "roast_tier": "Ultralight",
+      "roast_points": 100,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-02T19:22:56.402Z",
+      "tags": [
+        "ethiopia",
+        "heirloom-landrace",
+        "wild-species"
+      ],
+      "aliases": [
+        "Coffea stenophylla",
+        "Highland Coffee of Sierra Leone",
+        "Stenophylla"
+      ],
+      "specs": {
+        "Altitude": "300–700 masl (heat-tolerant)",
+        "Conservation Status": "IUCN Vulnerable (rediscovered 2018)",
+        "Cup Profile": "Peach, elderflower, mandarin, honeyed tea",
+        "Mean Temp Tolerance": "24.9 °C (~6 °C warmer than Arabica)",
+        "Origin": "Sierra Leone / Guinea / Ivory Coast",
+        "Species": "Coffea stenophylla (22 chromosomes)"
+      },
+      "prompts": [
+        "rare-cultivar-ferment",
+        "varietal"
+      ]
+    },
+    {
+      "slug": "varietals/sudan-rume",
+      "title": "Sudan Rume",
+      "description": "Wild-origin Boma Plateau landrace renowned for intense eugenol spice, eucalyptus, passionfruit, and floral complexity.",
+      "category": "varietals",
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-02T19:22:56.402Z",
+      "tags": [
+        "arabica-cultivar",
+        "bourbon-lineage",
+        "ethiopia",
+        "heirloom-landrace",
+        "typica-lineage"
+      ],
+      "aliases": [
+        "Boma Sudan Rume",
+        "Rume Sudan",
+        "Sudan Rume"
+      ],
+      "specs": {
+        "Altitude": "1,700–2,100 masl",
+        "Cup Profile": "Clove/eugenol, passionfruit, jasmine, pink peppercorn",
+        "Famous Farms": "Café Granja La Esperanza, Inmaculada (Colombia)",
+        "Genetic Group": "Wild Arabica Landrace (non-Typica/Bourbon)",
+        "Origin": "Boma Plateau, South Sudan (1942 collection)",
+        "Yield": "Very low (tall, sparse cherry clusters)"
+      },
+      "prompts": [
+        "rare-cultivar-ferment",
+        "varietal"
+      ]
+    },
+    {
+      "slug": "varietals/typica",
+      "title": "Typica",
+      "description": "The original heirloom Coffea arabica lineage from Yemen and Java, celebrated for clean sweetness and tea-like elegance.",
+      "category": "varietals",
+      "roast_tier": "Full City",
+      "roast_points": 30,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-02T19:22:56.402Z",
+      "tags": [
+        "arabica-cultivar",
+        "bourbon-lineage",
+        "heirloom-landrace",
+        "typica-lineage"
+      ],
+      "aliases": [
+        "Blue Mountain",
+        "Coffea arabica var. typica",
+        "Criollo",
+        "Kona",
+        "Typica"
+      ],
+      "specs": {
+        "Altitude": "1,200–2,000 masl",
+        "Cup Profile": "Sweet tea, lemon verbena, almond, milk chocolate",
+        "Famous Offspring": "Maragogipe, Java, Kona, Jamaica Blue Mountain",
+        "Genetic Group": "Primary Arabica Heirloom",
+        "Origin": "Yemen → Java → Caribbean / Americas",
+        "Yield": "Low (tall trees, wide spacing)"
+      },
+      "prompts": [
+        "classic-varietal-brewer",
+        "varietal"
+      ]
+    },
+    {
+      "slug": "varietals/wush-wush",
+      "title": "Wush Wush",
+      "description": "Rare Ethiopian heirloom lineage revived in Colombia with lavender, blueberry, and purple-candy aromatics.",
+      "category": "varietals",
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-02T19:22:56.402Z",
+      "tags": [
+        "ethiopia",
+        "heirloom-landrace",
+        "wild-species"
+      ],
+      "aliases": [
+        "Ethiopian Wush Wush",
+        "Wush Wush",
+        "Wushwush"
+      ],
+      "specs": {
+        "Agtron Target": "74–82 (Nordic Light)",
+        "Altitude": "1,850–2,200 masl",
+        "Bean Density": "Extremely high; small elongated seeds",
+        "Cup Profile": "Lavender, wild blueberry, concord grape, cardamom",
+        "Ideal Processing": "Anaerobic or Thermal Shock",
+        "Origin": "Wushwush town, Keffa Zone, Ethiopia → Colombia"
+      },
+      "prompts": [
+        "rare-cultivar-ferment",
+        "varietal"
+      ]
+    }
+  ]
+}

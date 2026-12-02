@@ -5,11 +5,12 @@ import react from '@astrojs/react';
 import { satteri } from '@astrojs/markdown-satteri';
 import { generateWikiArtifacts } from './src/lib/wikiGenerator.mjs';
 
+const isCloudflarePages = Boolean(process.env.CF_PAGES);
 const githubRepo = process.env.GITHUB_REPOSITORY;
-let site = 'http://localhost:4321';
+let site = process.env.CF_PAGES_URL || 'http://localhost:4321';
 let base = '/';
 
-if (githubRepo && githubRepo.includes('/')) {
+if (!isCloudflarePages && githubRepo && githubRepo.includes('/')) {
 	const [owner, repo] = githubRepo.split('/');
 	site = `https://${owner}.github.io`;
 	base = repo.endsWith('.github.io') ? '/' : `/${repo}`;
@@ -48,7 +49,7 @@ function satteriPrefixBasePlugin() {
 
 /**
  * Build-time integration that builds backlinks.json and cremalion-pool.json
- * directly from src/content/docs/ frontmatter & Markdown links.
+ * directly from src/data/wiki.db and src/content/prose/ Markdown files.
  */
 function cremalionSyncIntegration() {
 	return {
@@ -138,6 +139,10 @@ export default defineConfig({
 				{
 					label: 'Roasters',
 					items: [{ autogenerate: { directory: 'roasters' } }],
+				},
+				{
+					label: 'Tasting Notes',
+					items: [{ autogenerate: { directory: 'notes' } }],
 				},
 			],
 		}),

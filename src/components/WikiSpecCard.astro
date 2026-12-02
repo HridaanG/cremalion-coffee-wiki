@@ -5,6 +5,7 @@ import { CATEGORY_META, type WikiCategory } from '../lib/coffeeMeta';
 interface Props {
 	title: string;
 	category?: WikiCategory;
+	tags?: string[];
 	aliases?: string[];
 	specs?: Record<string, string>;
 	sponsored?: boolean;
@@ -15,6 +16,7 @@ interface Props {
 const {
 	title,
 	category,
+	tags = [],
 	aliases = [],
 	specs = {},
 	sponsored = false,
@@ -62,7 +64,7 @@ const specEntries = Object.entries(specs);
 	</section>
 )}
 
-{(catMeta || specEntries.length > 0 || aliases.length > 0) && (
+{(catMeta || specEntries.length > 0 || aliases.length > 0 || tags.length > 0) && (
 	<aside class="spec-card" aria-label="Technical Coffee Specifications">
 		<div class="spec-card__header">
 			<div class="spec-card__identity">
@@ -86,11 +88,20 @@ const specEntries = Object.entries(specs);
 			</div>
 		)}
 
-		{aliases.length > 0 && (
+		{(aliases.length > 0 || tags.length > 0) && (
 			<div class="spec-card__footer">
-				<div class="spec-card__aliases">
-					<strong>Also known as:</strong> {aliases.join(' · ')}
-				</div>
+				{aliases.length > 0 && (
+					<div class="spec-card__aliases">
+						<strong>Also known as:</strong> {aliases.join(' · ')}
+					</div>
+				)}
+				{tags.length > 0 && (
+					<div class="spec-card__tags" aria-label="Compendium tags">
+						{tags.map((tag) => (
+							<span class="spec-card__tag-pill">#{tag}</span>
+						))}
+					</div>
+				)}
 			</div>
 		)}
 	</aside>

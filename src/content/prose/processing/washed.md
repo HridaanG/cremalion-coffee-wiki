@@ -1,0 +1,11 @@
+The **Washed Process** (also called Wet Process) removes both the cherry skin and fruit mucilage before the seed is dried. Depulped beans ferment in tanks (wet or dry fermentation) until enzymes break down the sticky pectin layer, after which clean channels wash the parchment spotless. Executing a crystal-clean washed lot demands strict mill hygiene and careful water management.
+
+## Why Roasters & Cuppers Revere Washed Lots
+
+When you drink a washed [SL28](/varietals/sl28/) or [Geisha](/varietals/geisha/), you are tasting the varietal, soil minerals, and elevation with zero fruity fermentation mask. By contrast, [Honey Process](/processing/honey-process/) and [Anaerobic Fermentation](/processing/anaerobic-fermentation/) actively layer fruit-driven esters onto the seed.
+
+## Mill Control & Brewing Notes
+
+- **Kenyan Double-Washed:** Splits fermentation into two 24-hour phases with an intermediate clean-water rinse and a final 24-hour clean soak, yielding remarkable phosphoric clarity.
+- **Brewing Target:** High-clarity washed coffees shine on a conical [V60](/brewing/v60/) (`1:16` to `1:16.5`) at `94–96 °C`.
+- **Water Caution:** Washed coffees have zero heavy-ferment buffer; overly soft [Water Alkalinity](/science/water-alkalinity/) (`<15 ppm KH`) can make bright washed Kenyan lots taste battery-acid sharp.

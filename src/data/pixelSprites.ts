@@ -178,6 +178,34 @@ export const CATEGORY_SPRITES: Record<WikiCategory, SpriteDefinition> = {
 			S: '#c9bba3',
 		},
 	},
+	notes: {
+		grid: [
+			'................',
+			'....K......K....',
+			'...KA......AK...',
+			'....K..KK..K....',
+			'......KTTK......',
+			'..KKKKKKKKKKKK..',
+			'.KCCCCCCCCCCCCK.',
+			'.KCLLCCCCCCCCCK.',
+			'.KCCCCCCCCCCCCK.',
+			'..KCCCCCCCCCCK..',
+			'...KSSSSSSSSK...',
+			'....KKKKKKKK....',
+			'..KK........KK..',
+			'.KSSKKKKKKKKSSK.',
+			'..KKKKKKKKKKKK..',
+			'................',
+		],
+		palette: {
+			K: '#2c1a12',
+			A: '#e6a82e',
+			T: '#2a9d8f',
+			C: '#fffaf0',
+			L: '#f4ebd9',
+			S: '#c9bba3',
+		},
+	},
 };
 
 export const BEAN_GRID: string[] = [

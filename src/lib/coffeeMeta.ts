@@ -8,7 +8,14 @@ export type RoastTier =
 
 export type RoastPoints = 10 | 15 | 30 | 60 | 85 | 100;
 
-export type WikiCategory = 'varietals' | 'processing' | 'brewing' | 'science' | 'origins' | 'roasters';
+export type WikiCategory =
+	| 'varietals'
+	| 'processing'
+	| 'brewing'
+	| 'science'
+	| 'origins'
+	| 'roasters'
+	| 'notes';
 
 export interface RoastTierMeta {
 	tier: RoastTier;
@@ -145,6 +152,12 @@ export const CATEGORY_META: Record<WikiCategory, CategoryMeta> = {
 		label: 'Featured Roasters',
 		shortLabel: 'ROASTERS',
 		description: 'Independent micro-roasteries pushing high-agtron clarity.',
+	},
+	notes: {
+		id: 'notes',
+		label: 'Tasting Notes & Sensory',
+		shortLabel: 'NOTES',
+		description: 'Sensory lexicon, volatile flavor compounds, and cupping reference descriptors.',
 	},
 };
 

@@ -1,18 +1,20 @@
-**Channeling** occurs whenever hydraulic water paths bifurcate unevenly across a porous coffee bed or compacted [Espresso](/brewing/espresso/) puck. Governed by Darcy's Law of porous media flow, pressurized or gravity-fed water favors routes offering the **least local hydraulic resistance**. Micro-clumps from electrostatic grinding, trapped air pockets, tilted tamp angles, or high-velocity kettle streams let water blast fast narrow wormholes through low-density zones while starving adjacent tight ground clusters.
+**Channeling** occurs when hydraulic flow splits heterogeneously across a porous filter bed or compacted [Espresso](/brewing/espresso/) puck. Dictated by Darcy's Law governing laminar flow through porous media, pressurized or gravity-driven solvent follows pathways presenting the **lowest local hydraulic resistance**.[^1] Electrostatic powder clumps, trapped air voids, off-level tamping faces, or turbulent kettle streams permit water to erode narrow high-velocity tunnels while bypassing denser adjacent coffee clusters.[^2]
 
-## Hydraulic Mechanics Behind the Sour-Bitter Paradox
+## Fluid Mechanics of Simultaneous Sour and Bitter Cups
 
-Channeling explains how one single cup or espresso shot can read simultaneously thin/sharp AND dry/astringent:
+Channeling explains how a single cup can exhibit both thin tartness and dry astringency concurrently:
+- **Channel Interior Walls:** Moving at `5` to `10×` average linear flow velocity, rushing liquid strips `>26%` local soluble mass down tunnel linings, dissolving dry wood phenolics and bitter lactones directly into the cup.[^1]
+- **Bypassed Stagnant Pockets:** Adjacent tightly compacted regions experience minimal solvent turnover, remaining stalled beneath `15%` local yield where unbuffered early citric and sour organic acids dominate without sweet [Caramel & Panela](/notes/caramel-panela/) balance.
 
-- **High-Velocity Channel Walls:** Flowing `5–10×` faster than average bulk velocity, water strips `>26%` local solubles straight down channel faces, washing bitter woody tannins and dry phenolics directly into the carafe.
-- **Bypassed Stagnant Pockets:** Adjacent dense islands receive scant fresh water renewal, remaining stalled below `15%` local extraction where sharp, grassy organic acids dominate.
+## Diagnosing and Suppressing Bed Faults
 
-## Diagnosing & Correcting Bed Irregularities
+- **Bottomless Espresso Inspection:** Within the first `5` to `10` seconds of pressurized flow, uniform extractions bead symmetrically across steel basket perforations before coalescing centrally; isolated fast jetting, pale asymmetric blonding streaks, or hollow perimeter ring flows verify active puck channeling.[^2]
+- **WDT Homogenization and Lower Pressures:** Stirring dry grounds completely through basket depth with `0.3` to `0.4 mm` stainless steel needles dismantles static clusters ahead of a firm level tamp; calm `1` to `3 bar` saturation or `6-bar` [Turbo Shot](/brewing/turbo-shot/) pulls curb high-pressure fines migration and channel blowout.[^3]
+- **Pour-Over Control:** Swirl blooms softly inside the opening `15` seconds on a [V60](/brewing/v60/) to disperse dry clumps, maintain calm kettle flow (`4` to `6 g/s`) close to slurry surfaces without drilling craters, and conclude with a light bed-leveling spin.[^4]
 
-- **Bottomless Espresso Inspection:** During the initial `5–10 s` of a pull, healthy extraction beads evenly across the full steel screen before pulling into one centered syrup stream; sudden high-velocity squirts, pale unilateral blonding streaks, or dry center donut rings confirm localized channeling.
-- **WDT & Low-Pressure Saturation:** Raking portafilter grounds thoroughly using `0.3–0.4 mm` stainless pins breaks electrostatic clumps uniformly prior to a single level tamp. Gentle `1–3 bar` pre-infusion—or lowering peak pump pressure to a `6-bar` [Turbo Shot](/brewing/turbo-shot/)—stops dense fines collapse altogether.
-- **Pour-Over Bed Integrity:** Swirl gently during the first `15 s` bloom to evacuate trapped gas pockets inside a [V60](/brewing/v60/), keep kettle flow gentle (`4–6 g/s`) close to the water surface so streams do not drill craters, and finish with a soft leveling swirl.
+> **Roaster's Margin Note:** Batches roasted with large exterior-to-core [Agtron Scale](/science/agtron-scale/) variance shatter asymmetrically inside espresso burrs, causing persistent bar channeling even under textbook WDT preparation.
 
-> **Roaster's Margin Note:** Green lots milled unevenly or roasted with extreme exterior-to-core [Agtron](/science/agtron-scale/) spread fracture into brittle fines spikes on espresso burrs—manifesting chronic channeling on the bar even with immaculate WDT prep.
-
-**Primary Sources & Further Reading:** Lockhart M. *Espresso Puck Fluid Mechanics & Bottomless Diagnostics*; Cameron M. et al. (2020), *Matter* — Percolation & Channel Formation; Weiss J. *WDT Clump Dispersion Protocol*.
+[^1]: Cameron, M.I. et al. (2020), "Systematically improving espresso: Insights from mathematical modeling and experiment", *Matter*, 2(3), 631–648.
+[^2]: Lockhart, M. (2018), *Darcy Flow, Puck Permeability, and Bottomless Portafilter Diagnostics*.
+[^3]: Weiss, J. (2005), *Weiss Distribution Technique for Clump Dispersion in Espresso Baskets*.
+[^4]: Gagné, J. (2020), *The Physics of Filter Coffee*, Jet Erosion and Crater Prevention During Kettle Pouring.

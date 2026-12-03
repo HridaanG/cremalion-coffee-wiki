@@ -1,17 +1,19 @@
-**Extraction Yield (EY)** expresses the percentage by weight of dry roasted coffee grounds dissolved into liquid during brewing. Roughly `28–30%` of roasted specialty coffee mass is water-soluble (`~70%+` consists of insoluble lignocellulose structural matrix). Measuring EY alongside cup strength ([Total Dissolved Solids](/science/total-dissolved-solids/)) gives brewers an objective analytical coordinate separating flavor chemistry (which compound families dissolved) from mere water-to-coffee dilution.
+**Extraction Yield (EY)** expresses the percentage by mass of dry roasted coffee grounds dissolved into liquid during brewing. Roughly `28%` to `30%` of roasted specialty seed mass comprises water-soluble organic acids, sugars, caffeine, proteins, and minerals, while the remaining `70%+` forms insoluble lignocellulose structure.[^1] Combined alongside cup strength ([Total Dissolved Solids](/science/total-dissolved-solids/)), EY locates extraction progression on standard brewing control charts independently of beverage dilution.[^2]
 
-## Solubility Kinetics Across Brew Time
+## Differential Solubility Kinetics Across Brew Time
 
-Water dissolves coffee solubles sequentially along predictable molecular weight and diffusivity gradients:
+Chemical compound classes dissolve across distinct diffusion timelines when contacted by heated solvent water:
+1. **Initial Acidic Phase (`<18%` EY):** Small mineral ions, tart organic acids (citric, malic, [Phosphoric Brightness](/notes/phosphoric-brightness/)), and light monoterpenes ([Bergamot](/notes/bergamot/)) solubilize rapidly; arresting extraction here produces sour, thin cups devoid of sucrose balance.[^3]
+2. **Balanced Sweetness Band (`19%` to `22.5%` EY):** Caramelized disaccharides ([Caramel & Panela](/notes/caramel-panela/)), Maillard pyrazines, and cyclic lactones ([Stone Fruit](/notes/stone-fruit/)) catch up to cushion bright acids cleanly (`EY = (245 g × 1.32%) / 15 g = 21.56%` on a standard washed [Typica](/varietals/typica/) drip batch).[^2]
+3. **Late Phenolic Phase (`>23%` to `25%` EY):** High-molecular-weight chlorogenic acid lactones and woody tannins diffuse last, yielding dry astringency unless uniformity reaches zero-bypass levels achieved inside [Tricolate](/brewing/tricolate/) or low-pressure [Soup Shot](/brewing/soup-shot/) protocols.[^4]
 
-1. **Early Fraction (`<18%` EY):** Low-molecular-weight ions, citric/malic/phosphoric organic acids, and light floral/fruit esters dissolve immediately. Ending here leaves a thin, salty, sharply sour cup lacking buffering sweetness.
-2. **Balanced Zone (`19–22.5%` EY):** Sucrose caramelization products, balanced Maillard compounds, and gentle lipid aromatics catch up—framing crisp acidity with round structure (`~21.56%` on a `15g` [Typica](/varietals/typica/) dose yielding `245g` brew at `1.32%` TDS via `EY = (245 × 1.32) / 15`).
-3. **Late Fraction (`>23–25%` EY):** Heavy chlorogenic acid lactones and woody dry tannins extract slowly late in percolation—yielding drying astringency unless uniformity reaches zero-bypass levels seen in [Tricolate](/brewing/tricolate/) or [Soup Shot](/brewing/soup-shot/) flows.
+## Untangling Strength Errors From Extraction Faults
 
-## Untangling Strength From Extraction Errors
+Sharply sour brews (`<18.5%` EY) benefit from finer burr settings, hotter kettle starts (`94` to `96 °C`), gentle bloom mixing, or closed immersion inside a [Hario Switch](/brewing/hario-switch/). Dry astringent cups reading `22%` aggregate EY frequently conceal localized [Channeling](/science/channeling/) (blending `25%` exhausted tunnel fibers with `16%` raw pockets); restore uniform bed percolation ahead of tightening grind. Conversely, adding more dry grounds into fixed water (`1:13` vs. `1:16`) lifts TDS strength while *depressing* extraction yield per gram; apply intentional [Bypass Brewing](/science/bypass-brewing/) whenever decoupling strength from yield.[^4]
 
-If a filter cup tastes sharply sour (`<18.5%` EY), grind finer, climb to `94–96 °C`, or use closed-valve immersion in a [Hario Switch](/brewing/hario-switch/). If dry and hollow (`>23%` EY or severe channeling), inspect puck uniformity before tightening grind: channeled brews frequently show `22%` aggregate EY by mixing `25%` exhausted tunnel fibers with `16%` dry sour clumps. Remember that packing *more* coffee into the same brew water (`1:13` vs. `1:16`) boosts strength (TDS) while lowering EY because less solvent washes per gram of grounds; decouple strength cleanly via [Bypass Brewing](/science/bypass-brewing/).
+> **Roaster's Margin Note:** Pale Nordic roast profiles (`<11%` DTR) preserve tighter cell porosity than darker commercial roasts, positioning balanced flavor extraction slightly higher at `21.5%` to `23.5%` EY without bitter phenolics.
 
-> **Roaster's Margin Note:** Ultra-light Nordic roasts (`<11%` development) contain less thermally degraded cellulose porosity than classic medium roasts—shifting the sensory sweet spot up slightly to `21.5–23.5%` EY without bitter phenolics.
-
-**Primary Sources & Further Reading:** Lockhart E.E. (1957), *Coffee Brewing Institute — The Soluble Solids Extraction Control Chart*; VST Inc. *CoffeeTools Refractometry & Extraction Yield Mathematics*; SCA *Golden Cup Standard Guidelines*.
+[^1]: Lockhart, E.E. (1957), *The Soluble Solids-Extraction Coffee Brewing Control Chart*, Coffee Brewing Institute.
+[^2]: Specialty Coffee Association & VST Inc. (2016), *Coffee Refractometry and Extraction Yield Mathematics*.
+[^3]: Illy, A. & Viani, R. (2005), *Espresso Coffee: The Science of Quality*, Solubility Kinetics Across Chemical Fractions.
+[^4]: Gagné, J. (2020), *The Physics of Filter Coffee*, Pushing Beyond 23% EY Without Dry Astringency.

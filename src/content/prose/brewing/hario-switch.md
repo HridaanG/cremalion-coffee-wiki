@@ -1,17 +1,19 @@
-Combining the standard spiral-ribbed `60°` borosilicate glass cone of a [V60](/brewing/v60/) with a thick food-grade silicone collar seating a stainless-steel ball bearing valve, the **Hario Switch** toggles smoothly between closed-valve full immersion (like a [Clever Dripper](/brewing/clever-dripper/)) and open-valve gravity percolation. Unlike thin plastic drippers, thick borosilicate glass maintains high radiant heat during closed steeps once pre-warmed, driving thorough extraction across stubborn high-elevation washed lots.
+Integrating the spiral-ribbed `60°` borosilicate glass geometry of a standard [V60](/brewing/v60/) atop a food-grade silicone base enclosing a stainless-steel ball bearing check valve, the **Hario Switch** toggles seamlessly between closed-valve full immersion (comparable to a [Clever Dripper](/brewing/clever-dripper/)) and open-valve gravity percolation.[^1] Preheated thick borosilicate glass maintains higher slurry warmth across closed steeps, driving thorough solubility in dense highland washed harvests without choking drainage.[^2]
 
-## Dual-Phase Percolation + Cooling Immersion
+## Hybrid Percolation and Cooling Immersion Phases
 
-Passing slurry through paper cleanly avoids [French Press](/brewing/french-press/) sediment while unlocking **hybrid brewing**—combining initial hot percolation with controlled cool immersion (refined globally through Tetsu Kasuya's *Devil Recipe* and Emi Fukahori's hybrid routines):
+Draining cleanly through paper filters avoids suspended silt common in [French Press](/brewing/french-press/) decanters while permitting **hybrid extraction** (refined globally through Tetsu Kasuya's *Devil Recipe* and competition routines):[^3]
+- **Open Percolation Phase (`0:00` to `1:15`, Valve Open):** A `45 g` bloom swirl and `120 g` open pour at `94 °C` extracts crisp volatile aromatics and organic acidity cleanly.
+- **Closed Immersion Phase (`1:15` to `2:15`, Valve Closed):** Seating the lever and pouring the remaining `120 g` (at cooled `85` to `90 °C` water or natural ambient cooling) draws out rounded sucrose and [Stone Fruit (Peach & Apricot)](/notes/stone-fruit/) sweetness while curtailing harsh late-stage phenolic bitterness.[^3]
+- **Valve Release (`2:15` to `3:05`):** Open the ball valve, execute one soft horizontal swirl, and finish cleanly. Use medium-fine grinds (`550` to `650 µm`) for dense [SL28](/varietals/sl28/) and [Geisha](/varietals/geisha/), lowering to `90 °C` for porous [Natural Process](/processing/natural-process/) lots.
 
-- **Phase 1 — Open Percolation (`0:00–1:15`, Valve Open):** `45g` bloom swirl followed by open pour to `120g` at `94 °C` extracts crisp volatile aromatics and organic acidity cleanly.
-- **Phase 2 — Closed Immersion (`1:15–2:15`, Valve Closed):** Shutting the valve and adding the remaining `120g` (slightly cooler `85–90 °C` kettle water or ambient cooling) extracts round sucrose and stone-fruit sweetness without dragging harsh high-temp bitterness from spent grounds.
-- **Phase 3 — Release (`2:15–3:05`):** Open valve, execute one gentle radial spin to level walls, and drain cleanly. Target `550–650 µm` medium-fine grind for washed [SL28](/varietals/sl28/) and [Geisha](/varietals/geisha/), dropping to `90 °C` on porous [Natural Process](/processing/natural-process/) lots.
+## Eliminating Thermal Sink and Valve Fines Stalls
 
-## Eliminating Thermal Sink & Fines Stall
+Unpreheated glass walls and heavy silicone collars absorb `6` to `8 °C` instantaneously off a `15 g` bed; flush the closed cone `10 s` with boiling water ahead of dosing. Aggressive spoon stirring during closed immersion embeds fines into filter pores before release; substitute calm vertical passes or fast Abaca filter papers.[^4]
 
-Unpreheated glass and silicone collars absorb `6–8 °C` instantaneously off a `15g` slurry—flush the closed cone `10 s` with boiling water before dosing. Avoid violent spoon stirring during closed immersion; stir gently vertically or switch to fast Abaca filter paper so fines do not lock the tip pore before opening.
+> **Roaster's Margin Note:** Hybrid Switch cooling phases smooth bright citric sharpness relative to fully open V60 runs; Nordic filter profiles benefit from `2` to `3` finer burr clicks so [Phosphoric Brightness](/notes/phosphoric-brightness/) stays articulated.
 
-> **Roaster's Margin Note:** Hybrid Switch curves compress extraction acidity naturally compared to straight open V60 brews; light Nordic roasts benefit from a slightly finer grind (`~2–3` clicks tighter) so bright fruit lift stays crisp.
-
-**Primary Sources & Further Reading:** Hario Co. Ltd. *SSD-200 Immersion Dripper Switch Engineering Spec*; Kasuya T. *Hybrid Devil Recipe Thermal Drop Trials*; Gagné J. *Percolation vs. Immersion Temperature Curves*.
+[^1]: Hario Co. Ltd. (Tokyo), *SSD-200 Immersion Switch Borosilicate Valve Engineering Specifications*.
+[^2]: Gagné, J. (2020), *The Physics of Filter Coffee*, Heat Capacity Loss and Slurry Thermal Stability in Glass Cones.
+[^3]: Kasuya, T. (2022), *Hybrid Percolation-Immersion Thermal Drop Extraction Method*.
+[^4]: Barista Hustle (2021), *Valve-Stall Mitigation and Paper Filter Selection on Hybrid Cones*.

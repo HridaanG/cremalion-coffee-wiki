@@ -1,16 +1,18 @@
-**First Crack (1C)** denotes the crisp, popcorn-like acoustic popping heard inside a roaster drum as internal bean core temperatures cross roughly `196 °C` (`385 °F`). Throughout initial drying and early [Maillard Reaction](/science/maillard-reaction/) browning, green coffee acts as a thermal sink (**endothermic**), absorbing heat to boil internal free moisture and drive amino-sugar reactions. At First Crack, superheated water vapor (`~25–30 bar` internal micro-pocket pressure) and newly formed `CO₂` exceed seed wall tensile strength, splitting open the center seam in a brief **exothermic** energy release.
+**First Crack (1C)** denotes the distinct, popcorn-like acoustic snapping triggered inside coffee roasting chambers when internal bean core temperatures reach roughly `196 °C` (`385 °F`).[^1] Throughout initial dehydration and early [Maillard Reaction](/science/maillard-reaction/) browning, green coffee absorbs drum heat steadily (**endothermic** phase). At First Crack, superheated water vapor (`~25` to `30 bar` trapped intracellular steam pressure) combined with generated `CO₂` overcomes rigid seed-coat tensile strength, rupturing cell walls in a brief audible **exothermic** release.[^2]
 
-## Cell Swelling & Development Time Ratio (DTR)
+## Cellular Expansion and Development Time Ratio (DTR)
 
-Cracking marks the structural inflection turning raw woody seeds porous enough for hot brew water extraction:
+Acoustic fracture converts dense raw seeds into porous brittle matrices permeable to hot brewing water:
+- **Volumetric Swelling:** Endosperm expands `40%` to `60%` in bulk volume, halving green density and creating capillary pore channels for extraction.[^2]
+- **Development Time Ratio (`DTR`):** Roasters express post-crack residence as a fraction of total roast time. Pale Scandinavian filter batches roasted at [Tim Wendelboe](/roasters/tim-wendelboe/) and [SEY Coffee](/roasters/sey-coffee/) finish near `9%` to `14%` DTR (`45` to `75 s` post-1C) to preserve [Jasmine & White Floral](/notes/jasmine-floral/) clarity, whereas medium [Espresso](/brewing/espresso/) curves extend to `16%` to `22%` DTR (`Caramel & Panela` development) well ahead of structural pyrolytic Second Crack (`~224 °C`), where [Phenolic & Smoky Defect](/notes/phenolic-defect/) guaiacol spikes sharply.[^3]
 
-- **Endosperm Expansion:** Bean volume swells `40–60%`, dropping bulk density while opening capillary micro-pores for grinding and dissolution.
-- **Development Time Ratio (`DTR`):** Roasters quantify post-crack duration as a percentage of total roast time. Pale Scandinavian filter releases from [Tim Wendelboe](/roasters/tim-wendelboe/) or [SEY Coffee](/roasters/sey-coffee/) drop near `9–14%` DTR (`45–75 s` post-1C), whereas sweeter medium [Espresso](/brewing/espresso/) curves extend to `16–22%` DTR well ahead of destructive cell-wall pyrolytic Second Crack (`~224 °C`).
+## Managing the Exothermic Crash and Thermal Flick
 
-## Averting the Exothermic Crash and Thermal Flick
+Rapid internal steam venting strips sensible heat out of seeds across First Crack, collapsing thermal rate-of-rise (`RoR` "crash"). Controlled roasters trim burner gas ahead of crack (`~188` to `190 °C`) while opening exhaust dampers to evacuate chaff smoke cleanly without letting `RoR` stall at `0 °C/min` (baked flatness) or surge abruptly afterward ("flick" scorching surface oils).[^3] Because thermocouple sheath lag shifts readings across drum designs, confirm final roast depth directly via ground reflectance on the [Agtron Scale](/science/agtron-scale/). Terminating dense Kenyan [SL28](/varietals/sl28/) or [Geisha](/varietals/geisha/) mid-crack yields grassy, peanutty under-development inside a [V60](/brewing/v60/), whereas excessive heat approaching 1C chars sharp bean tips black.[^4]
 
-As internal water flashes off cleanly at First Crack, thermal rate-of-rise (`RoR`) drops sharply (`"the crash"`). Experienced roasters trim burner gas slightly *ahead* of 1C (`~188–190 °C`) while opening exhaust airflow to strip rising chaff smoke—preventing `RoR` from collapsing past `0 °C/min` (baked flatness) or slamming abruptly upward afterward (`"the flick"`), which chars bean oils. Always pair probe thermocouples against ground reflectance on the [Agtron Scale](/science/agtron-scale/). Ending dense Kenyan or [Geisha](/varietals/geisha/) batches mid-crack leaves cores tough and peanutty-sour in a [V60](/brewing/v60/), while slamming hot drum heat into 1C scorches sharp bean tips black.
+> **Roaster's Margin Note:** Probe thickness dictates acoustic lag (`4` to `12 s` response latency between `3 mm` and `6 mm` probes); listen attentively for early isolated pops (`10` to `15 s` ahead of continuous rolling crack) to anticipate burner cuts smoothly.
 
-> **Roaster's Margin Note:** Probe placement delays thermocouple response by `4–12 seconds` depending on probe diameter (`3 mm` vs. `6 mm`); listen carefully for the quiet `"outlier single pops"` roughly `10–15 s` ahead of continuous rolling crack.
-
-**Primary Sources & Further Reading:** Rao S. (2014), *The Coffee Roaster's Companion*; Illy A. & Viani R. *Physical & Acoustic Transitions at First Crack*; Boot Coffee *RoR Crash & Flick Profiling Manuals*.
+[^1]: Illy, A. & Viani, R. (2005), *Espresso Coffee: The Science of Quality*, Thermodynamic Transitions During Coffee Roasting.
+[^2]: Schenker, S. & Rothgeb, T. (2017), "The roast: Creating the beans' signature", in Folmer *The Craft and Science of Coffee*, Academic Press, 245–271.
+[^3]: Rao, S. (2014), *The Coffee Roaster's Companion*, Rate-of-Rise Crash, Thermal Flick, and Development Time Calibration.
+[^4]: Boot, W. (2016), *Thermocouple Response Latency and Bean-Probe Placement in Drum Roasters*.

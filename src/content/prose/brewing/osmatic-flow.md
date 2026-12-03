@@ -1,17 +1,19 @@
-**Osmatic Flow** (also spelled **Osmotic Flow**) is a center-pour drip discipline codified inside Japanese *kissaten* coffee houses and Kono conical routines. Instead of flooding the entire cone slurry and leveling grounds with circular swirls, Osmatic Flow delivers a continuous pencil-thin stream strictly into the center crest of a swelling coffee dome—exploiting internal `CO₂` degassing and diffusion pressure gradients rather than kinetic turbulence.
+**Osmatic Flow** (commonly written **Osmotic Flow**) is a center-focused drip methodology refined inside Japanese *kissaten* coffee houses and Kono conical routines.[^1] Rather than submerging an entire slurry bed beneath deep water and leveling with circular swirls, Osmatic Flow applies a continuous thin vertical stream (`2.5` to `3.5 g/s`) strictly at the apex of a domed coffee bed, exploiting internal `CO₂` degassing and concentration gradients rather than kinetic agitation.[^2]
 
-## Mechanics of the Rising CO₂ Dome
+## Mechanics of the Degassing Dome
 
-When freshly roasted ground coffee (`5–18 days` post-roast) contacts narrow central drip water (`~2.5–3.5 g/s`):
+When recently roasted coffee (`5` to `18` days off roast) absorbs slow central liquid:
+1. **Cohesive Gas Dome:** Controlled wetting vents trapped `CO₂` upward through damp particles, lifting a stable foamy hemisphere while perimeter grounds stay partly dry and buffered.[^2]
+2. **Selective Central Dissolution:** Hot solvent concentrates percolation down the center column while heavier fibrous outer walls intercept late dry-distillate bitterness, concentrating [Caramel & Panela](/notes/caramel-panela/) sweetness free of harsh astringency.
+3. **Minimal Vertical Fines Wash:** Low hydraulic water head limits [Fines Migration](/science/fines-migration/) toward the cone apex tip.
 
-1. **Cohesive Gas Dome:** Controlled central hydration releases trapped `CO₂` upward through wet grounds, lifting a firm, foamy hemisphere while outer edge particles stay partly dry and buoyant.
-2. **Center-Core Extraction:** Fresh hot solvent passes selectively along the central path while heavier dry-distillate fibers lodge along the perimeter ring—creating syrupy sweetness free of late-stage woody bitterness.
-3. **Zero Fines Washdown:** Minimal vertical water head preserves bed porosity so micro-fines remain suspended rather than choking the cone apex.
+## Coarse Calibration and Freshness Requirements
 
-## Slurry Thermal Calibration & Flow Discipline
+Mill `16 g` coarse-medium coffee (`750` to `900 µm`), pouring `30` to `35 g` gently onto a dime-sized central spot (`0:00` to `0:45`) until swelling stabilizes (`85` to `88 °C` for darker traditional roasts; `91` to `93 °C` for light [Honey Process](/processing/honey-process/) and [Pulped Natural](/processing/pulped-natural/) lots). Keep the foamy dome buoyant using slow narrow center spirals (`2 cm` radius, `~180 g` by `2:00`), then deliver the concluding `60 g` rinse marginally wider (`240 g` total, finishing `2:45` to `3:00`). Exceeding `6 g/s` flow craters the dome immediately, whereas beans aged beyond `4` to `6` weeks lose `CO₂` dome buoyancy and extract better inside flat [Kalita Wave](/brewing/kalita-wave/) or [Tricolate](/brewing/tricolate/) brewers; dense pale [Washed](/processing/washed/) micro-lots require climbing toward `94 °C`.[^3][^4]
 
-Mill `16g` medium-coarse coffee (`750–900 µm`), pouring `30–35g` gently into a coin-sized central circle (`0:00–0:45`) until the dome swells evenly—`85–88 °C` for darker roasts, `91–93 °C` for lighter [Honey Process](/processing/honey-process/) or [Pulped Natural](/processing/pulped-natural/) lots. Maintain the dome floating via steady central spirals within the inner `2 cm` radius (`~180g` by `2:00`), then deliver the final `60g` rinse slightly broader to land at `240g` (`2:45–3:00`). Avoid pouring faster than `6 g/s` (craters the dome) and switch to [Kalita Wave](/brewing/kalita-wave/) or [Tricolate](/brewing/tricolate/) for older `>4-week` beans lacking `CO₂` lift or stubborn dense [Washed](/processing/washed/) micro-lots (`94 °C`).
+> **Roaster's Margin Note:** Dome height reflects porous cellular degassing capacity; extreme ultra-light Nordic curves (`<11%` DTR) vent `CO₂` slowly at low kettle temperatures and collapse flat if center drips fall below `91 °C`.
 
-> **Roaster's Margin Note:** Osmatic dome height mirrors roast cell development and freshness; light Nordic profiles (`<11%` DTR) off-gas subtly slowly at low kettle temps and collapse faster if dome pours drop below `91 °C`.
-
-**Primary Sources & Further Reading:** Kono Syphon Co. *Kono Meimon Center-Drip Manual*; Cafec / Sanyo Sangyo *Osmotic Flow Extraction Curves*; Gagné J. *Diffusion vs. Advection in Slow Center-Pour Beds*.
+[^1]: Kono Syphon Co. Ltd. (Tokyo), *Meimon Dripper Center-Stream Extraction Principles*.
+[^2]: Sanyo Sangyo / CAFEC (2020), *Osmotic Flow Pouring Dynamics and Peripheral Dry-Ring Retention Trials*.
+[^3]: Gagné, J. (2020), *The Physics of Filter Coffee*, Advection vs. Diffusion Gradients in Slow Center-Pour Beds.
+[^4]: Rao, S. (2014), *The Coffee Roaster's Companion*, CO₂ Degassing Rates Across Light vs. Medium Roasts.

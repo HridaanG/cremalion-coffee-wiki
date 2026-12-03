@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "entryCount": 70,
+  "entryCount": 78,
   "entries": [
     {
       "slug": "brewing/aeropress",
@@ -451,7 +451,7 @@
     {
       "slug": "brewing/tricolate",
       "title": "Tricolate",
-      "description": "Flat-bottom zero-bypass cylindrical brewer unlocking 23–25% sweet extraction yields for ultralight Nordic coffees.",
+      "description": "Flat-bottom zero-bypass cylindrical brewer achieving 23% to 25% sweet extraction yields for ultralight Nordic coffees.",
       "category": "brewing",
       "roast_tier": "Nordic",
       "roast_points": 85,
@@ -551,6 +551,247 @@
         "brewing-science",
         "classic-varietal-brewer"
       ]
+    },
+    {
+      "slug": "notes/bergamot",
+      "title": "Bergamot",
+      "description": "Citrus and tea-like terpene note anchored by linalool and linalyl acetate in high-altitude washed Coffea arabica.",
+      "category": "notes",
+      "roast_tier": "Ultralight",
+      "roast_points": 100,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-03 06:26:09",
+      "tags": [
+        "citrus",
+        "sensory-lexicon",
+        "terpenes",
+        "washed"
+      ],
+      "aliases": [
+        "Bergamot",
+        "Citrus Bergamot",
+        "Earl Grey",
+        "Linalool Citrus"
+      ],
+      "specs": {
+        "Cultivar Anchors": "Geisha, Wush Wush, Ethiopian heirloom",
+        "Optimal Brew Window": "93 to 96 C, 20 to 35 ppm KH alkalinity",
+        "Primary Compounds": "Linalool, linalyl acetate, limonene",
+        "Sensory Interface": "SCA Citrus / Floral overlap (Citrus bergamia rind)"
+      },
+      "prompts": []
+    },
+    {
+      "slug": "notes/blackcurrant-cassis",
+      "title": "Blackcurrant & Cassis",
+      "description": "Assertive dark-berry aromatic and juicy tartness driven by sulfanyl thiols and ester synergy in East African washed lots.",
+      "category": "notes",
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-03 06:26:09",
+      "tags": [
+        "berry",
+        "kenya",
+        "sensory-lexicon",
+        "thiols"
+      ],
+      "aliases": [
+        "Black Currant",
+        "Blackcurrant",
+        "Cassis",
+        "Ribena Note"
+      ],
+      "specs": {
+        "Cultivar Anchors": "SL28, SL34",
+        "Olfactory Threshold": "Sub-nanogram per liter (ng/L) in air",
+        "Optimal Brew Window": "95 to 98 C, 40 to 50 ppm KH buffer",
+        "Primary Compounds": "4-MMP volatile thiols, ethyl hexanoate, phosphate salts"
+      },
+      "prompts": []
+    },
+    {
+      "slug": "notes/caramel-panela",
+      "title": "Caramel & Panela",
+      "description": "Non-volatile and heterocyclic sweetness built through controlled sucrose caramelization and Maillard furanone formation.",
+      "category": "notes",
+      "roast_tier": "City",
+      "roast_points": 60,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-03 06:26:09",
+      "tags": [
+        "caramelization",
+        "maillard",
+        "sensory-lexicon",
+        "sweetness"
+      ],
+      "aliases": [
+        "Brown Sugar",
+        "Butterscotch",
+        "Cane Sugar",
+        "Caramel",
+        "Panela"
+      ],
+      "specs": {
+        "Cultivar Anchors": "Bourbon, Caturra, Catuai",
+        "Optimal Brew Window": "92 to 94 C, 50 to 70 ppm GH",
+        "Primary Compounds": "Furaneol, maltol, HMF, polymeric melanoidins",
+        "Thermal Window": "145 to 198 C Maillard and caramelization cascade"
+      },
+      "prompts": []
+    },
+    {
+      "slug": "notes/fermenty-vinous",
+      "title": "Fermenty & Vinous",
+      "description": "Wine-like ester complexity produced by controlled anaerobic, carbonic, or yeast-assisted mucilage metabolism.",
+      "category": "notes",
+      "roast_tier": "City",
+      "roast_points": 60,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-03 06:26:09",
+      "tags": [
+        "esters",
+        "fermentation",
+        "sensory-lexicon"
+      ],
+      "aliases": [
+        "Boozy Fruit",
+        "Estery",
+        "Fermenty",
+        "Vinous",
+        "Winey"
+      ],
+      "specs": {
+        "Mill Control Cutoff": "Tank temp <26 C; stop above pH 3.8",
+        "Optimal Brew Window": "89 to 92 C, fast 2:15 to 2:30 drawdown",
+        "Primary Compounds": "Ethyl acetate, isoamyl acetate, lactic & acetic acids",
+        "Processing Drivers": "Carbonic maceration, Anaerobic fermentation, Natural"
+      },
+      "prompts": []
+    },
+    {
+      "slug": "notes/jasmine-floral",
+      "title": "Jasmine & White Floral",
+      "description": "High-potency floral cup attribute driven by free monoterpene alcohols and benzyl esters in shade-ripened Arabica.",
+      "category": "notes",
+      "roast_tier": "Ultralight",
+      "roast_points": 100,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-03 06:26:09",
+      "tags": [
+        "floral",
+        "sensory-lexicon",
+        "terpenes"
+      ],
+      "aliases": [
+        "Honeysuckle",
+        "Jasmine",
+        "Jasmine Floral",
+        "Orange Blossom",
+        "White Floral"
+      ],
+      "specs": {
+        "Detection Potency": "Parts-per-billion (ug/L) aqueous threshold",
+        "Optimal Brew Window": "94 to 96 C, 1:16 to 1:17 filter ratio",
+        "Primary Compounds": "Linalool, geraniol, benzyl acetate",
+        "Thermal Ceiling": "Degrades sharply past 215 C bean temp"
+      },
+      "prompts": []
+    },
+    {
+      "slug": "notes/phenolic-defect",
+      "title": "Phenolic & Smoky Defect",
+      "description": "Medicinal, harsh smoky, or Rioy iodized taint resulting from fungal green damage, hull pyrolysis, or wet-milling contamination.",
+      "category": "notes",
+      "roast_tier": "Coal",
+      "roast_points": 10,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-03 06:26:09",
+      "tags": [
+        "defects",
+        "phenols",
+        "quality-control",
+        "sensory-lexicon"
+      ],
+      "aliases": [
+        "Guaiacol",
+        "Medicinal Taint",
+        "Phenolic",
+        "Rioy",
+        "Smoky Defect"
+      ],
+      "specs": {
+        "Mitigation Targets": "Dry parchment rapidly to 0.50 to 0.57 aw",
+        "Primary Causes": "Water activity >0.65 aw spoilage or severe scorching",
+        "Primary Compounds": "Guaiacol, 4-ethylphenol, 2,4,6-TCA traces, 4-vinylguaiacol",
+        "Screening Method": "UV defect sorting, cupping rejection, Aw testing"
+      },
+      "prompts": []
+    },
+    {
+      "slug": "notes/phosphoric-brightness",
+      "title": "Phosphoric Brightness",
+      "description": "Effervescent, tongue-tingling mineral acidity characteristic of volcanic Kenyan cultivars grown on phosphorus-dense soils.",
+      "category": "notes",
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-03 06:26:09",
+      "tags": [
+        "acidity",
+        "kenya",
+        "phosphoric",
+        "sensory-lexicon"
+      ],
+      "aliases": [
+        "Phosphoric Acidity",
+        "Phosphoric Brightness",
+        "Sparkling Acidity"
+      ],
+      "specs": {
+        "Cultivar Anchors": "SL28, SL34",
+        "Ionization (pKa)": "2.15, 7.20, 12.35 (triprotic phosphate series)",
+        "Optimal Buffer": "35 to 50 ppm KH alkalinity",
+        "Primary Species": "Inorganic phosphate (H2PO4-), citric and malic acids"
+      },
+      "prompts": []
+    },
+    {
+      "slug": "notes/stone-fruit",
+      "title": "Stone Fruit (Peach & Apricot)",
+      "description": "Sweet drupe fruit attribute shaped by gamma- and delta-lactones, benzaldehyde, and terpene glycoside hydrolysis.",
+      "category": "notes",
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-03 06:26:09",
+      "tags": [
+        "lactones",
+        "sensory-lexicon",
+        "stone-fruit"
+      ],
+      "aliases": [
+        "Apricot",
+        "Gamma-Decalactone",
+        "Nectarine",
+        "Stone Fruit",
+        "White Peach"
+      ],
+      "specs": {
+        "Cultivar Anchors": "Sidra, Pink Bourbon, Bourbon",
+        "Optimal Brew Window": "91 to 94 C, 1:16 to 1:16.5 filter ratio",
+        "Primary Compounds": "Gamma-decalactone, delta-decalactone, benzaldehyde",
+        "Processing Drivers": "Honey process, Thermal shock, Washed"
+      },
+      "prompts": []
     },
     {
       "slug": "origins/boquete",
@@ -1194,7 +1435,7 @@
     {
       "slug": "roasters/sample-featured-roaster",
       "title": "Sample Featured Roaster",
-      "description": "CRT Roastery Spotlight — High-agtron Nordic micro-lot specialists profiling rare cultivars and thermal-shock fermentations.",
+      "description": "Roastery Specimen Template: high-agtron Nordic micro-lot profiles covering rare cultivars and thermal-shock fermentations.",
       "category": "roasters",
       "roast_tier": "Nordic",
       "roast_points": 85,
@@ -1655,7 +1896,7 @@
     {
       "slug": "science/water-alkalinity",
       "title": "Water Alkalinity",
-      "description": "Carbonate buffer (KH) vs total hardness (GH)—the invisible 98.5% ingredient governing coffee acidity and sweetness.",
+      "description": "Carbonate buffer (KH) vs. general hardness (GH): the mineral chemistry governing coffee acidity and sweetness.",
       "category": "science",
       "roast_tier": "City",
       "roast_points": 60,
@@ -1689,7 +1930,7 @@
     {
       "slug": "varietals/arabica",
       "title": "Arabica",
-      "description": "Coffea arabica — the tetraploid botanical species forming the commercial and specialty foundation of coffee cultivation.",
+      "description": "Coffea arabica: the allotetraploid botanical species forming the commercial and specialty foundation of coffee cultivation.",
       "category": "varietals",
       "roast_tier": "Coal",
       "roast_points": 10,

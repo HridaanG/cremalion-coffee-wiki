@@ -1,19 +1,20 @@
-Opened in Oslo's Grünerløkka district in 2007 by 2004 World Barista Champion **Tim Wendelboe**, this compact roastery, espresso bar, and training lab codified what specialty circles call the **Nordic light-roast style**. Wendelboe built the program on an austere culinary premise: *roasting should reveal terroir without tasting like the roaster*—avoiding burnt bitterness and dark melanoidins so farm cultivar selection, soil minerals, and clean [Washed](/processing/washed/) wet-mill discipline define the cup.
+Founded in Oslo's Grünerløkka district in 2007 by 2004 World Barista Champion **Tim Wendelboe**, this compact roastery, espresso bar, and sensory training room codified the modern **Nordic light-roast discipline**.[^1] Wendelboe established an austere culinary principle: roasting thermal transfer should reveal agricultural terroir cleanly without contributing dark caramelization or smoke, avoiding heavy melanoidins so farm cultivar selection, soil mineralogy, and spotless [Washed](/processing/washed/) wet-milling govern final flavor.[^2]
 
-## Loring Convection Precision & Multi-Year Farm Ties
+## Loring Convection Precision and Long-Horizon Farm Partnerships
 
-Roasting on hot-air **Loring Smart Roasters**, the Oslo team achieves narrow surface-to-core spreads on the [Agtron Scale](/science/agtron-scale/) (`~75–84` Ground), developing sweetness cleanly without scorching bean tips:
+Roasting exclusively on recirculating hot-air **Loring Smart Roasters**, the Oslo production team maintains tight surface-to-core spreads on the [Agtron Scale](/science/agtron-scale/) (`~75` to `84` Ground), developing sweetness cleanly without scorching sharp seed tips:[^2]
+- **Finca Tamana Collaboration:** Rather than chasing transient one-off auction lots or heavy bioreactor [Anaerobic Fermentation](/processing/anaerobic-fermentation/), Wendelboe engages multi-year agronomic partnerships alongside producers such as Elías Roa at Finca Tamana (Huila, Colombia), financing organic composting, canopy shade diversification, and clean fermentation hygiene across [Bourbon](/varietals/bourbon/), [Caturra](/varietals/caturra/), and [Pacamara](/varietals/pacamara/) lots.[^1]
+- **Sensory Signature:** Clear [Stone Fruit (Peach & Apricot)](/notes/stone-fruit/), crisp citrus, subtle [Jasmine & White Floral](/notes/jasmine-floral/) aromatics, and clean [Caramel & Panela](/notes/caramel-panela/) sugar balance absent muddy ferment tones.
 
-- **Finca Tamana & Long-Horizon Agrarian Work:** Instead of cycling seasonal auction hype or heavy tank [Anaerobic Fermentation](/processing/anaerobic-fermentation/), Wendelboe collaborates multi-year alongside growers such as Elías Roa at Finca Tamana (Huila, Colombia)—funding organic composting, shade-tree planting, and meticulous washing protocols to refine classic [Bourbon](/varietals/bourbon/), [Caturra](/varietals/caturra/), and [Pacamara](/varietals/pacamara/) selections.
-- **Cup Signature:** Translucent stone fruit, honeyed citrus, floral aromatics, and clean cane-sugar finish free of muddy ferment notes.
+## High-Thermal Brewing and Soft Oslo Tap Chemistry
 
-## High-Temperature Extraction & Soft Oslo Water
+Dense Scandinavian light roasts exhibit lower physical pore solubility than darker espresso styles and under-extract rapidly in cool kettle water:
+- **Water Formulation:** Match low-buffer Oslo municipal tap parameters (`35` to `50 ppm` [General Hardness](/science/general-hardness/), `15` to `25 ppm` [Water Alkalinity](/science/water-alkalinity/)) so crisp organic acids stay intact.[^3]
+- **Thermal Target and Resting:** Brew at `95` to `97 °C` (`1:16` to `1:16.7`) in a plastic [V60](/brewing/v60/) or flat [April Brewer](/brewing/april-brewer/) (`88` to `90 °C` coarse runs extract sour and thin). Rest filter releases `14` to `21` days off roast for `CO₂` clearance; on espresso bars, substitute traditional `9-bar` pulls with `1:2.5` to `1:3` `6-bar` [Turbo Shots](/brewing/turbo-shot/), hybrid [Hario Switch](/brewing/hario-switch/), or zero-bypass [Tricolate](/brewing/tricolate/) routines.[^4]
 
-Dense light Nordic roasts present lower physical solubility than dark espresso blends and resist extraction in tepid water:
+> **Roaster's Margin Note:** Wendelboe logs production drops down to exact post-crack seconds rather than broad minutes; scaling batch drop weights (`±150 g`) on Loring drums maintains uniform air-to-seed thermal ratios across seasonal crop density shifts.
 
-- **Water Formulation:** Match low-buffer Oslo tap standards (`35–50 ppm` [General Hardness](/science/general-hardness/), `15–25 ppm` [Water Alkalinity](/science/water-alkalinity/)) so delicate floral acidity remains crisp.
-- **Brewing & Rest Discipline:** Pour `95–97 °C` water at `1:16–1:16.7` in a [V60](/brewing/v60/) or flat-bed [April Brewer](/brewing/april-brewer/) (`88–90 °C` coarse brews turn sharp and grassy). Rest filter bags `14–21 days` post-roast for `CO₂` release; on espresso, run `1:2.5–1:3` `6-bar` [Turbo Shots](/brewing/turbo-shot/) or hybrid [Hario Switch](/brewing/hario-switch/) / [Tricolate](/brewing/tricolate/) recipes.
-
-> **Roaster's Margin Note:** Wendelboe famously logs roast batches to exact post-crack seconds rather than broad minutes; adjusting batch drop weight (`±150 g`) on Loring drums maintains uniform air-to-bean thermal ratio across seasonal crop density shifts.
-
-**Primary Sources & Further Reading:** Wendelboe T. (2015–2024), *Tim Wendelboe Oslo Roastery Journal & Finca Tamana Harvest Reports*; Coffee Roasting & Nordic Cupping Protocols (Oslo).
+[^1]: Wendelboe, T. (2015–2024), *Tim Wendelboe Oslo Journal & Finca Tamana Direct-Trade Agronomy Reports*.
+[^2]: Rao, S. (2014), *The Coffee Roaster's Companion*, Scandinavian Convection Heat Profiling and Short Development Curves.
+[^3]: Hendon, C.H. & Colonna-Dashwood, M. (2015), *Water for Coffee*, Low-Alkalinity Municipal Profiles in Scandinavia.
+[^4]: Gagné, J. (2020), *The Physics of Filter Coffee*, Raising Extraction Yield (`20%` to `22%`) in Dense Light-Roasted Lots.

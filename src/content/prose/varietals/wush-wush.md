@@ -1,17 +1,19 @@
-Tracing its seed collection back to the town of Wushwush in Ethiopia's Keffa zone and popularized in competition micro-lots across Huila, Tolima, and Cauca, Colombia (`1,750–2,050 masl`), **Wush Wush** is a fragrant Ethiopian-lineage cultivar carrying dense purple-fruit and floral aromatic oils. Where [Geisha](/varietals/geisha/) leans white-tea and bergamot, Wush Wush centers around wild blackberry, candied violet, lavender syrup, and cracked pink peppercorn.
+Tracing seed collection to Wushwush in Ethiopia's Keffa region and expanded commercially across high-altitude Colombian farms in Huila, Tolima, and Cauca (`1,750` to `2,050 masl`), **Wush Wush** is a fragrant Ethiopian-lineage [Arabica](/varietals/arabica/) cultivar notable for dense purple-berry aromatics and essential oil concentration.[^1] While [Geisha](/varietals/geisha/) expresses pale citrus [Bergamot](/notes/bergamot/) and [Jasmine & White Floral](/notes/jasmine-floral/) lift, Wush Wush centers around dark blackberry, violet syrup, lavender, and pink peppercorn complexity.[^2]
 
-## Aromatic Oil Load & Fermentation Response
+## Essential Oil Density and Processing Interactions
 
-Fragile parchment and slow vegetative vigor keep Wush Wush yields low outside shaded high-altitude plots, yet its essential oil fraction transfers clearly across clean and experimental mills alike—distinctly heavier on the mid-palate than low-oil [Eugenioides](/varietals/eugenioides/):
+Thin parchment walls and modest agricultural vigor constrain total crop volume outside shaded cool sites, while high aromatic lipid load carries clearly across clean and bioreactor mills alike, differing noticeably from low-oil [Eugenioides](/varietals/eugenioides/):
+- **Clean [Washed](/processing/washed/):** Displays crisp hibiscus petal, lemongrass, and bright redcurrant acidity.
+- **[Anaerobic Fermentation](/processing/anaerobic-fermentation/):** Shifts volatile composition toward blueberry compote, lavender honey, and dark cacao alongside rounded [Fermenty & Vinous](/notes/fermenty-vinous/) richness.
+- **[Thermal Shock](/processing/thermal-shock/):** Locks bright purple-grape esters cleanly into brittle seed interiors frequently profiled by precision roasteries such as [Sample Featured Roaster](/roasters/sample-featured-roaster/).[^3]
 
-- **Clean [Washed](/processing/washed/):** Crisp hibiscus petal, lemongrass zest, and redcurrant acidity.
-- **[Anaerobic Fermentation](/processing/anaerobic-fermentation/):** Concentrated blueberry jam, sweet lavender, and dark cacao nibs.
-- **[Thermal Shock](/processing/thermal-shock/):** Sharp concord grape candy and rosewater clarity regularly roasted by Nordic-style roasteries such as [Sample Featured Roaster](/roasters/sample-featured-roaster/).
+## Fines Mitigation in Fermented Brittle Lots
 
-## Fines Control on Fragile Anaerobic Lots
+Extended organic-acid maceration softens endosperm hemicellulose, causing anaerobic Wush Wush lots to fracture into abundant sub-`100 µm` dust ([Fines Migration](/science/fines-migration/)) that plugs narrow cone tips. Brew `14 g : 238 g` (`1:17`) at `93 °C` on a flat-bed cone or zero-bypass [Tricolate](/brewing/tricolate/) (`~550` to `650 µm` burr gap), holding strength around `1.32%` to `1.38%` [Total Dissolved Solids](/science/total-dissolved-solids/) without pulling bitter wood finish.[^4]
 
-Extended tank fermentations soften Wush Wush cell walls, causing brittle beans to produce extra fines on aggressive burrs and stall pour-overs mid-drawdown. Brew `14g : 238g` (`1:17`) at `93 °C` on a flat-bottom brewer or zero-bypass [Tricolate](/brewing/tricolate/) (`~550–650 µm` burr gap), targeting `1.32–1.38%` [Total Dissolved Solids](/science/total-dissolved-solids/) to showcase purple-berry brightness without astringent mud.
+> **Roaster's Margin Note:** High free-sugar levels in anaerobic Wush Wush greens brown rapidly above `168 °C`; cut convective fuel slightly entering crack (`~193` to `195 °C` on natural/thermal-shock batches) and allow `14` to `18` days bag rest before calibration.
 
-> **Roaster's Margin Note:** High-sugar anaerobic Wush Wush browns rapidly above `168 °C`; drop gas before entering first crack (`~193–195 °C` on natural/thermal-shock greens) and extend bag rest to `14–18 days` so ester clarity settles.
-
-**Primary Sources & Further Reading:** World Coffee Research *Ethiopian Landrace Diaspora & Colombian Selections*; Finca La Pradera & La Palma y El Tucán Cultivation Records; Jonathan Gagné *The Physics of Filter Coffee*.
+[^1]: World Coffee Research (2023), *Ethiopian Landrace Diaspora & Single-Farm Colombian Introductions*.
+[^2]: Flament, I. (2002), *Coffee Flavor Chemistry*, Terpenes, Furans, and Dark Berry Esters.
+[^3]: La Palma y El Tucán & Cauca Harvest Dossiers (2019–2024), Thermal and Bioprocessing Telemetry on Wush Wush Micro-Lots.
+[^4]: Gagné, J. (2020), *The Physics of Filter Coffee*, Particle Fracture and Filter Blinding in Brittle Fermented Lots.

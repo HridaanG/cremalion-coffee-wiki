@@ -40,12 +40,13 @@ Every page should look and feel like an inked botanical & roastery archive print
 - **ZERO** floating boxes obstructing the center of `/play/`'s roastery artwork—80%+ of `/play` stays open to the pixel scene, with a low-profile **Roaster's Cupping Console** docked along the lower third.
 
 ## 5. Editorial & Content Rules (`src/content/prose/`)
-- **Tone:** Opinionated, empirical roastery and green-buyer field manual—zero encyclopedic fluff.
-- **Banned LLM Filler Words:** Never use *renowned*, *exquisite*, *testament*, *elevate*, *elevating*, *delve*, *in the world of*, *celebrated*, *legendary*, *unmatched*, *unrivaled*, *culinary masterpiece*, *symphony*, *tapestry*, or *undisputed*.
-- **Structural Variety:** Tailor section `##` headings to the subject matter of each entry—never repeat boilerplate headings across articles.
-- **Empirical Precision:** Cite concrete physical values (°C, microns, ppm GH/KH, extraction yield %, TDS %, `aw`, masl altitude, chromosome count, fermentation pH, DTR %).
+- **Tone:** Dry, empirical third-person prose modeled on Wikipedia Featured Articles, World Coffee Research monographs, and the *Journal of Agricultural and Food Chemistry*. Zero conversational filler or promotional adjectives.
+- **Zero Em Dashes:** Never use em dashes (`—`) or double hyphens (`--`) anywhere in article prose. Use commas, parentheses, semicolons, or separate sentences instead.
+- **Banned LLM Filler Words & Clichés:** Never use *renowned*, *exquisite*, *testament*, *elevate*, *elevating*, *delve*, *unlock*, *landscape*, *beacon*, *in the world of*, *celebrated*, *legendary*, *prized*, *vibrant*, *unmatched*, *unrivaled*, *culinary masterpiece*, *symphony*, *tapestry*, *undisputed*, *"not just X, it is Y"*, *"whether you are a... or a..."*, or decorative three-adjective lists.
+- **Structural Variety:** Tailor section `##` headings to the subject matter of each entry rather than repeating generic headings across articles.
+- **Empirical Precision:** Cite concrete physical values (°C, microns, ppm GH/KH or mg/L, extraction yield %, TDS %, `aw`, masl altitude, chromosome count, fermentation pH, DTR %).
 - **Required Modules per Entry:**
-  1. One sharp `> **Roaster's Margin Note:** ...` callout block.
-  2. One `**Primary Sources & Further Reading:**` line citing authentic institutions or texts (e.g., World Coffee Research, SCA, Barista Hustle, *Water for Coffee*, *The Physics of Filter Coffee*, *The Coffee Roaster's Companion*, Cenicafe, CCRI India).
-  3. 2–4 contextual internal Markdown links `[Title](/category/slug/)` so the cross-reference graph stays densely linked.
+  1. One empirical `> **Roaster's Margin Note:** ...` callout block.
+  2. `3` to `6` inline Markdown footnotes (`[^1]`, `[^2]`) backed by bibliographic definitions rendering into `<ol class="wiki-references">` (World Coffee Research, SCA *Sensory Lexicon* & *Flavor Wheel*, Flament *Coffee Flavor Chemistry*, Hendon & Colonna-Dashwood *Water for Coffee*, Rao *The Coffee Roaster's Companion*, Gagné *The Physics of Filter Coffee*, Cenicafé, CCRI India).
+  3. 3 to 6 contextual internal Markdown links `[Title](/category/slug/)` tying varietals, volatile chemistry, processing methods, origins, equipment, and cupping notes into a bidirectional graph.
 - **Spoiler Isolation:** `roast_tier`, `roast_points`, and `game_prompts` stay strictly inside `src/data/wiki.db` and `src/data/cremalion-pool.json`. Never print Cremalion tiers or point values in wiki articles.

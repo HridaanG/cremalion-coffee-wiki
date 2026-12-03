@@ -1,7 +1,7 @@
 ---
 import backlinksMap from '../data/backlinks.json';
 import catalogMap from '../data/catalog.json';
-import { CATEGORY_META, type WikiCategory } from '../lib/coffeeMeta';
+import { type WikiCategory } from '../lib/coffeeMeta';
 import { withBase } from '../lib/url';
 
 interface BacklinkEntry {
@@ -24,6 +24,21 @@ const backlinks: BacklinkEntry[] =
 	(backlinksMap as Record<string, BacklinkEntry[]>)[normalizedSlug] || [];
 const catalogLookup = catalogMap as Record<string, string>;
 const currentCode = catalogLookup[normalizedSlug] || 'RECORD';
+
+const BACKLINK_GROUPS: Array<{ category: WikiCategory; heading: string }> = [
+	{ category: 'varietals', heading: 'Associated Varietals & Cultivars' },
+	{ category: 'science', heading: 'Chemical Compounds & Extraction Science' },
+	{ category: 'processing', heading: 'Processing & Fermentation Mechanisms' },
+	{ category: 'origins', heading: 'Origins & Terroir' },
+	{ category: 'notes', heading: 'Sensory & Cupping Notes' },
+	{ category: 'brewing', heading: 'Brewing & Equipment' },
+	{ category: 'roasters', heading: 'Independent Roasters' },
+];
+
+const groupedBacklinks = BACKLINK_GROUPS.map((group) => ({
+	...group,
+	items: backlinks.filter((item) => item.category === group.category),
+})).filter((group) => group.items.length > 0);
 
 const currentData = entry.data;
 const specsLines = currentData.specs
@@ -65,27 +80,32 @@ const mailtoHref = `mailto:compendium@cremalion.coffee?subject=${encodeURICompon
 			</button>
 		</div>
 
-		{backlinks.length > 0 ? (
-			<ul class="backlinks-list">
-				{backlinks.map((item) => {
-					const catLabel =
-						item.category && CATEGORY_META[item.category as WikiCategory]
-							? CATEGORY_META[item.category as WikiCategory].shortLabel
-							: 'ENTRY';
-					const code = item.catalog_code || catalogLookup[item.slug] || 'REF';
-					return (
-						<li class="backlinks-item">
-							<a href={withBase(item.url)}>
-								<span class="backlinks-item__left">
-									<span class="backlinks-code">[{code}]</span>
-									<span>{item.title}</span>
-								</span>
-								<span class="backlinks-cat">{catLabel}</span>
-							</a>
-						</li>
-					);
-				})}
-			</ul>
+		{groupedBacklinks.length > 0 ? (
+			<div class="backlinks-groups">
+				{groupedBacklinks.map((group) => (
+					<div class="backlinks-group">
+						<div class="backlinks-group__head">
+							<h3 class="backlinks-group__title">{group.heading}</h3>
+							<span class="backlinks-group__count">[{group.items.length}]</span>
+						</div>
+						<ul class="backlinks-list">
+							{group.items.map((item) => {
+								const code = item.catalog_code || catalogLookup[item.slug] || 'REF';
+								return (
+									<li class="backlinks-item">
+										<a href={withBase(item.url)}>
+											<span class="backlinks-item__left">
+												<span class="backlinks-code">[{code}]</span>
+												<span>{item.title}</span>
+											</span>
+										</a>
+									</li>
+								);
+							})}
+						</ul>
+					</div>
+				))}
+			</div>
 		) : (
 			<p class="backlinks-empty">
 				No other archive entries cite <code>[{currentCode}]</code> yet. Reference{' '}

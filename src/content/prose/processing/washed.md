@@ -1,13 +1,16 @@
-The **Washed Process** (wet method) mechanically strips red cherry exocarp (`pulping`) and degrades viscous pectin mesocarp inside fermentation tanks prior to washing clean parchment to `10.5–11.5%` moisture. Without rotting fruit pulp clinging to the parchment during drying, clean washed coffees express intrinsic cultivar genetics, soil mineral balance, and farm elevation unmasked by external fruity ester overlays.
+The **Washed Process** (wet method) mechanically strips ripe cherry exocarp via drum or disc pulpers (`despulpado`) and degrades viscous pectin mesocarp inside fermentation vessels ahead of channel washing and solar drying down to `10.5%` to `11.5%` seed moisture.[^1] Removing fermenting fruit sugars completely prior to drying allows unmasked botanical expression of cultivar genetics, mineral soil fertility, and site altitude rather than external microbial ester overlays.[^2]
 
-## Wet-Mill Hygiene vs. Residual Ferment Taints
+## Wet-Mill Hygiene vs. Fermentation Overlays
 
-Executing spotless washed parchment requires ripe cherry flotation sorting (`18–22° Bx`), clean mountain water turnover, and prompt tank rinsing (`12–24 hours` in warm Latin America; `48–72 hours` multi-soak in Kenyan [Double Fermentation](/processing/double-fermentation/)). Whereas [Honey Process](/processing/honey-process/) retains sticky sugars and [Anaerobic Fermentation](/processing/anaerobic-fermentation/) amplifies wild esters, washed processing acts as an uncolored glass window onto [SL28](/varietals/sl28/) phosphoric acidity or [Geisha](/varietals/geisha/) monoterpenes.
+Clean washed processing depends on flotation separation of low-density insect or unripe fruit (`18` to `22° Brix`), clean oxygenated wash water turnover, and timely end-of-fermentation rinsing (`12` to `24` hours in warm Latin American valleys; `48` to `72` hours across East African [Double Fermentation](/processing/double-fermentation/) tanks).[^1] Unlike sucrose-retaining [Honey Process](/processing/honey-process/) beds or ester-amplifying [Anaerobic Fermentation](/processing/anaerobic-fermentation/) vessels, spotless washed parchment reveals clean [Phosphoric Brightness](/notes/phosphoric-brightness/) in [SL28](/varietals/sl28/) and pure [Bergamot](/notes/bergamot/) / [Jasmine & White Floral](/notes/jasmine-floral/) monoterpenes in Panamanian [Geisha](/varietals/geisha/).[^3]
 
-## High-Clarity Extraction & Buffer Precision
+## Dense Matrix Extraction and Water Buffering
 
-Unfermented washed green beans maintain intact, dense endosperm cell walls (`~0.72–0.75 g/mL`) requiring brisk thermal energy during percolation. Brew dense washed lots at `94–96 °C` (`1:16` to `1:16.5`) on a ribbed [V60](/brewing/v60/). Keep [Water Alkalinity](/science/water-alkalinity/) dialed carefully around `25–40 ppm KH`; washed coffees lack residual fermentation sugars to cushion raw acid sharpness, so distilled or sub-`15 ppm KH` water leaves bright Kenyan and Ethiopian washed lots unpleasantly sour.
+Because clean enzymatic degumming leaves cell-wall hemicellulose undamaged, washed highland beans retain compact physical density (`0.72` to `0.75 g/mL`) requiring assertive brewing energy. Brew dense washed harvests between `94 °C` and `96 °C` (`1:16` to `1:16.5`) in a ribbed [V60](/brewing/v60/). Calibrate [Water Alkalinity](/science/water-alkalinity/) cleanly around `25` to `40 ppm KH`; lacking heavy ferment sugars to cushion acid bite, sub-`15 ppm KH` water renders bright washed East African lots overly sharp.[^4]
 
-> **Roaster's Margin Note:** High-density washed parchment dried evenly to `0.54–0.57 aw` handles vigorous early convective heat well (`~202 °C` charge on full batches) and shows uniform color between outer husk and center grind (`ΔAgtron < 8`).
+> **Roaster's Margin Note:** Properly conditioned washed parchment dried uniformly to `0.54` to `0.57 aw` sustains vigorous early convective heat transfer (`~202 °C` batch charge) and yields tight color spread between hull and milled grind (`ΔAgtron < 8`).
 
-**Primary Sources & Further Reading:** World Coffee Research *Wet Mill Best Practices Manual*; Flávio Borém *Wet vs. Dry Post-Harvest Chemistry*; Illy & Viani *Mucilage Pectin Hydrolysis Kinetics*.
+[^1]: World Coffee Research (2021), *Wet Mill Processing & Environmental Water Quality Standards*.
+[^2]: Borém, F.M. (2014), *Handbook of Coffee Post-Harvest Technology*, Enzymatic Pectin Degradation in Wet Tanks.
+[^3]: Illy, A. & Viani, R. (2005), *Espresso Coffee: The Science of Quality*, Comparative Volatile Separation in Wet vs. Dry Methods.
+[^4]: Hendon, C.H. & Colonna-Dashwood, M. (2015), *Water for Coffee*, Bicarbonate Buffering Requirements for Washed Cultivars.

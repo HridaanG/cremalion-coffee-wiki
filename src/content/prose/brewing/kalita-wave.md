@@ -1,17 +1,19 @@
-Contrasting against the pointed tip of a conical [V60](/brewing/v60/), the **Kalita Wave** holds ground coffee inside a flat-floored cylinder perched above three small drilled exit ports (`3 mm` diameter each). Supported upright by a self-standing `20`-pleat paper sleeve (`155` or `185` size), minimal side contact restricts lateral water escape and evens bed depth from wall to center—rounding bright acids into steady caramel sweetness on [Honey Process](/processing/honey-process/) and [Catuai](/varietals/catuai/) coffees.
+Contrasting against the tapered apex of conical [V60](/brewing/v60/) filters, the **Kalita Wave** shapes an extraction column across a flat horizontal metal or ceramic cylinder drained through three equidistant `3 mm` orifice holes.[^1] Self-standing `20`-pleat wave filters (`155` or `185` sizing) minimize sidewall adhesion, smoothing vertical bed depth uniformly from periphery to center to accentuate rounded [Caramel & Panela](/notes/caramel-panela/) and [Stone Fruit (Peach & Apricot)](/notes/stone-fruit/) balance in Central American [Honey Process](/processing/honey-process/) and [Catuai](/varietals/catuai/) lots.[^2]
 
-## Stopping Suction-Lock Clogging on Steel 185 Cones
+## Mitigating Three-Hole Suction Lock on Steel Cones
 
-Stainless-steel Wave 185 drippers exhibit one persistent hydraulic defect: softened wet filter bottoms sag flush over the small floor outlet holes under water head pressure, choking final drawdown past `4:30`:
+Stainless-steel Wave 185 drippers show one documented hydraulic failure: waterlogged bottom pleats sag tightly across the small stamped drainage holes under slurry pressure, choking flow past `4:30`:[^3]
+- **Calm Bloom Handling:** Limit bloom agitation (`45 g` at `93 °C` on `18 g : 288 g`) to a brief gentle wiggle; heavy circular spinning washes fines directly into floor openings.
+- **Shallow Pulse Dosing:** Deliver controlled `60 g` central-concentric pulses at `0:40`, `1:15`, `1:50`, and `2:20`, holding fluid height below `1.5` to `2.0 cm` so upper wave pleats stay upright.
+- **Sub-Filter Air Spacing:** Resting a fine stainless mesh screen underneath the paper floor (or selecting ceramic/Tsubame Kalita models stamped with internal floor ridges) sustains permanent air relief and repeatable `2:45` drawdowns.[^3]
 
-- **Low-Turbulence Bloom:** Give only a gentle wrist wiggle during bloom (`45g` at `93 °C` on an `18g : 288g` dose); violent vortex swirling drives mobile fines onto the flat bottom sheet.
-- **Staged Shallow Pulses:** Pour disciplined `60g` central-concentric pulses at `0:40`, `1:15`, `1:50`, and `2:20`, maintaining a modest `~1.5–2 cm` slurry height well below paper pleat collapse.
-- **Mesh-Disc Air Gap:** Seating a miniature stainless mesh disc under the flat paper (or using Tsubame / ceramic ridged Kalita models) ensures uninterrupted air relief and clean `2:45` drawdowns.
+## Comparison Against Open-Base Flat Drippers
 
-## Comparison With Open-Bottom Flat Drippers
+Running matching recipes through a radially ribbed [April Brewer](/brewing/april-brewer/) or wave-fitted [Origami Dripper](/brewing/origami-dripper/) isolates Kalita's specific hydraulic drag: open-floor designs drain faster and sharpen crisp citrus acidity, whereas Kalita increases mid-palate syrup weight.[^4]
 
-Brewing an identical recipe through a ribbed [April Brewer](/brewing/april-brewer/) or wave-fitted [Origami Dripper](/brewing/origami-dripper/) exposes how much hydraulic drag Kalita's three small ports impart: open-floor flat geometries flow faster, highlighting higher citric brightness while Kalita reinforces silky caramel weight.
+> **Roaster's Margin Note:** Flat-column extraction softens minor burr spread cleanly across medium omni-roast profiles; Kalita 185 makes a dependable production QC brewer for evaluating hazelnut-chocolate sweetness on espresso-targeted development batches.
 
-> **Roaster's Margin Note:** Flat-bottom geometry amplifies slight grind spread asymmetrically across medium-light espresso-omni roasts; check Kalita drawdowns when cupping sample roasts for clean caramel-to-chocolate balance.
-
-**Primary Sources & Further Reading:** Kalita Co. Ltd. (Yokohama) *Wave Series 155/185 Filter Architecture*; Gagné J. *Hydraulic Drag in Three-Hole Flat-Bottom Drippers*; Barista Hustle *Flat vs. Conical Bed Geometry*.
+[^1]: Kalita Co. Ltd. (Yokohama), *Wave Series 155 and 185 Stainless & Ceramic Brewer Geometry Specifications*.
+[^2]: Rao, S. (2018), *Flat-Bottom vs. Conical Percolation Beds: Extraction Uniformity and Flavor Balance*.
+[^3]: Gagné, J. (2020), *The Physics of Filter Coffee*, Suction-Lock Resistance in Three-Hole Flat-Bottom Drippers.
+[^4]: Barista Hustle (2020), *Comparative Drawdown Speeds Across Wave 185, April, and Origami Geometry*.

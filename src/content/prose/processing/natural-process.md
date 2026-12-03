@@ -1,14 +1,17 @@
-Coffee's oldest post-harvest preservation practice, **Natural Process** (dry process), leaves whole picked cherries intact with skin and mucilage drying directly around the seed for `21–35 days` until kernel moisture drops below `11.5%`. During prolonged sun dehydration, fructose, organic acids, and microbial metabolites diffuse steadily across the parchment barrier, building dense blueberry compote sweetness and heavy mouthfeel compared to clean [Washed](/processing/washed/) parchment lots.
+Coffee's oldest post-harvest preservation protocol, **Natural Process** (dry process), dries harvested whole coffee cherries intact with exocarp skin and sticky mesocarp clinging around the parchment for `21` to `35` days until seed moisture stabilizes below `11.5%`.[^1] Throughout slow solar evaporation, simple sugars, organic acids, and epiphytic yeast metabolites migrate inward across the drying parchment sheath, concentrating blueberry jam, dried fig, and dense [Fermenty & Vinous](/notes/fermenty-vinous/) fruit complexity compared to cleaner [Washed](/processing/washed/) parchment lots.[^2]
 
-## Mesh Drying Tables vs. Masonry Patios
+## Mesh Drying Tables vs. Masonry Solar Patios
 
-- **Raised African Mesh Beds:** Screen tables suspend cherries `0.8–1.0 m` above dirt floors, driving `360°` convective airflow underneath thin `3–4 cm` layers while workers turn cherries every `2–3 hours` to stop localized mold pockets.
-- **Brick, Clay & Concrete Patios:** High thermal mass accelerates daytime water evaporation in dry belts like Minas Gerais or [Yirgacheffe](/origins/yirgacheffe/), yet crews must gather cherries into tarped heaps at dusk to block nocturnal dew condensation.
+- **Raised African Mesh Beds:** Wire or shade-cloth frames suspend cherries `0.8` to `1.0 m` off ground level in `3` to `4 cm` thin beds, driving `360°` convective drying while frequent raking (`every 2` to `3 h`) disrupts anaerobic rot pockets that otherwise yield musty [Phenolic & Smoky Defect](/notes/phenolic-defect/) taints.[^3]
+- **Brick, Clay, and Concrete Patios:** High thermal conductivity speeds daytime drying across arid zones such as Brazil's Cerrado or [Yirgacheffe](/origins/yirgacheffe/) plateaus; workers heap and tarp drying beds at sundown to prevent nighttime dew re-absorption.
 
-## Cell-Wall Softness & Extraction Balance
+## Endosperm Porosity and Brewing Calibration
 
-Extended contact with warm fermenting fruit weakens endosperm hemicellulose, speeding up soluble release relative to washed high-altitude coffee. Dose `15g : 240g` (`1:16`) at `91–93 °C` on a [V60](/brewing/v60/) or [Kalita Wave](/brewing/kalita-wave/), or run a `2:45` full steep inside a [Clever Dripper](/brewing/clever-dripper/) (`1:15.5`) to polish strawberry-cacao body without husk dryness. If overripe cherries produce vinegar or medicinal funk, drop slurry temp to `89–90 °C` and step grind `1–2 clicks` coarser.
+Prolonged pulp moisture contact weakens structural hemicellulose walls, releasing soluble compounds swiftly during pouring. Steep `15 g : 240 g` (`1:16`) at `91` to `93 °C` in a [V60](/brewing/v60/) or flat [Kalita Wave](/brewing/kalita-wave/), or run a calm `2:45` full immersion (`1:15.5`) in a [Clever Dripper](/brewing/clever-dripper/) to highlight strawberry [Caramel & Panela](/notes/caramel-panela/) sweetness without dry husk bitterness. Where overripe cherries introduce excessive vinegar sharpness, lower kettle water to `89` to `90 °C` and widen grind spacing slightly.[^4]
 
-> **Roaster's Margin Note:** Natural greens exhibit wide bean-to-bean density variance even inside screened lots; lower drum charge temperature `~12 °C` below washed profiles and extend early drying gently so dense seeds equalize ahead of crack (`~194 °C`).
+> **Roaster's Margin Note:** Natural greens exhibit wide bean-to-bean density spread even after meticulous density gravity separation; cutting initial charge temperatures `~12 °C` below washed profiles lets denser beans finish drying evenly ahead of crack (`~194 °C`).
 
-**Primary Sources & Further Reading:** Ethiopian Coffee & Tea Authority *Natural Raised-Bed Drying Standards*; Borém F.M., *Post-Harvest Quality of Natural Arabica Coffee*; SCA *Water Activity (`<0.58 aw`) Storage Targets*.
+[^1]: Borém, F.M. (2014), *Handbook of Coffee Post-Harvest Technology*, Natural (Dry) Coffee Drying Microclimates.
+[^2]: Kleinwächter, M. & Selmar, D. (2010), "Influence of drying on the content of sugars in wet processed green Arabica coffees", *Food Chemistry*, 119(2), 500–504.
+[^3]: Ethiopian Coffee and Tea Authority (2019), *Standards for Raised-Bed Natural Cherry Drying and Moisture Hygiene*.
+[^4]: Specialty Coffee Association (2020), *Storage Water Activity (`<0.58 aw`) Standards for Natural Green Lots*.

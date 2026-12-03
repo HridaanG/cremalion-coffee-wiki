@@ -19,6 +19,143 @@ if (!isCloudflarePages && githubRepo && githubRepo.includes('/')) {
 const normalizedBase = base === '/' ? '' : base.replace(/\/$/, '');
 
 /**
+ * Recursively clones a Sätteri HAST stub into mutable plain HAST objects for tree rewrites.
+ * @param {any} node
+ * @returns {any}
+ */
+function cloneHast(node) {
+	if (!node || typeof node !== 'object') return node;
+	if (node.type === 'text') return { type: 'text', value: String(node.value || '') };
+	if (node.type === 'element') {
+		const props = { ...(node.properties || {}) };
+		if (Array.isArray(props.className)) props.className = [...props.className];
+		return {
+			type: 'element',
+			tagName: node.tagName,
+			properties: props,
+			children: (node.children || []).map(cloneHast),
+		};
+	}
+	return { ...node, ...(node.children ? { children: node.children.map(cloneHast) } : {}) };
+}
+
+/**
+ * Sätteri HAST plugin converting GFM footnotes into Wikipedia-style `[1]` superscripts,
+ * a visible numbered References section, and leading `^` return links.
+ */
+function satteriWikipediaFootnotesPlugin() {
+	return {
+		name: 'cremalion-wikipedia-footnotes',
+		element: [
+			{
+				filter: ['sup'],
+				/** @param {any} node @param {any} ctx */
+				visit(node, ctx) {
+					const refLink = (node.children || []).find(
+						/** @param {any} c */
+						(c) =>
+							c.type === 'element' &&
+							c.tagName === 'a' &&
+							c.properties?.dataFootnoteRef !== undefined
+					);
+					if (!refLink) return;
+					const numText = ctx.textContent(refLink).trim();
+					const cloned = cloneHast(node);
+					const existing = Array.isArray(cloned.properties.className)
+						? cloned.properties.className
+						: [];
+					cloned.properties.className = [...existing, 'wiki-cite'];
+					const clonedLink = cloned.children.find(
+						/** @param {any} c */
+						(c) =>
+							c.type === 'element' &&
+							c.tagName === 'a' &&
+							c.properties?.dataFootnoteRef !== undefined
+					);
+					if (clonedLink) {
+						if (numText && !numText.startsWith('[')) {
+							clonedLink.children = [{ type: 'text', value: `[${numText}]` }];
+						}
+						const refClass = Array.isArray(clonedLink.properties.className)
+							? clonedLink.properties.className
+							: [];
+						clonedLink.properties.className = [...refClass, 'wiki-cite-link'];
+					}
+					return cloned;
+				},
+			},
+			{
+				filter: ['section'],
+				/** @param {any} node */
+				visit(node) {
+					if (node.properties?.dataFootnotes === undefined) return;
+					const cloned = cloneHast(node);
+					cloned.properties.className = ['wiki-references-section'];
+					for (const child of cloned.children) {
+						if (child.type === 'element' && child.tagName === 'h2') {
+							child.properties.className = ['wiki-references__heading'];
+							child.children = [{ type: 'text', value: 'References' }];
+						}
+						if (child.type === 'element' && child.tagName === 'ol') {
+							child.properties.className = ['wiki-references'];
+							for (const li of child.children) {
+								if (li.type !== 'element' || li.tagName !== 'li') continue;
+								/** @type {any[]} */
+								const backrefs = [];
+								/** @param {any[]} nodes */
+								const stripBackrefs = (nodes) => {
+									const kept = [];
+									for (const n of nodes || []) {
+										if (
+											n.type === 'element' &&
+											n.tagName === 'a' &&
+											n.properties?.dataFootnoteBackref !== undefined
+										) {
+											n.children = [{ type: 'text', value: '^' }];
+											const cls = Array.isArray(n.properties.className)
+												? n.properties.className
+												: [];
+											n.properties.className = [
+												...cls.filter(/** @param {any} c */ (c) => c !== 'data-footnote-backref'),
+												'wiki-ref-back',
+											];
+											backrefs.push(n);
+										} else {
+											if (n.children) n.children = stripBackrefs(n.children);
+											kept.push(n);
+										}
+									}
+									return kept;
+								};
+								li.children = stripBackrefs(li.children);
+								if (backrefs.length > 0) {
+									const prefixNodes = [];
+									backrefs.forEach((b, idx) => {
+										if (idx > 0) prefixNodes.push({ type: 'text', value: ' ' });
+										prefixNodes.push(b);
+									});
+									prefixNodes.push({ type: 'text', value: ' ' });
+									const firstP = li.children.find(
+										/** @param {any} c */
+										(c) => c.type === 'element' && c.tagName === 'p'
+									);
+									if (firstP) {
+										firstP.children = [...prefixNodes, ...(firstP.children || [])];
+									} else {
+										li.children = [...prefixNodes, ...(li.children || [])];
+									}
+								}
+							}
+						}
+					}
+					return cloned;
+				},
+			},
+		],
+	};
+}
+
+/**
  * Sätteri HAST plugin that automatically prefixes root-relative Markdown/MDX links
  * with the configured GitHub Pages base path when deploying to a project repo.
  */
@@ -70,7 +207,7 @@ export default defineConfig({
 	base,
 	markdown: {
 		processor: satteri({
-			hastPlugins: [satteriPrefixBasePlugin()],
+			hastPlugins: [satteriWikipediaFootnotesPlugin(), satteriPrefixBasePlugin()],
 		}),
 	},
 	integrations: [

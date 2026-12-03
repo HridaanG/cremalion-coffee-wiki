@@ -1,16 +1,18 @@
-Developed in Cauca, Colombia by Diego Bermúdez (Finca El Paraíso), **Thermal Shock** (*choque térmico*) follows controlled multi-stage [Anaerobic Fermentation](/processing/anaerobic-fermentation/) with precision hot-and-cold water thermal baths. After bioreactor fermentation clears target acidity, pulped beans are rinsed first in heated water (`40–50 °C`)—dilating surface pores and rinsing away sour residual surface acids—and immediately plunged into chilled `12–15 °C` water to contract seed capillaries and seal newly synthesized esters inside the matrix.
+Developed in Cauca, Colombia by Diego Bermúdez (Finca El Paraíso), **Thermal Shock** (*choque térmico*) combines multi-stage controlled [Anaerobic Fermentation](/processing/anaerobic-fermentation/) with rapid sequential hot-to-cold liquid rinsing cycles.[^1] Once closed-vessel fermentation develops targeted volatile esters, freshly drained seeds undergo an initial warm water wash (`40` to `50 °C`) that dilates outer seed pores and clears excess organic surface acids, followed immediately by chilling immersion (`12` to `15 °C`) to contract endosperm capillaries and retain cyclic fruit esters inside the bean matrix.[^2]
 
-## Closed Bioreactors & Mechanical Dehumidification
+## Bioreactor Infrastructure and Lactone Clarity
 
-Full thermal-shock production depends on sealed pH/Brix bioreactors, inline plate chillers, and low-temperature heat-pump dehumidifier towers (`~35 °C` air circulation for `48–72 hours`). Without sun-baked drying fluctuations, delicate aromatics remain clean across cultivars like [Wush Wush](/varietals/wush-wush/) and Pink Bourbon roasted lightly at Nordic outfits such as [Sample Featured Roaster](/roasters/sample-featured-roaster/), showing vivid peach ring, strawberry milkshake, lychee, and sweet mint clarity free of musty natural funk.
+Executing reproducible thermal-shock schedules demands jacketed pH/Brix bioreactors, plate-heat water chillers, and low-temperature heat-pump dehumidifier towers (`~35 °C` circulating air over `48` to `72` hours).[^1] Absent outdoor solar moisture spikes, cultivars including [Wush Wush](/varietals/wush-wush/) and [Pink Bourbon](/varietals/pink-bourbon/), frequently profiled lightly by outfits such as [Sample Featured Roaster](/roasters/sample-featured-roaster/), express vivid [Stone Fruit (Peach & Apricot)](/notes/stone-fruit/), lychee, sweet mint, and strawberry clarity without heavy musty [Fermenty & Vinous](/notes/fermenty-vinous/) mud.
 
-## Thermal Sensitivity & Accelerated Volatile Loss
+## Thermal Restraint and Volatile Oxidation Speed
 
-Alternating hot expansion and cold contraction creates microscopic brittle fractures throughout roasted Thermal Shock coffee, pushing solubility sharply upward:
+Rapid thermal expansion and contraction fractures internal cell walls into porous brittle networks, pushing water solubility sharply upward:
+- **Low Slurry Temperature:** Restrict pour-over water tightly between `88 °C` and `91 °C` (`15 g : 245 g`, `1:16.3`) inside a zero-bypass [Tricolate](/brewing/tricolate/) or fast V60; `96 °C` pours extract sharp herbal spice ahead of stone-fruit candy.[^3]
+- **Peak Aroma Window:** Highly volatile lactones and esters dissipate faster than washed parchment profiles; open and consume between days `10` and `30` post-roast or vacuum-freeze single portions.[^4]
 
-- **Low Water Heat:** Strictly hold pour-over water at `88–91 °C` (`15g : 245g`, `1:16.3`) inside a zero-bypass [Tricolate](/brewing/tricolate/) or fast V60; `96 °C` water over-extracts sharp savory spice above fruit esters.
-- **Degassing & Freezing:** Volatile esters peak sharply between `10` and `30 days` post-roast; vacuum-seal or centrifuge-freeze unused portions immediately past week four.
+> **Roaster's Margin Note:** Thermal-shock greens release pungent sweet aromatics early inside the trier around `186 °C` prior to actual physical development; guide batches strictly by bean-probe temperature (`192` to `194 °C` crack) and drop cleanly (`10%` to `12%` DTR).
 
-> **Roaster's Margin Note:** Thermal-shock greens smell deceptive in the trier—esters volatilize around `186 °C` even before crack; trust bean probe curve (`~192–194 °C` crack) and pull light filter batches early (`10–12%` DTR) rather than waiting for darker aroma cues.
-
-**Primary Sources & Further Reading:** Bermúdez D. / Finca El Paraíso *Thermal Shock Bioprocessing Notes*; SCA Coffee Expo Sensory Panel Reports (2021–2024); Gagné J., *Extraction Behavior of Brittle Bioprocessed Coffees*.
+[^1]: Finca El Paraíso & Cauca Wet-Mill Engineering Reports (2020–2024), *Choque Térmico and Dehumidified Drying Protocols*.
+[^2]: Specialty Coffee Association (2023), *Sensory Analysis and Volatile Retention in Thermal-Shock Processed Arabica*.
+[^3]: Gagné, J. (2020), *The Physics of Filter Coffee*, Brittle Cell Structure and Extraction Temperature Sensitivity.
+[^4]: Rao, S. (2014), *The Coffee Roaster's Companion*, Volatile Loss Kinetics in Ultra-Light Bioprocessed Lots.

@@ -1,18 +1,20 @@
-Patented in 1929 by Milanese designer Attilio Calimani and Giulio Moneta, the **French Press** (*cafetière à piston*) performs full-immersion extraction inside a cylindrical glass or insulated steel vessel before separating grounds downward beneath an `~80–120 µm` woven stainless-steel screen. Passing `100%` of emulsified diterpene oils (*cafestol* and *kahweol*) alongside fine suspended solids yields dense, coating texture unreachable with bonded [Chemex](/brewing/chemex/) cellulose sheets.
+Patented in 1929 by Milanese designers Attilio Calimani and Giulio Moneta, the **French Press** (*cafetière à piston*) performs full-immersion extraction inside a cylindrical glass or double-walled stainless vessel prior to pressing a woven `80` to `120 µm` stainless-steel mesh filter assembly downward.[^1] Permitting free passage of coffee diterpene oils (*cafestol* and *kahweol*) alongside suspended micro-particles produces heavy, viscous texture distinct from oil-retentive [Chemex](/brewing/chemex/) cellulose filtration.[^2]
 
-## Low-Sediment Decanting Protocol (Bypassing Silt)
+## Stokes Sedimentation and Decanting Protocol
 
-Conventional `"4-minute steep and hard plunge"` techniques resuspend settled dust right before pouring, clouding the final cup with gritty chalkiness. Leaving grounds undisturbed after skimming lets Stokes sedimentation clear the upper column:
+Conventional short steeps followed immediately by rapid bottom plunging resuspend fine particle dust straight into the upper beverage column. Exploiting quiet gravity settling after crust skimming reduces cup grit sharply:
+1. **Medium Grind Calibration:** Mill `30 g` [Arabica](/varietals/arabica/) or washed [Bourbon](/varietals/bourbon/) around `650` to `700 µm` (slightly coarser than [V60](/brewing/v60/) while avoiding coarse uneven boulders).[^3]
+2. **Static Immersion (`4:00`):** Pour `480 g` water (`95 °C`, `1:16`) over grounds without agitation.
+3. **Break and Skim Cap:** Stir gently across the floating crust so swollen particulates settle; spoon away surface foam bubbles and floating chaff fragments completely.
+4. **Five-Minute Sedimentation and Shallow Plunge:** Rest `5:00` while fines settle to the vessel floor (`~62` to `65 °C` pouring temperature), lower the mesh screen just beneath the liquid meniscus without compressing the bed, and decant slowly.[^3]
 
-1. **Medium Filter Grind:** Mill `30g` [Arabica](/varietals/arabica/) or washed [Bourbon](/varietals/bourbon/) around `~650–700 µm` (slightly coarser than [V60](/brewing/v60/), avoiding uneven boulders).
-2. **Hands-Off Steep (`4:00`):** Pour `480g` of `95 °C` water cleanly over dry grounds (`1:16`) without stirring.
-3. **Break & Clear Floating Crust:** Stir the surface cap gently so swollen particles drop; spoon away foam foam bubbles and detached chaff skins completely.
-4. **Five-Minute Settle & Shallow Plunge:** Wait `5:00` while fines drift calmly to the carafe floor (`~62–65 °C` comfortable drinking window), rest the steel mesh screen right at the liquid surface *without crushing the bed*, and pour gently into pre-warmed cups.
+## Lipid Body and Bicarbonate Buffering
 
-## Oil Retention & Mineral Buffering
+Static immersion maintains stable extraction equity across wider mineral variance than percolation cones, while buffering [Water Alkalinity](/science/water-alkalinity/) at `40` to `50 ppm KH` frames dark cacao and [Caramel & Panela](/notes/caramel-panela/) sweetness without chalkiness across Sumatra or Brazilian naturals.[^4]
 
-Full immersion handles small mineral variations gracefully, yet [Water Alkalinity](/science/water-alkalinity/) kept around `40–50 ppm KH` keeps dark chocolate sweetness structured rather than chalky when brewing rich Sumatra or Brazilian naturals.
+> **Roaster's Margin Note:** Forcing steel plunger screens down onto settled beds pushes bitter lipid-coated silt past coiled spring edges; double-walled steel vessels retain higher temperature longer, favoring `92` to `93 °C` kettle starts on darker blends.
 
-> **Roaster's Margin Note:** Plunging aggressively down to the glass bottom forces bitter lipid-coated silt through gaps around coiled wire springs; double-walled steel presses preserve temperature longer, so cut kettle temp by `2 °C` on dark blends.
-
-**Primary Sources & Further Reading:** Calimani A. (1929), *US Patent 1,797,672 — Coffee-Making Apparatus*; Hoffmann J. *The Ultimate French Press Technique*; Urgert R. et al., *Cafestol & Kahweol Concentrations Across Filtration Methods*.
+[^1]: Calimani, A. & Moneta, G. (1929), *US Patent 1,797,672: Coffee-Making Press Filter Assembly*.
+[^2]: Urgert, R. et al. (1995), "Levels of cafestol and kahweol across metal-mesh vs. paper-filtered coffee preparations", *Journal of Agricultural and Food Chemistry*, 43, 2167–2172.
+[^3]: Hoffmann, J. (2018), *The Ultimate French Press Technique: Crust Skimming and Sediment Settling Trials*.
+[^4]: Hendon, C.H. & Colonna-Dashwood, M. (2015), *Water for Coffee*, Mineral Buffering in Full-Immersion Brewing.

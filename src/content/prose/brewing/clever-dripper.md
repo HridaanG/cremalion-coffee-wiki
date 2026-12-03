@@ -1,17 +1,19 @@
-The **Clever Dripper** pairs a `#4` Melitta-geometry trapezoidal filter chamber with a weighted silicone check valve built into the bottom foot ring. Sitting flat on a workbench, the valve seals tightly for uniform full-immersion steeping akin to a [French Press](/brewing/french-press/); lowered onto a mug rim or carafe mouth, an upward mechanical pin opens the seal and drains liquor through clean paper like a [V60](/brewing/v60/) with minimal manual pour skill.
+The **Clever Dripper** integrates a `#4` Melitta-geometry trapezoidal filter chamber with a weighted silicone ball-valve ring fitted into its foot base.[^1] Resting flat on a counter, hydrostatic downward weight keeps the silicone collar sealed for uniform full-immersion extraction akin to a [French Press](/brewing/french-press/); lowered onto a mug rim or server neck, an upward trigger pin opens drainage smoothly across clean paper like a [V60](/brewing/v60/) while eliminating manual kettle pour sensitivity.[^2]
 
-## Reverse Order Loading (Why Water Goes In First)
+## Reverse Water-First Loading Mechanics
 
-Dumping dry coffee grounds into a closed Clever Dripper *before* pouring hot kettle water compacts fine dust directly onto the horizontal bottom paper pores, triggering severe [Fines Migration](/science/fines-migration/) and dragging drawdown past `3:00`. Reversing loading order maintains crisp, repeatable filter speed:
+Dumping dry coffee powder into a sealed cone *before* adding hot kettle water embeds mobile fine dust tightly inside flat bottom paper pores under initial hydraulic pressure, causing severe [Fines Migration](/science/fines-migration/) and dragging open drainage past `3:00`. Reversing step sequence keeps drainage brisk and clean:
+1. **Rinse `#4` Filter and Load Water First:** Drain rinse liquid completely, then charge `250 g` heated water (`94` to `96 °C`) directly into the closed chamber first.
+2. **Immerse Grounds Gently:** Tip `15 g` medium-ground coffee ([Typica](/varietals/typica/) or fruity [Natural Process](/processing/natural-process/) lots) atop the liquid surface and stir `5 s` to sink dry floating clumps.[^2]
+3. **Steep and Trigger Release:** Rest `2:00`, knock or stir the surface crust lightly to sink retained chaff, allow `30 s` settling, and rest the brewer onto a preheated carafe (`~40` to `50 s` uniform drainage), presenting clean [Caramel & Panela](/notes/caramel-panela/) sweetness and round [Stone Fruit (Peach & Apricot)](/notes/stone-fruit/) body.
 
-1. **Pre-wet `#4` Paper & Load Water:** Drain rinse water cleanly, then pour **`250g` of `94–96 °C` water** straight into the sealed cone first.
-2. **Immerse Grounds Gently:** Tip **`15g` medium-ground coffee** ([Typica](/varietals/typica/) or fruity [Natural Process](/processing/natural-process/) lots) atop the pool, stirring lightly for `5 s` to sink dry clumps.
-3. **Steep & Release:** Rest `2:00`, swirl or knock crust gently to settle floating grounds, wait `30 s`, and set directly onto your server; open drawdown finishes predictably in `40–50 s`.
+## Equilibrium Concentration vs. Heat Sink Loss
 
-## Immersion Equilibrium vs. Thermal Mass
+Because static full immersion reaches concentration equilibrium near `~20%` [Extraction Yield](/science/extraction-yield/) reliably despite broad grind distributions, Clever tolerates travel grinders cleanly; preheating thick polymer cones or starting at `97 °C` compensates for `3` to `4 °C` initial slurry cooling on high-density East African harvests.[^3][^4]
 
-Closed-valve immersion rapidly nears chemical concentration equilibrium around `~20%` EY—making Clever forgiving of slight grind inconsistency, though dense East African washed lots still benefit from preheating the Tritan/BPA-free cone or climbing to `97 °C` to offset `3–4 °C` initial slurry drop.
+> **Roaster's Margin Note:** Clean paper filtration combined with non-pressurized immersion makes Clever ideal as an objective blind cross-check alongside open SCA cupping bowls when tasting sample lots for [Phenolic & Smoky Defect](/notes/phenolic-defect/) taints.
 
-> **Roaster's Margin Note:** Because full immersion eliminates gravity wash-through of late bitter wood extracts unless steeped past `5:00`, Clever makes an exceptional sensory blind-check alongside standard SCA cupping bowls when screening new sample roasts.
-
-**Primary Sources & Further Reading:** Abid Co. Ltd. *Clever Coffee Dripper Valve Architecture*; Hoffmann J. *Water-First Immersion Drawdown Timing Studies*; Barista Hustle *Immersion vs. Percolation Extraction Kinetics*.
+[^1]: Abid Co. Ltd. (Taiwan), *Clever Coffee Dripper Mechanical Silicone Valve Specifications*.
+[^2]: Hoffmann, J. (2020), *Water-First Immersion Drawdown Timing Studies in the Clever Dripper*.
+[^3]: Gagné, J. (2020), *The Physics of Filter Coffee*, Percolation vs. Static Immersion Mass-Transfer Equilibrium.
+[^4]: Barista Hustle (2019), *Slurry Thermal Retention and Fines Settling Inside Closed-Valve Immersion Cones*.

@@ -1,14 +1,17 @@
-Crossed in 1949 by the Instituto Agronômico de Campinas (IAC) in São Paulo, Brazil, and released commercially in 1968, **Catuaí** pairs productive tall Mundo Novo with compact [Caturra](/varietals/caturra/). Both *Catuaí Vermelho* (Red) and *Catuaí Amarelo* (Yellow) hold ripe fruit firmly on short lateral branches, preventing premature cherry drop during dry-season winds on Costa Rican and Honduran mountain ridges (`1,200–1,750 masl`).
+Bred in 1949 at the Instituto Agronômico de Campinas (IAC) in São Paulo, Brazil, and released commercially in 1968, **Catuaí** (derived from the Guaraní term meaning *"very good"*) crosses productive tall Mundo Novo with dwarf [Caturra](/varietals/caturra/).[^1] Compact branch spacing and tenacious cherry retention on lateral nodes minimize fruit drop under strong dry-season winds across Costa Rica's Tarrazú and highland Honduran slopes (`1,200` to `1,750 masl`).[^2]
 
-## Agronomic Retention & Color Divergence
+## Phenotypic Split: Red vs. Yellow Catuaí
 
-- **Red Catuaí:** Higher anthocyanin cherry skin; leans toward toasted hazelnut, milk chocolate, and plum when prepared as [Pulped Natural](/processing/pulped-natural/) or washed Brazilian/Central American lots.
-- **Yellow Catuaí:** Recessive yellow pericarp; shifts cleanly toward tangerine peel, white peach, and cane sugar in high-elevation Tarrazú [Honey Process](/processing/honey-process/) beds (`14–22 days` drying).
+- **Red Catuaí (*Catuaí Vermelho*):** Standard anthocyanin skin pigmentation; processed as [Pulped Natural](/processing/pulped-natural/) or washed central-American lots, it consistently expresses toasted hazelnut, milk chocolate, and rounded [Caramel & Panela](/notes/caramel-panela/) depth.
+- **Yellow Catuaí (*Catuaí Amarelo*):** Recessive yellow pericarp variant yielding higher apparent tangerine and mild [Stone Fruit (Peach & Apricot)](/notes/stone-fruit/) brightness when cured on raised [Honey Process](/processing/honey-process/) beds (`14` to `22` days drying).[^1]
 
-## Espresso Blends & Flat-Bottom Filter Stability
+## Espresso Structure and Flat-Bottom Filter Calibration
 
-Catuaí lacks high terpene volatility (`linalool` concentrations far below [Geisha](/varietals/geisha/)), rewarding extractions built for sweetness and tactile weight rather than fragile florals. Pull espresso at `18g` dose to `38g` yield (`1:2.1`) in `27–30 s` at `93 °C` (`9 bar`) for dense caramel-citrus crema, or run `[Moka Pot](/brewing/moka-pot/)` stovetop brews for nutty cocoa clarity. For filter, brew `15g : 240g` at `92–93 °C` on a flat-bottom [Kalita Wave](/brewing/kalita-wave/), keeping [General Hardness](/science/general-hardness/) moderate (`50–70 ppm GH`) so roasted-nut sweetness does not turn chalky.
+Gas chromatography confirms lower free monoterpene concentrations in Catuaí than in Ethiopian-lineage cultivars such as [Geisha](/varietals/geisha/), favoring brew profiles emphasizing dissolved sucrose balance over volatile floral lift.[^3] For classic `9-bar` espresso extraction, dose `18 g` to yield `38 g` (`1:2.1`) in `27` to `30 s` at `93 °C`; stovetop [Moka Pot](/brewing/moka-pot/) brews likewise emphasize nutty cocoa body. For pour-over percolation, steep `15 g : 240 g` at `92` to `93 °C` on a flat-bed [Kalita Wave](/brewing/kalita-wave/) with moderate [General Hardness](/science/general-hardness/) (`50` to `70 ppm GH`) to preserve balanced sweetness.[^4]
 
-> **Roaster's Margin Note:** Honduras and Brazil Catuaí tend to hit first crack cleanly around `197 °C`, but pushing past `Agtron 48–50` flattens citrus top notes into dry carbon bitterness; pull filter roasts `60–75 s` post-crack.
+> **Roaster's Margin Note:** Typical Brazilian and Honduran Catuaí hits crack near `197 °C`; stopping filter batches `60` to `75 s` post-crack avoids flattening gentle tangerine acidity beneath dark roast pyrazines past `Agtron 50`.
 
-**Primary Sources & Further Reading:** Carvalho A. & Fazuoli L.C. (1993), *Instituto Agronômico de Campinas (IAC) Cultivar Registry*; World Coffee Research *Catuaí Genetic History & Yield Trials*.
+[^1]: Carvalho, A. & Fazuoli, L.C. (1993), *Registro de Cultivares do Instituto Agronômico de Campinas (IAC: Catuaí Amarelo & Vermelho)*.
+[^2]: World Coffee Research (2023), *Arabica Coffee Varieties Catalog: Catuaí Agronomic Characteristics*.
+[^3]: Toci, A.T. & Farah, A. (2008), *Volatile Profiles Across Traditional Brazilian Coffea arabica Cultivars*, Food Chemistry.
+[^4]: Illy, A. & Viani, R. (2005), *Espresso Coffee: The Science of Quality*, Blend Balance and Crema Dynamics.

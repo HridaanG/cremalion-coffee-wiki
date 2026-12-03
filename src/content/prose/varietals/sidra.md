@@ -1,16 +1,18 @@
-Named after the orchard sector in Pichincha, Ecuador where it first stood out—and long described locally as a [Bourbon](/varietals/bourbon/) × [Typica](/varietals/typica/) cross before genetic assays revealed close kinship with Ethiopian landrace germplasm—**Sidra** (*Borbón Sidra*) has spread from La Palma y El Tucán (Colombia) and Loja/Pichincha (Ecuador) across `1,650–2,000 masl` Andean slopes. Long oval berries carry thick aromatic pulp rich in anthocyanins and monoterpene precursors.
+Initially propagated from an orchard sector in Pichincha, Ecuador, **Sidra** (*Borbón Sidra*) was historically marketed as a deliberate [Bourbon](/varietals/bourbon/) and [Typica](/varietals/typica/) cross before SSR DNA fingerprinting placed tested accessions within Ethiopian landrace populations.[^1] Commercial specialty cultivation spans high-elevation Andean slopes (`1,650` to `2,000 masl`) across Pichincha and Loja (Ecuador) alongside Huila and Cundinamarca (Colombia), where oblong berries develop thick mesocarp rich in anthocyanins and cyclic lactone precursors.[^2]
 
-## Fermentation Plasticity & Sensory Range
+## Bioprocessing Stability and Sensory Spectrum
 
-Unlike fragile thin-bodied florals that collapse in textured milk or experimental tanks, Sidra retains dense fruit structure across multiple post-harvest pathways:
+Unlike thin-bodied floral cultivars whose aromatics attenuate easily inside espresso pulls or extended tank cycles, Sidra maintains dense fruit structure across distinct post-harvest regimes:
+- **Clean [Washed](/processing/washed/):** Exhibits white [Stone Fruit (Peach & Apricot)](/notes/stone-fruit/), hibiscus calyx acidity, rosewater aromatics, and clean sucrose sweetness (`1.34%` to `1.38%` filter TDS).[^3]
+- **Controlled [Yeast Inoculation](/processing/yeast-inoculation/) or [Anaerobic Fermentation](/processing/anaerobic-fermentation/):** Shifts ester metabolism toward ripe red currant, strawberry compote, and restrained [Fermenty & Vinous](/notes/fermenty-vinous/) depth without excessive volatile acetic sharpness.
 
-- **Clean [Washed](/processing/washed/):** White peach, rosehip infusion, crisp hibiscus acidity, and raw cane sugar (`1.34–1.38%` filter TDS).
-- **Controlled [Yeast Inoculation](/processing/yeast-inoculation/) or [Anaerobic Fermentation](/processing/anaerobic-fermentation/):** Concentrated red currant, candied strawberry, and custard vanilla without solvent ethyl acetate edge.
+## Filter Percolation and 6-Bar Turbo Calibration
 
-## Filter Percolation & 6-Bar Turbo Calibration
+For high-clarity pour-over extraction, brew `14 g : 230 g` (`1:16.4`) at `92` to `94 °C` in a conical [V60](/brewing/v60/) or flat-bed [Tricolate](/brewing/tricolate/), targeting `21%` to `22%` [Extraction Yield](/science/extraction-yield/). Under pressurized extraction, low-resistance `6-bar` [Turbo Shot](/brewing/turbo-shot/) runs (`18 g : 45 g` yield in `17` to `20 s` at `93 °C`) avoid dense puck collapse and present clean stone-fruit clarity.[^4] Rest pale filter roasts (`Agtron 78+`) `14` days post-roast prior to sensory calibration.
 
-On pour-over, dose `14g : 230g` (`1:16.4`) at `92–94 °C` in a [V60](/brewing/v60/) or [Tricolate](/brewing/tricolate/), hitting `21–22%` [Extraction Yield](/science/extraction-yield/). For modern low-pressure espresso, run a `6-bar` [Turbo Shot](/brewing/turbo-shot/) (`18g : 45g` out in `17–20 s` at `93 °C`) to extract high berry brightness without drying astringency. Rest ultra-light filter lots (`Agtron 78+`) for `14 days` off roast before dialing.
+> **Roaster's Margin Note:** Sidra parchment encloses dense endosperm (`~0.71 g/mL`) with low moisture gradient variance; maintaining steady convective rate-of-rise through yellowing (`10%` to `12%` post-crack DTR) keeps floral aromatics bright ahead of baked caramel tones.
 
-> **Roaster's Margin Note:** Sidra seeds carry smooth, thick parchment and dense cellular walls (`~0.71 g/mL`); keep convective momentum through yellowing (`10–12%` DTR) or rosehip aromatics mute into flat baked cherry.
-
-**Primary Sources & Further Reading:** World Coffee Research *Ecuadorian Accessions & DNA Fingerprinting Briefings*; Specialty Coffee Association *2019–2024 WBC Winning Coffee Lineage Records*; Café Granja La Esperanza & Pichincha Harvest Reports.
+[^1]: World Coffee Research & RD2 Vision (2022), *Genetic Identification of Andean Sidra Accessions*.
+[^2]: Specialty Coffee Association (2019–2024), *World Barista Championship Technical Green Coffee Dossiers (Ecuador & Colombia)*.
+[^3]: Flament, I. (2002), *Coffee Flavor Chemistry*, Gamma-Lactones and Hibiscus Esters in Cultivated *Coffea arabica*.
+[^4]: Cameron, M.I. et al. (2020), "Systematically improving espresso: Insights from mathematical modeling and experiment", *Matter*, 2, 631–648.

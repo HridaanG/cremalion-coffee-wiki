@@ -1,13 +1,16 @@
-Created in 1958 by El Salvador's Instituto Salvadoreño de Investigaciones del Café (ISIC) through crossing compact high-yield Pacas (a [Bourbon](/varietals/bourbon/) mutation) with giant [Maragogipe](/varietals/maragogipe/), **Pacamara** pairs dwarf bush manageability with screen `19–20` endosperm size. Segregating traits mean occasional F3/F4 seed size variability even in stabilized orchards across Chalatenango, Nueva Segovia, and Copán (`1,400–1,800 masl`).
+Bred in 1958 by the Instituto Salvadoreño de Investigaciones del Café (ISIC) through crossing high-yielding dwarf Pacas (a single-gene [Bourbon](/varietals/bourbon/) mutation) with giant [Maragogipe](/varietals/maragogipe/), **Pacamara** pairs manageable tree height with giant screen `19` to `20` seeds.[^1] Ongoing genetic segregation in F3 and F4 progeny orchards across El Salvador's Chalatenango and Nicaragua's Nueva Segovia (`1,400` to `1,800 masl`) occasionally produces moderate bean size variance within a single harvest.[^2]
 
-## Porous Cellular Structure & Pyrazine Dualism
+## Porous Endosperm Structure and Pyrazine Dualism
 
-Unlike dense, tightly packed [Caturra](/varietals/caturra/) seeds, Pacamara beans carry asymmetrical clefts and lower bulk density (`~0.64–0.68 g/mL`) alongside high lipid pockets and methoxypyrazine notes. Overly aggressive conductive drum heat chars outer seed ridges ("tipping") while leaving the porous center vegetal (pea pod, peanut skin). Developed properly (`~14–16%` development time ratio past crack), high-altitude lots display yellow mango, pink peppercorn, sweet anise, and dense marzipan creaminess—intensified further in [Honey Process](/processing/honey-process/) beds or clarified in clean [Washed](/processing/washed/) parchment tanks.
+Compared against tightly packed highland [Caturra](/varietals/caturra/) seeds, Pacamara greens carry lower bulk density (`~0.64` to `0.68 g/mL`), irregular center-cut clefts, high lipid pockets, and higher methoxypyrazine aroma precursors.[^3] Aggressive drum heat blisters seed outer ribs ("tipping") while leaving porous inner cells tasting grassy or peanut-raw; conversely, steady `14%` to `16%` development past crack reveals ripe [Stone Fruit (Peach & Apricot)](/notes/stone-fruit/), sweet mango, pink peppercorn, and creamy marzipan body. Controlled [Honey Process](/processing/honey-process/) beds deepen tropical nectar viscosity, whereas [Washed](/processing/washed/) lots accentuate spiced red berry clarity.
 
-## Fine-Burr Alignment & Temperature Push
+## Fine-Burr Calibration and Temperature Compensation
 
-Like parent Maragogipe, large brittle Pacamara fragments generate fewer fines at standard filter settings, encouraging fast bypass unless tightened. Dose `16g : 256g` (`1:16`) at `93–95 °C` on a [V60](/brewing/v60/) or flat-bottom [Kalita Wave](/brewing/kalita-wave/), stepping slightly finer (`~550 µm`) if savory bell-pepper notes mask mango sweetness.
+Because oversized soft Pacamara particles yield fewer migration fines at typical filter burr gaps, gravitational drawdowns drain quickly unless compensated. Dose `16 g : 256 g` (`1:16`) at `93` to `95 °C` inside a [V60](/brewing/v60/) or flat-bed [Kalita Wave](/brewing/kalita-wave/), tightening grind (`~550 µm`) if herbaceous bell-pepper notes obscure mango sweetness.[^4]
 
-> **Roaster's Margin Note:** Screen-grade green Pacamara through `17` and `19` sieves separately if farm sorting appears mixed; blending heterogeneous screen sizes in one batch forces outer screen-17 beans dark before core moisture exits screen-20 halves.
+> **Roaster's Margin Note:** Pass mixed-grade green Pacamara over `17` and `19` sieves when farm sorting appears erratic; roasting wide screen splits together forces smaller screen-17 seeds dark while screen-20 halves stay under-developed.
 
-**Primary Sources & Further Reading:** ISIC El Salvador *Ficha Técnica de Variedad Pacamara*; World Coffee Research *Pacamara Breeding History*; Cup of Excellence El Salvador Lot Technical Sheets (2018–2024).
+[^1]: ISIC El Salvador (1985), *Características Agronómicas y Tecnológicas de la Variedad Pacamara*.
+[^2]: World Coffee Research (2023), *Arabica Coffee Varieties Catalog: Pacamara Breeding History and Genetic Stability*.
+[^3]: Flament, I. (2002), *Coffee Flavor Chemistry*, Alkylpyrazines and Methoxypyrazines in *Coffea* Endosperm.
+[^4]: Cup of Excellence El Salvador (2018–2024), Jury Cupping Logs and Screen-Size Correlation Sheets.

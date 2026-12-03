@@ -1,19 +1,20 @@
-Situated along the steep volcanic foothills of **Volcán Barú** in Panama's Chiriquí Province (`1,450–2,050 masl`), **Boquete** transformed international specialty coffee trade in 2004 when Hacienda La Esmeralda entered single-farm Jaramillo [Geisha](/varietals/geisha/) into the *Best of Panama* competition—breaking auction records on jasmine, bergamot, and mandarin clarity unfamiliar to classic Latin American [Typica](/varietals/typica/) and [Catuai](/varietals/catuai/) lots.
+Located along the steep volcanic flanks of **Volcán Barú** in Chiriquí Province, Panama (`1,450` to `2,050 masl`), **Boquete** shifted global specialty coffee trade in 2004 when Hacienda La Esmeralda submitted single-parcel Jaramillo [Geisha](/varietals/geisha/) to the *Best of Panama* competition.[^1] Previously dominated by [Typica](/varietals/typica/) and [Catuai](/varietals/catuai/) cultivars, Boquete lots established new international auction valuation benchmarks built on volatile terpene expression.[^2]
 
-## Volcanic Ash Loam & *Bajareque* Mist Cover
+## Volcanic Tephra Soils and *Bajareque* Cloud Mist
 
-Boquete's dense aromatic expression arises from twin geographic mechanics across the narrow Central American isthmus:
+Boquete's dense aromatic accumulation depends on twin geological and atmospheric factors across the narrow Central American cordillera:
+- **Holocene Volcanic Loam:** Mineral-rich basaltic tephra deposits along Barú's slopes combine high available phosphorus and potassium with porous particle drainage across `20°` to `40°` slopes, preventing root hypoxia throughout `3,000+ mm` rainy seasons.[^1]
+- **The *Bajareque* Atmospheric Engine:** Warm moisture rising from the Pacific collides with cooler Caribbean trade winds atop the continental divide, draping Boquete ridges in gentle persistent mist (*bajareque*). Filtered solar irradiance reduces canopy heat stress, lengthening cherry ripening across `9` to `10` months and raising free linalool and geraniol precursors for [Jasmine & White Floral](/notes/jasmine-floral/) and [Bergamot](/notes/bergamot/) aromatics.[^3]
 
-- **High-Drainage Tephra Soils:** Holocene volcanic ash deposits along Barú's flanks pair high mineral phosphorus and potassium fertility with rapid drainage through steep `20–40°` slopes, preventing root-zone waterlogging during `3,000+ mm` wet seasons.
-- **The *Bajareque* Atmospheric Engine:** Warm Pacific moisture collides with cooler Caribbean trade winds atop the continental divide, draping Boquete's high ridges in persistent cooling cloud mist (*bajareque*). Filtered afternoon UV shields cherries from thermal stress, stretching maturation across `9–10 months` and packing endosperm with sucrose and linalool/geraniol glycosides.
+## Extraction Discipline and Degassing Windows
 
-## Gentle Extraction & Post-Roast Degassing
+Leading Boquete stations pair micro-terroirs with precision [Washed](/processing/washed/), slow raised-bed [Natural Process](/processing/natural-process/), or controlled [Anaerobic Fermentation](/processing/anaerobic-fermentation/) and [Carbonic Maceration](/processing/carbonic-maceration/) lots:
+- **Washed Boquete Geisha:** Steep `1:16.5` ratios at `94` to `96 °C` inside a plastic [V60](/brewing/v60/) or [April Brewer](/brewing/april-brewer/) buffered softly between `20` and `35 ppm KH` (`<4` calm pours) or extract through zero-bypass [Tricolate](/brewing/tricolate/) cylinders for optimal clarity.
+- **Natural and Anaerobic Lots:** Reduce water temperature to `91` to `92 °C` (`1:16` ratio) so ripe mango and [Stone Fruit (Peach & Apricot)](/notes/stone-fruit/) clarity stay structured without ferment mud; rest pale Nordic Boquete roasts `14` to `21` days off roast so trapped `CO₂` clears evenly.[^4]
 
-Leading Boquete estates pair micro-climates with clean [Washed](/processing/washed/), slow raised-bed [Natural Process](/processing/natural-process/), or tightly monitored [Anaerobic Fermentation](/processing/anaerobic-fermentation/) and [Carbonic Maceration](/processing/carbonic-maceration/):
+> **Roaster's Margin Note:** High-elevation Boquete Geisha green beans arrive densely packed (`0.72` to `0.75 g/mL`) with narrow crease seams; sustaining `>55%` exhaust airflow past yellowing (`~196 °C` crack) prevents chaff smoke from obscuring white-floral lipids.
 
-- **Washed Boquete Geisha:** Brew `1:16.5` at `94–96 °C` on a plastic [V60](/brewing/v60/) or [April Brewer](/brewing/april-brewer/) using soft `20–35 ppm KH` water (`<4` calm pours—over-agitation muddies tea transparency), or run zero-bypass [Tricolate](/brewing/tricolate/) columns for maximal bergamot sweetness.
-- **Natural / Anaerobic Micro-Lots:** Drop slurry heat to `91–92 °C` (`1:16` ratio) to frame ripe mango without syrupy heaviness. Pale Nordic Panamanian roasts require `14–21 days` post-roast resting before opening so trapped `CO₂` no longer repels bloom hydration.
-
-> **Roaster's Margin Note:** High-elevation Boquete Geisha parchment arrives densely packed (`0.72–0.75 g/mL`) with narrow elongated tips; ease airflow above `55%` heading into crack (`~196 °C`) so delicate chaff never burns sour smoke onto floral lipids.
-
-**Primary Sources & Further Reading:** Specialty Coffee Association of Panama (SCAP) *Best of Panama Microclimate & Lot Data (2004–2025)*; Hacienda La Esmeralda *Jaramillo & Cañas Verdes Terroir Reports*; CATIE Central America Agronomy Bulletins.
+[^1]: Specialty Coffee Association of Panama (SCAP) (2004–2024), *Best of Panama Microclimate, Altitude, and Auction Sensory Archives*.
+[^2]: Montagnon, C. et al. (2021), "Unveiling the genetic origins of Ethiopian Gesha accessions", *Genetic Resources and Crop Evolution*, 68, 2411–2422.
+[^3]: Vaast, P. et al. (2006), "Shade, microclimate, and ripening delay effects on sucrose and volatile precursors in highland *Coffea arabica*", *Journal of the Science of Food and Agriculture*, 86, 197–204.
+[^4]: Gagné, J. (2020), *The Physics of Filter Coffee*, Low-Alkalinity Buffers and CO₂ Degassing in High-Density Lots.

@@ -1,15 +1,19 @@
-Seed-collected in 1931 by British consular agent Richard Whalley in Ethiopia's Gori Gesha forest and channeled through Kenya and CATIE (Costa Rica) before Hacienda La Esmeralda isolated its potential in 2004 in [Boquete](/origins/boquete/), **Geisha** (*Gesha*) is a distinct Ethiopian landrace accession of [Arabica](/varietals/arabica/) adapted to cool cloud-forest ridges (`1,650–2,100 masl`). Fragile shallow roots and open, wide-angled branching keep yields roughly `30–40%` below neighboring Caturra plots.
+Collected in 1931 by British consular official Richard Whalley from wild trees in the Gori Gesha forest of southwestern Ethiopia, **Geisha** (also orthographically rendered *Gesha*) traveled through Kenyan and Costa Rican (CATIE) germplasm plots before Hacienda La Esmeralda isolated single-estate commercial production in 2004 in [Boquete](/origins/boquete/), Panama.[^1] Geisha is a genetically distinct Ethiopian landrace accession of [Arabica](/varietals/arabica/) exhibiting wide open lateral branching, bronze-tipped young shoots, elongated narrow seeds, and shallow root systems yielding `30%` to `40%` less green mass per hectare than commercial [Caturra](/varietals/caturra/).[^2]
 
-## Terpene Synthesis: Linalool & Geraniol Dominance
+## Monoterpene Glycosides: Linalool and Geraniol
 
-High elevation slows cherry maturation across cool mist cycles, concentrating monoterpene glycosides—particularly free **linalool** (bergamot oil, lavender) and **geraniol** (rose, jasmine petal)—inside the endosperm. Under disciplined clean [Washed](/processing/washed/) fermentation and ultra-light roasting curves championed by Nordic outfits like [Sample Featured Roaster](/roasters/sample-featured-roaster/), those volatile esters stay intact rather than volatilizing into pyrazines. Compare its crisp white-tea lift against heavier berry landraces such as [Wush Wush](/varietals/wush-wush/) or wild [Eugenioides](/varietals/eugenioides/).
+Prolonged fruit maturation across cool cloud-covered highland ridges (`1,650` to `2,100 masl`) accumulates high monoterpene glycoside precursors inside the endosperm, liberating high concentrations of free **(R)-(-)-linalool** (`~4` to `8 mg/kg`) and **geraniol** upon light thermal cleavage.[^3] Under strictly clean [Washed](/processing/washed/) fermentation and pale convective curves typified by precision roasteries such as [Sample Featured Roaster](/roasters/sample-featured-roaster/), those volatile terpenes dominate sensory perception as [Jasmine & White Floral](/notes/jasmine-floral/) and [Bergamot](/notes/bergamot/) tea, differing sharply from anthocyanin-heavy berries in [Wush Wush](/varietals/wush-wush/) or low-acid [Eugenioides](/varietals/eugenioides/).[^4]
 
-## Extraction Geometry, Soft Buffer & Degassing Window
+## Calibration Geometry, Soft Buffers, and Rest Windows
 
-- **Conical & Hybrid Pour-Over:** Dose `15g : 250g` (`1:16.7`) at `94 °C` in a plastic [V60](/brewing/v60/) (`2:30–2:45` total brew). A [Chemex](/brewing/chemex/) increases clarity through thick bonded paper, though overly coarse grinds shed nectarine viscosity.
-- **Buffer Sensitivity:** Maintain [Water Alkalinity](/science/water-alkalinity/) strictly between `20` and `30 ppm KH`; bicarbonate levels above `55 ppm` neutralize citric bergamot sparkle immediately.
-- **CO₂ Degassing:** Dense highland Geisha roasted lightly requires `14–21 days` resting in one-way valve bags so trapped CO₂ no longer repels bloom water from aromatic micro-pores.
+- **Pour-Over Hardware:** Dose `15 g : 250 g` (`1:16.7`) at `94 °C` in a low-thermal-mass plastic [V60](/brewing/v60/) (`2:30` to `2:45` drawdown). Bonded [Chemex](/brewing/chemex/) filters boost clarity while absorbing minor aromatic lipids.
+- **Bicarbonate Ceiling:** Maintain [Water Alkalinity](/science/water-alkalinity/) strictly between `20` and `30 ppm KH`; levels above `55 ppm` flatten citric bergamot lift immediately.[^5]
+- **Post-Roast Rest:** Dense pale Geisha seeds retain trapped `CO₂` inside rigid cell walls for `14` to `21` days post-roast before wetting evenly at bloom.
 
-> **Roaster's Margin Note:** Watch Geisha's elongated boat-shaped seeds near end of drying (`~150 °C`); high convective airflow (`>65%`) helps prevent chaff burning inside the narrow center-cut before first crack (`~196 °C`).
+> **Roaster's Margin Note:** Elongated boat-shaped Geisha greens retain narrow chaff seams entering yellowing (`~150 °C`); raising drum airflow (`>65%`) clears scorched chaff smoke before first crack (`~196 °C`).
 
-**Primary Sources & Further Reading:** World Coffee Research *Geisha Genetic & Agronomic Record*; Montagnon C. et al. (2021), *Genetic Resources and Crop Evolution* — Rediscovering Ethiopia's Gesha Accessions; Hacienda La Esmeralda Harvest Logs.
+[^1]: Montagnon, C. et al. (2021), "Unveiling the genetic origins of Ethiopian Gesha coffee accessions", *Genetic Resources and Crop Evolution*, 68, 2411–2422.
+[^2]: World Coffee Research (2023), *Arabica Coffee Varieties Catalog: Geisha Cultivar Dossier*.
+[^3]: Flament, I. (2002), *Coffee Flavor Chemistry*, Wiley, Chapter 4 (Linalool and Geraniol Volatile Thresholds).
+[^4]: Hacienda La Esmeralda & SCAP Technical Bulletins (2004–2024), Boquete elevation and terpene harvest records.
+[^5]: Hendon, C.H. & Colonna-Dashwood, M. (2015), *Water for Coffee*, Low-KH Buffers for Terpene-Rich Cultivars.

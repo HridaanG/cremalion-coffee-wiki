@@ -53,7 +53,7 @@
         "Agtron Sweet Spot": "45–75 depending on cultivar"
       },
       "sponsored": false,
-      "summary": "Coffea arabica — the tetraploid botanical species forming the commercial and specialty foundation of coffee cultivation."
+      "summary": "Coffea arabica: the allotetraploid botanical species forming the commercial and specialty foundation of coffee cultivation."
     },
     {
       "slug": "brewing/espresso",
@@ -1171,7 +1171,7 @@
         "Sweet Spot TDS": "75–120 ppm total dissolved minerals"
       },
       "sponsored": false,
-      "summary": "Carbonate buffer (KH) vs total hardness (GH)—the invisible 98.5% ingredient governing coffee acidity and sweetness."
+      "summary": "Carbonate buffer (KH) vs. general hardness (GH): the mineral chemistry governing coffee acidity and sweetness."
     },
     {
       "slug": "science/agtron-scale",
@@ -1420,7 +1420,7 @@
         "Best Match": "Nordic & Ultralight roasts (Agtron 75–90+)"
       },
       "sponsored": false,
-      "summary": "Flat-bottom zero-bypass cylindrical brewer unlocking 23–25% sweet extraction yields for ultralight Nordic coffees."
+      "summary": "Flat-bottom zero-bypass cylindrical brewer achieving 23% to 25% sweet extraction yields for ultralight Nordic coffees."
     },
     {
       "slug": "brewing/turbo-shot",

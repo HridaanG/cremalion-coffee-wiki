@@ -1,13 +1,18 @@
-Named after the Spanish oenological word *mosto* (freshly pressed grape must), **Mosto Fermentation**—frequently spelled *Mossto* on export bags—submerges freshly depulped parchment or intact cherries inside concentrated leachate liquid captured from prior fermentation runs. Measured at `12–22° Brix`, this microbial starter broth delivers pre-established yeast/lactic flora, dissolved fruit fructose, and free organic acids straight onto the seed mass.
+Registered as a Geographical Indication (GI) product cured along India's southwest Malabar coastline around Mangalore, Karnataka, **Monsooned Malabar** replicates the spontaneous humidity transformation observed during 19th-century wooden sailing shipments to Europe, when damp monsoon trade winds swelled unroasted cargo into pale golden, low-acid seeds.[^1]
 
-## Osmotic Pressure & Concentrated Leachate Cycles
+## Three-Stage Coastal Monsoon Conditioning
 
-Instead of waiting `8–12 hours` for native epiphyte bacteria to colonize wet parchment, *mosto* drives rapid acidification (`pH 5.6 → 3.9`) under mild osmotic pressure. Aromatic precursors diffuse deep into the cellular endosperm—yielding concord grape, pink guava, passionfruit juice, and hibiscus syrup intensity. Precision mills chill or filter *mosto* between tanks or pipe washed seed lots straight into hot-and-cold [Thermal Shock](/processing/thermal-shock/) baths prior to mechanical dehumidification.
+1. **Dry Parchment Preparation:** Unwashed cherries (predominantly Kent and Indian [SLN 795](/varietals/sln-795/)) undergo open [Natural Process](/processing/natural-process/) patio drying, hulling, and dry warehousing prior to the southwest monsoon onset in June.[^2]
+2. **Brick-Floor Conditioning (`12` to `16 Weeks`):** Milled greens rest `10` to `15 cm` deep on ventilated tiled godown floors exposed to salt-free humid marine wind (`85%` to `95%` RH), raked frequently as beans absorb ambient vapor (`14%` to `15%` moisture) and swell nearly double in physical size.[^2]
+3. **Metabolic De-Acidification:** Sustained warm respiration consumes citric and malic stores, flattening titratable acidity close to zero while accentuating nutmeg, cacao, toasted cereal, and thick syrup texture.
 
-## Hyper-Solubility Restraint on the Filter Bar
+## Medium-Roast Discipline and Preventing Musty Taints
 
-Mosto-soaked green coffee fractures easily and dissolves rapidly during percolation. Run a coarse-medium grind (`2–3 clicks` coarser than dense [Washed](/processing/washed/) parchment) at `89–91 °C` (`1:16.5` ratio) on a fast-flowing [V60](/brewing/v60/) or [Origami Dripper](/brewing/origami-dripper/), targeting `2:20–2:35` total brew contact. If sweet tropical esters shift boozy or cloying, drop kettle heat to `88 °C` and verify soft [General Hardness](/science/general-hardness/) (`~50 ppm GH`).
+Ultra-pale roast curves expose raw hay and wooden defects inside swollen, porous Monsooned Malabar seeds (`<0.55 g/mL` roasted bulk density). Advancing steadily past [First Crack](/science/first-crack/) to balanced medium color (`Agtron 48` to `55` Gourmet; `14%` to `16%` weight loss) highlights sweet hazelnut crema when blended at `15%` to `25%` inside traditional [Espresso](/brewing/espresso/) recipes or brewed solo via [Moka Pot](/brewing/moka-pot/) and [French Press](/brewing/french-press/) (`1:14` at `91 °C`).[^3] Unmonitored godown dampness above `0.65 aw` ([Water Activity](/science/water-activity/)) breeds moldy [Phenolic & Smoky Defect](/notes/phenolic-defect/) off-notes, requiring systematic raking and prompt drying once winds subside.[^4]
 
-> **Roaster's Margin Note:** Recycled leachate sugars bake dark onto seed creases past `158 °C`; keep drum RPM slightly higher with steady `65%` airflow so thin outer layers clear drying uniformly before yellowing finishes.
+> **Roaster's Margin Note:** Because monsooned greens expand dramatically while shedding structural rigidity down to `~11.5%` finishing moisture, load roaster drums at `85%` nominal batch weight and drop initial charge heat by `20 °C` to avoid surface scorching.
 
-**Primary Sources & Further Reading:** Cenicafé *Recirculación de Lixiviados y Mieles en Fermentación*; Pereira G.V.M. et al., *Controlled Microbial Must Inoculation in Specialty Wet Mills*; Cauca & Quindío Fermentation Logs.
+[^1]: Coffee Board of India (2007), *Geographical Indication Application & Quality Standard for Monsooned Malabar*.
+[^2]: Murthy, P.S. & Naidu, M.M. (2012), "Biochemical and physical alterations during traditional Indian coffee monsooning", *Food Science and Technology*, 47(3), 401–409.
+[^3]: Illy, A. & Viani, R. (2005), *Espresso Coffee: The Science of Quality*, Espresso Blend Viscosity and Crema Persistence.
+[^4]: Borém, F.M. (2014), *Handbook of Coffee Post-Harvest Technology*, Humidity Cycling and Ochratoxin Risk Thresholds.

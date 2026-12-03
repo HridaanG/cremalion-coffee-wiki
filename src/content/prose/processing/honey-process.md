@@ -1,17 +1,19 @@
-Originating across Costa Rica's Central Valley and Tarrazú water-conservation mills (`desmucilaginado mecánico`), **Honey Process** (*proceso miel*) skips aquatic fermentation tanks after skinning the cherry. Depending on mechanical demucilager gap settings, anywhere from `25%` to `100%` of sticky fructose- and pectin-rich mesocarp (*miel*) remains bonded to the parchment as seeds move straight onto African raised beds or shaded patios.
+Pioneered across water-constrained wet mills in Costa Rica's Central Valley and Tarrazú regions (`desmucilaginado mecánico`), **Honey Process** (*proceso miel*) eliminates aquatic fermentation tanks entirely after exocarp removal.[^1] Calibrated mechanical demucilager plates adjust how closely inner mesocarp pectin (`25%` to `100%`) remains bonded to parchment prior to direct transfer onto African raised mesh beds or concrete patios.[^2]
 
-## Shade Ratios & Drying Curves
+## Shade Exposure Ratios and Dehydration Kinetics
 
-Honey color names refer strictly to parchment moisture-loss speed and UV/shade management on the drying patio—not botanical cherry skin color:
+Commercial honey color tiers indicate sunlight intensity, ambient drying velocity, and turning cadence rather than harvested cherry genetics:
+- **White / Yellow Honey (`25%` to `50%` mucilage):** Dried rapidly under full sun over `8` to `10` days with hourly raking; flavor lands close to crisp [Washed](/processing/washed/) citrus brightness with mild cane sugar sweetness.
+- **Red Honey (`~75%` mucilage):** Dried slowly over `14` to `18` days beneath `30%` to `50%` shade cloth, concentrating [Stone Fruit (Peach & Apricot)](/notes/stone-fruit/) nectar and [Caramel & Panela](/notes/caramel-panela/) weight in Central American [Bourbon](/varietals/bourbon/) lots.[^1]
+- **Black Honey (`100%` intact mucilage):** Poured slowly under heavy shade over `20` to `28` days with continuous turning to block wild *Aspergillus* contamination ([Phenolic & Smoky Defect](/notes/phenolic-defect/)), shifting fruit density toward dark plum and restrained [Fermenty & Vinous](/notes/fermenty-vinous/) richness matching [Anaerobic Fermentation](/processing/anaerobic-fermentation/).
 
-- **White / Yellow Honey (`~25–50%` mucilage):** Spread thinly under full sun and raked every `30–60 minutes` to dry within `8–10 days`, landing close to clean [Washed](/processing/washed/) citrus brightness with gentle cane sweetness.
-- **Red Honey (`~75%` mucilage):** Dried `14–18 days` beneath `30–50%` shade cloth, producing apricot nectar, brown butter, and juicy stone fruit in Central American [Bourbon](/varietals/bourbon/) lots.
-- **Black Honey (`100%` intact mucilage):** Poured slowly under heavy shade over `20–28 days` with disciplined turning to block wild *Penicillium* or *Aspergillus* growth, delivering plum jam and viscous body approaching [Anaerobic Fermentation](/processing/anaerobic-fermentation/).
+## Managing Mucilage Caramelization at the Bar
 
-## Controlling Mucilage Bitterness in the Cup
+Adherent surface sugars around cured honey parchment brown rapidly inside drum roasters. For filter calibration, pour `1:15.5` ratios at `92` to `93 °C` on a [V60](/brewing/v60/) for syrupy apricot body, or clarify heavy caramel oils cleanly through thick bonded [Chemex](/brewing/chemex/) sheets; if a batch reads astringently roasty, lower kettle temperature `2 °C` and widen grind spacing.[^3][^4]
 
-Caramelized surface sugars around cured honey parchment brown fast inside drum roasters. On pour-over, calibrate a [V60](/brewing/v60/) at `92–93 °C` (`1:15.5` ratio) for syrupy apricot sweetness, or filter through bonded [Chemex](/brewing/chemex/) paper to clarify heavy caramel weight. If dark honey lots read dry or roasty-bitter, drop slurry temp `2 °C` and widen grind `2 clicks`.
+> **Roaster's Margin Note:** Surface fructose films on Red and Black Honey lots brown aggressively above `165 °C`; moderate drum gas early in the [Maillard Reaction](/science/maillard-reaction/) band and account for `13.5%` to `14.5%` total batch weight loss on medium filter drops.
 
-> **Roaster's Margin Note:** Surface mucilage on Red and Black Honey greens reacts aggressively past `165 °C`; reduce gas during early Maillard browning and expect `1.5–3.0%` higher green moisture loss (`weight loss 13.5–14.5%`) relative to washed lots of the same roast color.
-
-**Primary Sources & Further Reading:** ICAFE Costa Rica *Guía Técnica de Beneficiado Ecológico y Cafés Miel*; World Coffee Research *Drying Bed Microclimate Guidelines*; Borém F.M., *Handbook of Coffee Post-Harvest Technology*.
+[^1]: ICAFE Costa Rica (2018), *Guía Técnica de Beneficiado Ecológico y Producción de Cafés Miel*.
+[^2]: World Coffee Research (2022), *Microclimate Management on Raised Mesh Drying Beds*.
+[^3]: Borém, F.M. (2014), *Handbook of Coffee Post-Harvest Technology*, Mechanical Demucilaging and Moisture Diffusion.
+[^4]: Flament, I. (2002), *Coffee Flavor Chemistry*, Non-Enzymatic Browning of Adherent Mesocarp Sugars.

@@ -1,6 +1,13 @@
 {
   "brewing/aeropress": [
     {
+      "slug": "science/bypass-brewing",
+      "url": "/science/bypass-brewing/",
+      "title": "Bypass Brewing",
+      "category": "science",
+      "catalog_code": "SCI-02"
+    },
+    {
       "slug": "science/general-hardness",
       "url": "/science/general-hardness/",
       "title": "General Hardness",
@@ -22,6 +29,13 @@
       "title": "Kalita Wave",
       "category": "brewing",
       "catalog_code": "BRW-09"
+    },
+    {
+      "slug": "notes/jasmine-floral",
+      "url": "/notes/jasmine-floral/",
+      "title": "Jasmine & White Floral",
+      "category": "notes",
+      "catalog_code": "NOT-05"
     },
     {
       "slug": "origins/boquete",
@@ -233,6 +247,13 @@
       "catalog_code": "PRO-08"
     },
     {
+      "slug": "processing/mosto-fermentation",
+      "url": "/processing/mosto-fermentation/",
+      "title": "Mosto Fermentation",
+      "category": "processing",
+      "catalog_code": "PRO-09"
+    },
+    {
       "slug": "processing/wet-hulled",
       "url": "/processing/wet-hulled/",
       "title": "Wet-Hulled",
@@ -326,6 +347,13 @@
       "catalog_code": "PRO-08"
     },
     {
+      "slug": "processing/mosto-fermentation",
+      "url": "/processing/mosto-fermentation/",
+      "title": "Mosto Fermentation",
+      "category": "processing",
+      "catalog_code": "PRO-09"
+    },
+    {
       "slug": "processing/wet-hulled",
       "url": "/processing/wet-hulled/",
       "title": "Wet-Hulled",
@@ -405,6 +433,13 @@
       "title": "Osmatic Flow",
       "category": "brewing",
       "catalog_code": "BRW-12"
+    },
+    {
+      "slug": "notes/caramel-panela",
+      "url": "/notes/caramel-panela/",
+      "title": "Caramel & Panela",
+      "category": "notes",
+      "catalog_code": "NOT-03"
     },
     {
       "slug": "origins/chikmagalur",
@@ -493,6 +528,20 @@
       "catalog_code": "PRO-08"
     },
     {
+      "slug": "processing/mosto-fermentation",
+      "url": "/processing/mosto-fermentation/",
+      "title": "Mosto Fermentation",
+      "category": "processing",
+      "catalog_code": "PRO-09"
+    },
+    {
+      "slug": "varietals/catuai",
+      "url": "/varietals/catuai/",
+      "title": "Catuai",
+      "category": "varietals",
+      "catalog_code": "VAR-04"
+    },
+    {
       "slug": "varietals/sln-795",
       "url": "/varietals/sln-795/",
       "title": "SLN 795",
@@ -521,13 +570,6 @@
       "title": "Lactic Fermentation",
       "category": "processing",
       "catalog_code": "PRO-07"
-    },
-    {
-      "slug": "processing/mosto-fermentation",
-      "url": "/processing/mosto-fermentation/",
-      "title": "Mosto Fermentation",
-      "category": "processing",
-      "catalog_code": "PRO-09"
     },
     {
       "slug": "science/bypass-brewing",
@@ -605,6 +647,13 @@
       "title": "Soup Shot",
       "category": "brewing",
       "catalog_code": "BRW-14"
+    },
+    {
+      "slug": "notes/blackcurrant-cassis",
+      "url": "/notes/blackcurrant-cassis/",
+      "title": "Blackcurrant & Cassis",
+      "category": "notes",
+      "catalog_code": "NOT-02"
     },
     {
       "slug": "origins/boquete",
@@ -870,6 +919,34 @@
       "catalog_code": "BRW-15"
     },
     {
+      "slug": "notes/bergamot",
+      "url": "/notes/bergamot/",
+      "title": "Bergamot",
+      "category": "notes",
+      "catalog_code": "NOT-01"
+    },
+    {
+      "slug": "notes/blackcurrant-cassis",
+      "url": "/notes/blackcurrant-cassis/",
+      "title": "Blackcurrant & Cassis",
+      "category": "notes",
+      "catalog_code": "NOT-02"
+    },
+    {
+      "slug": "notes/fermenty-vinous",
+      "url": "/notes/fermenty-vinous/",
+      "title": "Fermenty & Vinous",
+      "category": "notes",
+      "catalog_code": "NOT-04"
+    },
+    {
+      "slug": "notes/jasmine-floral",
+      "url": "/notes/jasmine-floral/",
+      "title": "Jasmine & White Floral",
+      "category": "notes",
+      "catalog_code": "NOT-05"
+    },
+    {
       "slug": "origins/boquete",
       "url": "/origins/boquete/",
       "title": "Boquete",
@@ -910,13 +987,6 @@
       "title": "Honey Process",
       "category": "processing",
       "catalog_code": "PRO-05"
-    },
-    {
-      "slug": "processing/mosto-fermentation",
-      "url": "/processing/mosto-fermentation/",
-      "title": "Mosto Fermentation",
-      "category": "processing",
-      "catalog_code": "PRO-09"
     },
     {
       "slug": "processing/natural-process",
@@ -1094,7 +1164,1115 @@
       "catalog_code": "VAR-19"
     }
   ],
+  "notes/bergamot": [
+    {
+      "slug": "brewing/april-brewer",
+      "url": "/brewing/april-brewer/",
+      "title": "April Brewer",
+      "category": "brewing",
+      "catalog_code": "BRW-02"
+    },
+    {
+      "slug": "brewing/chemex",
+      "url": "/brewing/chemex/",
+      "title": "Chemex",
+      "category": "brewing",
+      "catalog_code": "BRW-03"
+    },
+    {
+      "slug": "brewing/soup-shot",
+      "url": "/brewing/soup-shot/",
+      "title": "Soup Shot",
+      "category": "brewing",
+      "catalog_code": "BRW-14"
+    },
+    {
+      "slug": "brewing/turbo-shot",
+      "url": "/brewing/turbo-shot/",
+      "title": "Turbo Shot",
+      "category": "brewing",
+      "catalog_code": "BRW-16"
+    },
+    {
+      "slug": "notes/jasmine-floral",
+      "url": "/notes/jasmine-floral/",
+      "title": "Jasmine & White Floral",
+      "category": "notes",
+      "catalog_code": "NOT-05"
+    },
+    {
+      "slug": "origins/boquete",
+      "url": "/origins/boquete/",
+      "title": "Boquete",
+      "category": "origins",
+      "catalog_code": "ORG-01"
+    },
+    {
+      "slug": "origins/yirgacheffe",
+      "url": "/origins/yirgacheffe/",
+      "title": "Yirgacheffe",
+      "category": "origins",
+      "catalog_code": "ORG-04"
+    },
+    {
+      "slug": "processing/cryo-maceration",
+      "url": "/processing/cryo-maceration/",
+      "title": "Cryo-Maceration",
+      "category": "processing",
+      "catalog_code": "PRO-03"
+    },
+    {
+      "slug": "processing/washed",
+      "url": "/processing/washed/",
+      "title": "Washed Process",
+      "category": "processing",
+      "catalog_code": "PRO-13"
+    },
+    {
+      "slug": "roasters/sample-featured-roaster",
+      "url": "/roasters/sample-featured-roaster/",
+      "title": "Sample Featured Roaster",
+      "category": "roasters",
+      "catalog_code": "RST-01"
+    },
+    {
+      "slug": "roasters/sey-coffee",
+      "url": "/roasters/sey-coffee/",
+      "title": "SEY Coffee",
+      "category": "roasters",
+      "catalog_code": "RST-02"
+    },
+    {
+      "slug": "science/extraction-yield",
+      "url": "/science/extraction-yield/",
+      "title": "Extraction Yield",
+      "category": "science",
+      "catalog_code": "SCI-04"
+    },
+    {
+      "slug": "science/fines-migration",
+      "url": "/science/fines-migration/",
+      "title": "Fines Migration",
+      "category": "science",
+      "catalog_code": "SCI-05"
+    },
+    {
+      "slug": "science/general-hardness",
+      "url": "/science/general-hardness/",
+      "title": "General Hardness",
+      "category": "science",
+      "catalog_code": "SCI-07"
+    },
+    {
+      "slug": "science/maillard-reaction",
+      "url": "/science/maillard-reaction/",
+      "title": "Maillard Reaction",
+      "category": "science",
+      "catalog_code": "SCI-08"
+    },
+    {
+      "slug": "science/rotational-speed-rpm",
+      "url": "/science/rotational-speed-rpm/",
+      "title": "Rotational Speed (RPM)",
+      "category": "science",
+      "catalog_code": "SCI-09"
+    },
+    {
+      "slug": "science/water-activity",
+      "url": "/science/water-activity/",
+      "title": "Water Activity",
+      "category": "science",
+      "catalog_code": "SCI-11"
+    },
+    {
+      "slug": "science/water-alkalinity",
+      "url": "/science/water-alkalinity/",
+      "title": "Water Alkalinity",
+      "category": "science",
+      "catalog_code": "SCI-12"
+    },
+    {
+      "slug": "varietals/arabica",
+      "url": "/varietals/arabica/",
+      "title": "Arabica",
+      "category": "varietals",
+      "catalog_code": "VAR-01"
+    },
+    {
+      "slug": "varietals/geisha",
+      "url": "/varietals/geisha/",
+      "title": "Geisha",
+      "category": "varietals",
+      "catalog_code": "VAR-07"
+    },
+    {
+      "slug": "varietals/pink-bourbon",
+      "url": "/varietals/pink-bourbon/",
+      "title": "Pink Bourbon",
+      "category": "varietals",
+      "catalog_code": "VAR-11"
+    },
+    {
+      "slug": "varietals/typica",
+      "url": "/varietals/typica/",
+      "title": "Typica",
+      "category": "varietals",
+      "catalog_code": "VAR-19"
+    },
+    {
+      "slug": "varietals/wush-wush",
+      "url": "/varietals/wush-wush/",
+      "title": "Wush Wush",
+      "category": "varietals",
+      "catalog_code": "VAR-20"
+    }
+  ],
+  "notes/blackcurrant-cassis": [
+    {
+      "slug": "brewing/origami-dripper",
+      "url": "/brewing/origami-dripper/",
+      "title": "Origami Dripper",
+      "category": "brewing",
+      "catalog_code": "BRW-11"
+    },
+    {
+      "slug": "brewing/turbo-shot",
+      "url": "/brewing/turbo-shot/",
+      "title": "Turbo Shot",
+      "category": "brewing",
+      "catalog_code": "BRW-16"
+    },
+    {
+      "slug": "notes/phosphoric-brightness",
+      "url": "/notes/phosphoric-brightness/",
+      "title": "Phosphoric Brightness",
+      "category": "notes",
+      "catalog_code": "NOT-07"
+    },
+    {
+      "slug": "origins/nyeri",
+      "url": "/origins/nyeri/",
+      "title": "Nyeri",
+      "category": "origins",
+      "catalog_code": "ORG-03"
+    },
+    {
+      "slug": "processing/double-fermentation",
+      "url": "/processing/double-fermentation/",
+      "title": "Double Fermentation",
+      "category": "processing",
+      "catalog_code": "PRO-04"
+    },
+    {
+      "slug": "science/general-hardness",
+      "url": "/science/general-hardness/",
+      "title": "General Hardness",
+      "category": "science",
+      "catalog_code": "SCI-07"
+    },
+    {
+      "slug": "varietals/sl28",
+      "url": "/varietals/sl28/",
+      "title": "SL28",
+      "category": "varietals",
+      "catalog_code": "VAR-14"
+    },
+    {
+      "slug": "varietals/sl34",
+      "url": "/varietals/sl34/",
+      "title": "SL34",
+      "category": "varietals",
+      "catalog_code": "VAR-15"
+    },
+    {
+      "slug": "varietals/stenophylla",
+      "url": "/varietals/stenophylla/",
+      "title": "Stenophylla",
+      "category": "varietals",
+      "catalog_code": "VAR-17"
+    }
+  ],
+  "notes/caramel-panela": [
+    {
+      "slug": "brewing/aeropress",
+      "url": "/brewing/aeropress/",
+      "title": "AeroPress",
+      "category": "brewing",
+      "catalog_code": "BRW-01"
+    },
+    {
+      "slug": "brewing/clever-dripper",
+      "url": "/brewing/clever-dripper/",
+      "title": "Clever Dripper",
+      "category": "brewing",
+      "catalog_code": "BRW-04"
+    },
+    {
+      "slug": "brewing/espresso",
+      "url": "/brewing/espresso/",
+      "title": "Espresso",
+      "category": "brewing",
+      "catalog_code": "BRW-05"
+    },
+    {
+      "slug": "brewing/french-press",
+      "url": "/brewing/french-press/",
+      "title": "French Press",
+      "category": "brewing",
+      "catalog_code": "BRW-06"
+    },
+    {
+      "slug": "brewing/kalita-wave",
+      "url": "/brewing/kalita-wave/",
+      "title": "Kalita Wave",
+      "category": "brewing",
+      "catalog_code": "BRW-09"
+    },
+    {
+      "slug": "brewing/moka-pot",
+      "url": "/brewing/moka-pot/",
+      "title": "Moka Pot",
+      "category": "brewing",
+      "catalog_code": "BRW-10"
+    },
+    {
+      "slug": "brewing/origami-dripper",
+      "url": "/brewing/origami-dripper/",
+      "title": "Origami Dripper",
+      "category": "brewing",
+      "catalog_code": "BRW-11"
+    },
+    {
+      "slug": "brewing/osmatic-flow",
+      "url": "/brewing/osmatic-flow/",
+      "title": "Osmatic Flow",
+      "category": "brewing",
+      "catalog_code": "BRW-12"
+    },
+    {
+      "slug": "origins/chikmagalur",
+      "url": "/origins/chikmagalur/",
+      "title": "Chikmagalur",
+      "category": "origins",
+      "catalog_code": "ORG-02"
+    },
+    {
+      "slug": "processing/honey-process",
+      "url": "/processing/honey-process/",
+      "title": "Honey Process",
+      "category": "processing",
+      "catalog_code": "PRO-05"
+    },
+    {
+      "slug": "processing/koji-fermentation",
+      "url": "/processing/koji-fermentation/",
+      "title": "Koji Fermentation",
+      "category": "processing",
+      "catalog_code": "PRO-06"
+    },
+    {
+      "slug": "processing/natural-process",
+      "url": "/processing/natural-process/",
+      "title": "Natural Process",
+      "category": "processing",
+      "catalog_code": "PRO-10"
+    },
+    {
+      "slug": "processing/pulped-natural",
+      "url": "/processing/pulped-natural/",
+      "title": "Pulped Natural",
+      "category": "processing",
+      "catalog_code": "PRO-11"
+    },
+    {
+      "slug": "roasters/tim-wendelboe",
+      "url": "/roasters/tim-wendelboe/",
+      "title": "Tim Wendelboe",
+      "category": "roasters",
+      "catalog_code": "RST-03"
+    },
+    {
+      "slug": "science/agtron-scale",
+      "url": "/science/agtron-scale/",
+      "title": "Agtron Scale",
+      "category": "science",
+      "catalog_code": "SCI-01"
+    },
+    {
+      "slug": "science/channeling",
+      "url": "/science/channeling/",
+      "title": "Channeling",
+      "category": "science",
+      "catalog_code": "SCI-03"
+    },
+    {
+      "slug": "science/extraction-yield",
+      "url": "/science/extraction-yield/",
+      "title": "Extraction Yield",
+      "category": "science",
+      "catalog_code": "SCI-04"
+    },
+    {
+      "slug": "science/general-hardness",
+      "url": "/science/general-hardness/",
+      "title": "General Hardness",
+      "category": "science",
+      "catalog_code": "SCI-07"
+    },
+    {
+      "slug": "science/maillard-reaction",
+      "url": "/science/maillard-reaction/",
+      "title": "Maillard Reaction",
+      "category": "science",
+      "catalog_code": "SCI-08"
+    },
+    {
+      "slug": "science/rotational-speed-rpm",
+      "url": "/science/rotational-speed-rpm/",
+      "title": "Rotational Speed (RPM)",
+      "category": "science",
+      "catalog_code": "SCI-09"
+    },
+    {
+      "slug": "science/total-dissolved-solids",
+      "url": "/science/total-dissolved-solids/",
+      "title": "Total Dissolved Solids",
+      "category": "science",
+      "catalog_code": "SCI-10"
+    },
+    {
+      "slug": "varietals/arabica",
+      "url": "/varietals/arabica/",
+      "title": "Arabica",
+      "category": "varietals",
+      "catalog_code": "VAR-01"
+    },
+    {
+      "slug": "varietals/bourbon",
+      "url": "/varietals/bourbon/",
+      "title": "Bourbon",
+      "category": "varietals",
+      "catalog_code": "VAR-02"
+    },
+    {
+      "slug": "varietals/castillo",
+      "url": "/varietals/castillo/",
+      "title": "Castillo",
+      "category": "varietals",
+      "catalog_code": "VAR-03"
+    },
+    {
+      "slug": "varietals/catuai",
+      "url": "/varietals/catuai/",
+      "title": "Catuai",
+      "category": "varietals",
+      "catalog_code": "VAR-04"
+    },
+    {
+      "slug": "varietals/caturra",
+      "url": "/varietals/caturra/",
+      "title": "Caturra",
+      "category": "varietals",
+      "catalog_code": "VAR-05"
+    },
+    {
+      "slug": "varietals/maragogipe",
+      "url": "/varietals/maragogipe/",
+      "title": "Maragogipe",
+      "category": "varietals",
+      "catalog_code": "VAR-09"
+    },
+    {
+      "slug": "varietals/pink-bourbon",
+      "url": "/varietals/pink-bourbon/",
+      "title": "Pink Bourbon",
+      "category": "varietals",
+      "catalog_code": "VAR-11"
+    },
+    {
+      "slug": "varietals/sl34",
+      "url": "/varietals/sl34/",
+      "title": "SL34",
+      "category": "varietals",
+      "catalog_code": "VAR-15"
+    },
+    {
+      "slug": "varietals/sln-795",
+      "url": "/varietals/sln-795/",
+      "title": "SLN 795",
+      "category": "varietals",
+      "catalog_code": "VAR-16"
+    },
+    {
+      "slug": "varietals/typica",
+      "url": "/varietals/typica/",
+      "title": "Typica",
+      "category": "varietals",
+      "catalog_code": "VAR-19"
+    }
+  ],
+  "notes/fermenty-vinous": [
+    {
+      "slug": "brewing/april-brewer",
+      "url": "/brewing/april-brewer/",
+      "title": "April Brewer",
+      "category": "brewing",
+      "catalog_code": "BRW-02"
+    },
+    {
+      "slug": "brewing/origami-dripper",
+      "url": "/brewing/origami-dripper/",
+      "title": "Origami Dripper",
+      "category": "brewing",
+      "catalog_code": "BRW-11"
+    },
+    {
+      "slug": "origins/yirgacheffe",
+      "url": "/origins/yirgacheffe/",
+      "title": "Yirgacheffe",
+      "category": "origins",
+      "catalog_code": "ORG-04"
+    },
+    {
+      "slug": "processing/anaerobic-fermentation",
+      "url": "/processing/anaerobic-fermentation/",
+      "title": "Anaerobic Fermentation",
+      "category": "processing",
+      "catalog_code": "PRO-01"
+    },
+    {
+      "slug": "processing/carbonic-maceration",
+      "url": "/processing/carbonic-maceration/",
+      "title": "Carbonic Maceration",
+      "category": "processing",
+      "catalog_code": "PRO-02"
+    },
+    {
+      "slug": "processing/cryo-maceration",
+      "url": "/processing/cryo-maceration/",
+      "title": "Cryo-Maceration",
+      "category": "processing",
+      "catalog_code": "PRO-03"
+    },
+    {
+      "slug": "processing/honey-process",
+      "url": "/processing/honey-process/",
+      "title": "Honey Process",
+      "category": "processing",
+      "catalog_code": "PRO-05"
+    },
+    {
+      "slug": "processing/koji-fermentation",
+      "url": "/processing/koji-fermentation/",
+      "title": "Koji Fermentation",
+      "category": "processing",
+      "catalog_code": "PRO-06"
+    },
+    {
+      "slug": "processing/lactic-fermentation",
+      "url": "/processing/lactic-fermentation/",
+      "title": "Lactic Fermentation",
+      "category": "processing",
+      "catalog_code": "PRO-07"
+    },
+    {
+      "slug": "processing/natural-process",
+      "url": "/processing/natural-process/",
+      "title": "Natural Process",
+      "category": "processing",
+      "catalog_code": "PRO-10"
+    },
+    {
+      "slug": "processing/thermal-shock",
+      "url": "/processing/thermal-shock/",
+      "title": "Thermal Shock",
+      "category": "processing",
+      "catalog_code": "PRO-12"
+    },
+    {
+      "slug": "processing/yeast-inoculation",
+      "url": "/processing/yeast-inoculation/",
+      "title": "Yeast Inoculation",
+      "category": "processing",
+      "catalog_code": "PRO-15"
+    },
+    {
+      "slug": "science/bypass-brewing",
+      "url": "/science/bypass-brewing/",
+      "title": "Bypass Brewing",
+      "category": "science",
+      "catalog_code": "SCI-02"
+    },
+    {
+      "slug": "varietals/castillo",
+      "url": "/varietals/castillo/",
+      "title": "Castillo",
+      "category": "varietals",
+      "catalog_code": "VAR-03"
+    },
+    {
+      "slug": "varietals/sidra",
+      "url": "/varietals/sidra/",
+      "title": "Sidra",
+      "category": "varietals",
+      "catalog_code": "VAR-13"
+    },
+    {
+      "slug": "varietals/sudan-rume",
+      "url": "/varietals/sudan-rume/",
+      "title": "Sudan Rume",
+      "category": "varietals",
+      "catalog_code": "VAR-18"
+    },
+    {
+      "slug": "varietals/wush-wush",
+      "url": "/varietals/wush-wush/",
+      "title": "Wush Wush",
+      "category": "varietals",
+      "catalog_code": "VAR-20"
+    }
+  ],
+  "notes/jasmine-floral": [
+    {
+      "slug": "brewing/april-brewer",
+      "url": "/brewing/april-brewer/",
+      "title": "April Brewer",
+      "category": "brewing",
+      "catalog_code": "BRW-02"
+    },
+    {
+      "slug": "brewing/v60",
+      "url": "/brewing/v60/",
+      "title": "Hario V60",
+      "category": "brewing",
+      "catalog_code": "BRW-08"
+    },
+    {
+      "slug": "brewing/siphon-brewer",
+      "url": "/brewing/siphon-brewer/",
+      "title": "Siphon Brewer",
+      "category": "brewing",
+      "catalog_code": "BRW-13"
+    },
+    {
+      "slug": "brewing/tricolate",
+      "url": "/brewing/tricolate/",
+      "title": "Tricolate",
+      "category": "brewing",
+      "catalog_code": "BRW-15"
+    },
+    {
+      "slug": "notes/bergamot",
+      "url": "/notes/bergamot/",
+      "title": "Bergamot",
+      "category": "notes",
+      "catalog_code": "NOT-01"
+    },
+    {
+      "slug": "origins/boquete",
+      "url": "/origins/boquete/",
+      "title": "Boquete",
+      "category": "origins",
+      "catalog_code": "ORG-01"
+    },
+    {
+      "slug": "origins/yirgacheffe",
+      "url": "/origins/yirgacheffe/",
+      "title": "Yirgacheffe",
+      "category": "origins",
+      "catalog_code": "ORG-04"
+    },
+    {
+      "slug": "processing/washed",
+      "url": "/processing/washed/",
+      "title": "Washed Process",
+      "category": "processing",
+      "catalog_code": "PRO-13"
+    },
+    {
+      "slug": "roasters/sample-featured-roaster",
+      "url": "/roasters/sample-featured-roaster/",
+      "title": "Sample Featured Roaster",
+      "category": "roasters",
+      "catalog_code": "RST-01"
+    },
+    {
+      "slug": "roasters/sey-coffee",
+      "url": "/roasters/sey-coffee/",
+      "title": "SEY Coffee",
+      "category": "roasters",
+      "catalog_code": "RST-02"
+    },
+    {
+      "slug": "roasters/tim-wendelboe",
+      "url": "/roasters/tim-wendelboe/",
+      "title": "Tim Wendelboe",
+      "category": "roasters",
+      "catalog_code": "RST-03"
+    },
+    {
+      "slug": "science/agtron-scale",
+      "url": "/science/agtron-scale/",
+      "title": "Agtron Scale",
+      "category": "science",
+      "catalog_code": "SCI-01"
+    },
+    {
+      "slug": "science/first-crack",
+      "url": "/science/first-crack/",
+      "title": "First Crack",
+      "category": "science",
+      "catalog_code": "SCI-06"
+    },
+    {
+      "slug": "science/maillard-reaction",
+      "url": "/science/maillard-reaction/",
+      "title": "Maillard Reaction",
+      "category": "science",
+      "catalog_code": "SCI-08"
+    },
+    {
+      "slug": "science/total-dissolved-solids",
+      "url": "/science/total-dissolved-solids/",
+      "title": "Total Dissolved Solids",
+      "category": "science",
+      "catalog_code": "SCI-10"
+    },
+    {
+      "slug": "science/water-alkalinity",
+      "url": "/science/water-alkalinity/",
+      "title": "Water Alkalinity",
+      "category": "science",
+      "catalog_code": "SCI-12"
+    },
+    {
+      "slug": "varietals/geisha",
+      "url": "/varietals/geisha/",
+      "title": "Geisha",
+      "category": "varietals",
+      "catalog_code": "VAR-07"
+    },
+    {
+      "slug": "varietals/pink-bourbon",
+      "url": "/varietals/pink-bourbon/",
+      "title": "Pink Bourbon",
+      "category": "varietals",
+      "catalog_code": "VAR-11"
+    },
+    {
+      "slug": "varietals/sudan-rume",
+      "url": "/varietals/sudan-rume/",
+      "title": "Sudan Rume",
+      "category": "varietals",
+      "catalog_code": "VAR-18"
+    },
+    {
+      "slug": "varietals/wush-wush",
+      "url": "/varietals/wush-wush/",
+      "title": "Wush Wush",
+      "category": "varietals",
+      "catalog_code": "VAR-20"
+    }
+  ],
+  "notes/phenolic-defect": [
+    {
+      "slug": "brewing/clever-dripper",
+      "url": "/brewing/clever-dripper/",
+      "title": "Clever Dripper",
+      "category": "brewing",
+      "catalog_code": "BRW-04"
+    },
+    {
+      "slug": "origins/chikmagalur",
+      "url": "/origins/chikmagalur/",
+      "title": "Chikmagalur",
+      "category": "origins",
+      "catalog_code": "ORG-02"
+    },
+    {
+      "slug": "processing/honey-process",
+      "url": "/processing/honey-process/",
+      "title": "Honey Process",
+      "category": "processing",
+      "catalog_code": "PRO-05"
+    },
+    {
+      "slug": "processing/koji-fermentation",
+      "url": "/processing/koji-fermentation/",
+      "title": "Koji Fermentation",
+      "category": "processing",
+      "catalog_code": "PRO-06"
+    },
+    {
+      "slug": "processing/monsooned-malabar",
+      "url": "/processing/monsooned-malabar/",
+      "title": "Monsooned Malabar",
+      "category": "processing",
+      "catalog_code": "PRO-08"
+    },
+    {
+      "slug": "processing/mosto-fermentation",
+      "url": "/processing/mosto-fermentation/",
+      "title": "Mosto Fermentation",
+      "category": "processing",
+      "catalog_code": "PRO-09"
+    },
+    {
+      "slug": "processing/natural-process",
+      "url": "/processing/natural-process/",
+      "title": "Natural Process",
+      "category": "processing",
+      "catalog_code": "PRO-10"
+    },
+    {
+      "slug": "processing/wet-hulled",
+      "url": "/processing/wet-hulled/",
+      "title": "Wet-Hulled",
+      "category": "processing",
+      "catalog_code": "PRO-14"
+    },
+    {
+      "slug": "processing/yeast-inoculation",
+      "url": "/processing/yeast-inoculation/",
+      "title": "Yeast Inoculation",
+      "category": "processing",
+      "catalog_code": "PRO-15"
+    },
+    {
+      "slug": "roasters/sey-coffee",
+      "url": "/roasters/sey-coffee/",
+      "title": "SEY Coffee",
+      "category": "roasters",
+      "catalog_code": "RST-02"
+    },
+    {
+      "slug": "science/agtron-scale",
+      "url": "/science/agtron-scale/",
+      "title": "Agtron Scale",
+      "category": "science",
+      "catalog_code": "SCI-01"
+    },
+    {
+      "slug": "science/first-crack",
+      "url": "/science/first-crack/",
+      "title": "First Crack",
+      "category": "science",
+      "catalog_code": "SCI-06"
+    },
+    {
+      "slug": "science/water-activity",
+      "url": "/science/water-activity/",
+      "title": "Water Activity",
+      "category": "science",
+      "catalog_code": "SCI-11"
+    },
+    {
+      "slug": "varietals/robusta",
+      "url": "/varietals/robusta/",
+      "title": "Robusta",
+      "category": "varietals",
+      "catalog_code": "VAR-12"
+    },
+    {
+      "slug": "varietals/stenophylla",
+      "url": "/varietals/stenophylla/",
+      "title": "Stenophylla",
+      "category": "varietals",
+      "catalog_code": "VAR-17"
+    },
+    {
+      "slug": "varietals/sudan-rume",
+      "url": "/varietals/sudan-rume/",
+      "title": "Sudan Rume",
+      "category": "varietals",
+      "catalog_code": "VAR-18"
+    }
+  ],
+  "notes/phosphoric-brightness": [
+    {
+      "slug": "brewing/hario-switch",
+      "url": "/brewing/hario-switch/",
+      "title": "Hario Switch",
+      "category": "brewing",
+      "catalog_code": "BRW-07"
+    },
+    {
+      "slug": "brewing/v60",
+      "url": "/brewing/v60/",
+      "title": "Hario V60",
+      "category": "brewing",
+      "catalog_code": "BRW-08"
+    },
+    {
+      "slug": "notes/blackcurrant-cassis",
+      "url": "/notes/blackcurrant-cassis/",
+      "title": "Blackcurrant & Cassis",
+      "category": "notes",
+      "catalog_code": "NOT-02"
+    },
+    {
+      "slug": "origins/nyeri",
+      "url": "/origins/nyeri/",
+      "title": "Nyeri",
+      "category": "origins",
+      "catalog_code": "ORG-03"
+    },
+    {
+      "slug": "processing/double-fermentation",
+      "url": "/processing/double-fermentation/",
+      "title": "Double Fermentation",
+      "category": "processing",
+      "catalog_code": "PRO-04"
+    },
+    {
+      "slug": "processing/lactic-fermentation",
+      "url": "/processing/lactic-fermentation/",
+      "title": "Lactic Fermentation",
+      "category": "processing",
+      "catalog_code": "PRO-07"
+    },
+    {
+      "slug": "processing/washed",
+      "url": "/processing/washed/",
+      "title": "Washed Process",
+      "category": "processing",
+      "catalog_code": "PRO-13"
+    },
+    {
+      "slug": "roasters/sey-coffee",
+      "url": "/roasters/sey-coffee/",
+      "title": "SEY Coffee",
+      "category": "roasters",
+      "catalog_code": "RST-02"
+    },
+    {
+      "slug": "science/extraction-yield",
+      "url": "/science/extraction-yield/",
+      "title": "Extraction Yield",
+      "category": "science",
+      "catalog_code": "SCI-04"
+    },
+    {
+      "slug": "science/general-hardness",
+      "url": "/science/general-hardness/",
+      "title": "General Hardness",
+      "category": "science",
+      "catalog_code": "SCI-07"
+    },
+    {
+      "slug": "science/total-dissolved-solids",
+      "url": "/science/total-dissolved-solids/",
+      "title": "Total Dissolved Solids",
+      "category": "science",
+      "catalog_code": "SCI-10"
+    },
+    {
+      "slug": "science/water-alkalinity",
+      "url": "/science/water-alkalinity/",
+      "title": "Water Alkalinity",
+      "category": "science",
+      "catalog_code": "SCI-12"
+    },
+    {
+      "slug": "varietals/sl28",
+      "url": "/varietals/sl28/",
+      "title": "SL28",
+      "category": "varietals",
+      "catalog_code": "VAR-14"
+    },
+    {
+      "slug": "varietals/sl34",
+      "url": "/varietals/sl34/",
+      "title": "SL34",
+      "category": "varietals",
+      "catalog_code": "VAR-15"
+    }
+  ],
+  "notes/stone-fruit": [
+    {
+      "slug": "brewing/aeropress",
+      "url": "/brewing/aeropress/",
+      "title": "AeroPress",
+      "category": "brewing",
+      "catalog_code": "BRW-01"
+    },
+    {
+      "slug": "brewing/clever-dripper",
+      "url": "/brewing/clever-dripper/",
+      "title": "Clever Dripper",
+      "category": "brewing",
+      "catalog_code": "BRW-04"
+    },
+    {
+      "slug": "brewing/hario-switch",
+      "url": "/brewing/hario-switch/",
+      "title": "Hario Switch",
+      "category": "brewing",
+      "catalog_code": "BRW-07"
+    },
+    {
+      "slug": "brewing/kalita-wave",
+      "url": "/brewing/kalita-wave/",
+      "title": "Kalita Wave",
+      "category": "brewing",
+      "catalog_code": "BRW-09"
+    },
+    {
+      "slug": "brewing/siphon-brewer",
+      "url": "/brewing/siphon-brewer/",
+      "title": "Siphon Brewer",
+      "category": "brewing",
+      "catalog_code": "BRW-13"
+    },
+    {
+      "slug": "brewing/soup-shot",
+      "url": "/brewing/soup-shot/",
+      "title": "Soup Shot",
+      "category": "brewing",
+      "catalog_code": "BRW-14"
+    },
+    {
+      "slug": "brewing/tricolate",
+      "url": "/brewing/tricolate/",
+      "title": "Tricolate",
+      "category": "brewing",
+      "catalog_code": "BRW-15"
+    },
+    {
+      "slug": "origins/boquete",
+      "url": "/origins/boquete/",
+      "title": "Boquete",
+      "category": "origins",
+      "catalog_code": "ORG-01"
+    },
+    {
+      "slug": "origins/yirgacheffe",
+      "url": "/origins/yirgacheffe/",
+      "title": "Yirgacheffe",
+      "category": "origins",
+      "catalog_code": "ORG-04"
+    },
+    {
+      "slug": "processing/honey-process",
+      "url": "/processing/honey-process/",
+      "title": "Honey Process",
+      "category": "processing",
+      "catalog_code": "PRO-05"
+    },
+    {
+      "slug": "processing/lactic-fermentation",
+      "url": "/processing/lactic-fermentation/",
+      "title": "Lactic Fermentation",
+      "category": "processing",
+      "catalog_code": "PRO-07"
+    },
+    {
+      "slug": "processing/thermal-shock",
+      "url": "/processing/thermal-shock/",
+      "title": "Thermal Shock",
+      "category": "processing",
+      "catalog_code": "PRO-12"
+    },
+    {
+      "slug": "roasters/sample-featured-roaster",
+      "url": "/roasters/sample-featured-roaster/",
+      "title": "Sample Featured Roaster",
+      "category": "roasters",
+      "catalog_code": "RST-01"
+    },
+    {
+      "slug": "roasters/tim-wendelboe",
+      "url": "/roasters/tim-wendelboe/",
+      "title": "Tim Wendelboe",
+      "category": "roasters",
+      "catalog_code": "RST-03"
+    },
+    {
+      "slug": "science/bypass-brewing",
+      "url": "/science/bypass-brewing/",
+      "title": "Bypass Brewing",
+      "category": "science",
+      "catalog_code": "SCI-02"
+    },
+    {
+      "slug": "science/extraction-yield",
+      "url": "/science/extraction-yield/",
+      "title": "Extraction Yield",
+      "category": "science",
+      "catalog_code": "SCI-04"
+    },
+    {
+      "slug": "science/water-activity",
+      "url": "/science/water-activity/",
+      "title": "Water Activity",
+      "category": "science",
+      "catalog_code": "SCI-11"
+    },
+    {
+      "slug": "varietals/bourbon",
+      "url": "/varietals/bourbon/",
+      "title": "Bourbon",
+      "category": "varietals",
+      "catalog_code": "VAR-02"
+    },
+    {
+      "slug": "varietals/catuai",
+      "url": "/varietals/catuai/",
+      "title": "Catuai",
+      "category": "varietals",
+      "catalog_code": "VAR-04"
+    },
+    {
+      "slug": "varietals/eugenioides",
+      "url": "/varietals/eugenioides/",
+      "title": "Eugenioides",
+      "category": "varietals",
+      "catalog_code": "VAR-06"
+    },
+    {
+      "slug": "varietals/laurina",
+      "url": "/varietals/laurina/",
+      "title": "Laurina",
+      "category": "varietals",
+      "catalog_code": "VAR-08"
+    },
+    {
+      "slug": "varietals/pacamara",
+      "url": "/varietals/pacamara/",
+      "title": "Pacamara",
+      "category": "varietals",
+      "catalog_code": "VAR-10"
+    },
+    {
+      "slug": "varietals/pink-bourbon",
+      "url": "/varietals/pink-bourbon/",
+      "title": "Pink Bourbon",
+      "category": "varietals",
+      "catalog_code": "VAR-11"
+    },
+    {
+      "slug": "varietals/sidra",
+      "url": "/varietals/sidra/",
+      "title": "Sidra",
+      "category": "varietals",
+      "catalog_code": "VAR-13"
+    },
+    {
+      "slug": "varietals/stenophylla",
+      "url": "/varietals/stenophylla/",
+      "title": "Stenophylla",
+      "category": "varietals",
+      "catalog_code": "VAR-17"
+    }
+  ],
   "origins/boquete": [
+    {
+      "slug": "notes/jasmine-floral",
+      "url": "/notes/jasmine-floral/",
+      "title": "Jasmine & White Floral",
+      "category": "notes",
+      "catalog_code": "NOT-05"
+    },
     {
       "slug": "varietals/geisha",
       "url": "/varietals/geisha/",
@@ -1120,6 +2298,20 @@
     }
   ],
   "origins/nyeri": [
+    {
+      "slug": "notes/blackcurrant-cassis",
+      "url": "/notes/blackcurrant-cassis/",
+      "title": "Blackcurrant & Cassis",
+      "category": "notes",
+      "catalog_code": "NOT-02"
+    },
+    {
+      "slug": "notes/phosphoric-brightness",
+      "url": "/notes/phosphoric-brightness/",
+      "title": "Phosphoric Brightness",
+      "category": "notes",
+      "catalog_code": "NOT-07"
+    },
     {
       "slug": "processing/double-fermentation",
       "url": "/processing/double-fermentation/",
@@ -1151,6 +2343,20 @@
   ],
   "origins/yirgacheffe": [
     {
+      "slug": "notes/bergamot",
+      "url": "/notes/bergamot/",
+      "title": "Bergamot",
+      "category": "notes",
+      "catalog_code": "NOT-01"
+    },
+    {
+      "slug": "notes/jasmine-floral",
+      "url": "/notes/jasmine-floral/",
+      "title": "Jasmine & White Floral",
+      "category": "notes",
+      "catalog_code": "NOT-05"
+    },
+    {
       "slug": "processing/natural-process",
       "url": "/processing/natural-process/",
       "title": "Natural Process",
@@ -1172,6 +2378,13 @@
       "title": "April Brewer",
       "category": "brewing",
       "catalog_code": "BRW-02"
+    },
+    {
+      "slug": "notes/fermenty-vinous",
+      "url": "/notes/fermenty-vinous/",
+      "title": "Fermenty & Vinous",
+      "category": "notes",
+      "catalog_code": "NOT-04"
     },
     {
       "slug": "origins/boquete",
@@ -1295,6 +2508,13 @@
       "catalog_code": "BRW-11"
     },
     {
+      "slug": "notes/fermenty-vinous",
+      "url": "/notes/fermenty-vinous/",
+      "title": "Fermenty & Vinous",
+      "category": "notes",
+      "catalog_code": "NOT-04"
+    },
+    {
       "slug": "origins/boquete",
       "url": "/origins/boquete/",
       "title": "Boquete",
@@ -1316,8 +2536,30 @@
       "catalog_code": "VAR-18"
     }
   ],
-  "processing/cryo-maceration": [],
+  "processing/cryo-maceration": [
+    {
+      "slug": "notes/bergamot",
+      "url": "/notes/bergamot/",
+      "title": "Bergamot",
+      "category": "notes",
+      "catalog_code": "NOT-01"
+    }
+  ],
   "processing/double-fermentation": [
+    {
+      "slug": "notes/blackcurrant-cassis",
+      "url": "/notes/blackcurrant-cassis/",
+      "title": "Blackcurrant & Cassis",
+      "category": "notes",
+      "catalog_code": "NOT-02"
+    },
+    {
+      "slug": "notes/phosphoric-brightness",
+      "url": "/notes/phosphoric-brightness/",
+      "title": "Phosphoric Brightness",
+      "category": "notes",
+      "catalog_code": "NOT-07"
+    },
     {
       "slug": "origins/nyeri",
       "url": "/origins/nyeri/",
@@ -1331,6 +2573,13 @@
       "title": "Washed Process",
       "category": "processing",
       "catalog_code": "PRO-13"
+    },
+    {
+      "slug": "varietals/sl28",
+      "url": "/varietals/sl28/",
+      "title": "SL28",
+      "category": "varietals",
+      "catalog_code": "VAR-14"
     },
     {
       "slug": "varietals/sl34",
@@ -1354,6 +2603,20 @@
       "title": "Osmatic Flow",
       "category": "brewing",
       "catalog_code": "BRW-12"
+    },
+    {
+      "slug": "notes/caramel-panela",
+      "url": "/notes/caramel-panela/",
+      "title": "Caramel & Panela",
+      "category": "notes",
+      "catalog_code": "NOT-03"
+    },
+    {
+      "slug": "notes/stone-fruit",
+      "url": "/notes/stone-fruit/",
+      "title": "Stone Fruit (Peach & Apricot)",
+      "category": "notes",
+      "catalog_code": "NOT-08"
     },
     {
       "slug": "processing/anaerobic-fermentation",
@@ -1451,6 +2714,13 @@
   ],
   "processing/lactic-fermentation": [
     {
+      "slug": "notes/fermenty-vinous",
+      "url": "/notes/fermenty-vinous/",
+      "title": "Fermenty & Vinous",
+      "category": "notes",
+      "catalog_code": "NOT-04"
+    },
+    {
       "slug": "varietals/castillo",
       "url": "/varietals/castillo/",
       "title": "Castillo",
@@ -1499,6 +2769,20 @@
       "catalog_code": "BRW-07"
     },
     {
+      "slug": "notes/fermenty-vinous",
+      "url": "/notes/fermenty-vinous/",
+      "title": "Fermenty & Vinous",
+      "category": "notes",
+      "catalog_code": "NOT-04"
+    },
+    {
+      "slug": "notes/phenolic-defect",
+      "url": "/notes/phenolic-defect/",
+      "title": "Phenolic & Smoky Defect",
+      "category": "notes",
+      "catalog_code": "NOT-06"
+    },
+    {
       "slug": "origins/boquete",
       "url": "/origins/boquete/",
       "title": "Boquete",
@@ -1525,6 +2809,13 @@
       "title": "Monsooned Malabar",
       "category": "processing",
       "catalog_code": "PRO-08"
+    },
+    {
+      "slug": "processing/mosto-fermentation",
+      "url": "/processing/mosto-fermentation/",
+      "title": "Mosto Fermentation",
+      "category": "processing",
+      "catalog_code": "PRO-09"
     },
     {
       "slug": "processing/pulped-natural",
@@ -1571,6 +2862,13 @@
       "catalog_code": "BRW-12"
     },
     {
+      "slug": "notes/caramel-panela",
+      "url": "/notes/caramel-panela/",
+      "title": "Caramel & Panela",
+      "category": "notes",
+      "catalog_code": "NOT-03"
+    },
+    {
       "slug": "origins/chikmagalur",
       "url": "/origins/chikmagalur/",
       "title": "Chikmagalur",
@@ -1594,6 +2892,13 @@
       "catalog_code": "BRW-02"
     },
     {
+      "slug": "notes/stone-fruit",
+      "url": "/notes/stone-fruit/",
+      "title": "Stone Fruit (Peach & Apricot)",
+      "category": "notes",
+      "catalog_code": "NOT-08"
+    },
+    {
       "slug": "processing/anaerobic-fermentation",
       "url": "/processing/anaerobic-fermentation/",
       "title": "Anaerobic Fermentation",
@@ -1606,13 +2911,6 @@
       "title": "Koji Fermentation",
       "category": "processing",
       "catalog_code": "PRO-06"
-    },
-    {
-      "slug": "processing/mosto-fermentation",
-      "url": "/processing/mosto-fermentation/",
-      "title": "Mosto Fermentation",
-      "category": "processing",
-      "catalog_code": "PRO-09"
     },
     {
       "slug": "roasters/sample-featured-roaster",
@@ -1659,6 +2957,20 @@
       "catalog_code": "BRW-12"
     },
     {
+      "slug": "notes/bergamot",
+      "url": "/notes/bergamot/",
+      "title": "Bergamot",
+      "category": "notes",
+      "catalog_code": "NOT-01"
+    },
+    {
+      "slug": "notes/jasmine-floral",
+      "url": "/notes/jasmine-floral/",
+      "title": "Jasmine & White Floral",
+      "category": "notes",
+      "catalog_code": "NOT-05"
+    },
+    {
       "slug": "origins/boquete",
       "url": "/origins/boquete/",
       "title": "Boquete",
@@ -1694,25 +3006,11 @@
       "catalog_code": "PRO-05"
     },
     {
-      "slug": "processing/mosto-fermentation",
-      "url": "/processing/mosto-fermentation/",
-      "title": "Mosto Fermentation",
-      "category": "processing",
-      "catalog_code": "PRO-09"
-    },
-    {
       "slug": "processing/natural-process",
       "url": "/processing/natural-process/",
       "title": "Natural Process",
       "category": "processing",
       "catalog_code": "PRO-10"
-    },
-    {
-      "slug": "processing/pulped-natural",
-      "url": "/processing/pulped-natural/",
-      "title": "Pulped Natural",
-      "category": "processing",
-      "catalog_code": "PRO-11"
     },
     {
       "slug": "processing/wet-hulled",
@@ -1799,13 +3097,6 @@
       "catalog_code": "VAR-13"
     },
     {
-      "slug": "varietals/sl28",
-      "url": "/varietals/sl28/",
-      "title": "SL28",
-      "category": "varietals",
-      "catalog_code": "VAR-14"
-    },
-    {
       "slug": "varietals/sln-795",
       "url": "/varietals/sln-795/",
       "title": "SLN 795",
@@ -1836,6 +3127,13 @@
   ],
   "processing/wet-hulled": [
     {
+      "slug": "notes/phenolic-defect",
+      "url": "/notes/phenolic-defect/",
+      "title": "Phenolic & Smoky Defect",
+      "category": "notes",
+      "catalog_code": "NOT-06"
+    },
+    {
       "slug": "science/water-activity",
       "url": "/science/water-activity/",
       "title": "Water Activity",
@@ -1844,6 +3142,13 @@
     }
   ],
   "processing/yeast-inoculation": [
+    {
+      "slug": "notes/fermenty-vinous",
+      "url": "/notes/fermenty-vinous/",
+      "title": "Fermenty & Vinous",
+      "category": "notes",
+      "catalog_code": "NOT-04"
+    },
     {
       "slug": "origins/chikmagalur",
       "url": "/origins/chikmagalur/",
@@ -1937,6 +3242,20 @@
   ],
   "science/agtron-scale": [
     {
+      "slug": "notes/caramel-panela",
+      "url": "/notes/caramel-panela/",
+      "title": "Caramel & Panela",
+      "category": "notes",
+      "catalog_code": "NOT-03"
+    },
+    {
+      "slug": "notes/phenolic-defect",
+      "url": "/notes/phenolic-defect/",
+      "title": "Phenolic & Smoky Defect",
+      "category": "notes",
+      "catalog_code": "NOT-06"
+    },
+    {
       "slug": "roasters/sey-coffee",
       "url": "/roasters/sey-coffee/",
       "title": "SEY Coffee",
@@ -1988,6 +3307,13 @@
       "catalog_code": "BRW-01"
     },
     {
+      "slug": "notes/fermenty-vinous",
+      "url": "/notes/fermenty-vinous/",
+      "title": "Fermenty & Vinous",
+      "category": "notes",
+      "catalog_code": "NOT-04"
+    },
+    {
       "slug": "processing/carbonic-maceration",
       "url": "/processing/carbonic-maceration/",
       "title": "Carbonic Maceration",
@@ -2025,14 +3351,49 @@
       "catalog_code": "BRW-05"
     },
     {
+      "slug": "brewing/tricolate",
+      "url": "/brewing/tricolate/",
+      "title": "Tricolate",
+      "category": "brewing",
+      "catalog_code": "BRW-15"
+    },
+    {
       "slug": "brewing/turbo-shot",
       "url": "/brewing/turbo-shot/",
       "title": "Turbo Shot",
       "category": "brewing",
       "catalog_code": "BRW-16"
+    },
+    {
+      "slug": "science/extraction-yield",
+      "url": "/science/extraction-yield/",
+      "title": "Extraction Yield",
+      "category": "science",
+      "catalog_code": "SCI-04"
     }
   ],
   "science/extraction-yield": [
+    {
+      "slug": "brewing/chemex",
+      "url": "/brewing/chemex/",
+      "title": "Chemex",
+      "category": "brewing",
+      "catalog_code": "BRW-03"
+    },
+    {
+      "slug": "brewing/clever-dripper",
+      "url": "/brewing/clever-dripper/",
+      "title": "Clever Dripper",
+      "category": "brewing",
+      "catalog_code": "BRW-04"
+    },
+    {
+      "slug": "brewing/soup-shot",
+      "url": "/brewing/soup-shot/",
+      "title": "Soup Shot",
+      "category": "brewing",
+      "catalog_code": "BRW-14"
+    },
     {
       "slug": "brewing/tricolate",
       "url": "/brewing/tricolate/",
@@ -2046,6 +3407,13 @@
       "title": "Turbo Shot",
       "category": "brewing",
       "catalog_code": "BRW-16"
+    },
+    {
+      "slug": "notes/stone-fruit",
+      "url": "/notes/stone-fruit/",
+      "title": "Stone Fruit (Peach & Apricot)",
+      "category": "notes",
+      "catalog_code": "NOT-08"
     },
     {
       "slug": "processing/cryo-maceration",
@@ -2127,6 +3495,20 @@
       "catalog_code": "BRW-04"
     },
     {
+      "slug": "brewing/osmatic-flow",
+      "url": "/brewing/osmatic-flow/",
+      "title": "Osmatic Flow",
+      "category": "brewing",
+      "catalog_code": "BRW-12"
+    },
+    {
+      "slug": "brewing/soup-shot",
+      "url": "/brewing/soup-shot/",
+      "title": "Soup Shot",
+      "category": "brewing",
+      "catalog_code": "BRW-14"
+    },
+    {
       "slug": "origins/yirgacheffe",
       "url": "/origins/yirgacheffe/",
       "title": "Yirgacheffe",
@@ -2146,9 +3528,30 @@
       "title": "Stenophylla",
       "category": "varietals",
       "catalog_code": "VAR-17"
+    },
+    {
+      "slug": "varietals/wush-wush",
+      "url": "/varietals/wush-wush/",
+      "title": "Wush Wush",
+      "category": "varietals",
+      "catalog_code": "VAR-20"
     }
   ],
   "science/first-crack": [
+    {
+      "slug": "notes/blackcurrant-cassis",
+      "url": "/notes/blackcurrant-cassis/",
+      "title": "Blackcurrant & Cassis",
+      "category": "notes",
+      "catalog_code": "NOT-02"
+    },
+    {
+      "slug": "notes/phenolic-defect",
+      "url": "/notes/phenolic-defect/",
+      "title": "Phenolic & Smoky Defect",
+      "category": "notes",
+      "catalog_code": "NOT-06"
+    },
     {
       "slug": "origins/nyeri",
       "url": "/origins/nyeri/",
@@ -2169,6 +3572,13 @@
       "title": "Monsooned Malabar",
       "category": "processing",
       "catalog_code": "PRO-08"
+    },
+    {
+      "slug": "processing/mosto-fermentation",
+      "url": "/processing/mosto-fermentation/",
+      "title": "Mosto Fermentation",
+      "category": "processing",
+      "catalog_code": "PRO-09"
     },
     {
       "slug": "processing/wet-hulled",
@@ -2208,18 +3618,18 @@
   ],
   "science/general-hardness": [
     {
+      "slug": "notes/blackcurrant-cassis",
+      "url": "/notes/blackcurrant-cassis/",
+      "title": "Blackcurrant & Cassis",
+      "category": "notes",
+      "catalog_code": "NOT-02"
+    },
+    {
       "slug": "origins/yirgacheffe",
       "url": "/origins/yirgacheffe/",
       "title": "Yirgacheffe",
       "category": "origins",
       "catalog_code": "ORG-04"
-    },
-    {
-      "slug": "processing/mosto-fermentation",
-      "url": "/processing/mosto-fermentation/",
-      "title": "Mosto Fermentation",
-      "category": "processing",
-      "catalog_code": "PRO-09"
     },
     {
       "slug": "processing/pulped-natural",
@@ -2266,6 +3676,27 @@
   ],
   "science/maillard-reaction": [
     {
+      "slug": "notes/caramel-panela",
+      "url": "/notes/caramel-panela/",
+      "title": "Caramel & Panela",
+      "category": "notes",
+      "catalog_code": "NOT-03"
+    },
+    {
+      "slug": "notes/jasmine-floral",
+      "url": "/notes/jasmine-floral/",
+      "title": "Jasmine & White Floral",
+      "category": "notes",
+      "catalog_code": "NOT-05"
+    },
+    {
+      "slug": "notes/stone-fruit",
+      "url": "/notes/stone-fruit/",
+      "title": "Stone Fruit (Peach & Apricot)",
+      "category": "notes",
+      "catalog_code": "NOT-08"
+    },
+    {
       "slug": "origins/nyeri",
       "url": "/origins/nyeri/",
       "title": "Nyeri",
@@ -2285,6 +3716,13 @@
       "title": "Anaerobic Fermentation",
       "category": "processing",
       "catalog_code": "PRO-01"
+    },
+    {
+      "slug": "processing/honey-process",
+      "url": "/processing/honey-process/",
+      "title": "Honey Process",
+      "category": "processing",
+      "catalog_code": "PRO-05"
     },
     {
       "slug": "processing/koji-fermentation",
@@ -2368,6 +3806,34 @@
       "catalog_code": "BRW-10"
     },
     {
+      "slug": "brewing/origami-dripper",
+      "url": "/brewing/origami-dripper/",
+      "title": "Origami Dripper",
+      "category": "brewing",
+      "catalog_code": "BRW-11"
+    },
+    {
+      "slug": "brewing/soup-shot",
+      "url": "/brewing/soup-shot/",
+      "title": "Soup Shot",
+      "category": "brewing",
+      "catalog_code": "BRW-14"
+    },
+    {
+      "slug": "brewing/tricolate",
+      "url": "/brewing/tricolate/",
+      "title": "Tricolate",
+      "category": "brewing",
+      "catalog_code": "BRW-15"
+    },
+    {
+      "slug": "notes/stone-fruit",
+      "url": "/notes/stone-fruit/",
+      "title": "Stone Fruit (Peach & Apricot)",
+      "category": "notes",
+      "catalog_code": "NOT-08"
+    },
+    {
       "slug": "science/bypass-brewing",
       "url": "/science/bypass-brewing/",
       "title": "Bypass Brewing",
@@ -2398,6 +3864,20 @@
   ],
   "science/water-activity": [
     {
+      "slug": "notes/jasmine-floral",
+      "url": "/notes/jasmine-floral/",
+      "title": "Jasmine & White Floral",
+      "category": "notes",
+      "catalog_code": "NOT-05"
+    },
+    {
+      "slug": "notes/phenolic-defect",
+      "url": "/notes/phenolic-defect/",
+      "title": "Phenolic & Smoky Defect",
+      "category": "notes",
+      "catalog_code": "NOT-06"
+    },
+    {
       "slug": "origins/yirgacheffe",
       "url": "/origins/yirgacheffe/",
       "title": "Yirgacheffe",
@@ -2410,6 +3890,20 @@
       "title": "Cryo-Maceration",
       "category": "processing",
       "catalog_code": "PRO-03"
+    },
+    {
+      "slug": "processing/monsooned-malabar",
+      "url": "/processing/monsooned-malabar/",
+      "title": "Monsooned Malabar",
+      "category": "processing",
+      "catalog_code": "PRO-08"
+    },
+    {
+      "slug": "processing/mosto-fermentation",
+      "url": "/processing/mosto-fermentation/",
+      "title": "Mosto Fermentation",
+      "category": "processing",
+      "catalog_code": "PRO-09"
     },
     {
       "slug": "roasters/sey-coffee",
@@ -2454,6 +3948,20 @@
       "title": "Tricolate",
       "category": "brewing",
       "catalog_code": "BRW-15"
+    },
+    {
+      "slug": "notes/bergamot",
+      "url": "/notes/bergamot/",
+      "title": "Bergamot",
+      "category": "notes",
+      "catalog_code": "NOT-01"
+    },
+    {
+      "slug": "notes/phosphoric-brightness",
+      "url": "/notes/phosphoric-brightness/",
+      "title": "Phosphoric Brightness",
+      "category": "notes",
+      "catalog_code": "NOT-07"
     },
     {
       "slug": "origins/chikmagalur",
@@ -2673,6 +4181,13 @@
       "title": "Typica",
       "category": "varietals",
       "catalog_code": "VAR-19"
+    },
+    {
+      "slug": "varietals/wush-wush",
+      "url": "/varietals/wush-wush/",
+      "title": "Wush Wush",
+      "category": "varietals",
+      "catalog_code": "VAR-20"
     }
   ],
   "varietals/bourbon": [
@@ -2710,6 +4225,27 @@
       "title": "Origami Dripper",
       "category": "brewing",
       "catalog_code": "BRW-11"
+    },
+    {
+      "slug": "notes/bergamot",
+      "url": "/notes/bergamot/",
+      "title": "Bergamot",
+      "category": "notes",
+      "catalog_code": "NOT-01"
+    },
+    {
+      "slug": "notes/caramel-panela",
+      "url": "/notes/caramel-panela/",
+      "title": "Caramel & Panela",
+      "category": "notes",
+      "catalog_code": "NOT-03"
+    },
+    {
+      "slug": "notes/stone-fruit",
+      "url": "/notes/stone-fruit/",
+      "title": "Stone Fruit (Peach & Apricot)",
+      "category": "notes",
+      "catalog_code": "NOT-08"
     },
     {
       "slug": "processing/honey-process",
@@ -2877,6 +4413,13 @@
       "catalog_code": "BRW-16"
     },
     {
+      "slug": "notes/caramel-panela",
+      "url": "/notes/caramel-panela/",
+      "title": "Caramel & Panela",
+      "category": "notes",
+      "catalog_code": "NOT-03"
+    },
+    {
       "slug": "origins/boquete",
       "url": "/origins/boquete/",
       "title": "Boquete",
@@ -2914,6 +4457,20 @@
   ],
   "varietals/caturra": [
     {
+      "slug": "notes/bergamot",
+      "url": "/notes/bergamot/",
+      "title": "Bergamot",
+      "category": "notes",
+      "catalog_code": "NOT-01"
+    },
+    {
+      "slug": "notes/caramel-panela",
+      "url": "/notes/caramel-panela/",
+      "title": "Caramel & Panela",
+      "category": "notes",
+      "catalog_code": "NOT-03"
+    },
+    {
       "slug": "roasters/tim-wendelboe",
       "url": "/roasters/tim-wendelboe/",
       "title": "Tim Wendelboe",
@@ -2947,6 +4504,13 @@
       "title": "Catuai",
       "category": "varietals",
       "catalog_code": "VAR-04"
+    },
+    {
+      "slug": "varietals/geisha",
+      "url": "/varietals/geisha/",
+      "title": "Geisha",
+      "category": "varietals",
+      "catalog_code": "VAR-07"
     },
     {
       "slug": "varietals/pacamara",
@@ -3063,6 +4627,20 @@
       "title": "Turbo Shot",
       "category": "brewing",
       "catalog_code": "BRW-16"
+    },
+    {
+      "slug": "notes/bergamot",
+      "url": "/notes/bergamot/",
+      "title": "Bergamot",
+      "category": "notes",
+      "catalog_code": "NOT-01"
+    },
+    {
+      "slug": "notes/jasmine-floral",
+      "url": "/notes/jasmine-floral/",
+      "title": "Jasmine & White Floral",
+      "category": "notes",
+      "catalog_code": "NOT-05"
     },
     {
       "slug": "origins/boquete",
@@ -3234,11 +4812,25 @@
       "catalog_code": "BRW-16"
     },
     {
+      "slug": "notes/stone-fruit",
+      "url": "/notes/stone-fruit/",
+      "title": "Stone Fruit (Peach & Apricot)",
+      "category": "notes",
+      "catalog_code": "NOT-08"
+    },
+    {
       "slug": "processing/lactic-fermentation",
       "url": "/processing/lactic-fermentation/",
       "title": "Lactic Fermentation",
       "category": "processing",
       "catalog_code": "PRO-07"
+    },
+    {
+      "slug": "processing/thermal-shock",
+      "url": "/processing/thermal-shock/",
+      "title": "Thermal Shock",
+      "category": "processing",
+      "catalog_code": "PRO-12"
     },
     {
       "slug": "processing/yeast-inoculation",
@@ -3278,6 +4870,20 @@
       "catalog_code": "BRW-05"
     },
     {
+      "slug": "notes/phenolic-defect",
+      "url": "/notes/phenolic-defect/",
+      "title": "Phenolic & Smoky Defect",
+      "category": "notes",
+      "catalog_code": "NOT-06"
+    },
+    {
+      "slug": "origins/chikmagalur",
+      "url": "/origins/chikmagalur/",
+      "title": "Chikmagalur",
+      "category": "origins",
+      "catalog_code": "ORG-02"
+    },
+    {
       "slug": "varietals/arabica",
       "url": "/varietals/arabica/",
       "title": "Arabica",
@@ -3313,6 +4919,13 @@
       "title": "Soup Shot",
       "category": "brewing",
       "catalog_code": "BRW-14"
+    },
+    {
+      "slug": "notes/stone-fruit",
+      "url": "/notes/stone-fruit/",
+      "title": "Stone Fruit (Peach & Apricot)",
+      "category": "notes",
+      "catalog_code": "NOT-08"
     },
     {
       "slug": "processing/cryo-maceration",
@@ -3373,6 +4986,20 @@
       "catalog_code": "BRW-16"
     },
     {
+      "slug": "notes/blackcurrant-cassis",
+      "url": "/notes/blackcurrant-cassis/",
+      "title": "Blackcurrant & Cassis",
+      "category": "notes",
+      "catalog_code": "NOT-02"
+    },
+    {
+      "slug": "notes/phosphoric-brightness",
+      "url": "/notes/phosphoric-brightness/",
+      "title": "Phosphoric Brightness",
+      "category": "notes",
+      "catalog_code": "NOT-07"
+    },
+    {
       "slug": "origins/nyeri",
       "url": "/origins/nyeri/",
       "title": "Nyeri",
@@ -3399,6 +5026,13 @@
       "title": "Washed Process",
       "category": "processing",
       "catalog_code": "PRO-13"
+    },
+    {
+      "slug": "science/first-crack",
+      "url": "/science/first-crack/",
+      "title": "First Crack",
+      "category": "science",
+      "catalog_code": "SCI-06"
     },
     {
       "slug": "science/general-hardness",
@@ -3459,6 +5093,20 @@
   ],
   "varietals/sl34": [
     {
+      "slug": "notes/blackcurrant-cassis",
+      "url": "/notes/blackcurrant-cassis/",
+      "title": "Blackcurrant & Cassis",
+      "category": "notes",
+      "catalog_code": "NOT-02"
+    },
+    {
+      "slug": "notes/phosphoric-brightness",
+      "url": "/notes/phosphoric-brightness/",
+      "title": "Phosphoric Brightness",
+      "category": "notes",
+      "catalog_code": "NOT-07"
+    },
+    {
       "slug": "origins/nyeri",
       "url": "/origins/nyeri/",
       "title": "Nyeri",
@@ -3501,6 +5149,13 @@
       "title": "Monsooned Malabar",
       "category": "processing",
       "catalog_code": "PRO-08"
+    },
+    {
+      "slug": "processing/mosto-fermentation",
+      "url": "/processing/mosto-fermentation/",
+      "title": "Mosto Fermentation",
+      "category": "processing",
+      "catalog_code": "PRO-09"
     }
   ],
   "varietals/stenophylla": [
@@ -3621,6 +5276,13 @@
       "title": "Tricolate",
       "category": "brewing",
       "catalog_code": "BRW-15"
+    },
+    {
+      "slug": "notes/bergamot",
+      "url": "/notes/bergamot/",
+      "title": "Bergamot",
+      "category": "notes",
+      "catalog_code": "NOT-01"
     },
     {
       "slug": "processing/anaerobic-fermentation",

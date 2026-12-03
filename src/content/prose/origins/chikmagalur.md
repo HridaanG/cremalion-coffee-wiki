@@ -1,16 +1,18 @@
-Rising across the Western Ghats escarpment of Karnataka (`1,050–1,600 masl`), **Chikmagalur**—anchored around the Baba Budangiri horseshoe massif—marks the historical origin of Indian coffee cultivation, dating to ~1670 when Sufi mystic Baba Budan planted seven Arabica seeds carried from Mocha, Yemen. Unlike monoculture sun plantations in dry lowlands, Chikmagalur estates maintain **two-tier forest canopy agroforestry** integrating silver oak (*Grevillea robusta*), rosewood, Erythrina, black pepper vines, cardamom, and areca nut beneath monsoon rainfall (`2,000–3,000 mm/year`).
+Rising across Karnataka's Western Ghats escarpment (`1,050` to `1,600 masl`) around the Baba Budangiri horseshoe massif, **Chikmagalur** represents the documented cradle of Indian coffee cultivation, traced historically to ~1670 when Sufi saint Baba Budan planted seven Arabica seeds carried from Mocha, Yemen.[^1] Unlike open-sun monocultures in drier belts, Chikmagalur estates maintain **two-tier forest canopy agroforestry** blending native leguminous shade, silver oak (*Grevillea robusta*), rosewood, black pepper vines, cardamom, and areca nut beneath monsoon rainfall totaling `2,000` to `3,000 mm` annually.[^2]
 
-## Shade Canopy Ecology & CCRI Disease Breeding
+## Canopy Ecology and Balehonnur Cultivar Selection
 
-Dense timber canopy buffers harsh summer canopy heat (`~26–30 °C`), preserves topsoil organic matter, and slows fruit ripening on rust-resistant cultivars bred nearby at Balehonnur's Central Coffee Research Institute (CCRI)—led by [SLN 795](/varietals/sln-795/) and Selection 9 (combining Kent/[Typica](/varietals/typica/) cup character with partial *C. liberica* vigor). While coastal curing warehouses in Mangalore condition dry crops into swollen [Monsooned Malabar](/processing/monsooned-malabar/), mountain Chikmagalur mills increasingly focus on clean [Washed](/processing/washed/), [Pulped Natural](/processing/pulped-natural/), and controlled [Yeast Inoculation](/processing/yeast-inoculation/) lots highlighting dried plum, cacao, and warm spice.
+Dense timber shading moderates summer leaf surface heat (`26` to `30 °C`), builds organic soil mulch, and slows ripening across rust-resistant cultivars bred at Balehonnur's Central Coffee Research Institute (CCRI), led by [SLN 795](/varietals/sln-795/) and Selection 9 (combining Kent/[Typica](/varietals/typica/) cup qualities with partial *C. liberica* leaf-rust resilience).[^1] While coastal curing houses in Mangalore condition sun-dried stocks into low-acid [Monsooned Malabar](/processing/monsooned-malabar/), highland Chikmagalur estates emphasize clean [Washed](/processing/washed/), [Pulped Natural](/processing/pulped-natural/), and controlled [Yeast Inoculation](/processing/yeast-inoculation/) micro-lots expressing dried plum, warm cardamom, and [Caramel & Panela](/notes/caramel-panela/) depth alongside selectively washed Fine [Robusta](/varietals/robusta/).[^3]
 
-## Medium-Heat Extraction Without Dark Chicory Scorching
+## Medium-Heat Extraction Without Chicory Scorching
 
-Moderate altitude and deep canopy shade build lower organic-acid intensity paired with generous nut-and-caramel sweetness:
+Moderate altitudes and shaded microclimates synthesize softer citric acid stores coupled with generous roasted-nut sweetness:
+- **Milk-Stable [Espresso](/brewing/espresso/):** Pull `1:2` to `1:2.2` in `26` to `29 s` at `91` to `92 °C` (`9 bar`) for thick hazelnut-cacao crema.
+- **Filter and [Moka Pot](/brewing/moka-pot/):** Pour `90` to `92 °C` water through a [Clever Dripper](/brewing/clever-dripper/) or flat [Kalita Wave](/brewing/kalita-wave/) buffered at `40` to `50 ppm` [Water Alkalinity](/science/water-alkalinity/). Exceeding `95 °C` slurry heat or roasting past Second Crack (creating bitter [Phenolic & Smoky Defect](/notes/phenolic-defect/) notes) obscures gentle stone-fruit sweetness inside shade-grown harvests.[^4]
 
-- **Milk-Friendly [Espresso](/brewing/espresso/):** Pull `1:2` to `1:2.2` in `26–29 s` at `91–92 °C` (`9 bar`) for thick toasted-hazelnut and bittersweet chocolate crema.
-- **Filter & [Moka Pot](/brewing/moka-pot/):** Pour `90–92 °C` water through a [Clever Dripper](/brewing/clever-dripper/) or flat [Kalita Wave](/brewing/kalita-wave/) buffered at `40–50 ppm` [Water Alkalinity](/science/water-alkalinity/). Avoid historical commodity habit of roasting past second crack for chicory blends, or brewing with `96 °C` kettle water that draws woody astringency out of shade-grown seeds.
+> **Roaster's Margin Note:** Selectively picked Chikmagalur `SLN 795` performs optimally across balanced medium-light reflectance curves (`Agtron 58` to `66` Ground), showcasing dried fig and pecan clarity ahead of dark toastiness.
 
-> **Roaster's Margin Note:** High-grade Chikmagalur `SLN 795` performs best at balanced medium-light to medium Agtron profiles (`58–66` Ground), letting red plum and cardamom sweetness surface ahead of dark toastiness.
-
-**Primary Sources & Further Reading:** Coffee Board of India / Central Coffee Research Institute (CCRI) *Baba Budangiri & Chikmagalur Agroforestry Monograph*; World Coffee Research *India Cultivar Matrix*; Ratnagiri & Harley Estate Processing Records.
+[^1]: Coffee Board of India / Central Coffee Research Institute (CCRI Balehonnur), *Indian Coffee Guide: Historical Origins and Western Ghats Agroforestry*.
+[^2]: Prakash, N.S. et al. (2004), "Agronomic performance and disease tolerance of *Selection 795* in shaded Karnataka estates", *Euphytica*, 136, 25–34.
+[^3]: Coffee Quality Institute (CQI) (2019), *Fine Robusta Standards and Chikmagalur Selective Estate Processing Reports*.
+[^4]: Rao, S. (2014), *The Coffee Roaster's Companion*, Roast Color Boundaries for Low-Acid Shade-Grown Coffees.

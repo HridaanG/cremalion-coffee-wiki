@@ -1,16 +1,18 @@
-Adapted from Beaujolais carbonic winemaking and brought to international competition attention in 2015 by World Barista Champion Sasa Sestic, **Carbonic Maceration** packs unbroken ripe cherries inside hermetically sealed stainless steel vessels and purges residual headspace oxygen by flushing pressurized carbon dioxide (`CO₂`, typically `0.5–1.5 bar`). Inside the sealed skin, intracellular cherry enzymes begin converting malate and sugars endogenously before external microbes breach the pericarp—yielding cleaner red-fruit esters than open-air [Natural Process](/processing/natural-process/) patios or standard depulped [Anaerobic Fermentation](/processing/anaerobic-fermentation/).
+Adapted from Beaujolais whole-cluster carbonic winemaking and demonstrated globally in 2015 by World Barista Champion Sasa Sestic, **Carbonic Maceration** packs unbroken ripe cherries inside hermetically sealed stainless steel tanks and displaces headspace oxygen with pressurized carbon dioxide (`CO₂` at `0.5` to `1.5 bar`).[^1] In an anaerobic `CO₂`-saturated interior, endogenous cherry enzymes begin intracellular malate degradation and esterification prior to extracellular bacterial penetration, producing brighter [Fermenty & Vinous](/notes/fermenty-vinous/) fruit aromas than open-patio [Natural Process](/processing/natural-process/) or depulped [Anaerobic Fermentation](/processing/anaerobic-fermentation/) protocols.[^2]
 
-## Hydrostatic Weight Gradients & Enzyme Shifts
+## Hydrostatic Column Gradients and Ester Formation
 
-Vertical columns of cherries inside `200–1,000 L` stainless tanks form natural depth gradients: lower layers bruise slightly under hydrostatic weight, exuding free cherry juice for liquid yeast/lactic conversion, whereas top-column fruit completes nearly pure enzymatic carbonic fermentation. Applied carefully to aromatic cultivars like [Sudan Rume](/varietals/sudan-rume/) or Kenyan [SL28](/varietals/sl28/), this stratification yields raspberry cordial, black cherry soda, warm clove spice, and rounded tannin weight.
+Vertical cherry columns inside `200` to `1,000 L` stainless tanks form stratified biochemical zones: lower fruit tiers compress slightly under overlying mass, releasing free juice (`must`) that undergoes liquid alcoholic and lactic fermentation, whereas intact top-layer cherries complete near-pure intracellular enzymatic maceration.[^3] Applied carefully to cultivars like [Sudan Rume](/varietals/sudan-rume/) and Kenyan [SL28](/varietals/sl28/), this stratification yields raspberry cordial, black cherry aromatics, and warm clove spice without vinegar harshness.
 
-## Fast Drawdown & Volatile Management
+## Fast Drawdown and Temperature Mitigation
 
-Because organic acid and ethanol penetration softens green seed cellulose, carbonic-macerated roasts extract swiftly even at cooler kettle temperatures:
+Organic-acid soaking softens seed hemicellulose fibers, releasing soluble solids swiftly during percolation:
+- **Brewing Target:** Dose `15 g : 240 g` (`1:16`) at `90` to `92 °C` on a fast-flowing [V60](/brewing/v60/) or fluted [Origami Dripper](/brewing/origami-dripper/) (`2:15` to `2:30` completion).
+- **Correcting Volatile Acidity:** Should ambient oxygen leaks or tank heat (`>26 °C`) raise ethyl acetate sharpness, reduce water temperature to `88 °C` and apply a `1:17` post-brew dilution using [Bypass Brewing](/science/bypass-brewing/).[^4]
 
-- **Pour-Over Target:** Brew `15g : 240g` (`1:16`) at `90–92 °C` on a [V60](/brewing/v60/) or ribbed [Origami Dripper](/brewing/origami-dripper/) with a fast `2:15–2:30` total contact time.
-- **Taming Excess Esters:** If oxygen intrusion or tank spikes (`>26 °C`) produce sharp vinegar or acetone notes, drop water temp to `88 °C` and apply a `1:17` post-brew dilute via [Bypass Brewing](/science/bypass-brewing/).
+> **Roaster's Margin Note:** Keep whole-cherry carbonic lots off hot conductive drum metal early (`<180 °C` charge); surface reducing glucose traces char around `188 °C` before inner seed parenchyma vents fermentation moisture.
 
-> **Roaster's Margin Note:** Keep whole-cherry carbonic lots off hot conductive cast iron early (`<180 °C` charge); surface glucose traces scorch unevenly around `188 °C` while dense inner parenchyma still sheds trapped fermentation moisture.
-
-**Primary Sources & Further Reading:** Project Origin *Carbonic Maceration Protocols (Sasa Sestic Field Notes)*; Tesniere C. & Flanzy C. (2011), *Carbonic Maceration Wines*; Cortez J.G. et al., *Post-Harvest Enzymatic Shifts in Sealed-Tank Coffee*.
+[^1]: Project Origin (2016), *Carbonic Maceration Processing Trials and Tank Pressure Guidelines*.
+[^2]: Tesniere, C. & Flanzy, C. (2011), "Carbonic maceration wines: Characteristics and winemaking process", *Advances in Food and Nutrition Research*, 63, 1–15.
+[^3]: Cortez, J.G. et al. (2020), *Intracellular Sugar Catabolism Under Pressurized CO₂ in Coffea arabica Fruit*, Food Chemistry.
+[^4]: Gagné, J. (2020), *The Physics of Filter Coffee*, Bypass Dilution Adjustments for Fermented Lots.

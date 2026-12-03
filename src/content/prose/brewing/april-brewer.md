@@ -1,25 +1,17 @@
-Designed in Copenhagen by Patrik Rolf, the **April Brewer** is a purpose-built flat-bottom pour-over dripper tailored specifically for **ultralight and Nordic-roasted coffees**. Where a [Kalita Wave](/brewing/kalita-wave/) places the filter near three small punched drain holes that can choke under high fines migration, the April features **three raised structural ribs** inside a wide, open base. This design suspends the pleated filter above the floor so air escapes freely, delivering ultra-consistent drawdown speeds without channeling.
+Engineered in Copenhagen by roaster Patrik Rolf, the **April Brewer** is a flat-bed geometry pour-over cone built around low-agitation extraction of lightly developed Nordic roasts. Where classic [Kalita Wave](/brewing/kalita-wave/) steel cones seat pleated paper directly over three small punched floor ports prone to suction lock, the April spaces three raised wedge ribs radially around a wide central drain outlet, lifting the wave base clear to maintain rapid atmospheric exhaust.
 
-## Low-Agitation Pouring Philosophy
+## Concentric Circle-Plus-Center Flow Mechanics
 
-Traditional high-turbulence pour-over routines easily over-extract bitter astringency from dense, lightly roasted [Bourbon](/varietals/bourbon/) or [SL28](/varietals/sl28/) lots if fines migrate downward. The April Brewer solves this through **gentle, pulsed circular-plus-center pours** that keep the flat bed level without churning fines into the filter pleats:
+Vigorous vortex swirling drives fine particles downward into paper creases, choking lightly roasted high-density [Bourbon](/varietals/bourbon/) or Kenyan [SL28](/varietals/sl28/) beds into dry astringency. The April protocol pairs low water level (`~1.5 cm` column) with alternating pours:
 
-- **Circle Pour:** Gently wets the perimeter and saturates dry pockets evenly.
-- **Center Pour:** Pushes water vertically through the center mass for sweetness and body without blasting the side walls.
-- **Small Dose Efficiency (`12g : 200g`):** A shallow coffee bed paired with fast thermal recovery (especially in the plastic/PPSU version) extracts high sweetness at lower agitation than tall conical beds.
+- **Circle Pour:** Wets outer ground ring lightly without washing down paper walls.
+- **Center Pour:** Drives clean vertical percolation through the core bed (`12g : 200g` at `94–96 °C`, `700–800 µm` medium-coarse grind, `30–40 ppm KH` water).
+- **Four-Pulse Timing:** Pour `50g` (`30g` circle + `20g` center) at `0:00`, `0:35`, `1:10`, and `1:45`, targeting total drawdown by `2:15–2:30`.
 
-## Practical Dial-In (Signature 12g : 200g Recipe)
+## Bypass Collapse & Processed-Coffee Thermal Drop
 
-- **Grind Size:** Medium-coarse (`700–800 µm`)—noticeably coarser than a [V60](/brewing/v60/) to keep total brew time crisp around `2:15–2:25`.
-- **Water Temp:** `94–96 °C` with soft, low-alkalinity Nordic water (`30–40 ppm` KH).
-- **0:00:** Pour `50g` (`30g` circle pour + `20g` center pour). No swirl needed.
-- **0:35:** Pour `50g` (`30g` circle + `20g` center) to reach `100g`.
-- **1:10:** Pour `50g` (`30g` circle + `20g` center) to reach `150g`.
-- **1:45:** Pour `50g` (`30g` circle + `20g` center) to reach `200g`.
-- **Target Finish:** `2:15–2:30` with a flat, clean bed.
+Fast geometry extracts poorly if ground too coarse on small `12g` doses (`<19%` EY, papery thinness); step grinder clicks tighter or climb to `96 °C` before adding extra pours. Keep circular sweeps within the inner `70%` bed diameter so outer pleats stay upright—heavy perimeter pouring softens ceramic/glass walls and leaks unextracted bypass water. For porous [Anaerobic Fermentation](/processing/anaerobic-fermentation/) or [Thermal Shock](/processing/thermal-shock/) lots, lower brew temp to `90–91 °C` to rein in sharp wine astringency.
 
-## Common Pitfalls & Troubleshooting
+> **Roaster's Margin Note:** High thermal conductivity of the PPSU plastic April variant retains `~2–3 °C` warmer slurry averages across `12g` micro-doses than unpreheated thick porcelain cones, lifting bergamot aromatics effortlessly on Nordic filter profiles.
 
-- **Thin, Tea-Like, Under-Extracted Cup:** Because the April drains rapidly, grinding too coarse at `12g` drops extraction below `19%`. Tighten the grind incrementally or increase water temperature to `96 °C` before adding extra pours.
-- **Filter Collapse on Ceramic/Glass Models:** Pouring heavily down the outer paper pleats weakens the wave walls and increases bypass. Keep circular pours inside the inner 70% radius of the bed, or use official stiffer April paper filters.
-- **Dry, Chalky Finish on Heavily Processed Lots:** For expressive [Anaerobic Fermentation](/processing/anaerobic-fermentation/) or [Thermal Shock](/processing/thermal-shock/) coffees, drop temperature to `90–91 °C` and widen grind slightly to avoid emphasizing sharp fermentative astringency.
+**Primary Sources & Further Reading:** Rolf P. / April Coffee Copenhagen *Brewer Geometry & Low-Agitation Pour Protocol*; Gagné J. *Filter Collapse & Bypass Fluid Mechanics*.

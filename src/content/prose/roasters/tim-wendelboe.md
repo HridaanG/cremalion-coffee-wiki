@@ -1,21 +1,19 @@
-Founded in Oslo's Grunerlokka neighborhood in 2007 by 2004 World Barista Champion **Tim Wendelboe**, this compact espresso bar and roastery helped define the global **Nordic light-roast movement**. Wendelboe's philosophy is uncompromisingly simple: **roasting should never be a flavor**. Instead of masking green coffee behind dark caramelization or heavy roast smoke, every batch is profiled to step out of the way so cultivar genetics, soil minerals, and farm-level [Washed](/processing/washed/) craftsmanship speak with crystal clarity.
+Opened in Oslo's Grünerløkka district in 2007 by 2004 World Barista Champion **Tim Wendelboe**, this compact roastery, espresso bar, and training lab codified what specialty circles call the **Nordic light-roast style**. Wendelboe built the program on an austere culinary premise: *roasting should reveal terroir without tasting like the roaster*—avoiding burnt bitterness and dark melanoidins so farm cultivar selection, soil minerals, and clean [Washed](/processing/washed/) wet-mill discipline define the cup.
 
-## Convection Roasting & Direct Farm Collaboration
+## Loring Convection Precision & Multi-Year Farm Ties
 
-Roasting on convection-dominant **Loring Smart Roasters**, Tim Wendelboe achieves remarkably even interior-to-exterior heat transfer (minimal [Agtron Scale](/science/agtron-scale/) spread) without scorching delicate bean edges:
+Roasting on hot-air **Loring Smart Roasters**, the Oslo team achieves narrow surface-to-core spreads on the [Agtron Scale](/science/agtron-scale/) (`~75–84` Ground), developing sweetness cleanly without scorching bean tips:
 
-- **Finca Tamana & Long-Term Sourcing:** Rather than chasing flashy one-off auction lots or heavy experimental [Anaerobic Fermentation](/processing/anaerobic-fermentation/), Wendelboe partners multi-year with producers like Elias Roa in Huila, Colombia—investing directly in shade trees, soil biology, and clean washing infrastructure to elevate classic [Bourbon](/varietals/bourbon/), [Caturra](/varietals/caturra/), and [Pacamara](/varietals/pacamara/) lots.
-- **Clean, Crisp Profiles:** Expect zero woody roastiness and zero muddy ferment—only vibrant stone fruit, florals, citrus, and clean cane-sugar sweetness.
+- **Finca Tamana & Long-Horizon Agrarian Work:** Instead of cycling seasonal auction hype or heavy tank [Anaerobic Fermentation](/processing/anaerobic-fermentation/), Wendelboe collaborates multi-year alongside growers such as Elías Roa at Finca Tamana (Huila, Colombia)—funding organic composting, shade-tree planting, and meticulous washing protocols to refine classic [Bourbon](/varietals/bourbon/), [Caturra](/varietals/caturra/), and [Pacamara](/varietals/pacamara/) selections.
+- **Cup Signature:** Translucent stone fruit, honeyed citrus, floral aromatics, and clean cane-sugar finish free of muddy ferment notes.
 
-## Practical Dial-In for Nordic Roasts
+## High-Temperature Extraction & Soft Oslo Water
 
-Light-roasted Nordic beans are dense and less porous than medium roasts, requiring extra thermal and mechanical energy to hit `20–22%` [Extraction Yield](/science/extraction-yield/):
+Dense light Nordic roasts present lower physical solubility than dark espresso blends and resist extraction in tepid water:
 
-- **Water Chemistry:** Use soft, low-buffer water (`35–50 ppm` [General Hardness](/science/general-hardness/), `15–25 ppm` [Water Alkalinity](/science/water-alkalinity/)) so delicate floral acids aren't neutralized.
-- **Brew Temperature & Ratio:** Push filter water to **`95–97 °C`** at a `1:16` to `1:16.7` ratio in a [V60](/brewing/v60/) or [April Brewer](/brewing/april-brewer/).
-- **Rest Period:** Wait **`14–21 days`** post-roast before brewing; opening a bag at day 4 leaves CO2 blocking extraction, making the cup taste grassy and tight.
+- **Water Formulation:** Match low-buffer Oslo tap standards (`35–50 ppm` [General Hardness](/science/general-hardness/), `15–25 ppm` [Water Alkalinity](/science/water-alkalinity/)) so delicate floral acidity remains crisp.
+- **Brewing & Rest Discipline:** Pour `95–97 °C` water at `1:16–1:16.7` in a [V60](/brewing/v60/) or flat-bed [April Brewer](/brewing/april-brewer/) (`88–90 °C` coarse brews turn sharp and grassy). Rest filter bags `14–21 days` post-roast for `CO₂` release; on espresso, run `1:2.5–1:3` `6-bar` [Turbo Shots](/brewing/turbo-shot/) or hybrid [Hario Switch](/brewing/hario-switch/) / [Tricolate](/brewing/tricolate/) recipes.
 
-## Common Pitfalls & Troubleshooting
+> **Roaster's Margin Note:** Wendelboe famously logs roast batches to exact post-crack seconds rather than broad minutes; adjusting batch drop weight (`±150 g`) on Loring drums maintains uniform air-to-bean thermal ratio across seasonal crop density shifts.
 
-- **Sour, Thin Cups From Low Water Temp:** Brewing a Tim Wendelboe lot at `88–90 °C` with coarse grinds under-extracts badly. Raise kettle temp to `96 °C`, tighten grind incrementally, or switch to a zero-bypass [Tricolate](/brewing/tricolate/) / [Hario Switch](/brewing/hario-switch/) hybrid recipe.
-- **Choking Standard 9-Bar Espresso:** High-density Nordic beans struggle at `9 bar`; pull them as a `1:2.5` to `1:3` [Turbo Shot](/brewing/turbo-shot/) (`6 bar`, `15s`) for sweet, syrupy clarity.
+**Primary Sources & Further Reading:** Wendelboe T. (2015–2024), *Tim Wendelboe Oslo Roastery Journal & Finca Tamana Harvest Reports*; Coffee Roasting & Nordic Cupping Protocols (Oslo).

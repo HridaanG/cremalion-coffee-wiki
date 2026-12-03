@@ -1,16 +1,13 @@
-**Coffea eugenioides** is not just a varietal—it is a separate botanical species and one of the two wild genetic parents (alongside *Coffea canephora*) that hybridized thousands of years ago to create [Arabica](/varietals/arabica/). With microscopic cherries, low agricultural yields, and remarkably low natural bitterness, *Eugenioides* stands apart from all commercial cultivars.
+*Coffea eugenioides* is a distinct diploid species (`2n = 2x = 22`) native to cool East African montane forests (`1,000–2,200 masl`) across Kenya, Uganda, Burundi, and DRC—and one of the two wild parents (alongside [Robusta](/varietals/robusta/)) whose natural hybridization produced [Arabica](/varietals/arabica/). Tiny cherry morphology (`~40–50%` the dry seed mass of Bourbon) and sparse yields (`~150–250 kg green/hectare`) keep it restricted to botanical collections and a handful of Colombian farms.
 
-## Why It Tastes Completely Different From Arabica
+## Low-Alkaloid Biochemistry & Sensory Matrix
 
-Because *Eugenioides* contains less than half the caffeine and chlorogenic acid of standard Arabica, it lacks nearly all coffee bitterness. Brewers who sample it blind often mistake it for lightly steeped cereal milk, toasted marshmallow, sweet snap pea, or honeyed rooibos tea.
+Dry *C. eugenioides* seeds contain only `~0.4–0.6%` caffeine and roughly half the chlorogenic acids (CGA) of standard Arabica, alongside unusually high sucrose and free glutamic/aspartic amino acids. Without alkaloid or CGA bitterness masking residual sweetness, clean lots frequently register as toasted marshmallow, cereal milk, yellow rock candy, and stevia leaf rather than conventional roasted coffee. Some producers pair harvested cherries with solid-state [Koji Fermentation](/processing/koji-fermentation/) to intensify savory custard texture.
 
-- **Tiny Seed Geometry:** Beans are roughly half the size of [Wush Wush](/varietals/wush-wush/) or Bourbon, meaning drum roasters must drop charge temperatures and gently coast through first crack to avoid scorching the dense tips.
-- **Experimental Pairings:** Some competition lots pair *Eugenioides* with [Koji Fermentation](/processing/koji-fermentation/) to amplify umami sweetness and vanilla-custard mouthfeel.
+## Small-Seed Convection & Tighter Extraction Ratios
 
-## Brewing Field Notes
+Because micro-sized *Eugenioides* beans heat through in seconds, standard commercial charge temperatures scorch the crease before moisture vents; roasters cut charge by `20–30 °C`, drop drum RPM, and coast gently past `192 °C`. In percolation brews, standard `1:16–1:17` water ratios dilute body into thin tea. Tighten to `15g : 225g` (`1:15`) at `91–93 °C` on a zero-bypass [Tricolate](/brewing/tricolate/), paired with soft water (`15–25 ppm KH` [Water Alkalinity](/science/water-alkalinity/), `~45 ppm GH`) so carbonate buffers do not mute fragile sweetness.
 
-Standard recipes will under-extract or over-dilute *Eugenioides* because its cell structure behaves differently from Arabica.
+> **Roaster's Margin Note:** Whole *Eugenioides* greens easily slip past standard `12`-screen perforated cooling trays; screen cooling chaff baskets finely and evaluate color on ground rather than whole-bean samples because thin silverskin caramelizes prematurely.
 
-- **Ratio:** Tighten ratio to `1:14.5` or `1:15` (`15g : 225g`) to build body and prevent a watery finish.
-- **Brewer:** [Tricolate](/brewing/tricolate/) (`91–93 °C`) maximizes sweetness without harsh agitation.
-- **Water Chemistry:** Use ultra-soft [Water Alkalinity](/science/water-alkalinity/) (`15–25 ppm KH`, `45 ppm GH`); high bicarbonate instantly wipes out its delicate marshmallow and citrus finish.
+**Primary Sources & Further Reading:** Davis A.P. et al. (2006), *Botanical Journal of the Linnean Society — An Annotated Taxonomic Conspectus of the Genus Coffea*; Clifford M.N. et al., *Chlorogenic Acids and Purine Alkaloids across Wild Coffea Taxa*; Inmaculada Coffee Farms Cultivation Dossiers.

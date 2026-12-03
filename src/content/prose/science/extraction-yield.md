@@ -1,23 +1,17 @@
-**Extraction Yield (EY)** measures what percentage of your dry ground coffee actually dissolved into the final beverage. Roasted coffee is roughly `28–30%` water-soluble by mass; the remaining `70%+` is insoluble cellulose fiber. Because different flavor families dissolve at predictable rates during brewing, Extraction Yield acts as the master compass for dialing in sweetness, clarity, and structure—independent of how strong or diluted the cup feels (which is measured by [Total Dissolved Solids](/science/total-dissolved-solids/)).
+**Extraction Yield (EY)** expresses the percentage by weight of dry roasted coffee grounds dissolved into liquid during brewing. Roughly `28–30%` of roasted specialty coffee mass is water-soluble (`~70%+` consists of insoluble lignocellulose structural matrix). Measuring EY alongside cup strength ([Total Dissolved Solids](/science/total-dissolved-solids/)) gives brewers an objective analytical coordinate separating flavor chemistry (which compound families dissolved) from mere water-to-coffee dilution.
 
-## Sequential Extraction Mechanics
+## Solubility Kinetics Across Brew Time
 
-Hot water extracts soluble coffee compounds in three overlapping waves:
+Water dissolves coffee solubles sequentially along predictable molecular weight and diffusivity gradients:
 
-1. **Early Phase (`<18%` EY):** Simple organic acids (citric, malic, phosphoric), fruit esters, and volatile aromatics dissolve almost instantaneously, alongside salty mineral ions. Stopping here leaves a cup sharp, sour, hollow, and lacking sweetness.
-2. **Sweet Spot (`19–22.5%` EY):** Disaccharides, caramelized Maillard sugars, and balanced chocolate/floral aromatics catch up to buffer the early acidity, creating syrupy sweetness and a clean finish.
-3. **Late Phase (`>23–25%` EY):** Large, sluggish phenolic compounds, chlorogenic acid lactones, and dry woody tannins dissolve last. Pushing into this zone produces drying astringency—unless extraction is remarkably even, as in a [Tricolate](/brewing/tricolate/) or [Soup Shot](/brewing/soup-shot/).
+1. **Early Fraction (`<18%` EY):** Low-molecular-weight ions, citric/malic/phosphoric organic acids, and light floral/fruit esters dissolve immediately. Ending here leaves a thin, salty, sharply sour cup lacking buffering sweetness.
+2. **Balanced Zone (`19–22.5%` EY):** Sucrose caramelization products, balanced Maillard compounds, and gentle lipid aromatics catch up—framing crisp acidity with round structure (`~21.56%` on a `15g` [Typica](/varietals/typica/) dose yielding `245g` brew at `1.32%` TDS via `EY = (245 × 1.32) / 15`).
+3. **Late Fraction (`>23–25%` EY):** Heavy chlorogenic acid lactones and woody dry tannins extract slowly late in percolation—yielding drying astringency unless uniformity reaches zero-bypass levels seen in [Tricolate](/brewing/tricolate/) or [Soup Shot](/brewing/soup-shot/) flows.
 
-## Practical Dial-In & Calculation
+## Untangling Strength From Extraction Errors
 
-Suppose you brew `15g` of [Typica](/varietals/typica/) into `245g` of liquid beverage, and a refractometer reads `1.32%` TDS:
+If a filter cup tastes sharply sour (`<18.5%` EY), grind finer, climb to `94–96 °C`, or use closed-valve immersion in a [Hario Switch](/brewing/hario-switch/). If dry and hollow (`>23%` EY or severe channeling), inspect puck uniformity before tightening grind: channeled brews frequently show `22%` aggregate EY by mixing `25%` exhausted tunnel fibers with `16%` dry sour clumps. Remember that packing *more* coffee into the same brew water (`1:13` vs. `1:16`) boosts strength (TDS) while lowering EY because less solvent washes per gram of grounds; decouple strength cleanly via [Bypass Brewing](/science/bypass-brewing/).
 
-`EY = (245g × 1.32) / 15g = 21.56%`
+> **Roaster's Margin Note:** Ultra-light Nordic roasts (`<11%` development) contain less thermally degraded cellulose porosity than classic medium roasts—shifting the sensory sweet spot up slightly to `21.5–23.5%` EY without bitter phenolics.
 
-- **If Sour & Thin (`<18.5%` EY):** Grind finer, raise brew water temperature (`94–96 °C`), add gentle bloom agitation, or extend steep time in immersion brewers like the [Hario Switch](/brewing/hario-switch/).
-- **If Dry, Bitter & Hollow (`>23%` EY or Channeled):** Coarsen grind slightly, reduce pouring turbulence, or lower water temperature (`88–91 °C`) for darker roasts.
-
-## Common Pitfalls & Troubleshooting
-
-- **High EY Caused by Channeling Paradox:** A high overall EY reading (`22%`) can still taste both sour *and* astringent if water carved a fast channel—over-extracting `25%` along one path while leaving surrounding grounds at `16%`. Fix puck/bed evenness before chasing higher numbers.
-- **Confusing Strength with Extraction:** Adding more coffee (`1:13` instead of `1:16`) makes the cup stronger (higher TDS) while actually *lowering* Extraction Yield because less fresh solvent water passes through each gram of grounds. Use [Bypass Brewing](/science/bypass-brewing/) intentionally when separating strength from EY.
+**Primary Sources & Further Reading:** Lockhart E.E. (1957), *Coffee Brewing Institute — The Soluble Solids Extraction Control Chart*; VST Inc. *CoffeeTools Refractometry & Extraction Yield Mathematics*; SCA *Golden Cup Standard Guidelines*.

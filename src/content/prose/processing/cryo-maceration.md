@@ -1,15 +1,16 @@
-Inspired by *cryoextraction* in ice winemaking and pre-fermentation cold-soaking in Burgundy Pinot Noir, **Cryo-Maceration** cools ripe coffee cherries near or below freezing (`-4 °C` to `+4 °C`) inside refrigerated chambers or liquid-nitrogen/dry-ice-cooled tanks. At near-freezing temperatures, aggressive wild bacteria go dormant while slow enzymatic reactions and cold-tolerant yeasts gently transform cherry sugars over 5 to 14 days.
+Borrowed from Burgundy cold-soaking (*macération pré-fermentaire à froid*) and ice-wine *cryoextraction*, **Cryo-Maceration** cools washed or intact ripe cherries down near or slightly below freezing (`-4 °C` to `+4 °C`) inside jacketed chillers, refrigerated containers, or dry-ice/liquid-nitrogen insulated tanks for `5–14 days`. Low thermal kinetics arrest rapid *Acetobacter* and heterofermentative yeast proliferation while letting slow endogenous enzymes and psychrotolerant microbes gently reshape pericarp aromatics.
 
-## Why Cold Slowdown Creates Uncanny Clarity
+## Ice-Crystal Cell Disruption & Low Volatile Acidity
 
-1. **Microbial Gatekeeping:** Unlike warm [Anaerobic Fermentation](/processing/anaerobic-fermentation/) (`22–26 °C`) where *Acetobacter* can spike acetic vinegar notes overnight, cold maceration keeps volatile acidity razor-low.
-2. **Cellular Micro-Rupture:** When cherries are briefly frozen and thawed, microscopic ice crystals gently rupture fruit skin cells, releasing pure aromatic terpenes (linalool, geraniol) into the mucilage without heat damage—making Cryo-Maceration extraordinary on [Geisha](/varietals/geisha/) and [Sidra](/varietals/sidra/).
+Unlike warm `22–26 °C` [Anaerobic Fermentation](/processing/anaerobic-fermentation/) tanks that risk acetic spikes within hours if unchecked, sub-`4 °C` cryo-chambers hold volatile ethyl acetate near baseline levels. Controlled freeze-thaw pulsing crystallizes intracellular cherry moisture, mechanically rupturing pulp vacuoles so bound terpene glycosides (`linalool`, `geraniol`, and stone-fruit lactones) diffuse smoothly into the mucilage without thermal degradation—pairing effectively with high-terpene [Geisha](/varietals/geisha/) and [Sidra](/varietals/sidra/).
 
-## Brewing Field Notes
+## Zero-Bypass Clarity & Cooling Aromatics
 
-- **Zero-Bypass Extraction:** Brew in a [Tricolate](/brewing/tricolate/) or [April Brewer](/brewing/april-brewer/) at `92–94 °C` (`1:17` ratio) using soft [Water Alkalinity](/science/water-alkalinity/) (`25–30 ppm KH`).
-- **Cooling Curve:** Taste the cup as it cools to `40 °C`—cryo-macerated stone-fruit and jasmine aromatics peak at warm-to-room temperature.
+Clean cold-processed seeds preserve tight cellular density close to standard washed lots, rewarding thorough extraction at calm temperatures:
 
-## Troubleshooting
+- **Brewer Match:** Dose `1:17` at `92–94 °C` on a zero-bypass [Tricolate](/brewing/tricolate/) or flat-bed [April Brewer](/brewing/april-brewer/) with soft `25–30 ppm KH` [Water Alkalinity](/science/water-alkalinity/).
+- **Evaluation Window:** Rest light roasts `14–21 days` post-roast for CO₂ clearance, aim above `20.5%` [Extraction Yield](/science/extraction-yield/), and evaluate flavors as cup temperature cools toward `40 °C`.
 
-- **Muted aroma or flat finish:** Check roast age (rest `14–21 days` for ultralight roasts) and avoid excessively coarse grinds that leave [Extraction Yield](/science/extraction-yield/) below `20%`.
+> **Roaster's Margin Note:** Cryo-macerated cherries dried slowly on shaded raised beds often show slightly higher green moisture gradients; test [Water Activity](/science/water-activity/) (`target <0.56 aw`) before charging high heat on fast sample roasters.
+
+**Primary Sources & Further Reading:** Petisca C. et al., *Low-Temperature Post-Harvest Storage in Arabica Pulp*; La Palma y El Tucán / Finca Deborah *Cryo-Cooling Harvest Reports*; SCA *Volatile Organic Acid Profiling in Specialty Processing*.

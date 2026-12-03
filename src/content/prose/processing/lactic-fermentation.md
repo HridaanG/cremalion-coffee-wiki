@@ -1,14 +1,14 @@
-Pioneered in specialty coffee by Colombia's La Palma y El Tucán, **Lactic Fermentation** steers [Anaerobic Fermentation](/processing/anaerobic-fermentation/) toward **lactic acid bacteria** (*Lactobacillus*) rather than ethanol-heavy yeasts or vinegar-producing *Acetobacter*. By sealing ripe cherries or depulped parchment in oxygen-free tanks at cool temperatures (`16–20 °C`)—sometimes with a subtle brine or starter culture—producers encourage *Lactobacillus* to convert mucilage sugars into smooth, velvety lactic acid.
+Pioneered at Colombia's La Palma y El Tucán and adopted across Huila specialty wet mills, **Lactic Fermentation** guides oxygen-deprived [Anaerobic Fermentation](/processing/anaerobic-fermentation/) selectively toward homofermentative lactic acid bacteria (*Lactobacillus plantarum*, *Leuconostoc*) rather than wild ethanol yeasts or *Acetobacter*. Cherries or depulped parchment rest inside sealed tanks held cool (`16–20 °C`) for `48–96 hours`—often seeded with wild whey/grain starter cultures or mild salt brines—driving sugar conversion toward smooth `L(+)`-lactic acid.
 
-## Why Lactic Feels Creamy on the Palate
+## Softening Titratable Acidity into Creamy Texture
 
-Unlike sharp acetic acid (vinegar) or zesty citric acid, lactic acid lowers cup pH gently while creating a round, dairy-like mouthfeel—think Greek yogurt, mango lassi, and caramelized brioche. Combined with [Castillo](/varietals/castillo/) or [Pink Bourbon](/varietals/pink-bourbon/), lactic lots deliver tropical fruit without boozy harshness.
+Whereas acetic acid cuts sharply across the tongue and citric/phosphoric acids present crisp citrus snap, lactic acid exhibits a rounder sensory dissociation constant (`pKa 3.86`), buffering cup flavor toward cultured cream, mango lassi, brioche, and sweet peach yogurt. On sturdy rust-resistant cultivars like [Castillo](/varietals/castillo/) or floral [Pink Bourbon](/varietals/pink-bourbon/), disciplined cool lactic tanks maintain tropical aromatics without noisy ethanol heat.
 
-## Brewing Field Notes
+## Flat-Bottom Flow & Managing Over-Fermented Lots
 
-- **Filter ([Origami Dripper](/brewing/origami-dripper/) or [Kalita Wave](/brewing/kalita-wave/)):** `15g : 240g` (`1:16`) at `91–92 °C`. Flat-bottom wave filters emphasize lactic creaminess.
-- **Water Buffer:** Keep [Water Alkalinity](/science/water-alkalinity/) moderate (`30–40 ppm KH`) so delicate stone-fruit sweetness stays buoyant.
+- **Brewer Pairing:** Pour `15g : 240g` (`1:16`) at `91–92 °C` inside a flat-bed [Kalita Wave](/brewing/kalita-wave/) or flat-mode [Origami Dripper](/brewing/origami-dripper/) paired with `30–40 ppm KH` [Water Alkalinity](/science/water-alkalinity/) to highlight creamy sweetness.
+- **Correcting Cheesy / Butyric Skew:** Tanks pushed too long past `pH 3.6` invite *Clostridium* butyric acid formation (parmesan or sharp sourness); tame volatile top notes by dropping water to `89 °C` and tightening drawdown to `2:15`.
 
-## Troubleshooting
+> **Roaster's Margin Note:** Cool lactic fermentation slightly slows early heat conduction across damp parchment centers (`~11.2%` moisture post-drying); steady mid-roast heat (`~8 °C/min` RoR) prevents baked yogurt flatness.
 
-- **Salty or cheesy sourness:** Over-extended tank time (`pH < 3.6`) lets butyric or propionic bacteria creep in. Drop brew temp to `89 °C` and shorten drawdown (`2:15`).
+**Primary Sources & Further Reading:** La Palma y El Tucán *Biodynamic & Lactic Tank Protocols*; Pereira G.V.M. et al. (2015), *Lactic Acid Bacteria Inoculation in Wet Coffee Processing*; Barista Hustle *Acids in Coffee Field Guide*.

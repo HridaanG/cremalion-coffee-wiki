@@ -5,18 +5,18 @@ const { siteTitle, siteTitleHref } = Astro.locals.starlightRoute;
 ---
 
 <a href={siteTitleHref} class="site-title sl-flex">
-	<PixelSprite category="brewing" size={28} label="Coffee Compendium icon" />
+	<PixelSprite category="brewing" size={26} label="Coffee Compendium emblem" />
 	<span class="site-title__stack">
 		<span class="site-title__main site-title__full" translate="no">{siteTitle}</span>
-		<span class="site-title__main site-title__short" translate="no">COMPENDIUM</span>
-		<span class="site-title__sub">16-BIT SPECIALTY ENCYCLOPEDIA</span>
+		<span class="site-title__main site-title__short" translate="no">Compendium</span>
+		<span class="site-title__sub">BOTANICAL &amp; ROASTERY FIELD LOGBOOK</span>
 	</span>
 </a>
 
 <style>
 	.site-title {
 		align-items: center;
-		gap: 0.55rem;
+		gap: 0.6rem;
 		color: var(--cr-ink);
 		text-decoration: none;
 		white-space: nowrap;
@@ -25,14 +25,15 @@ const { siteTitle, siteTitleHref } = Astro.locals.starlightRoute;
 	.site-title__stack {
 		display: flex;
 		flex-direction: column;
-		line-height: 1;
+		line-height: 1.05;
 	}
 	.site-title__main {
-		font-family: var(--cr-font-body);
-		font-size: 0.92rem;
-		font-weight: 800;
-		letter-spacing: 0.02em;
+		font-family: var(--cr-font-serif);
+		font-size: 1.08rem;
+		font-weight: 700;
+		letter-spacing: -0.01em;
 		color: var(--cr-ink);
+		text-transform: capitalize;
 	}
 	.site-title__full {
 		display: none;
@@ -43,9 +44,9 @@ const { siteTitle, siteTitleHref } = Astro.locals.starlightRoute;
 	.site-title__sub {
 		display: none;
 		font-family: var(--cr-font-mono);
-		font-size: 0.72rem;
+		font-size: 0.64rem;
 		color: var(--cr-ink-muted);
-		letter-spacing: 0.04em;
+		letter-spacing: 0.06em;
 	}
 	@media (min-width: 34rem) {
 		.site-title__full {
@@ -55,13 +56,12 @@ const { siteTitle, siteTitleHref } = Astro.locals.starlightRoute;
 			display: none;
 		}
 		.site-title__main {
-			font-size: 0.96rem;
+			font-size: 1.15rem;
 		}
 	}
 	@media (min-width: 52rem) {
 		.site-title__main {
-			font-size: 1.02rem;
-			letter-spacing: 0.03em;
+			font-size: 1.2rem;
 		}
 		.site-title__sub {
 			display: block;

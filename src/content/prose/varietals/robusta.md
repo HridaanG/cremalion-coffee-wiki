@@ -1,16 +1,13 @@
-*Coffea canephora*—universally known as **Robusta**—is one of the two diploid wild ancestors that hybridized with [Eugenioides](/varietals/eugenioides/) to give rise to [Arabica](/varietals/arabica/). Native to humid equatorial lowlands across West and Central Africa, Robusta evolved twice the caffeine and significantly higher chlorogenic acid (CGA) concentrations as natural insect deterrents, allowing it to thrive at lower elevations (`100–900 masl`) where coffee leaf rust decimates Arabica.
+*Coffea canephora*—commercially labeled **Robusta**—is the vigorous lowland diploid species (`2n = 2x = 22`) native to humid equatorial forests across West and Central Africa. Alongside highland [Eugenioides](/varietals/eugenioides/), *C. canephora* supplied half the allotetraploid genome of [Arabica](/varietals/arabica/). High natural caffeine (`~2.2–2.7%` dry weight) and chlorogenic acids (`~7–10%`) act as biochemical defenses against coffee berry borer and fungal pressure across warm elevations (`100–900 masl`).
 
-## Botanical Chemistry & Fine Robusta Shift
+## Lipid Deficit, Crema Stability & Fine Robusta Protocols
 
-- **Crema & Body Engine:** Robusta seeds contain lower total lipids (`~10%` vs. `15–17%` in Arabica) and lower sucrose, which reduces volatile floral aromatics while stabilizing dense, persistent [Espresso](/brewing/espresso/) crema.
-- **Fine Robusta Movement:** Historically stripped into commodity instant coffee via sloppy drying, modern specialty producers in Chikmagalur, Uganda, and Vietnam now harvest ripe red *canephora* cherries selectively and apply controlled [Washed](/processing/washed/) or [Anaerobic Fermentation](/processing/anaerobic-fermentation/) protocols—eliminating rubbery pyrazines and unlocking dark cacao, toasted almond, and molasses sweetness.
+Compared to *Arabica* (`15–17%` lipids, `6–9%` sucrose), green *canephora* carries roughly `9–11%` lipids and half the simple sucrose—reducing volatile floral esters while leaving surface-active proteins and melanoidins unobstructed to stabilize dense [Espresso](/brewing/espresso/) crema. Historically tainted by strip-picking and dirty ground drying, specialty producers in [Chikmagalur](/origins/chikmagalur/), Uganda, and Vietnam now selectively pick ripe cherries (`>21° Bx`) and apply controlled [Washed](/processing/washed/) or sealed [Anaerobic Fermentation](/processing/anaerobic-fermentation/) protocols. Removing defective unripe pyrazines shifts the profile toward dark cacao, molasses, and roasted almond.
 
-## Dial-In & Blending Notes
+## Blending Ratios & Thermal Restraint
 
-- **Espresso Blends:** Adding `10–20%` washed Fine Robusta to a [Bourbon](/varietals/bourbon/) base thickens syrupy mouthfeel and cuts cleanly through steamed milk.
-- **Temperature Discipline:** Drop brew water to `89–91 °C`; boiling temperatures rapidly extract harsh CGA bitterness and woody astringency.
-- **Roast Curve:** Robusta absorbs heat faster than dense highland Arabica—avoid aggressive charge temperatures that scorch the exterior before inner moisture vents cleanly.
+Adding `10–20%` CQI-graded Fine Robusta (`80+` score) to a chocolate-forward [Bourbon](/varietals/bourbon/) espresso blend increases body under milk without medicinal harshness. Keep extraction temperature strictly between `89 °C` and `91 °C` at a compact `1:1.8` espresso ratio; hotter brew water accelerates chlorogenic acid and quinic bitterness.
 
-## Troubleshooting
+> **Roaster's Margin Note:** *C. canephora* endosperm conducts drum heat rapidly and cracks lower (`~192–195 °C`) than dense highland Arabica; cut initial charge by `15–20 °C` and stop medium roasts at `Agtron 52–58` well ahead of second crack oils.
 
-- **Burnt-tire or phenolic taste:** Caused by unripe green cherries or over-roasting past second crack. Source CQI-graded Fine Robusta (`80+` points) roasted to medium-light (`Agtron 52–58`) and brew at a tighter `1:1.8` [Espresso](/brewing/espresso/) ratio.
+**Primary Sources & Further Reading:** Coffee Quality Institute (CQI) *Fine Robusta Standards & Cupping Protocols*; Lashermes P. et al., *Genomics of Coffea canephora*; Central Coffee Research Institute (CCRI) Balehonnur *CxR Cultivation Manual*.

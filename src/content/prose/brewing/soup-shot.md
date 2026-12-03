@@ -1,22 +1,17 @@
-The **Soup Shot** pushes low-pressure [Espresso](/brewing/espresso/) even further than the [Turbo Shot](/brewing/turbo-shot/), operating at a mere **`0.5–2.0 bar`**—just enough pressure to push saturated brew water gently through a coarse, evenly compressed coffee bed. Popularized by espresso researchers and baristas using manual lever machines (Flair 58, Cafelat Robot) or flow-profiling Decent machines, a Soup Shot produces a beverage that tastes like a **concentrated, ultra-clean filter coffee** with explosive fruit sweetness and virtually zero bitter astringency.
+The **Soup Shot** pushes low-pressure [Espresso](/brewing/espresso/) past the `6-bar` [Turbo Shot](/brewing/turbo-shot/), extracting at just `0.5–2.0 bar`—barely above static capillary resistance—across a coarsely milled, zero-compression coffee bed. Developed on manual spring/direct levers (Flair 58, Cafelat Robot) and flow-profiled Decent machines, a proper soup shot yields an ultra-clean, fruit-dense `1:2.5–1:3` filter concentrate (`~4.5–6.5%` TDS) devoid of astringent dry tannins.
 
-## Mechanics of Zero-Resistance Saturation
+## Low-Pressure Porous Column Mechanics
 
-At `1–2 bar`, the coffee puck never compresses or migrates fines the way it does at `9 bar`. Instead, the puck behaves like a miniature, high-concentration [Tricolate](/brewing/tricolate/) percolation column:
+Operating under `2 bar` prevents high-pressure fines migration and puck collapse entirely, converting a `58 mm` espresso basket into a miniature pressurized [Tricolate](/brewing/tricolate/) percolation column:
 
-- **Full-Chamber Pre-Infusion:** Filling the chamber gently at `<1 bar` until the entire puck is saturated (roughly `6–10 seconds`, or until the first dark drops bead evenly across the bottomless portafilter) ensures zero dry pockets.
-- **Bottom & Top Paper Filters:** Placing circular paper filters below and above the puck prevents fines from blocking basket holes at low pressure while diffusing incoming shower water uniformly.
-- **Filter-Coarse Grind:** Grinding around `450–600 µm` keeps extraction fast and remarkably even (`22–25%` EY) without pulling dry woody compounds from ultralight roasts.
+- **Zero-Pressure Wetting (`0:00–0:08`):** Saturate an `18–20g` bed milled coarse-espresso (`~450–600 µm`) smoothly at `0.5–1.0 bar` until uniform droplets bead across every basket perforation.
+- **Top & Bottom Filter Papers:** Sandwiching dry coffee between `58 mm` paper discs disperses upper piston water evenly and guards basket orifices against coarse fines plugging.
+- **Brief Low-Bar Press (`0:08–0:18`):** Apply steady `1.2–2.0 bar` pressure using `94–96 °C` water on ultra-light lots like [Sidra](/varietals/sidra/), [Stenophylla](/varietals/stenophylla/), or [Wush Wush](/varietals/wush-wush/) to harvest `45–60g` cleanly (`22–25%` EY) inside `18 seconds`.
 
-## Practical Dial-In (Manual Lever or Flow-Profiled Machine)
+## Headspace Elimination & Flow Control Hardware
 
-- **Dose:** `18–20g` (sized to leave minimal headspace between puck top and shower screen/piston).
-- **Water Temp:** `94–96 °C` for ultralight Nordic lots like [Sidra](/varietals/sidra/), [Stenophylla](/varietals/stenophylla/), or [Wush Wush](/varietals/wush-wush/).
-- **Pre-Fill (`0:00–0:08`):** Gently saturate puck at `0.5–1.0 bar` until the entire basket bottom is evenly beaded.
-- **Pull (`0:08–0:18`):** Press steadily at `1.2–2.0 bar` to collect `45–60g` (`1:2.5` to `1:3` ratio). Total contact time stays under `20 seconds`.
+Excessive water gap between piston/shower screen and puck lets incoming water swirl and carve perimeter donut holes; up-dose `1–2g` or stack a stiff `1.7 mm` stainless puck screen atop the paper disk. Fixed `9-bar` rotary/vibratory espresso pumps cannot hold steady `1.5 bar` without needle valves, dimmer mods, or manual lever control.
 
-## Common Pitfalls & Troubleshooting
+> **Roaster's Margin Note:** Soup extraction strips nearly all sour under-extraction from extreme ultra-light roasts (`Agtron 85+`), letting Nordic sample profiles drink smoothly at `1:3` concentrations right at `5–7 days` off roast.
 
-- **Puck Explodes / Donut Channeling:** Too much headspace above a coarse puck lets water pool unevenly and blast through the edges. Up-dose by `1–2g` or use a thick stainless puck screen + top paper filter to fill the chamber.
-- **Sour, Thin, Under-Developed Cup:** Because `1–2 bar` has minimal mechanical energy, very dense beans under-extract if ground too coarse or brewed below `92 °C`. Tighten grind by 2–3 clicks until flow slows to `3–4 g/s` at `1.5 bar`.
-- **Machine Pump Choke on Standard 9-Bar Espresso Machines:** Fixed-OPV rotary/vibratory pumps without a dimmer mod or needle valve cannot hold `1.5 bar` cleanly—use a manual lever, flow-control paddle, or Decent profile for authentic Soup Shots.
+**Primary Sources & Further Reading:** Gagné J. *Ultra-Low-Pressure Percolation Espresso (Soup Shots)*; Decent Espresso / Flair 58 *Zero-Headspace Extraction Telemetry (2023–2025)*.

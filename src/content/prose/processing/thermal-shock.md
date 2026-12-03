@@ -1,11 +1,16 @@
-Pioneered in Cauca, Colombia by Diego Bermúdez (Finca El Paraíso), **Thermal Shock** (*choque térmico*) combines precision [Anaerobic Fermentation](/processing/anaerobic-fermentation/) with rapid hot-then-cold washing cycles. After microbial fermentation develops aromatic esters, depulped beans are rinsed in warm water (`~40–50 °C`) to open bean pores and flush residual acids, then immediately plunged into chilled water (`~12–15 °C`) to contract the seed and lock volatile aromatics inside.
+Developed in Cauca, Colombia by Diego Bermúdez (Finca El Paraíso), **Thermal Shock** (*choque térmico*) follows controlled multi-stage [Anaerobic Fermentation](/processing/anaerobic-fermentation/) with precision hot-and-cold water thermal baths. After bioreactor fermentation clears target acidity, pulped beans are rinsed first in heated water (`40–50 °C`)—dilating surface pores and rinsing away sour residual surface acids—and immediately plunged into chilled `12–15 °C` water to contract seed capillaries and seal newly synthesized esters inside the matrix.
 
-## Sensory Fingerprint
+## Closed Bioreactors & Mechanical Dehumidification
 
-Thermal Shock sits at the cutting edge of modern post-harvest processing because it requires closed-loop bioreactors, chilled water infrastructure, and multi-stage drying dehumidifiers. On the cupping table, Thermal Shock lots—especially [Wush Wush](/varietals/wush-wush/) and Pink Bourbon featured by [Sample Featured Roaster](/roasters/sample-featured-roaster/)—display unmistakable strawberry milkshake, peach ring, lychee, and clean herbal mint aromatics without the muddy funk of sloppy naturals.
+Full thermal-shock production depends on sealed pH/Brix bioreactors, inline plate chillers, and low-temperature heat-pump dehumidifier towers (`~35 °C` air circulation for `48–72 hours`). Without sun-baked drying fluctuations, delicate aromatics remain clean across cultivars like [Wush Wush](/varietals/wush-wush/) and Pink Bourbon roasted lightly at Nordic outfits such as [Sample Featured Roaster](/roasters/sample-featured-roaster/), showing vivid peach ring, strawberry milkshake, lychee, and sweet mint clarity free of musty natural funk.
 
-## Brewing Field Notes
+## Thermal Sensitivity & Accelerated Volatile Loss
 
-- **Temperature Discipline:** Keep brew water between `88 °C` and `91 °C`. Because thermal cycling makes seeds brittle and hyper-soluble, `96 °C` water often extracts bitter spice over the fruit candy.
-- **Zero-Bypass Clarity:** Try `15g : 245g` (`1:16.3`) in a [Tricolate](/brewing/tricolate/) with gentle concentric pours to preserve the clean rosewater and stone-fruit top notes.
-- **Storage:** Thermal Shock coffees lose peak volatile aroma faster than washed lots—brew between days 10 and 30 off roast, or freeze single doses in sealed vials.
+Alternating hot expansion and cold contraction creates microscopic brittle fractures throughout roasted Thermal Shock coffee, pushing solubility sharply upward:
+
+- **Low Water Heat:** Strictly hold pour-over water at `88–91 °C` (`15g : 245g`, `1:16.3`) inside a zero-bypass [Tricolate](/brewing/tricolate/) or fast V60; `96 °C` water over-extracts sharp savory spice above fruit esters.
+- **Degassing & Freezing:** Volatile esters peak sharply between `10` and `30 days` post-roast; vacuum-seal or centrifuge-freeze unused portions immediately past week four.
+
+> **Roaster's Margin Note:** Thermal-shock greens smell deceptive in the trier—esters volatilize around `186 °C` even before crack; trust bean probe curve (`~192–194 °C` crack) and pull light filter batches early (`10–12%` DTR) rather than waiting for darker aroma cues.
+
+**Primary Sources & Further Reading:** Bermúdez D. / Finca El Paraíso *Thermal Shock Bioprocessing Notes*; SCA Coffee Expo Sensory Panel Reports (2021–2024); Gagné J., *Extraction Behavior of Brittle Bioprocessed Coffees*.

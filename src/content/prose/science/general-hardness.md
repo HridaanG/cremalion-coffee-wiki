@@ -1,19 +1,18 @@
-**General Hardness (GH)** measures the concentration of dissolved divalent metal cations—primarily **magnesium (`Mg2+`)** and **calcium (`Ca2+`)**—in your brewing water, expressed in parts per million (`ppm` as `CaCO3`). Unlike [Water Alkalinity (KH)](/science/water-alkalinity/), which neutralizes acids and buffers pH, **GH ions act as active flavor-extraction magnets** that pull specific aromatic and organic compounds out of roasted coffee grounds.
+**General Hardness (GH)** quantifies total dissolved divalent metal cations—principally **magnesium (`Mg²⁺`)** and **calcium (`Ca²⁺`)**—carried in brewing water, reported in parts per million (`ppm` expressed as `CaCO₃` equivalents). Whereas [Water Alkalinity (KH)](/science/water-alkalinity/) dictates acid neutralization and cup `pH` buffering, GH cations serve as **coordinating extraction ligands** that directly alter which polar volatile aromatics, organic acids, and caramelized sugars migrate out of ground coffee particles.
 
-## Calcium vs. Magnesium Binding Chemistry
+## Magnesium vs. Calcium Ligand Coordination
 
-Groundbreaking water research by Christopher Hendon and Maxwell Colonna-Dashwood demonstrated that `Mg2+` and `Ca2+` bind differently to oxygen-rich sites on dissolved coffee molecules:
+Computational quantum-chemistry and sensory work by Dr. Christopher Hendon and Maxwell Colonna-Dashwood established sharp functional differences between these two `2+` ions:
 
-- **Magnesium (`Mg2+`):** Because magnesium ions have a smaller ionic radius and higher charge density, they coordinate strongly with **small, volatile aromatic compounds and fruit-forward organic acids** (citric, malic). Magnesium-rich water makes washed [Kenyan SL28](/varietals/sl28/) or [Geisha](/varietals/geisha/) taste noticeably sharper, juicier, and more aromatic.
-- **Calcium (`Ca2+`):** Larger calcium ions interact favorably with **heavier caramelized sugars and creamy compounds**, lending rounder body and chocolatey richness—often preferred for [Espresso](/brewing/espresso/) or sweet [Bourbon](/varietals/bourbon/) lots.
+- **Magnesium (`Mg²⁺`):** With a tight ionic radius (`72 pm`) and dense surface charge shell, magnesium binds selectively to small oxygen-containing aroma esters and crisp citric/malic fruit acids—making washed Kenyan [SL28](/varietals/sl28/) and Panamanian [Geisha](/varietals/geisha/) taste sharper, juicier, and more aromatically lifted.
+- **Calcium (`Ca²⁺`):** Larger ionic size (`100 pm`) coordinates smoothly with heavier caramelized carbohydrates and thick lipid-adjacent complexes, reinforcing creamier texture in [Espresso](/brewing/espresso/) pulls and chocolate-heavy [Bourbon](/varietals/bourbon/) lots.
 
-## Practical Water Formulation Targets
+## Formulation Targets & Boiler Scaling Limits
 
-- **Ultralight Nordic Filter (`40–65 ppm` GH, `15–30 ppm` KH):** Keeps mineral load light and predominantly `Mg2+` (using Epsom salt `MgSO4` or magnesium chloride in distilled/RO water) so delicate florals sing without chalky suppression.
-- **All-Purpose Specialty (`60–90 ppm` GH, `35–45 ppm` KH):** Balances magnesium brightness with a touch of calcium smoothness, working cleanly across [Kalita Wave](/brewing/kalita-wave/), [V60](/brewing/v60/), and [AeroPress](/brewing/aeropress/).
-- **Espresso Machine Protection (`50–80 ppm` GH):** High calcium (`>120 ppm`) combined with elevated KH precipitates hard calcium carbonate limescale inside boilers at `90–125 °C`. Keeping GH moderate or swapping `Ca2+` for `Mg2+` (or potassium/sodium-buffered blends) protects heating elements.
+- **Nordic Filter (`40–65 ppm` GH, `15–30 ppm` KH):** Formulated mostly with `MgSO₄` (Epsom salt) or `MgCl₂` into RO/distilled bases so floral lift avoids chalky mute.
+- **Balanced Bar Water (`60–90 ppm` GH, `35–45 ppm` KH):** Mixes magnesium clarity with calcium mouthfeel across [V60](/brewing/v60/), [Kalita Wave](/brewing/kalita-wave/), and [AeroPress](/brewing/aeropress/).
+- **Espresso Scale Margin (`50–80 ppm` GH):** High `Ca²⁺` (`>120 ppm`) paired with high bicarbonate precipitates insulating `CaCO₃` scale inside `90–125 °C` steam boilers; replacing excess calcium with magnesium or potassium buffers guards boiler valves cleanly. Brewing with raw `0 ppm` distilled water yields thin, metallic-sour cups lacking cation sweetness; hard `>200 ppm` tap water over-extracts dull astringent woodiness.
 
-## Common Pitfalls & Troubleshooting
+> **Roaster's Margin Note:** Always note water GH and KH directly atop QC cupping sheets—two roasters cupping the exact same lot in Seattle (`~25 ppm` soft municipal water) vs. London (`~270 ppm` chalk tap) will score acidity and sweetness completely differently.
 
-- **Distilled Water (`0 ppm` GH) Tastes Flat & Sharp:** Brewing with zero-mineral water lacks the cations needed to extract complex sweetness, leaving cups hollow, sour, and metallic.
-- **Overly Hard Tap Water (`>200 ppm` GH):** Excess calcium and magnesium over-extract bitter phenolic compounds and leave a chalky, dull finish while scaling kettles and espresso boilers rapidly.
+**Primary Sources & Further Reading:** Hendon C.H. & Colonna-Dashwood M. (2015), *Water for Coffee*; Hendon C.H. et al. (2014), *Journal of Agricultural and Food Chemistry — The Role of Dissolved Cations in Coffee Extraction*; SCA *Water Quality Handbook*.

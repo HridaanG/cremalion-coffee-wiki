@@ -1,21 +1,17 @@
-Sandwiched between the snow-capped slopes of Mount Kenya and the Aberdare Range, **Nyeri** is the undisputed heavyweight champion of Kenyan specialty coffee. Smallholder farmers—organized into cooperative **factories** (wet mills) like Karatina, Gatomboya, and Othaya—cultivate deep-rooted [SL28](/varietals/sl28/) and [SL34](/varietals/sl34/) trees in mineral-dense, **red volcanic Kikuyu loam**. That iron- and phosphorus-rich soil fuels Nyeri's trademark electric, savory-sweet **phosphoric and malic acidity**.
+Wedged between the snowline valleys of Mount Kenya and the Aberdare Range (`1,600–2,100 masl`), **Nyeri** produces high-density Kenyan Arabica washed through cooperative wet mills (*factories*) such as Karatina, Gatomboya, Othaya, and Karimikui. Smallholder plots plant deep-rooted [SL28](/varietals/sl28/) and [SL34](/varietals/sl34/) trees directly into porous, iron- and phosphorus-rich red volcanic **Kikuyu loam**—driving Nyeri's unmistakable savory-sweet phosphoric and malic acidity.
 
-## The Kenyan Double Fermentation Signature
+## Double Fermentation & Screen-Size Sorting
 
-Nyeri's explosive cup profile isn't just terroir—it is equally the product of Kenya's meticulous **Double Fermentation** washing protocol:
+Nyeri's crisp blackcurrant and pink grapefruit clarity pairs volcanic mineral uptake with Kenya's disciplined [Double Fermentation](/processing/double-fermentation/) wet-mill routine:
 
-1. **Dry & Wet Cycles:** Pulped parchment undergoes two sequential `12–24 hour` fermentations separated by fresh river-water rinses, stripping mucilage down to squeaky-clean parchment.
-2. **24-Hour Clean Water Soak:** A final prolonged cold-water soak boosts amino acid and simple sugar balance while polishing away harsh astringency.
-3. **Screen-Size Grading:** Dry mills sort beans rigorously by size and density into **`AA`** (largest screen 17/18+), **`AB`**, and **`PB`** (Peaberry), ensuring remarkably uniform heat transfer inside the roasting drum.
+1. **Sequential Dry Cycles:** Depulped parchment goes through two `12–24 h` fermentation rests separated by graded river-water scrubs until residual pectin loosens spotless.
+2. **24-Hour Clean Soak:** Washed seeds soak submerged overnight in oxygenated mountain spring water to balance free amino acids and simple sugars ahead of raised-table sun drying.
+3. **Screen Grading:** Dry mills sort export lots strictly by geometry and bulk density (`AA` sieve `17–18+`, `AB` `15–16`, `PB` peaberry), giving roasters uniform heat-transfer behavior.
 
-## Practical Dial-In & Roasting Notes
+## High-Thermal Extraction & Acid Buffering
 
-Nyeri `AA` and `AB` lots are dense, bright, and sugar-packed—rewarding high-temperature, well-developed filter brewing:
+Dense Nyeri `AA` and `AB` lots demand assertive brew heat (`94–96 °C`, `1:16` ratio) on a preheated plastic [V60](/brewing/v60/) or hybrid [Hario Switch](/brewing/hario-switch/), paired with moderate `40–50 ppm KH` [Water Alkalinity](/science/water-alkalinity/) to frame sharp berry brightness cleanly (`>100 ppm KH` chalk tap wipes acidity flat). For espresso, swap tight `9-bar` pulls for `6-bar` `1:2.8` [Turbo Shot](/brewing/turbo-shot/) flows so raw phosphoric sparkle softens into cranberry syrup. If cups register savory tomato paste or green pepper, verify sufficient convective momentum through the [Maillard Reaction](/science/maillard-reaction/) and post-[First Crack](/science/first-crack/) development rather than baking dense centers raw.
 
-- **Pour-Over (`V60` / `Hario Switch`):** Brew at `94–96 °C` (`1:16` ratio) with moderate `40–50 ppm` [Water Alkalinity](/science/water-alkalinity/) to buffer the razor-sharp blackcurrant and grapefruit acidity into juicy cane-sugar sweetness.
-- **Turbo Espresso (`6 bar`):** Traditional `9-bar` espresso often turns Nyeri tart and battery-acid sharp; switching to a `1:2.8` [Turbo Shot](/brewing/turbo-shot/) transforms it into a syrupy cranberry-hibiscus bomb.
+> **Roaster's Margin Note:** Conditioning clean Kenyan parchment `4–6 weeks` in warehouse rest prior to mechanical hulling cuts moisture gradients dramatically; rushing newly dried harvests straight into hot cast drums frequently yields astringent mottled tipping.
 
-## Common Pitfalls & Troubleshooting
-
-- **"Tomato / Savory Soup" Defect:** Under-developing dense Nyeri beans before [First Crack](/science/first-crack/)—or stalling the [Maillard Reaction](/science/maillard-reaction/)—accentuates savory vegetal compounds that taste like tomato paste or green bell pepper instead of blackcurrant. Ensure steady heat momentum and clean post-crack development.
-- **Over-Buffered Water Flattening the Cup:** Brewing Nyeri with hard tap water (`>100 ppm` KH) neutralizes its signature sparkling phosphoric acidity, leaving the cup dull and chalky.
+**Primary Sources & Further Reading:** Coffee Directorate Kenya *Nyeri County Wet-Factory Grading Manual*; Kenya Coffee Research Institute (Ruiru) *Soils & Phosphoric Acid Synthesis in SL28*; World Coffee Research *East Africa Harvest Archive*.

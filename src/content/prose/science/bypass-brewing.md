@@ -1,18 +1,16 @@
-**Bypass Brewing** refers to any water that enters your final coffee carafe **without passing through the coffee bed**. It occurs in two distinct forms: **unintentional bypass** (water slipping horizontally through the upper paper walls of a [V60](/brewing/v60/) or [Chemex](/brewing/chemex/) above the grounds) and **intentional bypass** (brewing a concentrated percolation or immersion base, then diluting the carafe with clean hot water). Mastering bypass lets baristas separate flavor composition ([Extraction Yield](/science/extraction-yield/)) from cup intensity ([Total Dissolved Solids](/science/total-dissolved-solids/)).
+**Bypass Brewing** accounts for any brew water entering your final serving vessel **without percolating through the coffee bed**. It splits into two operational regimes: **unintentional bypass**—kettle liquid escaping sideways through exposed upper filter walls inside conical [V60](/brewing/v60/) or [Chemex](/brewing/chemex/) brewers—and **intentional bypass**, where baristas brew a concentrated extraction base and dilute the carafe cleanly with fresh water afterward to separate [Extraction Yield](/science/extraction-yield/) from cup strength ([Total Dissolved Solids](/science/total-dissolved-solids/)).
 
-## Why Intentional Bypass Works
+## Uncoupling Extraction Quality From Beverage Strength
 
-In standard percolation, every drop of water that passes through the coffee bed near the end of the brew is nearly pure, hot solvent encountering already-depleted grounds—pulling bitter, papery, late-stage dry-distillate compounds. By intentionally holding back `20–30%` of your water:
+In late-stage straight percolation, fresh hot water strips depleted coffee beds along diminishing concentration gradients, dissolving sluggish, woody dry-distillate compounds and harsh chlorogenic lactones. Holding back `20–30%` of total target brew water resolves both issues:
 
-1. **Concentrated, Sweet Extraction:** You brew at a tighter ratio (`1:11` to `1:13`) with fine-tuned agitation, stopping percolation *before* harsh woody tannins dissolve.
-2. **Clean Dilution:** Adding fresh `75–85 °C` water directly to the carafe lowers TDS back into the crisp `1.30–1.40%` filter sweet spot—unlocking sparkling, transparent fruit and floral aromatics, especially in dense [Natural Process](/processing/natural-process/) or [Anaerobic Fermentation](/processing/anaerobic-fermentation/) lots.
+1. **Tight Concentrate Phase (`1:11–1:13`):** High-efficiency percolation or immersion pulls clean bright acids and simple sucrose ahead of harsh wood bitterness.
+2. **Cool Carafe Dilution (`75–85 °C`):** Adding mineralized water directly to the server trims TDS into the `1.30–1.40%` clarity band—opening dense [Natural Process](/processing/natural-process/) and aromatic [Anaerobic Fermentation](/processing/anaerobic-fermentation/) lots without chalky drying finish.
 
-## Practical Dial-In (Intentional Bypass V60 / AeroPress)
+## Bypass Concentrates vs. Zero-Bypass Columns
 
-- **AeroPress Bypass (`18g : 270g` total):** Steep `18g` with `180g` water (`1:10`) for `1:45`, press cleanly into a server, then top up with `90g` of `80 °C` water. Expect `~20.5%` EY at `1.35%` TDS with zero astringency.
-- **Zero-Bypass Comparison:** Brewers like the [Tricolate](/brewing/tricolate/) eliminate wall bypass completely, forcing 100% of water through the bed so you can brew at ultra-long `1:20` ratios (`24%+` EY) without channeling—whereas conical brewers naturally introduce `10–25%` wall bypass depending on pour height.
+On an AeroPress (`18g` dose steeped in `180g` water for `1:45`, plunged cleanly and diluted with `90g` `80 °C` water), final strength balances smoothly at `~1.35%` TDS and `~20.5%` EY. Conversely, vertical cylinders like the [Tricolate](/brewing/tricolate/) enforce `0%` wall bypass so `1:20` brews hit `24%+` EY uniformly—whereas high pouring along [Origami Dripper](/brewing/origami-dripper/) or V60 walls can unintentionally leak `25–30%` raw water, leaving cups sharp and under-extracted. Always match mineral composition and avoid `99 °C` dilution water, which flashes delicate aromatics off finished brews.
 
-## Common Pitfalls & Troubleshooting
+> **Roaster's Margin Note:** Cupping dense experimental fermentations alongside calibrated `15%` intentional bypass replicates how dilution widens fruit separation on the cooling palate without exposing over-roasted bitter tails.
 
-- **Unintentional Wall Bypass Causing Sourness:** Pouring high up the paper walls of a ribbed V60 or [Origami Dripper](/brewing/origami-dripper/) lets `25–30%` of your brew water skip the grounds entirely, leaving the cup weak and under-extracted. Keep pours centered within the inner 70% of the coffee bed.
-- **Diluting With Boiling Water:** Topping up finished coffee with `99 °C` water scorches delicate volatile esters and drives off aromatics. Always use `70–85 °C` bypass water—the exact same mineralized water used for brewing.
+**Primary Sources & Further Reading:** Gagné J. *The Physics of Filter Coffee — Percolation Bypass Models*; Barista Hustle *Bypass Ratio Matrices*; SCA *Brewing Control Chart (Strength vs. Extraction Yield)*.

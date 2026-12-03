@@ -1,16 +1,15 @@
-Popularized by smallholder farms in southern Huila, Colombia, **Pink Bourbon** (*Borbón Rosado*) was long assumed to be a simple cross between Red and Yellow [Bourbon](/varietals/bourbon/). Recent DNA microsatellite sequencing by coffee geneticists revealed a surprise: most true Colombian Pink Bourbon accessions actually cluster closer to Ethiopian landrace genetics—explaining why its cup profile bursts with citrus blossom and bergamot clarity reminiscent of [Geisha](/varietals/geisha/) and [SL28](/varietals/sl28/).
+Cultivated across southern Huila municipalities such as Palestina, Acevedo, and San Agustín (`1,650–2,050 masl`), **Pink Bourbon** (*Borbón Rosado*) was originally assumed to be a natural hybrid of Red and Yellow [Bourbon](/varietals/bourbon/). Subsequent SSR microsatellite genotyping at coffee genetics laboratories grouped true Colombian *Borbón Rosado* accessions alongside Ethiopian landrace populations rather than New World Bourbon—explaining its bergamot, lemongrass, and citrus-blossom aromatics akin to [Geisha](/varietals/geisha/) and [SL28](/varietals/sl28/).
 
-## Sensory & Agronomic Traits
+## Cherry Pigmentation & Harvest Discipline
 
-- **Ripeness Window:** Pink Bourbon cherries transition from pale yellow to soft salmon-rose rather than deep crimson, requiring trained pickers to avoid harvesting underripe fruit.
-- **Acid-Sugar Balance:** Unlike delicate white-floral cultivars, Pink Bourbon pairs sparkling grapefruit and hibiscus acidity with a syrupy panella-sugar mid-palate.
+Under Huila cloud cover, Pink Bourbon cherries never reach deep crimson; physiological ripeness peaks at a translucent salmon-pink hue (`~20–22° Bx`). Harvesting too early strips malic-citric snap into astringent green pith, whereas waiting for dark red spots risks over-fermentation on the tree. High-elevation [Washed](/processing/washed/) lots pair blood orange and hibiscus florals with brown-sugar panela sweetness.
 
-## Brewing Field Notes
+## Conical, Zero-Bypass & Buffer Targets
 
-- **Conical Pour-Over ([V60](/brewing/v60/)):** Dose `15g` to `245g` (`1:16.3`) at `94 °C` using soft [Water Alkalinity](/science/water-alkalinity/) (`25–35 ppm KH`). Target a `2:35–2:50` total drawdown.
-- **Zero-Bypass ([Tricolate](/brewing/tricolate/)):** For ultra-light [Washed](/processing/washed/) lots, push ratio to `1:18` at `96 °C` to amplify blood orange sweetness without astringency.
+- **V60 Pour-Over:** Dose `15g : 245g` (`1:16.3`) at `94 °C` in a [V60](/brewing/v60/) (`2:35–2:50` drawdown), matching `25–35 ppm KH` [Water Alkalinity](/science/water-alkalinity/) so citric sparkle stays clean.
+- **No-Bypass Percolation:** Ultra-light Huila roasts extract cleanly at `1:18` and `96 °C` inside a flat-bed [Tricolate](/brewing/tricolate/) without bitter dry-out.
+- **Post-Roast Degassing:** Allow `10–14 days` off roast before espresso or high-clarity filter dialing; municipal water above `70 ppm KH` flattens citrus brightness into chalky tea.
 
-## Common Pitfalls
+> **Roaster's Margin Note:** True Pink Bourbon greens are slightly elongated compared to rounded Huila Caturra (`screen 15–17`); extend Maillard progression (`~160–194 °C`) carefully rather than stalling airflow near first crack.
 
-- **Muted citrus / chalky finish:** Hard tap water (`>70 ppm KH`) neutralizes Pink Bourbon's delicate citric and malic brightness.
-- **Under-rested roast:** Light-roasted Colombian Pink Bourbon benefits from `10–14 days` of resting post-roast to shed volatile CO₂ before pour-over dialing.
+**Primary Sources & Further Reading:** World Coffee Research *Microsatellite Genotyping Reports on Colombian Landraces*; Cenicafé *Caracterización Molecular de Borbón Rosado*; Finca El Paraíso / Huila Producer Technical Logs.

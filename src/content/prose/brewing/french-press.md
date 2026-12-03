@@ -1,15 +1,18 @@
-Patented in Milan in 1929 by Attilio Calimani, the **French Press** (*cafetière*) steeps ground coffee completely submerged in hot water before pressing a stainless-steel mesh filter downward. Because metal mesh passes aromatic coffee oils (*cafestol* and *kahweol*) along with fine sediment, it delivers heavy, tactile body impossible through paper filters—and with careful decanting, it produces surprisingly clean specialty cups.
+Patented in 1929 by Milanese designer Attilio Calimani and Giulio Moneta, the **French Press** (*cafetière à piston*) performs full-immersion extraction inside a cylindrical glass or insulated steel vessel before separating grounds downward beneath an `~80–120 µm` woven stainless-steel screen. Passing `100%` of emulsified diterpene oils (*cafestol* and *kahweol*) alongside fine suspended solids yields dense, coating texture unreachable with bonded [Chemex](/brewing/chemex/) cellulose sheets.
 
-## Clean-Cup Field Protocol (No Mud)
+## Low-Sediment Decanting Protocol (Bypassing Silt)
 
-Skip the rough coarse-grind "plunge at 4 minutes and pour fast" habit. Instead:
+Conventional `"4-minute steep and hard plunge"` techniques resuspend settled dust right before pouring, clouding the final cup with gritty chalkiness. Leaving grounds undisturbed after skimming lets Stokes sedimentation clear the upper column:
 
-1. **Grind Medium:** Slightly coarser than a [V60](/brewing/v60/) (`~700 µm`), not coarse boulders. Even extraction matters far more than particle size in immersion.
-2. **Steep 4:00:** Pour `480g` of `95 °C` water over `30g` of [Arabica](/varietals/arabica/) or [Bourbon](/varietals/bourbon/) and leave untouched.
-3. **Break & Skim:** Gently stir the floating crust; scoop off surface foam and chaff with two spoons.
-4. **Wait 5:00 Before Decanting:** Rest the press pot for 5 full minutes so fines sink to the floor. Push the plunger just to the liquid surface (do not crush the bed!) and pour slowly.
+1. **Medium Filter Grind:** Mill `30g` [Arabica](/varietals/arabica/) or washed [Bourbon](/varietals/bourbon/) around `~650–700 µm` (slightly coarser than [V60](/brewing/v60/), avoiding uneven boulders).
+2. **Hands-Off Steep (`4:00`):** Pour `480g` of `95 °C` water cleanly over dry grounds (`1:16`) without stirring.
+3. **Break & Clear Floating Crust:** Stir the surface cap gently so swollen particles drop; spoon away foam foam bubbles and detached chaff skins completely.
+4. **Five-Minute Settle & Shallow Plunge:** Wait `5:00` while fines drift calmly to the carafe floor (`~62–65 °C` comfortable drinking window), rest the steel mesh screen right at the liquid surface *without crushing the bed*, and pour gently into pre-warmed cups.
 
-## Comparison With Paper Brewers
+## Oil Retention & Mineral Buffering
 
-- **Versus [Chemex](/brewing/chemex/):** French Press keeps 100% of lipids and body, while Chemex's triple-thick paper strips virtually all oils for tea-like transparency.
-- **Water Balance:** Full-immersion extraction is more forgiving of slight swings in [Water Alkalinity](/science/water-alkalinity/), though `40–50 ppm KH` keeps dark chocolate sweetness crisp.
+Full immersion handles small mineral variations gracefully, yet [Water Alkalinity](/science/water-alkalinity/) kept around `40–50 ppm KH` keeps dark chocolate sweetness structured rather than chalky when brewing rich Sumatra or Brazilian naturals.
+
+> **Roaster's Margin Note:** Plunging aggressively down to the glass bottom forces bitter lipid-coated silt through gaps around coiled wire springs; double-walled steel presses preserve temperature longer, so cut kettle temp by `2 °C` on dark blends.
+
+**Primary Sources & Further Reading:** Calimani A. (1929), *US Patent 1,797,672 — Coffee-Making Apparatus*; Hoffmann J. *The Ultimate French Press Technique*; Urgert R. et al., *Cafestol & Kahweol Concentrations Across Filtration Methods*.

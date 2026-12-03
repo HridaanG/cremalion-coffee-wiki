@@ -1,21 +1,16 @@
-Operating out of a sunlit Bushwick warehouse in Brooklyn, **SEY Coffee** (founded by Tobin Polk and Lance Schnorenberg in 2017) sits at the far frontier of **ultralight roasting**. Inspired by Scandinavian pioneers like [Tim Wendelboe](/roasters/tim-wendelboe/), SEY roasts exclusively on convection-heavy **Loring** drum roasters to astonishingly pale [Agtron Scale](/science/agtron-scale/) numbers (`85–95+` ground)—stopping just past [First Crack](/science/first-crack/) with ultra-short development times so not a trace of caramelization bitterness or roast smoke touches the cup.
+Established in Brooklyn's Bushwick warehouse district in 2017 by Tobin Polk and Lance Schnorenberg, **SEY Coffee** operates near the extreme pale boundary of contemporary specialty roasting. Building upon Scandinavian convection traditions established by [Tim Wendelboe](/roasters/tim-wendelboe/), SEY roasts exclusively on recirculating **Loring** smart roasters to pale reflectance readings (`85–95+` Ground on the [Agtron Scale](/science/agtron-scale/))—ending batches swiftly past [First Crack](/science/first-crack/) with brief development (`~9–12%` DTR) so roasted carbon tones never intrude on varietal flavor.
 
-## Extracting Ultralight Density Without Under-Development
+## Dense Botanical Lots & Five-Week Degassing Curves
 
-Roasting this light without leaving the interior raw ("baked" or grassy) requires pristine green coffee (high-altitude, low-[Water Activity](/science/water-activity/) lots from Colombia, Ecuador, Kenya, and Ethiopia) paired with intense early convective energy:
+Pulling pale roasts clean without raw grassy cores ("baked" or under-developed vegetable defects) requires clean, tightly graded green coffee—high-altitude, low-[Water Activity](/science/water-activity/) harvests of [Pink Bourbon](/varietals/pink-bourbon/), [Sidra](/varietals/sidra/), [Geisha](/varietals/geisha/), and [Nyeri](/origins/nyeri/) `SL28` processed predominantly [Washed](/processing/washed/). Because minimal thermal cellular cracking leaves cell walls stiff and low in porosity, trapped `CO₂` diffuses out slowly: brewing inside week one gives tight, sour channels, whereas waiting `21–35 days` unlocks crisp nectarine, jasmine, and refined cane sweetness.
 
-- **Rare Cultivar Focus:** SEY's rotating menu reads like a botanical library of [Pink Bourbon](/varietals/pink-bourbon/), [Sidra](/varietals/sidra/), [Geisha](/varietals/geisha/), and [Nyeri](/origins/nyeri/) `SL28`—almost always [Washed](/processing/washed/) or cleanly processed so native florals and sparkling malic/citric acids shine unmasked.
-- **Extended Resting Requirement (`3–5 Weeks`):** Because ultralight beans retain rigid, tight cellular walls that vent CO2 slowly, brewing SEY too fresh (`<14 days`) results in muted aromatics and sour channeling. Peak sweetness typically opens between **days 21 and 35**.
+## Near-Boiling Extraction & Ultra-Soft Buffers
 
-## Practical Dial-In (High-Extraction Protocol)
+SEY's Bushwick tasting bar routinely pairs flat-bed zero-bypass percolation (Aeropress/Tricolate/Pulsar styles) with low-buffer mineral water:
 
-SEY's own cafe bar famously brews with high-extraction **zero-bypass percolation** (Aeropress/Tricolate/Pulsar styles) and precision water:
+- **High-Energy Brew Parameters:** Brew near boil (`97–99 °C`) at wide `1:17–1:18` ratios using ultra-soft mineralized water (`30–45 ppm` GH, `15–20 ppm` KH [Water Alkalinity](/science/water-alkalinity/))—hard tap (`>60 ppm` KH) instantly dulls bright floral acids.
+- **Unimodal Grinding & Espresso:** Run aligned flat burrs tuned down to `400–600` [Rotational Speed (RPM)](/science/rotational-speed-rpm/), pushing `22–24%` [Extraction Yield](/science/extraction-yield/) inside a [Tricolate](/brewing/tricolate/) or fine [V60](/brewing/v60/). On espresso bars, avoid classic `9-bar` `1:2` pulls; extract pale lots cleanly as `1:3` [Turbo Shots](/brewing/turbo-shot/) or `1–2 bar` [Soup Shots](/brewing/soup-shot/).
 
-- **Water & Temp:** Use boiling or near-boiling water (**`97–99 °C`**) with ultra-soft water (`30–45 ppm` GH, `15–20 ppm` KH) to maximize solubility without buffering out delicate florals.
-- **Ratio & Grinder:** Brew long (`1:17` to `1:18`) with low-fines flat burrs at `400–600` [Rotational Speed (RPM)](/science/rotational-speed-rpm/), targeting `22–24%` [Extraction Yield](/science/extraction-yield/) in a [Tricolate](/brewing/tricolate/) or fine-ground [V60](/brewing/v60/).
-- **Espresso:** Pull exclusively as high-ratio [Turbo Shots](/brewing/turbo-shot/) (`1:3`) or `1–2 bar` [Soup Shots](/brewing/soup-shot/)—traditional `9-bar` `1:2` espresso will taste intolerably sour.
+> **Roaster's Margin Note:** Pale convective curves demand aggressive early heat momentum (`~8–10` minute total roast time) rather than drawn-out warm drying; starving heat mid-roast preserves green color yet bakes fragile aromatic brightness flat.
 
-## Common Pitfalls & Troubleshooting
-
-- **Opening the Bag on Day 3:** Rested patience is non-negotiable for ultralight roasts. If a cup tastes tight, savory, or hollow in week one, seal the bag and revisit at day 21.
-- **Using Soft-Tap or Mineral-Heavy Water:** High [Water Alkalinity](/science/water-alkalinity/) (`>60 ppm` KH) wipes out SEY's signature electric florals and leaves a flat, chalky finish.
+**Primary Sources & Further Reading:** SEY Coffee Brooklyn *Roast Methodology & Resting Guidelines (Field Notes)*; Gagné J. *Ultra-Light Roast Extraction & CO₂ Degassing Timelines*; Agtron Gourmet Reflectance Logs.

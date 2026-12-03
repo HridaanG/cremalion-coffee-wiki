@@ -3,9 +3,9 @@
 	id="cr-crt-toggle"
 	class="pixel-btn pixel-btn--secondary pixel-btn--sm crt-toggle-btn"
 	aria-pressed="true"
-	title="Toggle retro CRT scanlines"
+	title="Toggle newsprint paper grain"
 >
-	CRT: ON
+	GRAIN: ON
 </button>
 
 <script>
@@ -13,7 +13,7 @@
 	if (btn) {
 		const syncLabel = () => {
 			const isOn = document.documentElement.dataset.crt !== 'off';
-			btn.textContent = isOn ? 'CRT: ON' : 'CRT: OFF';
+			btn.textContent = isOn ? 'GRAIN: ON' : 'GRAIN: OFF';
 			btn.setAttribute('aria-pressed', String(isOn));
 		};
 		syncLabel();

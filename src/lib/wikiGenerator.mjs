@@ -33,6 +33,39 @@ export const WEEKLY_PROMPTS = [
 	},
 ];
 
+const CATEGORY_PREFIX = {
+	varietals: 'VAR',
+	processing: 'PRO',
+	brewing: 'BRW',
+	science: 'SCI',
+	origins: 'ORG',
+	roasters: 'RST',
+	notes: 'NOT',
+};
+
+function buildCatalogMap(resolvedEntries) {
+	const grouped = new Map();
+	for (const entry of resolvedEntries) {
+		if (entry.slug === 'index' || entry.slug === 'play') continue;
+		const cat = entry.category || 'varietals';
+		let list = grouped.get(cat);
+		if (!list) {
+			list = [];
+			grouped.set(cat, list);
+		}
+		list.push(entry);
+	}
+	const catalog = {};
+	for (const [cat, list] of grouped.entries()) {
+		list.sort((a, b) => String(a.title || a.slug).localeCompare(String(b.title || b.slug)));
+		const prefix = CATEGORY_PREFIX[cat] || 'ENT';
+		list.forEach((item, idx) => {
+			catalog[item.slug] = `${prefix}-${String(idx + 1).padStart(2, '0')}`;
+		});
+	}
+	return catalog;
+}
+
 function slugToUrl(slug) {
 	if (slug === 'index') return '/';
 	return `/${slug}/`;
@@ -124,8 +157,9 @@ function extractInternalLinks(body, sourceRelPath, validSlugs) {
 export function syncArtifactsFromEntries(projectRoot, resolvedEntries) {
 	const dataRoot = path.join(projectRoot, 'src', 'data');
 	const validSlugs = new Set(resolvedEntries.map((entry) => entry.slug));
+	const catalogMap = buildCatalogMap(resolvedEntries);
 
-	/** @type {Record<string, Array<{ slug: string; url: string; title: string; category: string | null }>>} */
+	/** @type {Record<string, Array<{ slug: string; url: string; title: string; category: string | null; catalog_code: string }>>} */
 	const backlinks = {};
 	for (const slug of validSlugs) {
 		backlinks[slug] = [];
@@ -146,6 +180,7 @@ export function syncArtifactsFromEntries(projectRoot, resolvedEntries) {
 					url: sourceUrl,
 					title: String(doc.title || doc.slug),
 					category: doc.category || null,
+					catalog_code: catalogMap[doc.slug] || 'ENT-00',
 				});
 			}
 		}
@@ -153,7 +188,7 @@ export function syncArtifactsFromEntries(projectRoot, resolvedEntries) {
 
 	for (const slug of Object.keys(backlinks)) {
 		backlinks[slug].sort(
-			(a, b) => a.title.localeCompare(b.title) || a.slug.localeCompare(b.slug)
+			(a, b) => a.catalog_code.localeCompare(b.catalog_code) || a.title.localeCompare(b.title)
 		);
 	}
 
@@ -197,6 +232,10 @@ export function syncArtifactsFromEntries(projectRoot, resolvedEntries) {
 		path.join(dataRoot, 'backlinks.json'),
 		backlinks
 	);
+	const catalogWritten = writeJsonIfChanged(
+		path.join(dataRoot, 'catalog.json'),
+		catalogMap
+	);
 	const poolWritten = writeJsonIfChanged(
 		path.join(dataRoot, 'cremalion-pool.json'),
 		cremalionPool
@@ -206,6 +245,7 @@ export function syncArtifactsFromEntries(projectRoot, resolvedEntries) {
 		docCount: resolvedEntries.length,
 		poolCount: poolEntries.length,
 		backlinksWritten,
+		catalogWritten,
 		poolWritten,
 	};
 }

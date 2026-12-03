@@ -1,15 +1,17 @@
-Named after the small town of Wushwush in Ethiopia's Keffa region—and popularized globally by experimental farms in Huila, Tolima, and Cauca, Colombia—**Wush Wush** is a prized heirloom cultivar prized for deep purple-berry aromatics. While [Geisha](/varietals/geisha/) leans white-floral and citrusy, Wush Wush delivers vivid purple fruit, candied violet, and spiced berry complexity.
+Tracing its seed collection back to the town of Wushwush in Ethiopia's Keffa zone and popularized in competition micro-lots across Huila, Tolima, and Cauca, Colombia (`1,750–2,050 masl`), **Wush Wush** is a fragrant Ethiopian-lineage cultivar carrying dense purple-fruit and floral aromatic oils. Where [Geisha](/varietals/geisha/) leans white-tea and bergamot, Wush Wush centers around wild blackberry, candied violet, lavender syrup, and cracked pink peppercorn.
 
-## Sensory Signature & Genetics
+## Aromatic Oil Load & Fermentation Response
 
-Because Wush Wush grows poorly at low elevations and produces small cherries with fragile parchment, only dedicated specialty micro-lots cultivate it. Unlike the mild parent [Eugenioides](/varietals/eugenioides/), Wush Wush packs assertive aromatic oils that coat the palate.
+Fragile parchment and slow vegetative vigor keep Wush Wush yields low outside shaded high-altitude plots, yet its essential oil fraction transfers clearly across clean and experimental mills alike—distinctly heavier on the mid-palate than low-oil [Eugenioides](/varietals/eugenioides/):
 
-- **Washed:** Crisp hibiscus, lemongrass, and bergamot.
-- **[Anaerobic Fermentation](/processing/anaerobic-fermentation/):** Wild blueberry compote, lavender syrup, and cacao nibs.
-- **[Thermal Shock](/processing/thermal-shock/):** Explosive concord grape candy and rosewater clarity—a house favorite at [Sample Featured Roaster](/roasters/sample-featured-roaster/).
+- **Clean [Washed](/processing/washed/):** Crisp hibiscus petal, lemongrass zest, and redcurrant acidity.
+- **[Anaerobic Fermentation](/processing/anaerobic-fermentation/):** Concentrated blueberry jam, sweet lavender, and dark cacao nibs.
+- **[Thermal Shock](/processing/thermal-shock/):** Sharp concord grape candy and rosewater clarity regularly roasted by Nordic-style roasteries such as [Sample Featured Roaster](/roasters/sample-featured-roaster/).
 
-## Brewing Protocol (Zero-Bypass & High Clarity)
+## Fines Control on Fragile Anaerobic Lots
 
-- **Brewer:** [Tricolate](/brewing/tricolate/) or flat-bottom brewer at `1:17` (`14g : 238g`) with `93 °C` soft water.
-- **Grind:** Medium-fine (`~550–650 µm`); avoid excessive fines since anaerobic Wush Wush fractures easily and can choke filters.
-- **TDS Target:** `1.32–1.38%` TDS for syrupy purple aromatics without astringent finish.
+Extended tank fermentations soften Wush Wush cell walls, causing brittle beans to produce extra fines on aggressive burrs and stall pour-overs mid-drawdown. Brew `14g : 238g` (`1:17`) at `93 °C` on a flat-bottom brewer or zero-bypass [Tricolate](/brewing/tricolate/) (`~550–650 µm` burr gap), targeting `1.32–1.38%` [Total Dissolved Solids](/science/total-dissolved-solids/) to showcase purple-berry brightness without astringent mud.
+
+> **Roaster's Margin Note:** High-sugar anaerobic Wush Wush browns rapidly above `168 °C`; drop gas before entering first crack (`~193–195 °C` on natural/thermal-shock greens) and extend bag rest to `14–18 days` so ester clarity settles.
+
+**Primary Sources & Further Reading:** World Coffee Research *Ethiopian Landrace Diaspora & Colombian Selections*; Finca La Pradera & La Palma y El Tucán Cultivation Records; Jonathan Gagné *The Physics of Filter Coffee*.

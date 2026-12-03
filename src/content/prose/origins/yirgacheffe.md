@@ -1,20 +1,16 @@
-Tucked along the lush eastern escarpment of Ethiopia's Great Rift Valley, **Yirgacheffe** (including famed sub-regions like **Gedeb**, **Kochere**, and **Worka**) is arguably the most celebrated specialty coffee origin on Earth. Smallholder farmers cultivate garden plots of genetically diverse Ethiopian landrace trees—often shaded by native *enset* (false banana) and *birbira* canopies—at staggering altitudes above `1,800 meters`. Cool nights slow cherry maturation dramatically, packing dense seeds with aromatic terpene precursors like **linalool** and **geraniol**.
+Lying along the verdant eastern rim of Ethiopia's Great Rift Valley (`1,750–2,200 masl`), **Yirgacheffe**—encompassing high-elevation sub-zones **Gedeb**, **Kochere**, **Worka**, and **Halo Beriti**—cultivates genetically heterogeneous Ethiopian landrace selections inside garden agroforestry plots shaded by *enset* (false banana) and native *birbira* canopies. Cool highland nights stretch cherry development into November–January, increasing monoterpene precursors (**linalool** and **geraniol**) inside small dense seeds.
 
-## Washing Stations & Regional Terroir
+## Cooperative Washing Stations vs. Raised-Bed Naturals
 
-Unlike large estate farms in Latin America, Yirgacheffe operates on a cooperative and private **washing station** model where hundreds of smallholders deliver ripe red cherries by foot or donkey:
+Hundreds of surrounding garden smallholders deliver selective ripe red cherries (`20–23° Bx`) by foot to shared cooperative and private wet stations:
 
-- **Washed Yirgacheffe:** Cherries are pulped, fermented underwater for `36–72 hours`, washed cleanly through grading channels, and dried on raised bamboo beds for `10–14 days`. This yields the signature tea-like clarity: sparkling Earl Grey bergamot, honeysuckle, and Meyer lemon.
-- **Natural Yirgacheffe:** Whole cherries dry slowly in thin layers on raised beds for `18–24 days`, creating jammy blueberry, candied strawberry, and tropical fruit aromatics alongside silky chocolate body.
+- **[Washed](/processing/washed/) Yirgacheffe:** Pulped parchment undergoes `36–72 h` submerged fermentation, mountain-channel flotation grading, and `10–14 days` raised bamboo bed drying—producing jasmine blossom, Earl Grey bergamot, honeysuckle, and crisp Meyer lemon clarity.
+- **[Natural Process](/processing/natural-process/) Yirgacheffe:** Whole cherries dry intact in thin `3 cm` raised-mesh layers across `18–24 days`, fermenting gently inside fruit skins toward blueberry jam, sweet cacao, and strawberry compote texture.
 
-## Practical Dial-In & Roasting Notes
+## Fines Management on Brittle Heirloom Endosperm
 
-Because Ethiopian heirloom seeds vary in size and shatter easily due to high density, they generate noticeable [Fines Migration](/science/fines-migration/) in conical brewers:
+Heterogeneous Ethiopian heirloom beans shatter along tight fracture planes, releasing higher sub-`100 µm` particles prone to [Fines Migration](/science/fines-migration/) in pointed cones. Mill slightly coarser (`650–750 µm`), dial variable grinders slower ([Rotational Speed (RPM)](/science/rotational-speed-rpm/)), use gentle `4 g/s` pours or flat-bed [April Brewer](/brewing/april-brewer/) columns with fast Abaca paper (`93–95 °C`, `40–55 ppm` [General Hardness](/science/general-hardness/)), and target crisp `2:15–2:30` drawdowns. High [Water Activity](/science/water-activity/) (`>0.60 aw`) degrades bergamot volatiles within months; brew fresh seasonal crops (`6–9 months` post-export) or vacuum-sealed lots.
 
-- **Pour-Over (`V60` / `April Brewer`):** Grind slightly coarser than Latin American lots (`650–750 µm`), use low-agitation center pours or a flat-bottom [April Brewer](/brewing/april-brewer/) with `93–95 °C` soft water (`40–55 ppm` [General Hardness](/science/general-hardness/)), and target `2:15–2:30` drawdown so jasmine aromatics stay crisp without dry tea astringency.
-- **Roast Handling:** Keep early drying gentle and preserve a short, clean [Maillard Reaction](/science/maillard-reaction/) so delicate floral volatiles survive [First Crack](/science/first-crack/).
+> **Roaster's Margin Note:** Mixed heirloom Ethiopian lots span screen `13` to `16` within one bag; keep convective airflow vigorous (`>60%`) through the [Maillard Reaction](/science/maillard-reaction/) and past [First Crack](/science/first-crack/) so small peaberries and flat seeds equalize color evenly.
 
-## Common Pitfalls & Troubleshooting
-
-- **Stalled 4-Minute V60 Drawdowns:** Aggressive swirling or high kettle pours pack Yirgacheffe's brittle fines into the paper tip. Slow your pour rate to `4 g/s`, drop grinder speed if using variable [Rotational Speed (RPM)](/science/rotational-speed-rpm/), or switch to fast Abaca filters.
-- **Past-Crop Papery Fading:** Ethiopian lots harvested in December lose their electric bergamot top-notes quickly if stored warm at high [Water Activity](/science/water-activity/) (`>0.60 aw`). Brew within `6–9 months` of harvest or buy vacuum-sealed/hermetic lots.
+**Primary Sources & Further Reading:** Ethiopian Coffee & Tea Authority *Yirgacheffe & Gedeb Geographic Indication Dossier*; Montagnon C. et al. (2021), *Genetic Diversity Across Ethiopian Landrace Pools*; Boot W. *Ethiopian Heirloom Roasting & Fines Behavior*.

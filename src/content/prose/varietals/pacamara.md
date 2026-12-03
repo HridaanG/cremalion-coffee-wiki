@@ -1,15 +1,13 @@
-Bred in 1958 by the Salvadoran Institute for Coffee Research (ISIC), **Pacamara** crosses the compact, high-yielding Pacas (a [Bourbon](/varietals/bourbon/) mutation) with the massive, sprawling [Maragogipe](/varietals/maragogipe/) cultivar. The result is an immediately recognizable giant seed—often exceeding screen size 19—that dominates Cup of Excellence podiums across El Salvador, Nicaragua, and Honduras.
+Created in 1958 by El Salvador's Instituto Salvadoreño de Investigaciones del Café (ISIC) through crossing compact high-yield Pacas (a [Bourbon](/varietals/bourbon/) mutation) with giant [Maragogipe](/varietals/maragogipe/), **Pacamara** pairs dwarf bush manageability with screen `19–20` endosperm size. Segregating traits mean occasional F3/F4 seed size variability even in stabilized orchards across Chalatenango, Nueva Segovia, and Copán (`1,400–1,800 masl`).
 
-## Roasting & Physical Chemistry
+## Porous Cellular Structure & Pyrazine Dualism
 
-- **Giant-Bean Heat Transfer:** Pacamara seeds have lower surface-area-to-volume ratios and irregular porous pockets compared to [Caturra](/varietals/caturra/). Aggressive drum heat chars the outer ridges ("tipping") while leaving the dense core grassy and underdeveloped.
-- **Sensory Dualism:** High-elevation Pacamara balances lush stone fruit, ripe mango, and creaminess with a signature savory-herbal complexity (fennel, pink peppercorn, or sweet bell pepper) that rewards careful extraction.
+Unlike dense, tightly packed [Caturra](/varietals/caturra/) seeds, Pacamara beans carry asymmetrical clefts and lower bulk density (`~0.64–0.68 g/mL`) alongside high lipid pockets and methoxypyrazine notes. Overly aggressive conductive drum heat chars outer seed ridges ("tipping") while leaving the porous center vegetal (pea pod, peanut skin). Developed properly (`~14–16%` development time ratio past crack), high-altitude lots display yellow mango, pink peppercorn, sweet anise, and dense marzipan creaminess—intensified further in [Honey Process](/processing/honey-process/) beds or clarified in clean [Washed](/processing/washed/) parchment tanks.
 
-## Brewing Field Notes
+## Fine-Burr Alignment & Temperature Push
 
-- **Filter Recipe ([V60](/brewing/v60/) / [Kalita Wave](/brewing/kalita-wave/)):** `16g` dose to `256g` water (`1:16`) at `93 °C`. Grind slightly finer than normal for Central American lots—large seeds often produce fewer fines when milled on flat burrs.
-- **Processing Synergy:** [Honey Process](/processing/honey-process/) Pacamara intensifies custard-apple and apricot notes, whereas clean [Washed](/processing/washed/) lots highlight red berry and floral spice.
+Like parent Maragogipe, large brittle Pacamara fragments generate fewer fines at standard filter settings, encouraging fast bypass unless tightened. Dose `16g : 256g` (`1:16`) at `93–95 °C` on a [V60](/brewing/v60/) or flat-bottom [Kalita Wave](/brewing/kalita-wave/), stepping slightly finer (`~550 µm`) if savory bell-pepper notes mask mango sweetness.
 
-## Troubleshooting
+> **Roaster's Margin Note:** Screen-grade green Pacamara through `17` and `19` sieves separately if farm sorting appears mixed; blending heterogeneous screen sizes in one batch forces outer screen-17 beans dark before core moisture exits screen-20 halves.
 
-- **Vegetal or peanut-skin flavors:** Classic sign of under-development inside the giant seed core during roasting. Increase development time ratio slightly (`14–16%` DTR) or raise brew temperature to `95 °C` to finish extracting stubborn inner solubles.
+**Primary Sources & Further Reading:** ISIC El Salvador *Ficha Técnica de Variedad Pacamara*; World Coffee Research *Pacamara Breeding History*; Cup of Excellence El Salvador Lot Technical Sheets (2018–2024).

@@ -1,12 +1,17 @@
-Designed by German-born chemist Dr. Peter Schlumbohm in 1941 and enshrined in MoMA's permanent design collection, the **Chemex** pairs a borosilicate hourglass flask with proprietary bonded paper filters roughly 20–30% thicker than standard drip papers. Those heavy filters trap almost all diterpene oils and micro-fines, creating luminous, tea-like transparency.
+Designed in 1941 by German chemist Dr. Peter Schlumbohm and retained in MoMA's Industrial Design permanent collection, the **Chemex** joins a single-piece borosilicate hourglass vessel with proprietary bonded cellulose filters `~20–30%` denser than standard drip sheets. Heavy cross-linked fiber density intercepts virtually `100%` of diterpene cafestol/kahweol oils and sub-`20 µm` suspended solids, producing low-turbidity amber brews with crisp note separation.
 
-> **Paper Filtration Note:** Because Chemex bonded filters strip almost all coffee lipids, delicate floral coffees keep razor-sharp separation—while dense, high-extraction Nordic profiles often prefer zero-bypass extraction in a [Tricolate](/brewing/tricolate/) paired with calibrated [Water Alkalinity](/science/water-alkalinity/).
+## Smooth-Wall Air Lock & Spout-Channel Venting
 
-## Why Chemex Stalls (And How To Fix It)
+Unlike spiral-ribbed [V60](/brewing/v60/) cones, the smooth upper Chemex throat seals flush against wet filter paper wherever contact occurs—blocking air escape from the lower carafe and creating vacuum stalls past `5:00`:
 
-Unlike a ribbed [V60](/brewing/v60/), the Chemex glass wall is completely smooth. When wet bonded paper seals flat against the spout air-channel, flow stalls and chokes the brew.
+- **Triple-Fold Orientation:** Always seat the three-layer paper fold flush across the glass pouring spout groove so pressurized headspace air vents freely upward during drawdown.
+- **Air-Gap Bypass Prevention:** If heavy slurry flow collapses wet paper into the channel mid-brew, slide a clean bamboo chopstick along the spout wall to break the seal immediately.
+- **Coffee & Water Match:** Ideal for clean [Washed](/processing/washed/) Latin American lots or bright [Geisha](/varietals/geisha/); keep [Water Alkalinity](/science/water-alkalinity/) below `50 ppm KH` (`>60 ppm` strips crisp body into hollow paperiness).
 
-- **Always Fold Triple-Side Toward the Spout:** Keep the three-layer paper fold facing the pouring spout so air can escape from the lower chamber during drawdown.
-- **Place a Chopstick Safety Valve:** If your drawdown stretches past `5:00`, slip a clean bamboo skewer down the pouring channel—instant airflow!
-- **Best Coffee Pairings:** Clean [Washed](/processing/washed/) Central Americans or bright [Geisha](/varietals/geisha/) when you want crystalline separation over syrupy texture (if you want heavier oils, switch to a [French Press](/brewing/french-press/)).
-- **Water Note:** Because thick paper softens body, avoid ultra-hard [Water Alkalinity](/science/water-alkalinity/) (`>60 ppm KH`) which makes Chemex cups taste papery and hollow.
+## Bonded Paper vs. Immersion Oil Weight
+
+Where a metal-mesh [French Press](/brewing/french-press/) retains rich lipid viscosity and flat zero-bypass [Tricolate](/brewing/tricolate/) brewers maximize raw soluble extraction, Chemex trades tactile oil weight for pristine aromatic isolation—requiring slightly tighter ratios (`1:15.5`, `94–95 °C`) or steeper initial rinse volume to keep medium-coarse beds above `19.5%` EY.
+
+> **Roaster's Margin Note:** Unbleached brown square filters transfer cardboard cellulose aromatics even after thorough rinsing; stock white oxygen-cleansed bonded sheets (`FS-100` / `FP-1`) for sensory QC tables on pale washed profiles.
+
+**Primary Sources & Further Reading:** Schlumbohm P. (1941), *US Patent 2,241,368 — Filtering Coffeepot*; SCA *Lipid Retention Comparison: Bonded Cellulose vs. Standard Crepe Paper*; Hendon & Colonna-Dashwood *Water for Coffee*.

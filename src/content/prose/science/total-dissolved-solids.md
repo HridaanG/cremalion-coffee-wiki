@@ -1,20 +1,17 @@
-**Total Dissolved Solids (TDS)** quantifies the exact concentration—by weight percentage—of coffee compounds dissolved in your finished cup. If a `250g` pour-over measures `1.38% TDS`, then `98.62%` of the cup is water and `1.38%` (`3.45g`) is dissolved coffee solubles. While [Extraction Yield](/science/extraction-yield/) tells you *what* flavors you pulled out of the bean (sour vs. sweet vs. bitter), **TDS tells you how concentrated or diluted those flavors feel on your palate**.
+**Total Dissolved Solids (TDS)** reports the weight percentage (`% w/w`) of dissolved organic acids, simple sugars, melanoidins, and mineral ions carried inside a brewed beverage. Measuring `1.38% TDS` on a `250 g` drip carafe indicates `98.62%` water and `3.45 g` actual dissolved coffee mass. While [Extraction Yield](/science/extraction-yield/) tracks *chemical balance* inside what dissolved from the bean, TDS measures pure **sensory strength**—how concentrated or delicate those flavors strike the tongue.
 
-## Optical Measurement & Brew Ratio Physics
+## Refractometry Physics & Strength Ranges
 
-Digital coffee refractometers shine light through a cooled, filtered sample (`20 °C`) and measure its refractive index—how sharply dissolved sugars, acids, and salts bend light. Crucially, **brew ratio** dominates TDS far more than grind size does:
+Optical coffee refractometers illuminate a small filtered beverage droplet cooled to `20 °C`, determining refractive index shift relative to blank reference brew water. Crucially, **brew-water-to-dry-dose ratio** governs TDS far more powerfully than grind clicks:
 
-- **Filter (`1:15` to `1:17`):** Typically yields `1.25–1.50% TDS`. Ultralight Nordic coffees like [SL28](/varietals/sl28/) or [Geisha](/varietals/geisha/) often shine at `1.25–1.35%`, where delicate jasmine and bergamot aromatics have room to breathe.
-- **Immersion & [AeroPress](/brewing/aeropress/) (`1:12` to `1:14`):** Produces higher `1.50–1.80% TDS`, creating punchy body and syrupy texture without needing extreme extraction percentages.
-- **Traditional [Espresso](/brewing/espresso/) (`1:2`):** Concentrates solubles to `8.5–11.5% TDS`, turning suspended oils and CO2 microbubbles into thick crema.
+- **Pour-Over Filter (`1:15–1:17`):** Lands naturally inside `1.25–1.50% TDS`. Pale floral [SL28](/varietals/sl28/) and [Geisha](/varietals/geisha/) lots deliver crisp clarity between `1.25%` and `1.35%`.
+- **Immersion & [AeroPress](/brewing/aeropress/) (`1:12–1:14`):** Reaches `1.50–1.80% TDS`, emphasizing tactile syrupiness without forcing high late extraction.
+- **Standard [Espresso](/brewing/espresso/) (`1:2`):** Concentrates soluble solids and emulsified oils up to `8.5–11.5% TDS`.
 
-## Practical Dial-In & Target Calibration
+## Field Dilution & Refractometer Sample Hygiene
 
-- **Too Intense / Muddy (`>1.55%` filter TDS):** Dilute with a small splash of `70 °C` brew water (see [Bypass Brewing](/science/bypass-brewing/)) or widen your brew ratio from `1:15` to `1:16.5`.
-- **Too Watery / Tea-Like (`<1.18%` filter TDS):** Tighten your ratio from `1:17` to `1:15.5`, or verify you aren't losing extraction to coarse grinds and cold slurry temperatures.
-- **Zeroing Properly:** Always calibrate your refractometer with the **exact brew water** you used—not distilled water—if your water carries `80–150 ppm` of [General Hardness](/science/general-hardness/) and [Water Alkalinity](/science/water-alkalinity/).
+If filter brews read overly syrupy or muddy (`>1.55% TDS`), dilute cleanly with `70 °C` brew water ([Bypass Brewing](/science/bypass-brewing/)) or open ratio toward `1:16.5`. Below `1.18% TDS`, tighten dry dose toward `1:15.5`. Always zero digital prisms against your exact brew water (factoring in [General Hardness](/science/general-hardness/) and [Water Alkalinity](/science/water-alkalinity/) rather than zeroing with plain distilled water). Pass turbid [French Press](/brewing/french-press/) or espresso pulls through `0.45 µm` syringe filters—suspended insoluble oils scatter prism light upward by `+0.2–0.8% TDS`—and cool `2 mL` aliquots in sealed glass vials for `30 s` to eliminate hot-prism evaporation drift.
 
-## Common Pitfalls & Troubleshooting
+> **Roaster's Margin Note:** Keep a portable refractometer beside blind QC cupping bowls (`~1:18.18` SCA protocol targets `~1.15–1.25%` TDS); tracking cupping TDS quickly exposes uneven sample grind calibration or stale grinder retention bias.
 
-- **Suspended Fines Skewing Readings:** Unfiltered samples from a [French Press](/brewing/french-press/) or espresso contain undissolved insoluble micro-fines and emulsified oils that scatter light and inflate TDS readings by `0.2–0.8%`. Always pass samples through a `0.45 µm` syringe filter before measuring.
-- **Thermal Drift on the Prism:** Dropping steaming `85 °C` coffee straight onto a refractometer prism causes evaporation and rapid temperature drift, artificially spiking TDS. Cool a `2 mL` sample in a small glass vial for 30 seconds before pipetting.
+**Primary Sources & Further Reading:** VST Inc. *Coffee Refractometry & Optical Calibration Standards*; SCA *Brewing Control Chart Specifications*; Barista Hustle *Syringe Filtration & Thermal Equilibration Tests*.

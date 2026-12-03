@@ -6,6 +6,7 @@ import { withBase } from '../lib/url';
 interface Props {
 	title: string;
 	category?: WikiCategory;
+	catalogCode?: string;
 	tags?: string[];
 	aliases?: string[];
 	specs?: Record<string, string>;
@@ -17,6 +18,7 @@ interface Props {
 const {
 	title,
 	category,
+	catalogCode,
 	tags = [],
 	aliases = [],
 	specs = {},
@@ -30,92 +32,103 @@ const specEntries = Object.entries(specs);
 ---
 
 {sponsored && (
-	<section class="crt-roaster-frame" aria-label="Featured Roaster Spotlight">
-		<div class="crt-roaster-bezel">
-			<div class="crt-roaster-top">
-				<span class="crt-roaster-tag">★ CRT SPOTLIGHT // FEATURED ROASTER</span>
-				<span class="crt-roaster-meta">SPONSORED COMPENDIUM PARTNER</span>
-			</div>
-			<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem;">
-				<div style="display: flex; align-items: center; gap: 0.9rem; flex: 1; min-width: 220px;">
-					<PixelSprite category="roasters" size={44} label="Featured drum roaster pixel icon" />
-					<div>
-						<div style="font-family: var(--cr-font-display); font-size: 1.05rem; color: #fffaf0;">
-							{title}
-						</div>
-						{description && (
-							<div class="crt-roaster-meta" style="margin-top: 0.25rem;">
-								{description}
-							</div>
-						)}
+	<section class="roastery-record-frame" aria-label="Featured Roaster Record">
+		<div class="roastery-record-top">
+			<span class="roastery-record-stamp">ROASTERY SPOTLIGHT // SPONSORED RECORD</span>
+			<span style="font-family: var(--cr-font-mono); font-size: 0.72rem; color: #cbbba8;">
+				INDEPENDENT PARTNER PROFILE
+			</span>
+		</div>
+		<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem;">
+			<div style="display: flex; align-items: center; gap: 0.85rem; flex: 1; min-width: 220px;">
+				<PixelSprite category="roasters" size={40} label="Roaster drum emblem" />
+				<div>
+					<div style="font-family: var(--cr-font-serif); font-size: 1.15rem; font-weight: 600; color: #fbf6ea;">
+						{title}
 					</div>
+					{description && (
+						<div style="font-family: var(--cr-font-mono); font-size: 0.74rem; color: #cbbba8; margin-top: 0.2rem;">
+							{description}
+						</div>
+					)}
 				</div>
-				{shop_url && (
-					<a
-						href={shop_url}
-						target="_blank"
-						rel="noopener noreferrer"
-						class="pixel-btn pixel-btn--teal"
-					>
-						VISIT ROASTERY SHOP ↗
-					</a>
-				)}
 			</div>
+			{shop_url && (
+				<a
+					href={shop_url}
+					target="_blank"
+					rel="noopener noreferrer"
+					class="pixel-btn pixel-btn--teal"
+				>
+					VISIT ROASTERY SHOP ↗
+				</a>
+			)}
 		</div>
 	</section>
 )}
 
 {(catMeta || specEntries.length > 0 || aliases.length > 0 || tags.length > 0) && (
-	<aside class="spec-card" aria-label="Technical Coffee Specifications">
-		{catMeta && (
-			<div class="spec-card__scene">
-				<img
-					src={withBase(catMeta.bannerImage)}
-					alt=""
-					aria-hidden="true"
-					class="spec-card__scene-img"
-					loading="eager"
-					decoding="async"
-				/>
-				<div class="spec-card__scene-vignette" aria-hidden="true"></div>
-				<span class="spec-card__scene-badge">
-					{catMeta.shortLabel} // {catMeta.sceneLabel}
-				</span>
-			</div>
-		)}
-		<div class="spec-card__header">
-			<div class="spec-card__identity">
-				{category && <PixelSprite category={category} size={36} label={`${category} icon`} />}
-				<div>
-					{catMeta && <div class="spec-card__cat">ENCYCLOPEDIA // {catMeta.shortLabel}</div>}
-					{catMeta && <div class="spec-card__tier-note">{catMeta.description}</div>}
+	<aside class="specimen-dossier" aria-label="Roastery Specimen Stamp Table">
+		<div class="specimen-dossier__split">
+			{catMeta && (
+				<div class="specimen-dossier__plate-col">
+					<div class="specimen-dossier__plate-frame">
+						<img
+							src={withBase(catMeta.bannerImage)}
+							alt=""
+							aria-hidden="true"
+							class="specimen-dossier__plate-img"
+							loading="eager"
+							decoding="async"
+						/>
+						<span class="specimen-dossier__plate-tag">
+							{catMeta.shortLabel} // {catMeta.sceneLabel}
+						</span>
+					</div>
+					<div class="specimen-dossier__identity">
+						{category && <PixelSprite category={category} size={30} label={`${category} glyph`} />}
+						<div>
+							<div class="specimen-dossier__cat-code">
+								{catalogCode ? `SPECIMEN ${catalogCode}` : catMeta.shortLabel}
+							</div>
+							<div class="specimen-dossier__cat-desc">{catMeta.description}</div>
+						</div>
+					</div>
 				</div>
+			)}
+
+			<div class="specimen-stamp-col">
+				<div class="specimen-stamp-head">
+					<span class="specimen-stamp-head__label">
+						ROASTERY SPECIMEN STAMP TABLE {catalogCode ? `· [${catalogCode}]` : ''}
+					</span>
+					<span class="specimen-rubber-stamp">ARCHIVED</span>
+				</div>
+
+				{specEntries.length > 0 && (
+					<div class="specimen-stamp-table">
+						{specEntries.map(([key, value]) => (
+							<div class="specimen-stamp-cell">
+								<span class="specimen-stamp-key">{key}</span>
+								<span class="specimen-stamp-val">{value}</span>
+							</div>
+						))}
+					</div>
+				)}
 			</div>
-			<span class="spec-card__ref-tag">FIELD SHEET</span>
 		</div>
 
-		{specEntries.length > 0 && (
-			<div class="spec-card__grid">
-				{specEntries.map(([key, value]) => (
-					<div class="spec-card__cell">
-						<span class="spec-card__key">{key}</span>
-						<span class="spec-card__val">{value}</span>
-					</div>
-				))}
-			</div>
-		)}
-
 		{(aliases.length > 0 || tags.length > 0) && (
-			<div class="spec-card__footer">
+			<div class="specimen-dossier__foot">
 				{aliases.length > 0 && (
-					<div class="spec-card__aliases">
-						<strong>Also known as:</strong> {aliases.join(' · ')}
+					<div class="specimen-dossier__aliases">
+						<strong>Also indexed as:</strong> {aliases.join(' · ')}
 					</div>
 				)}
 				{tags.length > 0 && (
-					<div class="spec-card__tags" aria-label="Compendium tags">
+					<div class="specimen-dossier__tags" aria-label="Taxonomy tags">
 						{tags.map((tag) => (
-							<span class="spec-card__tag-pill">#{tag}</span>
+							<span class="specimen-tag-chip">#{tag}</span>
 						))}
 					</div>
 				)}

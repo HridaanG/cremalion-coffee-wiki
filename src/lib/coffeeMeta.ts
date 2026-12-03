@@ -109,6 +109,16 @@ export const ROAST_TIER_ORDER: RoastTier[] = [
 	'Ultralight',
 ];
 
+export const CATEGORY_CODES: Record<WikiCategory, string> = {
+	varietals: 'VAR',
+	processing: 'PRO',
+	brewing: 'BRW',
+	science: 'SCI',
+	origins: 'ORG',
+	roasters: 'RST',
+	notes: 'NOT',
+};
+
 export interface CategoryMeta {
 	id: WikiCategory;
 	label: string;

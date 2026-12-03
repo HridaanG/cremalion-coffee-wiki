@@ -1,21 +1,13 @@
-The **Siphon Brewer** (or vacuum pot) is equal parts laboratory glassware and theatrical precision brewing. Consisting of a lower globe, an upper brew chamber fitted with a long glass siphon tube, and a spring-tensioned filter assembly, it relies on **ideal gas law physics** rather than gravity alone. Heating water in the sealed lower globe builds steam vapor pressure, forcing hot water up the glass stem into the upper chamber where full-immersion brewing occurs—maintained at a remarkably stable `92–95 °C` by residual rising vapor bubbles.
+Invented in 1830s Germany and popularized by French glassmakers, the **Siphon Brewer** (vacuum coffee maker) conducts full-immersion extraction inside a raised borosilicate upper funnel driven by vapor expansion and ideal gas law contraction (`PV = nRT`). Heating water inside the sealed lower globe pressurizes headspace steam, pushing liquid up the glass siphon stem to brew at a stable `92–95 °C` sustained by rising convective micro-bubbles.
 
-## Physics of the Vacuum Drawdown
+## Vacuum Suction & Flannel Lipid Clarity
 
-Once the heat source (halogen beam heater, butane burner, or alcohol lamp) is removed, the air and steam trapped inside the lower globe cool and contract, creating a **partial vacuum**. Atmospheric pressure pushes the brewed coffee rapidly downward through the filter disk back into the lower bulb, leaving a domed bed of spent grounds behind.
+Removing the halogen beam, butane burner, or alcohol flame cools lower-bulb steam vapor instantaneously; atmospheric pressure forces finished brew back down across a tensioned filter disk into the receiving sphere (`~40–55 s` drawdown), packing spent grounds into a tight dome. Using a cotton **flannel cloth disk** yields simultaneous clean cup visibility and tactile body by intercepting micro-fines while letting flavor-carrying diterpene oils flow straight through into the carafe.
 
-When paired with a traditional **flannel cloth filter**, the siphon produces a uniquely paradoxical cup: **laser-clean visual clarity** alongside a **velvety, oil-rich mouthfeel** because cotton flannel retains micro-fines while allowing aromatic coffee lipids to pass into the carafe.
+## Step-by-Step Timing & Cloth Hygiene
 
-## Practical Dial-In (20g : 300g)
+Pre-load `300g` heated `90 °C` water into the lower bulb to cut rise time and reduce glass scorch. Once water fills the upper chamber and calms near `93 °C`, fold in `20g` medium-uniform ground [Geisha](/varietals/geisha/) or [Typica](/varietals/typica/) (`650–750 µm`) gently with a bamboo paddle (`0:10`)—avoid fast circular whipping. Stir lightly once across (`0:50`), kill burner heat at `1:05`, and let vacuum drawdown clear cleanly by `1:45–2:00`. Dial burner down the second water finishes rising so slurry heat does not hit `99 °C`; store rinsed cloth filters submerged in refrigerator or freezer water (`boil 5 min` before first brew) to stop rancid lipid oxidation.
 
-- **Grind Size:** Medium (`650–750 µm`), uniform particle distribution is critical to avoid clogging the cloth filter during vacuum suction.
-- **Water Prep:** Start with preheated `90 °C` water in the lower globe to cut heat-up time in half and prevent scorching delicate glassware.
-- **0:00 (Rise):** Once water climbs into the upper chamber and stabilizes at `93 °C` (wait 10 seconds for initial violent bubbling to calm), add `20g` ground coffee.
-- **0:10 (Agitation):** Gently fold grounds downward using a bamboo paddle—never whip in fast circles, which creates a deep vortex cone.
-- **0:50 (Steep & Remove Heat):** Give one final gentle cross-stir, remove the heat source at `1:05`, and allow the vacuum drawdown to complete (`~1:45–2:00`), aiming for a flat domed coffee bed.
+> **Roaster's Margin Note:** Sustained `93–95 °C` immersion extracts fragile surface bitters instantly from over-developed espresso profiles; siphon service rewards clean light-medium filter curves (`Agtron 62–78`).
 
-## Common Pitfalls & Troubleshooting
-
-- **Scorched, Bitter, Ashen Cup:** Leaving the burner too high during immersion pushes upper-chamber temperatures to `98–100 °C` and boils volatile aromatics away. Dial down heat immediately once water finishes rising, and pair delicate [Geisha](/varietals/geisha/) or [Typica](/varietals/typica/) lots with gentle `91–92 °C` equilibrium.
-- **Stalled Drawdown / Stall Halfway:** Fine particles from brittle beans or over-agitation seal the cloth pores under vacuum pressure. Coarsen grind slightly or wet-wrap a paper adapter over a metal filter for cleaner release.
-- **Rancid, Cardboard Off-Flavors:** Flannel cloth absorbs coffee oils that oxidize within hours. Always boil new cloth filters for 5 minutes before first use, and store used filters submerged in clean water inside the refrigerator (or freezer) between brews.
+**Primary Sources & Further Reading:** Hario / Kono *Syphon Vacuum Pressure & Temperature Curves*; Bertozzi E. *History of 19th-Century Glass Vacuum Brewers*; Hoffmann J. *Cloth Filtration Oil Retention Tests*.

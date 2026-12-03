@@ -192,7 +192,7 @@
         "Primary Use": "Italian Espresso Blends & Fine Robusta"
       },
       "sponsored": false,
-      "summary": "Coffea canephora — the diploid, high-caffeine parent species prized for crema density and modern Fine Robusta fermentation."
+      "summary": "Diploid African lowland species Coffea canephora carrying ~2.2-2.7% caffeine, high chlorogenic acid content, and dense espresso crema structure."
     },
     {
       "slug": "processing/washed",
@@ -358,7 +358,7 @@
         "Ideal Process": "Washed or Light Anaerobic"
       },
       "sponsored": false,
-      "summary": "Complex Colombian cultivar prized for blood orange acidity, jasmine aromatics, and candy-like sweetness."
+      "summary": "High-altitude Huila cultivar grouping closer to Ethiopian landrace genetics by DNA markers, known for pink-grapefruit acidity and jasmine aromatics."
     },
     {
       "slug": "processing/wet-hulled",
@@ -413,7 +413,7 @@
         "Agtron Range": "55–70"
       },
       "sponsored": false,
-      "summary": "Classic heirloom mutation of Coffea arabica prized for brown-sugar sweetness and velvety body."
+      "summary": "Foundational tall Coffea arabica cultivar carried from Yemen to Reunion Island, producing syrupy sucrose body and clean malic sweetness."
     },
     {
       "slug": "science/bypass-brewing",
@@ -469,7 +469,7 @@
         "Ideal Process": "Honey Process or Natural"
       },
       "sponsored": false,
-      "summary": "Resilient cross of Mundo Novo and Caturra prized for nutty sweetness, balanced acidity, and Central American honey lots."
+      "summary": "Compact Mundo Novo x Caturra hybrid bred in Campinas for high wind tolerance, roasted-hazelnut sweetness, and Central American honey processing."
     },
     {
       "slug": "varietals/caturra",
@@ -692,7 +692,7 @@
         "Region Hub": "Nyeri, Kirinyaga, Murang'a (Kenya)"
       },
       "sponsored": false,
-      "summary": "High-yielding Kenyan French Mission Bourbon selection pairing deep syrupy body with vibrant red-berry acidity."
+      "summary": "Rain-tolerant Kenyan French Mission Bourbon selection paired with SL28 in Nyeri lots for heavier syrupy body and crisp red-currant acidity."
     },
     {
       "slug": "science/total-dissolved-solids",
@@ -749,7 +749,7 @@
         "Famous Offspring": "Maragogipe, Java, Kona, Jamaica Blue Mountain"
       },
       "sponsored": false,
-      "summary": "The original heirloom Coffea arabica lineage from Yemen and Java, celebrated for clean sweetness and tea-like elegance."
+      "summary": "Baseline tall Coffea arabica genetic lineage distributed from Yemen through Java, producing bronze-tipped shoots, clean oolong sweetness, and almond clarity."
     },
     {
       "slug": "processing/anaerobic-fermentation",
@@ -805,7 +805,7 @@
         "Key Metric": "Intracellular enzymatic fermentation before yeast takeover"
       },
       "sponsored": false,
-      "summary": "Beaujolais wine technique adapted to intact coffee cherries inside CO₂-pressurized tanks for vibrant red-berry esters."
+      "summary": "Whole-cherry anaerobic fermentation inside pressurized CO2 vessels adapted from Beaujolais winemaking to shift intracellular ester synthesis toward red-berry aromatics."
     },
     {
       "slug": "varietals/castillo",
@@ -1001,7 +1001,7 @@
         "Famous Offspring": "Parent of Pacamara (with Pacas)"
       },
       "sponsored": false,
-      "summary": "Giant 'Elephant Bean' mutation of Typica discovered in Bahia, Brazil, prized for mild florals and gentle sweetness."
+      "summary": "Large-seeded gigantism mutation of Typica discovered in Bahia, Brazil (screen 19-20+), yielding low acidity, white-tea delicacy, and toasted cashew body."
     },
     {
       "slug": "processing/monsooned-malabar",
@@ -1339,7 +1339,7 @@
         "Roast Sensitivity": "Extreme (high sucrose caramelizes rapidly)"
       },
       "sponsored": false,
-      "summary": "Rare Bourbon Pointu dwarf mutation containing ~0.6% caffeine, celebrated for delicate pear sweetness and zero harsh bitterness."
+      "summary": "Pointed-seed dwarf mutation of Bourbon containing ~0.6% dry-weight caffeine, delivering low bitterness and mild poached-pear sweetness."
     },
     {
       "slug": "varietals/sudan-rume",
@@ -1366,7 +1366,7 @@
         "Famous Farms": "Café Granja La Esperanza, Inmaculada (Colombia)"
       },
       "sponsored": false,
-      "summary": "Wild-origin Boma Plateau landrace renowned for intense eugenol spice, eucalyptus, passionfruit, and floral complexity."
+      "summary": "Wild Boma Plateau Arabica landrace carrying high eugenol and terpene concentrations, marked by sweet clove, eucalyptus, and passionfruit aromatics."
     },
     {
       "slug": "processing/thermal-shock",

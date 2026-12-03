@@ -12,7 +12,9 @@ import {
 } from '../../lib/cremalionMatcher';
 import { soundEngine } from '../../lib/soundEngine';
 import { withBase } from '../../lib/url';
+import { AgtronDial } from './AgtronDial';
 import { CremalionMascot, type MascotMood } from './CremalionMascot';
+import { CuppingBowlPip } from './CuppingBowlPip';
 import { getRoasteryZone, RoasteryBackdrop, type RoasteryZoneInfo } from './RoasteryBackdrop';
 
 const pool = rawPool as unknown as CremalionPoolData;
@@ -35,16 +37,16 @@ const FLAVOR_TAGS: Record<RoastTier, string> = {
 	'Full City': 'Third-Wave Classic',
 	City: 'Specialty Fluent',
 	Nordic: 'Deep-Cut Roaster',
-	Ultralight: 'One in a Cremalion',
+	Ultralight: 'Archival Gem',
 };
 
 const PIP_COLORS: Record<RoastTier, string> = {
 	Coal: '#4f433d',
 	'French / Vienna': '#7d3e24',
-	'Full City': '#d96b27',
-	City: '#e6a82e',
-	Nordic: '#2a9d8f',
-	Ultralight: '#ffd166',
+	'Full City': '#c2551a',
+	City: '#d19926',
+	Nordic: '#1f7a6e',
+	Ultralight: '#b88628',
 };
 
 function playTierSound(tier: RoastTier): void {
@@ -70,6 +72,7 @@ export function CremalionGame() {
 	const [unmatchedTerms, setUnmatchedTerms] = useState<{ term: string; promptId: string }[]>([]);
 	const [phase, setPhase] = useState<'input' | 'revealed'>('input');
 	const [activeOutcome, setActiveOutcome] = useState<RoundOutcome | null>(null);
+	const [dialPreviewTier, setDialPreviewTier] = useState<RoastTier | null>(null);
 
 	const [displayScore, setDisplayScore] = useState(0);
 	const [wrongShakeKey, setWrongShakeKey] = useState(0);
@@ -107,7 +110,6 @@ export function CremalionGame() {
 
 	const activeZone = useMemo(() => getRoasteryZone(totalScore), [totalScore]);
 
-	// Rolling odometer score animation
 	useEffect(() => {
 		const start = prevScoreRef.current;
 		const end = totalScore;
@@ -132,7 +134,6 @@ export function CremalionGame() {
 		return () => window.cancelAnimationFrame(frameId);
 	}, [totalScore]);
 
-	// Floor ascension toast when crossing thresholds (100, 250, 375)
 	useEffect(() => {
 		if (activeZone.floor > prevFloorRef.current) {
 			setAscensionToast(activeZone);
@@ -144,7 +145,6 @@ export function CremalionGame() {
 		prevFloorRef.current = activeZone.floor;
 	}, [activeZone]);
 
-	// 25-second slim countdown timer (pauses in Zen Mode)
 	useEffect(() => {
 		if (phase !== 'input' || isFinished || zenMode) return;
 
@@ -156,17 +156,13 @@ export function CremalionGame() {
 
 			setTimeLeftMs((prev) => {
 				const next = prev - delta;
-				if (next <= 0) {
-					return 0;
-				}
-				return next;
+				return next <= 0 ? 0 : next;
 			});
 		}, 100);
 
 		return () => window.clearInterval(id);
 	}, [phase, isFinished, zenMode, roundIndex]);
 
-	// Handle timeout expiry cleanly when timeLeftMs hits 0
 	useEffect(() => {
 		if (timeLeftMs === 0 && phase === 'input' && !isFinished && !zenMode && currentPrompt) {
 			const timeoutOutcome: RoundOutcome = {
@@ -179,6 +175,7 @@ export function CremalionGame() {
 			};
 			soundEngine.playMissBlip();
 			setErrorMsg(null);
+			setDialPreviewTier(null);
 			setActiveOutcome(timeoutOutcome);
 			setOutcomes((prev) => [...prev, timeoutOutcome]);
 			setPhase('revealed');
@@ -247,13 +244,13 @@ Nominated by a Cremalion player after Weekly Run #01.
 			playTierSound(match.entry.roast_tier);
 			setErrorMsg(null);
 			setWrongFlash(false);
+			setDialPreviewTier(null);
 			setActiveOutcome(outcome);
 			setOutcomes((prev) => [...prev, outcome]);
 			setPhase('revealed');
 			return;
 		}
 
-		// Unrecognized or wrong-prompt guess: gentle shake + smoke puff + clear input smoothly
 		soundEngine.playMissBlip();
 		setWrongShakeKey((k) => k + 1);
 		setWrongFlash(true);
@@ -288,6 +285,7 @@ Nominated by a Cremalion player after Weekly Run #01.
 		};
 		soundEngine.playMissBlip();
 		setErrorMsg(null);
+		setDialPreviewTier(null);
 		setActiveOutcome(outcome);
 		setOutcomes((prev) => [...prev, outcome]);
 		setPhase('revealed');
@@ -298,6 +296,7 @@ Nominated by a Cremalion player after Weekly Run #01.
 		setActiveOutcome(null);
 		setErrorMsg(null);
 		setWrongFlash(false);
+		setDialPreviewTier(null);
 		setInput('');
 		setTimeLeftMs(ROUND_SECONDS * 1000);
 		setPhase('input');
@@ -317,6 +316,7 @@ Nominated by a Cremalion player after Weekly Run #01.
 		prevFloorRef.current = 1;
 		setDisplayScore(0);
 		setAscensionToast(null);
+		setDialPreviewTier(null);
 		setRoundIndex(0);
 		setInput('');
 		setTimeLeftMs(ROUND_SECONDS * 1000);
@@ -359,88 +359,49 @@ Nominated by a Cremalion player after Weekly Run #01.
 			.sort((a, b) => b.roast_points - a.roast_points);
 	}, [entries, selectedArchiveOutcome]);
 
+	const activeDialTier =
+		phase === 'revealed' && activeOutcome?.entry ? activeOutcome.entry.roast_tier : null;
+
 	return (
-		<div className="cremalion-stage kr-stage not-content">
+		<div className="cremalion-stage not-content">
 			<RoasteryBackdrop score={totalScore} />
 
-			<div className="kr-foreground">
-				{/* Slim Single-Line Espresso-Glass Top HUD */}
-				<header className="kr-topbar" aria-label="Game status bar">
-					<div className="kr-topbar__left">
-						<a href={withBase('/')} className="kr-back-link">
-							← Wiki
+			<div className="rc-foreground">
+				{/* Whisper-Minimal Corner HUD Plates: leaves upper & middle 80%+ completely open */}
+				<header className="rc-top-corners" aria-label="Game corner telemetry">
+					<div className="rc-corner-plate">
+						<a href={withBase('/')} className="rc-back-link">
+							← ARCHIVE
 						</a>
-						<span className="kr-wordmark">CREMALION</span>
+						<span className="rc-wordmark">CREMALION</span>
 					</div>
 
-					{/* 5 Minimal Glowing Coffee-Bean Pips */}
-					<div className="kr-pips" aria-label="Round progress">
-						{prompts.map((p, idx) => {
-							const done = outcomes[idx];
-							const isCurrent = !isFinished && idx === roundIndex && phase === 'input';
-							const pipColor = done?.entry
-								? PIP_COLORS[done.entry.roast_tier]
-								: done
-								? 'rgba(247, 239, 229, 0.22)'
-								: undefined;
-							const tooltip = done?.entry
-								? `Round ${idx + 1}: ${done.entry.title} (+${done.points} pts)`
-								: done
-								? `Round ${idx + 1}: ${done.guessText} (0 pts)`
-								: `Round ${idx + 1}: ${p.question}`;
-
-							return (
-								<div
-									key={p.id}
-									className={`kr-pip ${isCurrent ? 'kr-pip--current' : ''} ${
-										done ? 'kr-pip--done' : ''
-									}`}
-									title={tooltip}
-									aria-label={tooltip}
-									style={
-										pipColor
-											? {
-													backgroundColor: pipColor,
-													boxShadow: done?.entry ? `0 0 10px ${pipColor}` : undefined,
-											  }
-											: undefined
-									}
-								>
-									<span className="kr-pip__seam" aria-hidden="true" />
-									<span className="kr-pip__tooltip" role="tooltip">
-										{tooltip}
-									</span>
-								</div>
-							);
-						})}
-					</div>
-
-					<div className="kr-topbar__right">
-						<div className="kr-score-odometer" data-testid="cremalion-score">
+					<div className="rc-telemetry-group">
+						<div className="rc-score-readout" data-testid="cremalion-score">
 							<span>{displayScore}</span>
-							<span className="kr-score-denom">/ 500</span>
+							<span className="rc-score-denom">/ 500</span>
 						</div>
 
-						<div className="kr-floor-pill" data-testid="roastery-zone-pill">
+						<div className="rc-zone-tag" data-testid="roastery-zone-pill">
 							{activeZone.pillLabel}
 						</div>
 
 						<button
 							type="button"
-							className="kr-icon-btn"
+							className="rc-icon-btn"
 							onClick={toggleMute}
 							aria-pressed={muted}
 							aria-label={muted ? 'Unmute 8-bit audio' : 'Mute 8-bit audio'}
 							title={muted ? 'Unmute audio' : 'Mute audio'}
 						>
 							{muted ? (
-								<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+								<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="square">
 									<polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
 									<line x1="23" y1="9" x2="17" y2="15" />
 									<line x1="17" y1="9" x2="23" y2="15" />
 								</svg>
 							) : (
-								<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+								<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="square">
 									<polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
 									<path d="M15.54 8.46a5 5 0 0 1 0 7.07" />
 									<path d="M19.07 4.93a10 10 0 0 1 0 14.14" />
@@ -450,373 +411,404 @@ Nominated by a Cremalion player after Weekly Run #01.
 					</div>
 				</header>
 
-				{/* Floor Ascension Toast */}
-				{ascensionToast && (
-					<div className="kr-ascension-toast" role="status">
-						<span>↑ Ascended to {ascensionToast.pillLabel}</span>
-						<span className="kr-ascension-agtron">{ascensionToast.agtronNote}</span>
+				{!isFinished && ascensionToast && (
+					<div className="rc-ascension-ticket" role="status">
+						<span>ASCENDED TO {ascensionToast.pillLabel.toUpperCase()}</span>
+						<span style={{ color: '#e2be76' }}>[{ascensionToast.agtronNote}]</span>
 					</div>
 				)}
 
-				{/* Center Stage: Floating Glass Console + Living Mascot */}
-				<main className="kr-center">
-					{!isFinished && currentPrompt ? (
-						<div className="kr-stage-cluster">
-							<section
-								className={`kr-glass-console ${phase === 'revealed' ? 'kr-glass-console--reveal' : ''}`}
-								aria-live="polite"
-							>
-								{phase === 'input' ? (
-									<div key={wrongShakeKey} className={wrongFlash ? 'cr-shake' : ''}>
-										<div className="kr-console-meta">
-											<span>Round {roundIndex + 1} of {prompts.length}</span>
-											<button
-												type="button"
-												className={`kr-zen-pill ${zenMode ? 'kr-zen-pill--active' : ''}`}
-												onClick={() => {
-													soundEngine.playKeyTick();
-													setZenMode((z) => !z);
-												}}
-												aria-pressed={zenMode}
-											>
-												{zenMode ? 'Zen Mode: On' : 'Zen Mode'}
-											</button>
-										</div>
-
-										<h1 className="kr-prompt-title">{currentPrompt.question}</h1>
-										<p className="kr-prompt-hint">{currentPrompt.hint}</p>
-
-										<form onSubmit={handleFormSubmit} className="kr-input-shell">
-											<div className="kr-input-row">
-												<input
-													ref={inputRef}
-													type="text"
-													className="kr-input"
-													value={input}
-													placeholder="Type your answer..."
-													aria-label="Type your specialty coffee answer"
-													autoComplete="off"
-													autoCorrect="off"
-													spellCheck={false}
-													autoFocus
-													onChange={(e) => {
-														soundEngine.playKeyTick();
-														setInput(e.target.value);
-														if (errorMsg) setErrorMsg(null);
-													}}
-												/>
-												<button
-													type="submit"
-													className="kr-submit-btn"
-													aria-label="Submit answer"
-												>
-													→
-												</button>
-											</div>
-
-											{/* 25-Second Slim Countdown Bar */}
-											<div className="kr-timer-track" aria-hidden="true">
-												<div
-													className={`kr-timer-fill ${
-														zenMode
-															? 'kr-timer-fill--zen'
-															: timeLeftMs < 6000
-															? 'kr-timer-fill--urgent'
-															: ''
-													}`}
-													style={{ width: `${zenMode ? 100 : timerPercent}%` }}
-												/>
-											</div>
-										</form>
-
-										<div className="kr-console-subrow">
-											{errorMsg ? (
-												<span className="kr-error-text" role="alert">
-													{errorMsg}
-												</span>
-											) : (
-												<span className="kr-timer-readout">
-													{zenMode
-														? 'Timer paused'
-														: `${(timeLeftMs / 1000).toFixed(1)}s`}
-												</span>
-											)}
-											<button
-												type="button"
-												className="kr-skip-link"
-												onClick={handleSkipRound}
-											>
-												Skip round
-											</button>
-										</div>
-									</div>
-								) : (
-									activeOutcome && (
-										<div className="kr-reveal-body">
-											{activeOutcome.entry ? (
-												<>
-													<div className="kr-reveal-banner-row">
-														<span
-															className={`kr-tier-banner kr-tier-banner--${activeOutcome.entry.roast_tier
-																.toLowerCase()
-																.replace(/[^a-z0-9]+/g, '-')}`}
-														>
-															{activeOutcome.entry.roast_tier}
-														</span>
-														<span className="kr-flavor-tag">
-															{FLAVOR_TAGS[activeOutcome.entry.roast_tier]}
-														</span>
-														<span className="kr-point-delta">
-															+{activeOutcome.points} PTS
-														</span>
-													</div>
-
-													<h2 className="kr-reveal-title">
-														<a href={withBase(activeOutcome.entry.url)}>
-															{activeOutcome.entry.title} ↗
-														</a>
-													</h2>
-
-													<div className="kr-reveal-agtron">
-														{ROAST_TIERS[activeOutcome.entry.roast_tier].agtron}
-													</div>
-
-													<p className="kr-reveal-summary">
-														{activeOutcome.entry.summary}
-													</p>
-												</>
-											) : (
-												<>
-													<div className="kr-reveal-banner-row">
-														<span className="kr-tier-banner kr-tier-banner--coal">
-															{activeOutcome.timedOut ? 'Time Up' : 'Skipped'}
-														</span>
-														<span className="kr-point-delta">+0 PTS</span>
-													</div>
-													<h2 className="kr-reveal-title">No sample pulled</h2>
-													<p className="kr-reveal-summary">
-														Valid entries for this prompt will be unlocked in your
-														Post-Game Cupping Sheet.
-													</p>
-												</>
-											)}
-
-											<div className="kr-reveal-actions">
-												<button
-													type="button"
-													className="kr-primary-btn"
-													onClick={handleNextPrompt}
-												>
-													{roundIndex + 1 >= prompts.length
-														? 'View Cupping Sheet →'
-														: 'Next Prompt →'}
-												</button>
-											</div>
-										</div>
-									)
-								)}
-							</section>
-
-							{/* Living Cremalion Spirit inside the roastery scene */}
-							<div className="kr-mascot-slot">
-								<CremalionMascot mood={mascotMood} tier={mascotTier} size={118} />
+				{!isFinished && currentPrompt ? (
+					/* Open Upper/Middle Artwork Stage + Lower-Third Tactile Cupping Console */
+					<main className="rc-open-stage">
+						<div className="rc-console-dock">
+							{/* Mascot standing cleanly in the roastery scene on the console's brass ledge */}
+							<div className="rc-mascot-perch">
+								<CremalionMascot mood={mascotMood} tier={mascotTier} size={96} />
 							</div>
-						</div>
-					) : (
-						/* Seamless Post-Game Cupping Recap */
-						<section className="kr-cupping-recap" aria-label="Post-Game Cupping Sheet">
-							<div className="kr-recap-header">
-								<div className="kr-recap-rank-col">
-									<div className="kr-recap-eyebrow">Cupping Recap · {activeZone.pillLabel}</div>
-									<h1 className="kr-recap-rank">{profile.title}</h1>
-									<div className="kr-recap-score">
-										{totalScore} <span>/ 500 pts</span>
-									</div>
-									<p className="kr-recap-note">{profile.note}</p>
 
-									{/* 5-Pip Visual Recap Row */}
-									<div className="kr-recap-pips" aria-label="5-round score breakdown">
-										{outcomes.map((o, idx) => {
-											const col = o.entry
-												? PIP_COLORS[o.entry.roast_tier]
-												: 'rgba(247, 239, 229, 0.2)';
+							<section className="rc-console" aria-live="polite">
+								{/* Brass Ledge: 5 Physical Cupping Bowls + Round Counter & Zen Switch */}
+								<div className="rc-console-ledge">
+									<div className="rc-bowls-rack" aria-label="Cupping bowl round progress">
+										{prompts.map((p, idx) => {
+											const done = outcomes[idx];
+											const isCurrent = idx === roundIndex && phase === 'input';
+											const tooltip = done?.entry
+												? `${done.entry.title} (${done.entry.roast_tier}, +${done.points} pts)`
+												: done
+												? `${done.guessText} (+0 pts)`
+												: p.question;
+
 											return (
-												<div key={o.promptId} className="kr-recap-pip-item">
-													<span
-														className="kr-pip"
-														style={{ backgroundColor: col, boxShadow: `0 0 8px ${col}` }}
-													/>
-													<span className="kr-recap-pip-pts">
-														R{idx + 1}: +{o.points}
-													</span>
-												</div>
+												<CuppingBowlPip
+													key={p.id}
+													roundNumber={idx + 1}
+													isCurrent={isCurrent}
+													tier={done?.entry ? done.entry.roast_tier : null}
+													missed={Boolean(done && !done.entry)}
+													tooltip={tooltip}
+												/>
 											);
 										})}
 									</div>
+
+									<div className="rc-console-controls">
+										<span>SAMPLE {roundIndex + 1} OF {prompts.length}</span>
+										<button
+											type="button"
+											className={`rc-zen-btn ${zenMode ? 'rc-zen-btn--active' : ''}`}
+											onClick={() => {
+												soundEngine.playKeyTick();
+												setZenMode((z) => !z);
+											}}
+											aria-pressed={zenMode}
+										>
+											{zenMode ? 'ZEN: ON' : 'ZEN MODE'}
+										</button>
+									</div>
 								</div>
 
-								<div className="kr-recap-actions-col">
-									<CremalionMascot mood="leap" tier={profile.tier} size={86} />
-									<div className="kr-recap-btns">
-										<button
-											type="button"
-											className="kr-primary-btn"
-											onClick={copyShareGrid}
-										>
-											{copiedShare ? 'Copied Share Grid!' : 'Copy Share Grid'}
+								{/* Lower Console Deck: Sweeping Agtron Spectrometer Dial + Prompt/Reveal */}
+								<div className="rc-console-deck">
+									<AgtronDial
+										activeTier={activeDialTier}
+										previewTier={dialPreviewTier}
+										onPreviewTier={setDialPreviewTier}
+									/>
+
+									{phase === 'input' ? (
+										<div key={wrongShakeKey} className={`rc-prompt-deck ${wrongFlash ? 'cr-shake' : ''}`}>
+											<h1 className="rc-prompt-headline">{currentPrompt.question}</h1>
+											<p className="rc-prompt-sub">{currentPrompt.hint}</p>
+
+											<form onSubmit={handleFormSubmit} className="rc-input-shell">
+												<div className="rc-input-row">
+													<input
+														ref={inputRef}
+														type="text"
+														className="rc-input"
+														value={input}
+														placeholder="Type blind specimen name..."
+														aria-label="Type your specialty coffee answer"
+														autoComplete="off"
+														autoCorrect="off"
+														spellCheck={false}
+														autoFocus
+														onChange={(e) => {
+															soundEngine.playKeyTick();
+															setInput(e.target.value);
+															if (errorMsg) setErrorMsg(null);
+														}}
+													/>
+													<button
+														type="submit"
+														className="rc-submit-btn"
+														aria-label="Submit answer"
+													>
+														PULL →
+													</button>
+												</div>
+												<div className="rc-timer-track" aria-hidden="true">
+													<div
+														className={`rc-timer-fill ${
+															zenMode
+																? 'rc-timer-fill--zen'
+																: timeLeftMs < 6000
+																? 'rc-timer-fill--urgent'
+																: ''
+														}`}
+														style={{ width: `${zenMode ? 100 : timerPercent}%` }}
+													/>
+												</div>
+											</form>
+
+											<div className="rc-subrow">
+												{errorMsg ? (
+													<span className="rc-error-text" role="alert">
+														{errorMsg}
+													</span>
+												) : (
+													<span className="rc-timer-text">
+														{zenMode
+															? 'Timer paused (Zen calibration)'
+															: `${(timeLeftMs / 1000).toFixed(1)}s remaining`}
+													</span>
+												)}
+												<button
+													type="button"
+													className="rc-skip-btn"
+													onClick={handleSkipRound}
+												>
+													SKIP SAMPLE
+												</button>
+											</div>
+										</div>
+									) : (
+										activeOutcome && (
+											<div className="rc-prompt-deck">
+												{activeOutcome.entry ? (
+													<>
+														<div className="rc-reveal-top">
+															<span
+																className={`rc-roast-stamp rc-roast-stamp--${activeOutcome.entry.roast_tier
+																	.toLowerCase()
+																	.replace(/[^a-z0-9]+/g, '-')}`}
+															>
+																{activeOutcome.entry.roast_tier}
+															</span>
+															<span className="rc-flavor-chip">
+																{FLAVOR_TAGS[activeOutcome.entry.roast_tier]}
+															</span>
+															<span className="rc-pts-badge">+{activeOutcome.points} PTS</span>
+														</div>
+
+														<div className="rc-reveal-row">
+															<div>
+																<h2 className="rc-reveal-title">
+																	<a href={withBase(activeOutcome.entry.url)}>
+																		{activeOutcome.entry.title} ↗
+																	</a>
+																</h2>
+																<p className="rc-reveal-summary">{activeOutcome.entry.summary}</p>
+															</div>
+															<button
+																type="button"
+																className="pixel-btn"
+																onClick={handleNextPrompt}
+															>
+																{roundIndex + 1 >= prompts.length
+																	? 'OPEN CUPPING LEDGER →'
+																	: 'NEXT SAMPLE →'}
+															</button>
+														</div>
+													</>
+												) : (
+													<>
+														<div className="rc-reveal-top">
+															<span className="rc-roast-stamp rc-roast-stamp--coal">
+																{activeOutcome.timedOut ? 'TIME UP' : 'SKIPPED'}
+															</span>
+															<span className="rc-pts-badge">+0 PTS</span>
+														</div>
+														<div className="rc-reveal-row">
+															<div>
+																<h2 className="rc-reveal-title">No sample pulled</h2>
+																<p className="rc-reveal-summary">
+																	Indexed compendium entries for this prompt unlock on your
+																	Post-Run Cupping Ledger.
+																</p>
+															</div>
+															<button
+																type="button"
+																className="pixel-btn"
+																onClick={handleNextPrompt}
+															>
+																{roundIndex + 1 >= prompts.length
+																	? 'OPEN CUPPING LEDGER →'
+																	: 'NEXT SAMPLE →'}
+															</button>
+														</div>
+													</>
+												)}
+											</div>
+										)
+									)}
+								</div>
+							</section>
+						</div>
+					</main>
+				) : (
+					/* Archival Newsprint Cupping Ledger (Post-Run Recap — zero blur/gradients) */
+					<main style={{ margin: 'auto 0', width: '100%' }}>
+						<section className="rc-recap-wrap" aria-label="Post-Game Cupping Ledger">
+							<div className="rc-recap-head">
+								<div>
+									<div className="rc-recap-eyebrow">
+										FINAL CUPPING LEDGER · {activeZone.pillLabel.toUpperCase()}
+									</div>
+									<h1 className="rc-recap-rank">{profile.title}</h1>
+									<div className="rc-recap-score">
+										{totalScore} <span>/ 500 PTS</span>
+									</div>
+									<p className="rc-recap-note">{profile.note}</p>
+
+									<div className="rc-recap-bowls" aria-label="5-round cupping summary">
+										{outcomes.map((o, idx) => (
+											<span key={o.promptId} className="rc-recap-bowl-chip">
+												<CuppingBowlPip
+													roundNumber={idx + 1}
+													isCurrent={false}
+													tier={o.entry ? o.entry.roast_tier : null}
+													missed={!o.entry}
+													tooltip={o.entry ? o.entry.title : o.guessText}
+												/>
+												<span>R{idx + 1}: +{o.points}</span>
+											</span>
+										))}
+									</div>
+								</div>
+
+								<div className="rc-recap-side">
+									<CremalionMascot mood="leap" tier={profile.tier} size={82} />
+									<div className="rc-recap-actions">
+										<button type="button" className="pixel-btn pixel-btn--teal" onClick={copyShareGrid}>
+											{copiedShare ? 'COPIED SCORE GRID' : 'COPY SCORE GRID'}
 										</button>
-										<button
-											type="button"
-											className="kr-secondary-btn"
-											onClick={handleRestart}
-										>
-											Play Again
+										<button type="button" className="pixel-btn pixel-btn--secondary" onClick={handleRestart}>
+											PULL NEW FLIGHT
 										</button>
 									</div>
 								</div>
 							</div>
 
 							{unmatchedTerms.length > 0 && (
-								<div className="kr-unmatched-bar">
-									<span>Unindexed guesses from your run:</span>
-									<div className="kr-unmatched-list">
+								<div className="rc-unmatched-strip">
+									<span>Unindexed specimens from your run:</span>
+									<div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.4rem' }}>
 										{unmatchedTerms.map((item) => (
 											<button
 												key={item.term}
 												type="button"
-												className="kr-secondary-btn kr-secondary-btn--sm"
+												className="pixel-btn pixel-btn--secondary pixel-btn--sm"
 												onClick={() => openSubmitModal(item.term, item.promptId)}
 											>
-												Submit &ldquo;{item.term}&rdquo; to Wiki
+												PROPOSE &ldquo;{item.term}&rdquo;
 											</button>
 										))}
 									</div>
 								</div>
 							)}
 
-							{/* Compact Tabbed Answer Archive */}
-							<div className="kr-archive-wrap">
-								<div className="kr-archive-tabs" role="tablist" aria-label="Answer Archive by Round">
-									{outcomes.map((o, idx) => {
-										const col = o.entry
-											? PIP_COLORS[o.entry.roast_tier]
-											: 'rgba(247, 239, 229, 0.25)';
-										const active = idx === activeArchiveTab;
-										return (
-											<button
-												key={o.promptId}
-												type="button"
-												role="tab"
-												aria-selected={active}
-												className={`kr-archive-tab ${active ? 'kr-archive-tab--active' : ''}`}
-												onClick={() => {
-													soundEngine.playKeyTick();
-													setActiveArchiveTab(idx);
-												}}
-											>
-												<span className="kr-tab-dot" style={{ backgroundColor: col }} />
-												<span>Round {idx + 1}</span>
-											</button>
-										);
-									})}
-								</div>
-
-								{selectedArchiveOutcome && (
-									<div className="kr-archive-panel" role="tabpanel">
-										<div className="kr-archive-prompt-row">
-											<div>
-												<div className="kr-archive-q">{selectedArchiveOutcome.question}</div>
-												<div className="kr-archive-pick">
-													Your answer:{' '}
-													{selectedArchiveOutcome.entry ? (
-														<a href={withBase(selectedArchiveOutcome.entry.url)}>
-															{selectedArchiveOutcome.entry.title} (
-															{selectedArchiveOutcome.entry.roast_tier}, +
-															{selectedArchiveOutcome.points} pts) ↗
-														</a>
-													) : (
-														<span>{selectedArchiveOutcome.guessText} (+0 pts)</span>
-													)}
-												</div>
-											</div>
-										</div>
-
-										<div className="kr-archive-grid">
-											{selectedArchiveAnswers.map((ans) => {
-												const isPicked = selectedArchiveOutcome.entry?.slug === ans.slug;
-												const isMissedUltralight =
-													!isPicked && ans.roast_tier === 'Ultralight';
-												return (
-													<a
-														key={ans.slug}
-														href={withBase(ans.url)}
-														className={`kr-archive-card ${
-															isPicked
-																? 'kr-archive-card--picked'
-																: isMissedUltralight
-																? 'kr-archive-card--gem'
-																: ''
-														}`}
-													>
-														<div>
-															<div className="kr-archive-card__title">{ans.title}</div>
-															<div className="kr-archive-card__tier">
-																{ans.roast_tier}
-																{isMissedUltralight ? ' · Missed Gem' : ''}
-															</div>
-														</div>
-														<span
-															className="kr-archive-card__pts"
-															style={{ color: PIP_COLORS[ans.roast_tier] }}
-														>
-															+{ans.roast_points}
-														</span>
-													</a>
-												);
-											})}
-										</div>
-									</div>
-								)}
+							<div className="rc-archive-tabs" role="tablist" aria-label="Answer Archive by Round">
+								{outcomes.map((o, idx) => (
+									<button
+										key={o.promptId}
+										type="button"
+										role="tab"
+										aria-selected={idx === activeArchiveTab}
+										className={`rc-archive-tab ${idx === activeArchiveTab ? 'rc-archive-tab--active' : ''}`}
+										onClick={() => {
+											soundEngine.playKeyTick();
+											setActiveArchiveTab(idx);
+										}}
+									>
+										<span>Round {idx + 1}</span>
+									</button>
+								))}
 							</div>
+
+							{selectedArchiveOutcome && (
+								<div className="rc-archive-panel" role="tabpanel">
+									<div className="rc-archive-q">{selectedArchiveOutcome.question}</div>
+									<div className="rc-archive-pick">
+										Your pull:{' '}
+										{selectedArchiveOutcome.entry ? (
+											<a href={withBase(selectedArchiveOutcome.entry.url)}>
+												{selectedArchiveOutcome.entry.title} ({selectedArchiveOutcome.entry.roast_tier}, +
+												{selectedArchiveOutcome.points} pts) ↗
+											</a>
+										) : (
+											<span>{selectedArchiveOutcome.guessText} (+0 pts)</span>
+										)}
+									</div>
+
+									<div className="rc-archive-grid">
+										{selectedArchiveAnswers.map((ans) => {
+											const isPicked = selectedArchiveOutcome.entry?.slug === ans.slug;
+											const isMissedGem = !isPicked && ans.roast_tier === 'Ultralight';
+											return (
+												<a
+													key={ans.slug}
+													href={withBase(ans.url)}
+													className={`rc-archive-row ${
+														isPicked
+															? 'rc-archive-row--picked'
+															: isMissedGem
+															? 'rc-archive-row--gem'
+															: ''
+													}`}
+												>
+													<div>
+														<div style={{ fontWeight: 700, fontSize: '0.85rem' }}>{ans.title}</div>
+														<div
+															style={{
+																fontFamily: 'var(--cr-font-mono)',
+																fontSize: '0.68rem',
+																color: 'var(--cr-ink-muted)',
+															}}
+														>
+															{ans.roast_tier}
+															{isMissedGem ? ' · MISSED GEM' : ''}
+														</div>
+													</div>
+													<span
+														style={{
+															fontFamily: 'var(--cr-font-mono)',
+															fontSize: '0.8rem',
+															fontWeight: 700,
+															color: PIP_COLORS[ans.roast_tier],
+														}}
+													>
+														+{ans.roast_points}
+													</span>
+												</a>
+											);
+										})}
+									</div>
+								</div>
+							)}
 						</section>
-					)}
-				</main>
+					</main>
+				)}
 			</div>
 
-			{/* Post-Run Wiki Submission Modal */}
 			{submitModalOpen && (
 				<div
 					role="dialog"
 					aria-modal="true"
-					aria-label="Submit entry to Specialty Coffee Compendium"
-					className="kr-modal-backdrop"
+					aria-label="Submit specimen to Specialty Coffee Compendium"
+					style={{
+						position: 'fixed',
+						inset: 0,
+						zIndex: 1000,
+						background: 'rgba(24, 16, 12, 0.72)',
+						display: 'flex',
+						alignItems: 'center',
+						justifyContent: 'center',
+						padding: '1rem',
+					}}
 					onClick={(e) => {
 						if (e.target === e.currentTarget) setSubmitModalOpen(false);
 					}}
 				>
-					<div className="kr-glass-modal">
-						<div className="kr-modal-head">
-							<strong>Submit Term to Compendium</strong>
+					<div className="pixel-dialog" style={{ display: 'block', position: 'static', margin: 0 }}>
+						<div className="pixel-dialog__head">
+							<strong style={{ fontFamily: 'var(--cr-font-mono)', fontSize: '0.78rem' }}>
+								PROPOSE SPECIMEN TO ARCHIVE
+							</strong>
 							<button
 								type="button"
-								className="kr-secondary-btn kr-secondary-btn--sm"
+								className="pixel-btn pixel-btn--secondary pixel-btn--sm"
 								onClick={() => setSubmitModalOpen(false)}
 							>
-								Close
+								CLOSE
 							</button>
 						</div>
-						<div className="kr-modal-body">
-							<p>Copy or email this formatted YAML draft to nominate it for the wiki:</p>
+						<div className="pixel-dialog__body">
+							<p style={{ margin: 0, fontSize: '0.86rem' }}>
+								Copy or dispatch this formatted field dossier draft:
+							</p>
 							<textarea
-								className="kr-modal-textarea"
+								className="pixel-textarea"
 								rows={10}
 								value={submitDraft}
 								onChange={(e) => setSubmitDraft(e.target.value)}
 							/>
-							<div className="kr-modal-actions">
+							<div style={{ display: 'flex', justifyContent: 'flex-end', gap: '0.5rem' }}>
 								<button
 									type="button"
-									className="kr-secondary-btn"
+									className="pixel-btn pixel-btn--secondary"
 									onClick={async () => {
 										try {
 											await navigator.clipboard.writeText(submitDraft);
@@ -827,15 +819,15 @@ Nominated by a Cremalion player after Weekly Run #01.
 										}
 									}}
 								>
-									{copiedDraft ? 'Copied!' : 'Copy YAML'}
+									{copiedDraft ? 'COPIED SLIP' : 'COPY DRAFT'}
 								</button>
 								<a
 									href={`mailto:compendium@cremalion.coffee?subject=${encodeURIComponent(
 										'[Cremalion Archive Submission]'
 									)}&body=${encodeURIComponent(submitDraft)}`}
-									className="kr-primary-btn"
+									className="pixel-btn"
 								>
-									Email Entry
+									EMAIL DRAFT →
 								</a>
 							</div>
 						</div>

@@ -587,7 +587,7 @@
     {
       "slug": "origins/chikmagalur",
       "title": "Chikmagalur",
-      "description": "Historic birthplace of Indian coffee in Karnataka's Western Ghats, prized for shade-grown Arabica, SLN 795, and syrupy spice.",
+      "description": "High-rainfall shaded coffee belt in Karnataka's Western Ghats, cultivating SLN 795 Arabica and washed Fine Robusta under multi-tier timber canopy.",
       "category": "origins",
       "roast_tier": "Full City",
       "roast_points": 30,
@@ -618,7 +618,7 @@
     {
       "slug": "origins/nyeri",
       "title": "Nyeri",
-      "description": "Central Kenyan volcanic highland renowned for blackcurrant, ruby grapefruit, and phosphoric-acid intensity in SL28 and SL34.",
+      "description": "Volcanic red-soil highland on the slopes of Mount Kenya producing phosphoric-acid SL28 and SL34 lots with blackcurrant and grapefruit clarity.",
       "category": "origins",
       "roast_tier": "City",
       "roast_points": 60,
@@ -719,7 +719,7 @@
     {
       "slug": "processing/carbonic-maceration",
       "title": "Carbonic Maceration",
-      "description": "Beaujolais wine technique adapted to intact coffee cherries inside CO₂-pressurized tanks for vibrant red-berry esters.",
+      "description": "Whole-cherry anaerobic fermentation inside pressurized CO2 vessels adapted from Beaujolais winemaking to shift intracellular ester synthesis toward red-berry aromatics.",
       "category": "processing",
       "roast_tier": "City",
       "roast_points": 60,
@@ -1726,7 +1726,7 @@
     {
       "slug": "varietals/bourbon",
       "title": "Bourbon",
-      "description": "Classic heirloom mutation of Coffea arabica prized for brown-sugar sweetness and velvety body.",
+      "description": "Foundational tall Coffea arabica cultivar carried from Yemen to Reunion Island, producing syrupy sucrose body and clean malic sweetness.",
       "category": "varietals",
       "roast_tier": "Full City",
       "roast_points": 30,
@@ -1797,7 +1797,7 @@
     {
       "slug": "varietals/catuai",
       "title": "Catuai",
-      "description": "Resilient cross of Mundo Novo and Caturra prized for nutty sweetness, balanced acidity, and Central American honey lots.",
+      "description": "Compact Mundo Novo x Caturra hybrid bred in Campinas for high wind tolerance, roasted-hazelnut sweetness, and Central American honey processing.",
       "category": "varietals",
       "roast_tier": "Full City",
       "roast_points": 30,
@@ -1934,7 +1934,7 @@
     {
       "slug": "varietals/laurina",
       "title": "Laurina",
-      "description": "Rare Bourbon Pointu dwarf mutation containing ~0.6% caffeine, celebrated for delicate pear sweetness and zero harsh bitterness.",
+      "description": "Pointed-seed dwarf mutation of Bourbon containing ~0.6% dry-weight caffeine, delivering low bitterness and mild poached-pear sweetness.",
       "category": "varietals",
       "roast_tier": "Nordic",
       "roast_points": 85,
@@ -1967,7 +1967,7 @@
     {
       "slug": "varietals/maragogipe",
       "title": "Maragogipe",
-      "description": "Giant 'Elephant Bean' mutation of Typica discovered in Bahia, Brazil, prized for mild florals and gentle sweetness.",
+      "description": "Large-seeded gigantism mutation of Typica discovered in Bahia, Brazil (screen 19-20+), yielding low acidity, white-tea delicacy, and toasted cashew body.",
       "category": "varietals",
       "roast_tier": "City",
       "roast_points": 60,
@@ -2033,7 +2033,7 @@
     {
       "slug": "varietals/pink-bourbon",
       "title": "Pink Bourbon",
-      "description": "Complex Colombian cultivar prized for blood orange acidity, jasmine aromatics, and candy-like sweetness.",
+      "description": "High-altitude Huila cultivar grouping closer to Ethiopian landrace genetics by DNA markers, known for pink-grapefruit acidity and jasmine aromatics.",
       "category": "varietals",
       "roast_tier": "French / Vienna",
       "roast_points": 15,
@@ -2070,7 +2070,7 @@
     {
       "slug": "varietals/robusta",
       "title": "Robusta",
-      "description": "Coffea canephora — the diploid, high-caffeine parent species prized for crema density and modern Fine Robusta fermentation.",
+      "description": "Diploid African lowland species Coffea canephora carrying ~2.2-2.7% caffeine, high chlorogenic acid content, and dense espresso crema structure.",
       "category": "varietals",
       "roast_tier": "Coal",
       "roast_points": 10,
@@ -2178,7 +2178,7 @@
     {
       "slug": "varietals/sl34",
       "title": "SL34",
-      "description": "High-yielding Kenyan French Mission Bourbon selection pairing deep syrupy body with vibrant red-berry acidity.",
+      "description": "Rain-tolerant Kenyan French Mission Bourbon selection paired with SL28 in Nyeri lots for heavier syrupy body and crisp red-currant acidity.",
       "category": "varietals",
       "roast_tier": "Full City",
       "roast_points": 30,
@@ -2281,7 +2281,7 @@
     {
       "slug": "varietals/sudan-rume",
       "title": "Sudan Rume",
-      "description": "Wild-origin Boma Plateau landrace renowned for intense eugenol spice, eucalyptus, passionfruit, and floral complexity.",
+      "description": "Wild Boma Plateau Arabica landrace carrying high eugenol and terpene concentrations, marked by sweet clove, eucalyptus, and passionfruit aromatics.",
       "category": "varietals",
       "roast_tier": "Nordic",
       "roast_points": 85,
@@ -2316,7 +2316,7 @@
     {
       "slug": "varietals/typica",
       "title": "Typica",
-      "description": "The original heirloom Coffea arabica lineage from Yemen and Java, celebrated for clean sweetness and tea-like elegance.",
+      "description": "Baseline tall Coffea arabica genetic lineage distributed from Yemen through Java, producing bronze-tipped shoots, clean oolong sweetness, and almond clarity.",
       "category": "varietals",
       "roast_tier": "Full City",
       "roast_points": 30,

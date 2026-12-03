@@ -1,20 +1,19 @@
-Nestled in the steep volcanic ridges of Chiriqui Province on the eastern flank of **Volcan Baru**, **Boquete** is the epicenter of ultra-luxury specialty coffee. Though neighboring [Typica](/varietals/typica/) and [Catuai](/varietals/catuai/) farms operated quietly here for generations, Boquete reshaped global coffee history in 2004 when Hacienda La Esmeralda entered a single [Geisha](/varietals/geisha/) lot from Jaramillo into the Best of Panama auction—stunning judges with explosive jasmine, tangerine, and bergamot aromatics never before tasted in coffee.
+Situated along the steep volcanic foothills of **Volcán Barú** in Panama's Chiriquí Province (`1,450–2,050 masl`), **Boquete** transformed international specialty coffee trade in 2004 when Hacienda La Esmeralda entered single-farm Jaramillo [Geisha](/varietals/geisha/) into the *Best of Panama* competition—breaking auction records on jasmine, bergamot, and mandarin clarity unfamiliar to classic Latin American [Typica](/varietals/typica/) and [Catuai](/varietals/catuai/) lots.
 
-## Volcanic Soil & the *Bajareque* Mist
+## Volcanic Ash Loam & *Bajareque* Mist Cover
 
-Boquete's extraordinary cup clarity comes from a rare convergence of geology and atmospheric physics:
+Boquete's dense aromatic expression arises from twin geographic mechanics across the narrow Central American isthmus:
 
-- **Nutrient-Rich Volcanic Loam:** Ancient eruptions from Volcan Baru left deep, porous, mineral-rich volcanic ash soils that drain heavy tropical rain effortlessly while feeding root systems with potassium and phosphorus.
-- **The *Bajareque* Phenomenon:** Warm humid air rising from the Pacific Ocean collides with cool Caribbean trade winds over the continental divide, draping Boquete's slopes in a perpetual, gentle cooling mist called *bajareque*. Cloud cover shields cherries from harsh midday UV rays, stretching ripening cycles by weeks so sugars and aromatic esters concentrate deeply.
+- **High-Drainage Tephra Soils:** Holocene volcanic ash deposits along Barú's flanks pair high mineral phosphorus and potassium fertility with rapid drainage through steep `20–40°` slopes, preventing root-zone waterlogging during `3,000+ mm` wet seasons.
+- **The *Bajareque* Atmospheric Engine:** Warm Pacific moisture collides with cooler Caribbean trade winds atop the continental divide, draping Boquete's high ridges in persistent cooling cloud mist (*bajareque*). Filtered afternoon UV shields cherries from thermal stress, stretching maturation across `9–10 months` and packing endosperm with sucrose and linalool/geraniol glycosides.
 
-## Practical Dial-In & Processing Trends
+## Gentle Extraction & Post-Roast Degassing
 
-Today, elite Boquete estates pair high-elevation terroir with precision [Washed](/processing/washed/), [Natural Process](/processing/natural-process/), and temperature-controlled [Anaerobic Fermentation](/processing/anaerobic-fermentation/) or [Carbonic Maceration](/processing/carbonic-maceration/):
+Leading Boquete estates pair micro-climates with clean [Washed](/processing/washed/), slow raised-bed [Natural Process](/processing/natural-process/), or tightly monitored [Anaerobic Fermentation](/processing/anaerobic-fermentation/) and [Carbonic Maceration](/processing/carbonic-maceration/):
 
-- **Washed Boquete Geisha:** Brew in a [V60](/brewing/v60/) or [April Brewer](/brewing/april-brewer/) at `94–96 °C` (`1:16.5` ratio) with soft, low-alkalinity water (`20–35 ppm` KH) to let delicate orange blossom and white-peach acidity shimmer.
-- **Natural / Anaerobic Lots:** Drop water temperature slightly (`91–92 °C`) and widen ratio (`1:16`) so ripe mango and winey aromatics stay clean rather than syrupy-heavy.
+- **Washed Boquete Geisha:** Brew `1:16.5` at `94–96 °C` on a plastic [V60](/brewing/v60/) or [April Brewer](/brewing/april-brewer/) using soft `20–35 ppm KH` water (`<4` calm pours—over-agitation muddies tea transparency), or run zero-bypass [Tricolate](/brewing/tricolate/) columns for maximal bergamot sweetness.
+- **Natural / Anaerobic Micro-Lots:** Drop slurry heat to `91–92 °C` (`1:16` ratio) to frame ripe mango without syrupy heaviness. Pale Nordic Panamanian roasts require `14–21 days` post-roast resting before opening so trapped `CO₂` no longer repels bloom hydration.
 
-## Common Pitfalls & Troubleshooting
+> **Roaster's Margin Note:** High-elevation Boquete Geisha parchment arrives densely packed (`0.72–0.75 g/mL`) with narrow elongated tips; ease airflow above `55%` heading into crack (`~196 °C`) so delicate chaff never burns sour smoke onto floral lipids.
 
-- **Over-Agitating Expensive Micro-Lots:** Heavy stirring or aggressive multi-pour routines muddle Boquete Geisha's tea-like transparency. Use a gentle bloom and 2–3 calm pours, or try zero-bypass percolation in a [Tricolate](/brewing/tricolate/) for maximum sweetness.
-- **Brewing Too Fresh:** Ultralight Nordic-roasted Panamanian lots need `14–21 days` of rest post-roast for trapped CO2 to vent; brewing at day 3 yields flat, gassy, hollow cups.
+**Primary Sources & Further Reading:** Specialty Coffee Association of Panama (SCAP) *Best of Panama Microclimate & Lot Data (2004–2025)*; Hacienda La Esmeralda *Jaramillo & Cañas Verdes Terroir Reports*; CATIE Central America Agronomy Bulletins.

@@ -1,15 +1,13 @@
-Collected from the wild Boma Plateau of southeastern South Sudan in 1942 by British agricultural officer A.S. Thomas, **Sudan Rume** (or *Rume Sudan*) is a genetically isolated [Arabica](/varietals/arabica/) landrace originally used as breeding stock for coffee berry disease resistance. Decades later, pioneering Colombian estates like Café Granja La Esperanza discovered that pure Sudan Rume—despite painfully low agricultural yields—produces one of the most aromatically electric cups in the coffee world.
+Collected in 1942 on the wild Boma Plateau of southeastern South Sudan by British agricultural researcher A.S. Thomas, **Sudan Rume** (*Rume Sudan*) is a semi-wild [Arabica](/varietals/arabica/) accession originally preserved at Kenyan and Colombian breeding stations for resistance to coffee berry disease. Decades later, single-cultivar trials at Colombian estates (`1,700–1,950 masl`) demonstrated that pure Sudan Rume—despite fragile branches and low cherry output—produces intense eugenol-and-citrus aromatics rarely matched in cultivated [Bourbon](/varietals/bourbon/) lines.
 
-## Aromatic Chemistry
+## Eugenol Chemistry & Micro-Lot Processing
 
-- **Eugenol & Terpenes:** While [Geisha](/varietals/geisha/) leans toward jasmine and bergamot, Sudan Rume combines bright tropical passionfruit and lemongrass with distinctive **eugenol** (sweet clove, allspice, mint leaf) and floral rosewater aromatics.
-- **Processing Amplification:** High-altitude Sudan Rume responds dramatically to [Carbonic Maceration](/processing/carbonic-maceration/) and [Thermal Shock](/processing/thermal-shock/), though pure [Washed](/processing/washed/) lots reveal its cleanest eucalyptus-and-jasmine structure.
+While [Geisha](/varietals/geisha/) profiles center around linalool and bergamot peel, Sudan Rume synthesizes distinctive concentrations of **eugenol** and volatile sesquiterpenes—yielding clove bud, eucalyptus leaf, mint sprig, and green lemongrass anchored by sweet yellow passionfruit. Pure [Washed](/processing/washed/) parchment displays transparent herbal spice and jasmine precision; controlled [Carbonic Maceration](/processing/carbonic-maceration/) or [Thermal Shock](/processing/thermal-shock/) multiplies guava and red-berry esters, though excessive fermentation risks shifting clove spice toward medicinal phenols.
 
-## Brewing Field Notes
+## Wide Ratios, Cooling Curves & Soft Water
 
-- **Zero-Bypass ([Tricolate](/brewing/tricolate/) / [April Brewer](/brewing/april-brewer/)):** `13g : 228g` (`1:17.5`) at `93–94 °C` with soft water (`25–30 ppm KH`). Wide ratios let its layered spice and tropical fruit unfold as the cup cools from `60 °C` down to `35 °C`.
-- **Rest Period:** Rest light-roasted Sudan Rume `14–21 days` post-roast so CO₂ degasses cleanly.
+Brew zero-bypass [Tricolate](/brewing/tricolate/) or flat-bed [April Brewer](/brewing/april-brewer/) batches at `13g : 228g` (`1:17.5`) with `93–94 °C` soft water (`25–30 ppm KH`). Extended ratios separate overlapping herbal and passionfruit aromatics cleanly as cup temperature drops from `60 °C` toward `35 °C`. On heavily fermented lots where clove spice dominates sweetness, drop brew temperature slightly to `90–91 °C` and rest ultra-light roasts `14–21 days` prior to opening.
 
-## Troubleshooting
+> **Roaster's Margin Note:** Sudan Rume seeds present thin ends and uneven crease moisture; extend low-heat moisture equilibration (`~150–160 °C` drying) and maintain high drum RPM so dense lobes clear crack evenly (`197 °C`) without baked eugenol flatness.
 
-- **Overwhelming medicinal spice:** Dropping brew temp to `90–91 °C` on heavily fermented Sudan Rume tames sharp clove phenolics and brings sweet guava forward.
+**Primary Sources & Further Reading:** Thomas A.S. (1942), *East African Agricultural Journal — Wild Coffee of the Boma Plateau*; World Coffee Research *Sudan Rume Germplasm Profile*; Café Granja La Esperanza *Varietal Cupping Archives*.

@@ -1,11 +1,13 @@
-Adapted from Japanese sake, miso, and soy-sauce craft by roaster-researchers like Christopher Feran and Kaapo Paavolainen, **Koji Fermentation** inoculates coffee beans with *Aspergillus oryzae* spores under carefully controlled humidity and warmth. Unlike [Anaerobic Fermentation](/processing/anaerobic-fermentation/)—which feeds yeasts and bacteria on wet cherry sugars—koji enzymes (*amylase* and *protease*) directly convert complex starches and proteins inside the green seed into free simple sugars and sweet amino acids!
+Developed across experimental roasteries in North America and Northern Europe (notably Christopher Feran and Kaapo Paavolainen) from Japanese sake, amazake, and miso solid-state fermentation, **Koji Fermentation** inoculates humidified green parchment or dehulled green beans directly with culinary filamentous mold spores (*Aspergillus oryzae*) inside temperature- and humidity-regulated incubation trays (`~28–32 °C`, `70–80%` RH) for `36–48 hours`.
 
-## Roasting & Maillard Dynamics
+## Enzymatic Proteolysis & Amylolysis Inside Green Seeds
 
-Because *Aspergillus oryzae* produces intense Maillard precursors during enzymatic growth, koji-fermented green beans roast **dramatically faster** than standard washed seeds. Roasters drop charge temperature 20–30 °C lower and finish with ultra-pale Agtron numbers to avoid scorching the surface sugars into acrid toast. Combined with [Eugenioides](/varietals/eugenioides/) or clean Kenyan lots, the result tastes like papaya cream, white chocolate, sake lees, and butterscotch—not sour wine.
+Unlike fruit-pulp [Anaerobic Fermentation](/processing/anaerobic-fermentation/)—which feeds yeasts and bacteria on liquid mucilage sugars—*A. oryzae* mycelia secrete extracellular **amylases** and **proteases** directly into green coffee endosperm surfaces, cleaving complex seed polysaccharides into sweet maltose/glucose and breaking storage globulins (`11S`) into free umami-sweet amino acids (`glutamic acid`, `alanine`). Compared against crisp stone-fruit [Thermal Shock](/processing/thermal-shock/), solid-state koji lots—especially low-bitterness [Eugenioides](/varietals/eugenioides/) or high-density East African greens—accentuate salted butterscotch, sake lees, papaya cream, and white-chocolate viscosity.
 
-## Brewing & Safety Lab Notes
+## Low-Charge Roasting & Gentle Slurry Calibration
 
-- **Zero Mycotoxins:** Culinary *Aspergillus oryzae* strains used in food fermentation are non-toxigenic and outcompete wild molds when temperature (`~30 °C`) and airflow are strictly managed.
-- **Brew Recipe ([Tricolate](/brewing/tricolate/)):** `14g : 230g` at `90–92 °C` with balanced [Water Alkalinity](/science/water-alkalinity/) (`30 ppm KH`, `65 ppm GH`).
-- **Compare With:** [Thermal Shock](/processing/thermal-shock/) produces crisp candied stone-fruit, whereas Koji builds creamy, velvety dessert sweetness.
+Flooded with newly liberated reducing sugars and free amino acids, koji-incubated greens ignite rapid [Maillard Reaction](/science/maillard-reaction/) browning far earlier than untreated controls. Roasters cut drum charge temperatures `20–30 °C` below washed profiles and drop soon after crack to avoid scorching external melanoidins. Food-grade *A. oryzae* strains produce zero aflatoxins or ochratoxin A when held strictly under pure-culture hygiene (`<32 °C`, positive filtered airflow). Brew at `90–92 °C` (`14g : 230g`) in a zero-bypass [Tricolate](/brewing/tricolate/) with balanced [Water Alkalinity](/science/water-alkalinity/) (`30 ppm KH`, `65 ppm GH`).
+
+> **Roaster's Margin Note:** Never sample-roast koji greens back-to-back with standard washed profiles on pre-heated cast iron; residual mycelial proteins stick to hot drum vanes above `175 °C` unless airflow stays brisk (`>60%`) through yellowing.
+
+**Primary Sources & Further Reading:** Feran C., *Koji-Processed Coffee Research Notes (Phoenix Roastery Trials)*; Machida M. & Gomi K., *Aspergillus: Molecular Biology and Genomics (Koji Enzyme Pathways)*; Paavolainen K., *Solid-State Mycelial Conditioning of Green Coffee*.

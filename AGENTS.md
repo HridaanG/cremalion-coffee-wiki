@@ -1,3 +1,8 @@
+## Design & Editorial Guardrails
+
+Always follow [DESIGN.md](./DESIGN.md) before modifying styles, layouts, or prose in `src/content/prose/`.
+Key invariants: archival `#f2ead8` newsprint + `#1e130c` roast ink palette, `1px` hairline rules, `2px` crisp corners, `Newsreader`/`JetBrains Mono`/`Plus Jakarta Sans`/`Pixelify Sans` font hierarchy, zero glass blur/neon/gradients/star icons, zero LLM filler copy, empirical measurements, one `Roaster's Margin Note`, and `Primary Sources & Further Reading` on every prose article.
+
 ## Development
 
 When starting the dev server, use background mode:

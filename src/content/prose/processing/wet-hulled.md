@@ -1,14 +1,13 @@
-Unique to Indonesia's humid equatorial islands, **Wet-Hulled** processing—locally called ***Giling Basah*** (*"wet grinding"*)—was developed so smallholder farmers in Sumatra and Sulawesi could turn harvested cherries into cash within days despite relentless tropical rain. Unlike [Washed](/processing/washed/) or [Honey Process](/processing/honey-process/) coffees that dry inside protective parchment down to `11%` moisture, Wet-Hulled coffee has its parchment ripped off while the seed is still swollen and soft at `30–35%` moisture!
+Endemic to Sumatra, Sulawesi, and Flores in Indonesia's high-rainfall equatorial archipelago, **Wet-Hulled** processing—locally known as ***Giling Basah*** (*"wet milling"*)—lets smallholders convert freshly picked cherries into salable dry green coffee inside `3–5 days` despite relentless tropical humidity. While [Washed](/processing/washed/) and [Honey Process](/processing/honey-process/) beans finish drying safely inside protective parchment down to `11%` moisture, *Giling Basah* parchment is torn off mechanically while seeds sit soft and swollen at `30–35%` moisture.
 
-## Physical & Chemical Transformation
+## Bare-Seed Friction & Jade-Blue Cell Fracture
 
-Stripping the protective parchment while the bean is wet exposes the naked green seed directly to ambient air, rapid sun heat, and mechanical friction from the huller. Cell walls fracture microscopically, turning the green bean an iconic **jade-blue** hue and drastically altering organic acid retention—lowering bright citric/malic acidity while concentrating heavy, earthy, herbal, and bittersweet chocolate compounds.
+Stripping damp parchment under steel friction-huller screws bruises moist green tissue directly exposed to sunlight, ground dust, and ambient oxygen (`1–3 days` patio finishing down to `~12–13%` moisture). Rapid unprotected dehydration collapses porous parenchyma cells—turning dried beans a distinctive opaque **jade-blue** hue—and degrades volatile citric acids while preserving earthy sesquiterpenes, sweet forest humus, cedar spice, and heavy bittersweet cacao body.
 
-## Roasting & Brewing Field Notes
+## Moderate Roast Color & Viscous Extraction
 
-- **Roasting Caution:** Wet-hulled beans carry uneven moisture pockets and brittle cellular walls; roasters apply gentle early heat to avoid scorching before [First Crack](/science/first-crack/).
-- **Brew Method ([French Press](/brewing/french-press/) or [Espresso](/brewing/espresso/)):** Embrace its heavy body! Brew `1:15` at `91–93 °C` in a press pot or blend `20–30%` into a milk-friendly espresso base.
+Soft fractured cell walls and non-uniform internal moisture pockets scorch rapidly if rushed early in the drum; apply smooth mid-phase heat (`8–10 °C/min`) past [First Crack](/science/first-crack/) to reach balanced caramelization (`Agtron 48–56`). Embrace thick texture in a [French Press](/brewing/french-press/) (`1:15` at `91–93 °C`) or blend `20–30%` into an [Espresso](/brewing/espresso/) shot built for steamed milk. If low-grade ground drying yields burlap or musty wood flavors, switch to tarpaulin-dried Aceh Gayo micro-lots brewed cooler (`90 °C`) with `40–50 ppm KH` [Water Alkalinity](/science/water-alkalinity/).
 
-## Troubleshooting
+> **Roaster's Margin Note:** Never drop wet-hulled greens into extreme high-heat charges; inspect trier samples closely because uneven `11–13.5%` moisture causes staggered double-pop cracking and mottled surface color around `196 °C`.
 
-- **Musty, burlap, or moldy bitterness:** Caused by slow patio drying on damp ground. Source high-elevation Aceh Gayo lots dried on raised tarps, and brew at `90 °C` with moderate [Water Alkalinity](/science/water-alkalinity/) (`40–50 ppm KH`).
+**Primary Sources & Further Reading:** Marsh T. & Indonesian Coffee and Cocoa Research Institute (ICCRI) *Giling Basah Quality Field Survey*; Kleinwächter M. & Selmar D., *Influence of Wet-Hulling on Low-Molecular Carbohydrates & Organic Acids*.

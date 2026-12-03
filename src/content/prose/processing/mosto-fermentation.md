@@ -1,15 +1,13 @@
-Borrowed from the Spanish winemaking term *mosto* (freshly pressed grape must), **Mosto Fermentation**—sometimes spelled *Mossto*—submerges freshly depulped coffee or whole cherries inside a concentrated, microbe-rich cherry juice liquid collected from earlier batches. Instead of fermenting solely in dry mucilage or plain water, the beans bathe in a dense `12–22° Brix` broth bursting with organic acids, amino acids, and established yeast/bacterial colonies.
+Named after the Spanish oenological word *mosto* (freshly pressed grape must), **Mosto Fermentation**—frequently spelled *Mossto* on export bags—submerges freshly depulped parchment or intact cherries inside concentrated leachate liquid captured from prior fermentation runs. Measured at `12–22° Brix`, this microbial starter broth delivers pre-established yeast/lactic flora, dissolved fruit fructose, and free organic acids straight onto the seed mass.
 
-## How Leachate Supercharges Sweetness
+## Osmotic Pressure & Concentrated Leachate Cycles
 
-- **Osmotic & Ester Exchange:** Because *mosto* is already teeming with active fermentative flora and dissolved fruit sugars, fermentation kicks off immediately with high osmotic pressure—infusing guava, concord grape, passionfruit nectar, and winey hibiscus sweetness deep into the seed matrix.
-- **Thermal & Hybrid Variants:** Advanced Colombian mills filter and chill *mosto* between cycles, or follow mosto submersion with hot-cold [Thermal Shock](/processing/thermal-shock/) baths before dehumidifier drying.
+Instead of waiting `8–12 hours` for native epiphyte bacteria to colonize wet parchment, *mosto* drives rapid acidification (`pH 5.6 → 3.9`) under mild osmotic pressure. Aromatic precursors diffuse deep into the cellular endosperm—yielding concord grape, pink guava, passionfruit juice, and hibiscus syrup intensity. Precision mills chill or filter *mosto* between tanks or pipe washed seed lots straight into hot-and-cold [Thermal Shock](/processing/thermal-shock/) baths prior to mechanical dehumidification.
 
-## Brewing Field Notes
+## Hyper-Solubility Restraint on the Filter Bar
 
-- **Brewer & Temp:** Brew on a fast-drawdown [V60](/brewing/v60/) or [Origami Dripper](/brewing/origami-dripper/) at `89–91 °C` (`1:16.5` ratio). Because mosto-processed beans are hyper-soluble, high temperatures quickly turn syrupy fruit into bitter spice.
-- **Grind Coarseness:** Start 2–3 clicks coarser than standard [Washed](/processing/washed/) coffees to keep drawdown crisp (`2:20–2:35`).
+Mosto-soaked green coffee fractures easily and dissolves rapidly during percolation. Run a coarse-medium grind (`2–3 clicks` coarser than dense [Washed](/processing/washed/) parchment) at `89–91 °C` (`1:16.5` ratio) on a fast-flowing [V60](/brewing/v60/) or [Origami Dripper](/brewing/origami-dripper/), targeting `2:20–2:35` total brew contact. If sweet tropical esters shift boozy or cloying, drop kettle heat to `88 °C` and verify soft [General Hardness](/science/general-hardness/) (`~50 ppm GH`).
 
-## Troubleshooting
+> **Roaster's Margin Note:** Recycled leachate sugars bake dark onto seed creases past `158 °C`; keep drum RPM slightly higher with steady `65%` airflow so thin outer layers clear drying uniformly before yellowing finishes.
 
-- **Cloying or medicinal finish:** Excessively thick mosto batches can over-ferment; lower brew temperature to `88 °C` and verify soft [General Hardness](/science/general-hardness/) (`~50 ppm GH`).
+**Primary Sources & Further Reading:** Cenicafé *Recirculación de Lixiviados y Mieles en Fermentación*; Pereira G.V.M. et al., *Controlled Microbial Must Inoculation in Specialty Wet Mills*; Cauca & Quindío Fermentation Logs.

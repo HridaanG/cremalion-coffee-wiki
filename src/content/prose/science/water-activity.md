@@ -1,20 +1,16 @@
-While green coffee buyers have long measured total **Moisture Content (`10–12%`)**, **Water Activity (`aw`)** is the far more decisive predictor of green coffee freshness, mold safety, and roasting behavior. Defined as the ratio of vapor pressure of water inside the coffee seed to pure water at the same temperature (`0.00` to `1.00`), `aw` measures **unbound, thermodynamically "free" water** available for chemical reactions and microbial growth—not water tightly locked inside cellular structures.
+While traditional export grading still relies on percentage **Moisture Content (`10–12%`)**, **Water Activity (`aw`)** predicts green coffee shelf life, fungal risk, and thermal roast response far more reliably. Defined thermodynamically as the vapor pressure ratio of water inside the bean relative to pure water at identical temperature (`aw = p / p₀`, ranging `0.00–1.00`), `aw` measures **unbound free water** free to fuel chemical degradation and microbial spoilage—excluding tightly hydrogen-bonded cellular moisture.
 
-## Why Two 11% Moisture Lots Age Differently
+## Free Water Mobility & Past-Crop Staling
 
-Two green lots can both test at `11.0%` moisture content yet behave completely differently in storage and the roaster:
+Two green parchment bags arriving both at `11.0%` moisture content frequently cup months apart in longevity:
 
-- **Low `aw` (`0.50–0.55`):** Water molecules are tightly bound to proteins and polysaccharides. Enzymatic browning, lipid oxidation, and respiration crawl at a glacial pace—preserving vibrant berry and floral precursors in [Geisha](/varietals/geisha/) or [Pink Bourbon](/varietals/pink-bourbon/) for 12+ months, especially in hermetic GrainPro/Ecotact bags.
-- **High `aw` (`>0.62`):** Excess free water fuels rapid **past-crop fading** (turning bright acidity into flat cardboard/woody notes within months) and—above `0.68–0.70 aw`—allows *Aspergillus* mold and ochratoxin-A contamination during ocean transit.
+- **Stable Preservation (`0.50–0.55 aw`):** Water remains tightly coordinated onto seed proteins and cell-wall polysaccharides. Lipid oxidation, enzymatic hydrolysis, and cell respiration stall neatly—preserving fruit and jasmine clarity across [Geisha](/varietals/geisha/) or [Pink Bourbon](/varietals/pink-bourbon/) past `12 months` inside triple-layer hermetic GrainPro/Ecotact liners.
+- **Rapid Staling & Mold Risk (`>0.62 aw`):** Excess unbound moisture accelerates past-crop papery fading within weeks; crossing `0.68–0.70 aw` permits wild *Aspergillus ochraceus* spore germination and ochratoxin-A toxin synthesis inside warm shipping containers.
 
-## Impact on Drying & Roasting Profiles
+## Steam Kinetics During Roast Drying
 
-Water activity directly governs how fast moisture escapes during the drying phase before the [Maillard Reaction](/science/maillard-reaction/):
+Free water dictates steam flashing before the [Maillard Reaction](/science/maillard-reaction/) onset (`~150 °C`): fast-dried patio [Natural Process](/processing/natural-process/) or humid [Wet-Hulled](/processing/wet-hulled/) lots carrying higher `aw` (`>0.60`) vent steam forcefully during early yellowing, risking seam scorching or stalled Rate of Rise unless exhaust ramps carefully. Conversely, ultra-low `aw` (`<0.48`) greens conduct early heat sluggishly—scorching dry hulls on hot cast iron unless given lower drum charge and gentle early soak. Always verify both moisture % and `aw` across [Honey Process](/processing/honey-process/) and [Anaerobic Fermentation](/processing/anaerobic-fermentation/) lots stored steady around `15–20 °C` and `50–60%` RH (`aw` shifts sharply upward with warehouse heat).
 
-- **High-`aw` Lots (e.g., rushed [Natural Process](/processing/natural-process/) or [Wet-Hulled](/processing/wet-hulled/)):** Release steam explosively early in the roast, risking tipping or stalling if drum heat isn't carefully modulated.
-- **Low-`aw` Lots (`<0.48`):** Conduct heat more slowly and risk scorching if charged too hot, yet often finish cleanly with lower bitterness when given a gentle initial soak.
+> **Roaster's Margin Note:** Measuring green `aw` immediately at port arrival spots uneven mechanical dehumidifier drying weeks before moisture meters flag anomalies—especially on high-Brix experimental naturals whose outer skins lock dry over damp centers.
 
-## Common Pitfalls & Troubleshooting
-
-- **Relying Only on Moisture Meters:** Traditional capacitance moisture meters miss high-`aw` pockets in unevenly dried [Honey Process](/processing/honey-process/) or [Anaerobic Fermentation](/processing/anaerobic-fermentation/) lots. Always pair moisture % with an `aw` meter on arrival.
-- **Temperature Fluctuations Skewing Readings:** Because `aw` rises with temperature, storing green coffee in warm, uninsulated warehouses drives free water activity up even inside sealed bags. Keep specialty green storage stable around `15–20 °C` and `50–60%` relative humidity.
+**Primary Sources & Further Reading:** Fontana A.J. / Decagon Devices *Water Activity Fundamentals in Green Coffee Storage*; Borém F.M. & Ribeiro F.C. (2013), *Storage Stability & Water Activity Thresholds*; SCA *Green Coffee Shelf-Life Guidelines*.

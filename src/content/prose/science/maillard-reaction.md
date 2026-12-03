@@ -1,21 +1,20 @@
-The **Maillard Reaction** is the chemical engine of coffee roasting. Named after French chemist Louis-Camille Maillard, it is a complex cascade of **non-enzymatic browning reactions** between **free amino acids** and **reducing sugars** inside the coffee seed. Beginning around **`140–150 °C`**—just as green beans turn pale yellow after moisture evaporation ("yellowing")—the Maillard phase builds the vast majority of coffee's color, viscosity, and roasted aroma compounds before [First Crack](/science/first-crack/) even arrives.
+Named after French physician and chemist Louis-Camille Maillard (`1912`), the **Maillard Reaction** drives flavor and color development inside every coffee roaster drum. Triggered once conductive and convective heat evaporates free seed moisture and lifts internal bean temperature into `140–150 °C` (`"yellowing"`), reducing sugars (`glucose`, `fructose`) react non-enzymatically with nucleophilic amine groups on free amino acids (`alanine`, `asparagine`, `glutamic acid`), branching into hundreds of aromatic intermediates well ahead of [First Crack](/science/first-crack/).
 
-## Chemistry Inside the Roasting Drum
+## Volatile & Polymer Products Inside the Drum
 
-Unlike pure sugar **caramelization** (which requires higher heat, `~170–200 °C`, and involves sugars reacting with themselves), the Maillard cascade starts much earlier and branches into hundreds of volatile and non-volatile compounds:
+Unlike high-heat pure sugar **caramelization** (`~170–205 °C`, sugar-on-sugar pyrolysis absent nitrogen), nitrogen-driven Maillard chemistry creates three critical roasted coffee fractions:
 
-- **Melanoidins:** Large, brown, nitrogen-containing polymers that give brewed coffee its dark color, creamy crema stability, and weighty **syrupy mouthfeel**.
-- **Pyrazines & Furans:** Volatile ring molecules responsible for nutty, toasted-almond, caramel, and milk-chocolate aromas.
-- **Strecker Aldehydes:** Crucial precursors that contribute malty, honeyed, and floral nuances when kept in check—or savory, bready notes if dragged too long.
+- **Melanoidins:** Large, nitrogenous brown macromolecules responsible for brew darkness, surfactant stabilization of [Espresso](/brewing/espresso/) crema, and silky, viscous mouthfeel.
+- **Pyrazines & Furans:** Volatile heterocyclic rings providing toasted almond, hazelnut, cocoa nib, and warm butterscotch aroma notes.
+- **Strecker Aldehydes:** Lower-molecular degradation aldehydes supplying sweet malty, bready, or lightly honeyed nuances—shifting quickly toward stale toast when held too long in mid-roast heat.
 
-## Roasting Profile Strategy & Cup Balance
+## Timing the Yellow-to-Crack Window (`150 → 196 °C`)
 
-Roasters measure the Maillard window as the time elapsed between **yellowing (`~150 °C`)** and **First Crack (`~196 °C`)**:
+Roasters tune flavor balance by adjusting minutes spent traversing the Maillard band:
 
-- **Short, Fast Maillard (`1:45–2:30`):** Preserves bright origin acidity, delicate citrus, and jasmine florals—classic for Nordic-roasted [Geisha](/varietals/geisha/) or washed [Kenyan SL28](/varietals/sl28/) measured high on the [Agtron Scale](/science/agtron-scale/).
-- **Extended, Gentle Maillard (`3:00–4:30`):** Builds heavier melanoidin body, chocolate depth, and rounded sweetness ideal for [Espresso](/brewing/espresso/) and classic [Bourbon](/varietals/bourbon/) lots—without needing to roast dark past First Crack.
+- **Brisk Maillard (`1:45–2:30`):** Preserves bright malic/citric precursors and delicate terpene clarity for Nordic-style [Geisha](/varietals/geisha/) and Kenyan [SL28](/varietals/sl28/) measured high on the [Agtron Scale](/science/agtron-scale/).
+- **Steady Extended Maillard (`3:00–4:30`):** Accumulates heavier melanoidin viscosity and toasted nut sweetness for [Bourbon](/varietals/bourbon/) espresso without roasting into carbon bitterness. Allowing `RoR` to collapse near `0 °C/min` in mid-Maillard `"bakes"` acidity into cardboard flatness; racing past in under `90 s` scorches hulls raw around pea-vegetal cores.
 
-## Common Pitfalls & Troubleshooting
+> **Roaster's Margin Note:** High-sugar honey or [Koji](/processing/koji-fermentation/) lots carry abundant free reducing sugars and reactive amino pools, accelerating browning at `~135 °C` (`10–15 °C` earlier than clean washed greens); anticipate yellowing well ahead of schedule.
 
-- **Baked, Flat, Cardboard Flavors:** Stalling the Rate of Rise (`RoR`) near `0 °C/min` during the Maillard phase stretches browning too long at stagnant heat, degrading delicate organic acids and leaving the cup tasting flat, papery, and hollow.
-- **Under-Developed / Grassy ("Vegetal") Cup:** Racing through Maillard in under `90 seconds` with excessive drum heat leaves bean interiors under-cooked while scorching the exterior—producing peanutty, raw-pea, and astringent flavors in the cup.
+**Primary Sources & Further Reading:** Poisson L. et al. *Thermal Generation of Coffee Aroma (Nestlé Research Center)*; Belitz H.D., Grosch W., Schieberle P., *Food Chemistry — Maillard Reaction Mechanisms*; Rao S. *Modulating the Maillard Phase*.

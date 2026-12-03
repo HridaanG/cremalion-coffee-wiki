@@ -1,5 +1,6 @@
 ---
 import backlinksMap from '../data/backlinks.json';
+import catalogMap from '../data/catalog.json';
 import { CATEGORY_META, type WikiCategory } from '../lib/coffeeMeta';
 import { withBase } from '../lib/url';
 
@@ -8,6 +9,7 @@ interface BacklinkEntry {
 	url: string;
 	title: string;
 	category: string | null;
+	catalog_code?: string;
 }
 
 const { entry, id } = Astro.locals.starlightRoute;
@@ -20,6 +22,8 @@ const isWikiDoc =
 
 const backlinks: BacklinkEntry[] =
 	(backlinksMap as Record<string, BacklinkEntry[]>)[normalizedSlug] || [];
+const catalogLookup = catalogMap as Record<string, string>;
+const currentCode = catalogLookup[normalizedSlug] || 'RECORD';
 
 const currentData = entry.data;
 const specsLines = currentData.specs
@@ -37,27 +41,27 @@ specs:
 ${specsLines}
 ---
 
-## Proposed Field Note Update
+## Proposed Field Note Revision
 Describe your suggested brew spec, varietal history, or sensory correction here.
 `;
 
 const mailtoHref = `mailto:compendium@cremalion.coffee?subject=${encodeURIComponent(
-	`[Coffee Compendium Edit] ${currentData.title} (${normalizedSlug})`
+	`[Coffee Compendium Revision] ${currentCode} ${currentData.title} (${normalizedSlug})`
 )}&body=${encodeURIComponent(yamlSuggestionTemplate)}`;
 ---
 
 {isWikiDoc && (
-	<section class="backlinks-box" aria-label="Referenced By Backlinks">
+	<section class="backlinks-box" aria-label="Cross-Referenced in Archive">
 		<div class="backlinks-box__head">
 			<h2 class="backlinks-box__title">
-				REFERENCED BY (BACKLINKS) [{backlinks.length}]
+				CROSS-REFERENCED IN ARCHIVE // [{backlinks.length} SPECIMENS]
 			</h2>
 			<button
 				type="button"
 				class="pixel-btn pixel-btn--secondary pixel-btn--sm"
 				data-open-edit-modal
 			>
-				✎ SUGGEST AN EDIT
+				PROPOSE LEDGER REVISION
 			</button>
 		</div>
 
@@ -68,15 +72,15 @@ const mailtoHref = `mailto:compendium@cremalion.coffee?subject=${encodeURICompon
 						item.category && CATEGORY_META[item.category as WikiCategory]
 							? CATEGORY_META[item.category as WikiCategory].shortLabel
 							: 'ENTRY';
+					const code = item.catalog_code || catalogLookup[item.slug] || 'REF';
 					return (
 						<li class="backlinks-item">
 							<a href={withBase(item.url)}>
-								<span>{item.title}</span>
-								<span
-									style="font-family: var(--cr-font-retro); font-size: 1rem; color: var(--cr-ink-muted); white-space: nowrap;"
-								>
-									{catLabel}
+								<span class="backlinks-item__left">
+									<span class="backlinks-code">[{code}]</span>
+									<span>{item.title}</span>
 								</span>
+								<span class="backlinks-cat">{catLabel}</span>
 							</a>
 						</li>
 					);
@@ -84,43 +88,44 @@ const mailtoHref = `mailto:compendium@cremalion.coffee?subject=${encodeURICompon
 			</ul>
 		) : (
 			<p class="backlinks-empty">
-				No other compendium entries reference this article yet. Link to{' '}
-				<code>/{normalizedSlug}/</code> in another entry to expand the index.
+				No other archive entries cite <code>[{currentCode}]</code> yet. Reference{' '}
+				<code>/{normalizedSlug}/</code> in another entry to expand the cross-index.
 			</p>
 		)}
 
 		<dialog class="pixel-dialog" id="cr-edit-dialog" aria-labelledby="cr-edit-dialog-title">
 			<div class="pixel-dialog__head">
-				<strong id="cr-edit-dialog-title" style="font-family: var(--cr-font-display); font-size: 0.85rem;">
-					SUGGEST AN EDIT // {currentData.title.toUpperCase()}
+				<strong
+					id="cr-edit-dialog-title"
+					style="font-family: var(--cr-font-mono); font-size: 0.78rem; letter-spacing: 0.04em;"
+				>
+					REVISION SLIP // [{currentCode}] {currentData.title.toUpperCase()}
 				</strong>
 				<button
 					type="button"
 					class="pixel-btn pixel-btn--secondary pixel-btn--sm"
 					data-close-edit-modal
 				>
-					✕ CLOSE
+					CLOSE
 				</button>
 			</div>
 			<div class="pixel-dialog__body">
-				<p style="margin: 0; font-size: 0.9rem;">
-					Edit the pre-filled specification template below, then copy it or launch your email
-					client with the draft attached.
+				<p style="margin: 0; font-size: 0.88rem;">
+					Revise the specification slip below, then copy it or dispatch via email.
 				</p>
-				<label for="cr-edit-yaml" style="font-family: var(--cr-font-display); font-size: 0.72rem;">
-					YAML FRONTMATTER + FIELD NOTE DRAFT
+				<label
+					for="cr-edit-yaml"
+					style="font-family: var(--cr-font-mono); font-size: 0.7rem; font-weight: 700;"
+				>
+					SPECIFICATION &amp; FIELD NOTE DRAFT
 				</label>
-				<textarea
-					id="cr-edit-yaml"
-					class="pixel-textarea"
-					rows={12}
-				>{yamlSuggestionTemplate}</textarea>
-				<div style="display: flex; flex-wrap: wrap; gap: 0.65rem; justify-content: flex-end;">
+				<textarea id="cr-edit-yaml" class="pixel-textarea" rows={12}>{yamlSuggestionTemplate}</textarea>
+				<div style="display: flex; flex-wrap: wrap; gap: 0.6rem; justify-content: flex-end;">
 					<button type="button" class="pixel-btn pixel-btn--secondary" id="cr-copy-edit-btn">
-						COPY YAML DRAFT
+						COPY REVISION SLIP
 					</button>
 					<a href={mailtoHref} id="cr-mailto-edit-link" class="pixel-btn">
-						OPEN EMAIL DRAFT ✉
+						DISPATCH EMAIL DRAFT →
 					</a>
 				</div>
 			</div>
@@ -159,13 +164,12 @@ const mailtoHref = `mailto:compendium@cremalion.coffee?subject=${encodeURICompon
 		copyBtn.addEventListener('click', async () => {
 			try {
 				await navigator.clipboard.writeText(textarea.value);
-				const prev = copyBtn.textContent;
-				copyBtn.textContent = '✓ COPIED!';
-				setTimeout(() => {
-					copyBtn.textContent = prev || 'COPY YAML DRAFT';
+				copyBtn.textContent = 'COPIED SLIP';
+				window.setTimeout(() => {
+					copyBtn.textContent = 'COPY REVISION SLIP';
 				}, 1800);
 			} catch {
-				textarea.select();
+				// Ignore clipboard denial
 			}
 		});
 	}

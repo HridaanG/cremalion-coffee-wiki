@@ -1,15 +1,14 @@
-Developed in Brazil in 1949 by the Instituto Agronômico de Campinas (IAC) and released commercially in 1968, **Catuaí** (from the Guaraní word for *"very good"*) crosses vigorous Mundo Novo with compact [Caturra](/varietals/caturra/). Because its cherries cling tenaciously to branches even in fierce highland winds, Catuaí became a staple across Costa Rica's Tarrazú and Honduras's high mountain ridges.
+Crossed in 1949 by the Instituto Agronômico de Campinas (IAC) in São Paulo, Brazil, and released commercially in 1968, **Catuaí** pairs productive tall Mundo Novo with compact [Caturra](/varietals/caturra/). Both *Catuaí Vermelho* (Red) and *Catuaí Amarelo* (Yellow) hold ripe fruit firmly on short lateral branches, preventing premature cherry drop during dry-season winds on Costa Rican and Honduran mountain ridges (`1,200–1,750 masl`).
 
-## Red vs. Yellow Catuaí
+## Agronomic Retention & Color Divergence
 
-- **Red Catuaí:** Tends toward classic toasted hazelnut, dark caramel, and round plum sweetness—an anchor for medium-light espresso and [Moka Pot](/brewing/moka-pot/) blends.
-- **Yellow Catuaí:** Often displays brighter tangerine and apricot top notes, especially when finished as a [Honey Process](/processing/honey-process/) or [Pulped Natural](/processing/pulped-natural/) lot.
+- **Red Catuaí:** Higher anthocyanin cherry skin; leans toward toasted hazelnut, milk chocolate, and plum when prepared as [Pulped Natural](/processing/pulped-natural/) or washed Brazilian/Central American lots.
+- **Yellow Catuaí:** Recessive yellow pericarp; shifts cleanly toward tangerine peel, white peach, and cane sugar in high-elevation Tarrazú [Honey Process](/processing/honey-process/) beds (`14–22 days` drying).
 
-## Brewing Field Notes
+## Espresso Blends & Flat-Bottom Filter Stability
 
-- **Espresso Dial-In:** Pull `18g` in to `38g` out (`1:2.1`) in `27–30 seconds` at `93 °C` for sweet chocolate-orange crema.
-- **Daily Pour-Over ([Kalita Wave](/brewing/kalita-wave/)):** `15g : 240g` at `92–93 °C`. Flat-bottom geometry accentuates Catuaí's nutty sweetness and balanced body.
+Catuaí lacks high terpene volatility (`linalool` concentrations far below [Geisha](/varietals/geisha/)), rewarding extractions built for sweetness and tactile weight rather than fragile florals. Pull espresso at `18g` dose to `38g` yield (`1:2.1`) in `27–30 s` at `93 °C` (`9 bar`) for dense caramel-citrus crema, or run `[Moka Pot](/brewing/moka-pot/)` stovetop brews for nutty cocoa clarity. For filter, brew `15g : 240g` at `92–93 °C` on a flat-bottom [Kalita Wave](/brewing/kalita-wave/), keeping [General Hardness](/science/general-hardness/) moderate (`50–70 ppm GH`) so roasted-nut sweetness does not turn chalky.
 
-## Troubleshooting
+> **Roaster's Margin Note:** Honduras and Brazil Catuaí tend to hit first crack cleanly around `197 °C`, but pushing past `Agtron 48–50` flattens citrus top notes into dry carbon bitterness; pull filter roasts `60–75 s` post-crack.
 
-- **Flat, nutty monotony:** Catuaí lacks the explosive floral terpenes of [Geisha](/varietals/geisha/); avoid over-roasting past `Full City` or brewing with overly hard water, which mutes its gentle citrus acidity into plain roastiness.
+**Primary Sources & Further Reading:** Carvalho A. & Fazuoli L.C. (1993), *Instituto Agronômico de Campinas (IAC) Cultivar Registry*; World Coffee Research *Catuaí Genetic History & Yield Trials*.

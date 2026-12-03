@@ -1,15 +1,13 @@
-Discovered on Île Bourbon (Réunion Island) in the early 1800s as a spontaneous recessive mutation of [Bourbon](/varietals/bourbon/), **Laurina**—traditionally called *Bourbon Pointu* for its tapered, Christmas-tree canopy and pointed seeds—carries roughly half the caffeine (`~0.6%`) of standard [Arabica](/varietals/arabica/). Nearly extinct after leaf rust devastated Réunion, Laurina was revived in the 2000s by specialty researchers in Réunion, Brazil (Daterra), and Colombia.
+Discovered in the early 1800s on Île Bourbon (Réunion) as a spontaneous recessive dwarf mutation (*lr/lr*) of [Bourbon](/varietals/bourbon/), **Laurina** (*Bourbon Pointu*) grows as a compact, conical tree yielding tapered, pointed seeds carrying `~0.55–0.65%` caffeine—roughly half standard [Arabica](/varietals/arabica/). Nearly wiped out by 19th-century leaf rust and cyclone damage, surviving accessions were propagated back into specialty production in the 2000s across Réunion, Daterra (Brazil), and Huila (Colombia).
 
-## Chemistry of Low Caffeine & High Sweetness
+## Low-Purine Metabolism & Rapid Sugar Browning
 
-- **Reduced Alkaloid Bitterness:** Caffeine itself contributes noticeable bitterness; like wild [Eugenioides](/varietals/eugenioides/), Laurina's naturally suppressed purine alkaloid synthesis yields an extraordinarily clean, tea-like finish with virtually zero astringency.
-- **Delicate Roasting Curve:** Laurina seeds contain elevated free sugars and lower moisture resistance, causing rapid [Maillard Reaction](/science/maillard-reaction/) browning. Roasters use low charge temps (`~170–180 °C`) and gentle heat through [First Crack](/science/first-crack/) to preserve poached-pear aromatics.
+Caffeine suppression alongside slightly lower chlorogenic acid concentration shifts cup perception toward mild poached pear, chamomile blossom, and yellow plum without dry alkaloid finish—putting Laurina alongside [Eugenioides](/varietals/eugenioides/) for low bitterness. Botanically, pointed *Bourbon Pointu* seeds pack higher free reducing sugars relative to structural cellulose, which drives aggressive [Maillard Reaction](/science/maillard-reaction/) browning well before [First Crack](/science/first-crack/). Roasters hold charge temperatures lower (`~170–178 °C`), ramp airflow smoothly, and finish fast past crack so reducing sugars do not caramelize into burnt toffee.
 
-## Brewing Field Notes
+## Concentrating Delicate Body at the Brewer
 
-- **Filter Recipe ([V60](/brewing/v60/) / [April Brewer](/brewing/april-brewer/)):** Tighten ratio slightly to `1:15` (`15g : 225g`) at `91–93 °C` so delicate white-peach sweetness carries enough body.
-- **Water Chemistry:** Use low [General Hardness](/science/general-hardness/) (`45–55 ppm GH`) and gentle `20–25 ppm KH` buffer so florals aren't flattened.
+At `1:17` standard filter ratios, low-caffeine Laurina frequently thins into papery sweetness. Tighten brew strength to `1:15` (`15g : 225g`) at `91–93 °C` inside a flat-bed [April Brewer](/brewing/april-brewer/) or conical [V60](/brewing/v60/), dropping grind setting ~2 steps finer than washed Bourbon. Pair with soft [General Hardness](/science/general-hardness/) (`45–55 ppm GH`) and low alkalinity (`20–25 ppm KH`) to keep stone-fruit sweetness crisp.
 
-## Troubleshooting
+> **Roaster's Margin Note:** Laurina yellows noticeably earlier (`~3:15–3:45` in small drum roasters) than rounded Bourbon seeds of identical moisture; measure RoR steadily and drop immediately if tipping starts at the sharp seed tips.
 
-- **Watery or papery cup:** Standard `1:17` ratios over-dilute low-caffeine cultivars; tighten to `1:15` and grind 2 clicks finer.
+**Primary Sources & Further Reading:** CIRAD & Conseil Régional de la Réunion *Bourbon Pointu Botanical Revival Archive*; Mazzafera P. & Silvarolla M.B. (2010), *Journal of Experimental Botany* — Caffeine Biosynthesis Mutants in *Coffea*.

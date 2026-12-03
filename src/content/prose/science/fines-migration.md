@@ -1,15 +1,16 @@
-Every coffee grinder—no matter how expensive—produces a **bimodal particle distribution**: a main peak of target grind chunks alongside a tail of microscopic dust (`<100 µm`) called **fines**. Because roasted coffee beans are brittle cellular matrices, shattering them with steel burrs inevitably creates fine cell-wall fragments. **Fines migration** occurs when brewing water suspends those tiny particles and washes them downward, lodging them tightly into the pores of your paper filter and sealing off flow.
+Every coffee mill—from ceramic hand cones to `98 mm` flat steel competition burrs—produces a **bimodal particle size distribution**: a main population clustered around target grind thickness plus a trailing tail of brittle cell-wall fragments under `100 µm` known as **fines**. **Fines migration** happens when turbulent percolation flow suspends those microscopic particles and transports them downward, lodging dust tightly into filter paper pores until drawdown slows or stops altogether.
 
-## Why Fines Migrate & Stall Drawdown
+## Why Highland Landraces Fracture Into More Fines
 
-High-altitude, dense coffees—especially Ethiopian landraces like [Wush Wush](/varietals/wush-wush/), [Yirgacheffe](/origins/yirgacheffe/), or Swiss Water decafs—shatter into dramatically more fines than softer, lower-elevation [Catuai](/varietals/catuai/). During percolation:
+Dense high-elevation lots—including Ethiopian [Wush Wush](/varietals/wush-wush/), [Yirgacheffe](/origins/yirgacheffe/) landraces, and Swiss Water decaffeinated greens—shatter along rigid lignocellulose micro-fractures far more than softer sub-`1,200 masl` [Catuai](/varietals/catuai/). Heavy kettle pours (`>8 g/s`), fast spoon stirring, or forceful swirling kick fines into suspension; as gravity pulls water downward into the pointed apex of a [V60](/brewing/v60/) or [Chemex](/brewing/chemex/), migrating dust seals off paper fibers, extending `2:30` drawdowns past `4:30` with dry, woody bitterness.
 
-1. **Turbulent Pouring Suspends Fines:** Heavy kettle streams (`>8 g/s`), vigorous circular stirring, or repeated aggressive Rao spins lift fines into suspension throughout the slurry.
-2. **Downward Packing:** As water drains through the bottom of a narrow cone like a [V60](/brewing/v60/) or [Chemex](/brewing/chemex/), those suspended fines pack into a dense, impermeable mud cake right at the filter tip, stretching a `2:30` brew past `4:30+` and causing bitter, woody over-extraction.
+## Mechanical & Pouring Mitigation Techniques
 
-## Practical Mitigation Strategies
+- **Low-Turbulence Delivery:** Lower pouring height and pace (`4–5 g/s`), swapping aggressive stirring for a brief horizontal swirl post-bloom—or adopt center-core [Osmatic Flow](/brewing/osmatic-flow/) and flat [April Brewer](/brewing/april-brewer/) pouring.
+- **High-Permeability Filter Media:** Replace tight bleached crepe sheets with fast-draining Abaca or Sibarist porous fiber papers.
+- **Flat-Floor or Immersion Settling:** Wide flat bottoms spread dust across broad paper cross-sections; closed-valve [Clever Dripper](/brewing/clever-dripper/) steep-and-release routines let coarse grist settle atop paper *before* drainage begins, forming an effective natural pre-filter bed.
+- **Slow-Feeding & Lower Burr Speed:** Single-drop bean feeding and reduced [Rotational Speed (RPM)](/science/rotational-speed-rpm/) limit particle-on-particle regrinding inside the burr chamber.
 
-- **Reduce Agitation:** Pour gently (`4–5 g/s`) from a low spout height, and replace aggressive spoon stirring with a single gentle two-second swirl after the bloom. Techniques like [Osmatic Flow](/brewing/osmatic-flow/) and the [April Brewer](/brewing/april-brewer/) minimize vertical fines transport.
-- **Upgrade Filter Porosity:** Swap thick bleached crepe paper for fast-flowing **Abaca fiber** filters or high-permeability **Sibarist Fast** papers that resist pore blinding.
-- **Switch to Flat-Bottom or Immersion:** Flat-bottom brewers spread fines evenly across a wide horizontal floor instead of funneling them into a single pointed cone tip. Better yet, full-immersion brewers like the [Clever Dripper](/brewing/clever-dripper/) let larger grounds settle onto the paper first, forming a natural pre-filter bed before the valve opens.
-- **Slow-Feed Your Grinder:** Dropping beans slowly into running burrs (or adjusting [Rotational Speed (RPM)](/science/rotational-speed-rpm/)) prevents bean-on-bean regrinding and cuts fines production noticeably.
+> **Roaster's Margin Note:** Under-developed light roasts (`<10%` DTR or sharp surface-to-core [Agtron](/science/agtron-scale/) spread) stay glassy and brittle, double-spiking sub-`100 µm` fines on standard conical burrs compared to evenly conditioned filter profiles.
+
+**Primary Sources & Further Reading:** Uman E. et al. (2016), *Scientific Reports — The Effect of Bean Origin & Temperature on Grinding Roasted Coffee*; Gagné J. *Particle Migration & Filter Pore Blinding Experiments*; Kruve Sieve *Particle Size Analysis Trials*.

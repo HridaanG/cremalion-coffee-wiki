@@ -1,14 +1,17 @@
 ---
 import { getCollection } from 'astro:content';
+import catalogMap from '../data/catalog.json';
 import PixelSprite from './PixelSprite.astro';
 import { withBase } from '../lib/url';
-import { CATEGORY_META, type WikiCategory } from '../lib/coffeeMeta';
+import { CATEGORY_CODES, CATEGORY_META, type WikiCategory } from '../lib/coffeeMeta';
 
 const allDocs = await getCollection('docs');
 const articles = allDocs.filter((doc) => {
 	const slug = doc.id.replace(/\/index$/, '');
 	return slug !== 'index' && slug !== 'play' && slug !== '404';
 });
+
+const catalogLookup = catalogMap as Record<string, string>;
 
 const categoryGroups: {
 	id: WikiCategory;
@@ -18,37 +21,37 @@ const categoryGroups: {
 	{
 		id: 'varietals',
 		heading: 'Varietals',
-		blurb: 'Botanical species, Ethiopian landraces, and heritage cultivars.',
+		blurb: 'Botanical species, landraces, and heritage cultivars.',
 	},
 	{
 		id: 'processing',
 		heading: 'Processing',
-		blurb: 'Post-harvest fermentation, mucilage drying, and enzymatic methods.',
+		blurb: 'Fermentation protocols, mucilage control, and drying curves.',
 	},
 	{
 		id: 'brewing',
 		heading: 'Brewing & Extraction',
-		blurb: 'Immersion pots, conical drippers, and zero-bypass percolation geometry.',
+		blurb: 'Bed geometry, filter resistance, and percolation mechanics.',
 	},
 	{
 		id: 'science',
 		heading: 'Water & Science',
-		blurb: 'Mineral hardness, bicarbonate alkalinity, and extraction chemistry.',
+		blurb: 'Mineral hardness, alkalinity buffering, and roast metrology.',
 	},
 	{
 		id: 'origins',
 		heading: 'Origins & Terroir',
-		blurb: 'High-elevation growing regions, microclimates, and heritage washing stations.',
+		blurb: 'High-elevation growing zones, soils, and wet-mill traditions.',
 	},
 	{
 		id: 'roasters',
 		heading: 'Roasters',
-		blurb: 'Independent micro-roasteries and featured technical profiles.',
+		blurb: 'Independent production roasteries and convection profiles.',
 	},
 	{
 		id: 'notes',
 		heading: 'Tasting Notes',
-		blurb: 'Sensory descriptors, aroma chemistry compounds, and cupping families.',
+		blurb: 'Sensory lexicon, volatile flavor chemistry, and cupping families.',
 	},
 ];
 
@@ -63,177 +66,293 @@ const byCategory = Object.fromEntries(
 
 const featured =
 	articles.find((a) => a.id.replace(/\/index$/, '') === 'varietals/eugenioides') || articles[0];
-const featuredUrl = featured ? withBase(`/${featured.id.replace(/\/index$/, '')}/`) : withBase('/');
+const featuredSlug = featured ? featured.id.replace(/\/index$/, '') : '';
+const featuredUrl = featured ? withBase(`/${featuredSlug}/`) : withBase('/');
+const featuredCode = catalogLookup[featuredSlug] || 'VAR-00';
+
+const recentSlugs = [
+	'origins/nyeri',
+	'roasters/sey-coffee',
+	'brewing/soup-shot',
+	'science/rotational-speed-rpm',
+	'varietals/stenophylla',
+	'processing/cryo-maceration',
+	'origins/boquete',
+	'roasters/tim-wendelboe',
+];
+const recentEntries = recentSlugs
+	.map((slug) => articles.find((a) => a.id.replace(/\/index$/, '') === slug))
+	.filter((a): a is (typeof articles)[number] => Boolean(a));
+
+const editorNotes = [
+	{
+		ref: 'NOTE 01 // WATER CHEMISTRY',
+		title: 'Blame Carbonate Buffer Before the Grinder',
+		body: 'A muddy V60 cupping flat at 1.38% TDS is rarely bad green coffee. Above 65 ppm KH alkalinity, bicarbonate ions strip citric and malic sparkle into flat chalk.',
+		link: '/science/water-alkalinity/',
+		linkLabel: 'Inspect KH Buffer Chart →',
+	},
+	{
+		ref: 'NOTE 02 // RESTING PROTOCOL',
+		title: 'High-Agtron Convection Roasts Need Time',
+		body: 'Dropping coffee cleanly 55 seconds into First Crack leaves rigid cell walls packed with trapped CO2. Cup washed light lots at day 18–24 rather than day 3.',
+		link: '/science/first-crack/',
+		linkLabel: 'Inspect 1C Structural Notes →',
+	},
+	{
+		ref: 'NOTE 03 // PERCOLATION MATH',
+		title: 'Conical Bypass vs. Flat-Bed Columns',
+		body: 'Standard 60° ribbed cones shed 15–25% of pour water sideways through exposed upper paper. Zero-bypass brewers run tighter 1:18 ratios without channeling.',
+		link: '/science/bypass-brewing/',
+		linkLabel: 'Inspect Bypass Mechanics →',
+	},
+];
 
 const suggestEntryMailto = `mailto:compendium@cremalion.coffee?subject=${encodeURIComponent(
-	'[Coffee Compendium] New Wiki Entry Suggestion'
+	'[Coffee Compendium] Field Specimen Submission'
 )}&body=${encodeURIComponent(
-	`Title:\nCategory (varietals | processing | brewing | science | origins | roasters | notes):\nAliases:\nKey Specs (Origin / Altitude / Process / Ratio):\nField Notes & References:\n`
+	`Title:\nCategory (varietals | processing | brewing | science | origins | roasters | notes):\nAliases:\nKey Specs (Origin / Altitude / Micron / Ratio / Temp):\nEmpirical Measurements & Primary Sources:\n`
 )}`;
 ---
 
-<div class="encyc-wrap not-content">
-	<!-- Encyclopedia Welcome Masthead with Atmospheric Pixel-Art Backdrop -->
-	<section class="encyc-masthead" aria-label="Encyclopedia Welcome">
-		<img
-			src={withBase('/art/wiki-banner.png')}
-			alt=""
-			aria-hidden="true"
-			class="encyc-masthead__bg"
-		/>
-		<div class="encyc-masthead__scrim" aria-hidden="true"></div>
-		<div class="encyc-masthead__inner">
-			<div class="encyc-masthead__top">
-				<span class="encyc-tag">SPECIALTY COFFEE COMPENDIUM // REFERENCE INDEX</span>
-				<span class="encyc-counts">
-					<strong>{articles.length}</strong> ARTICLES · <strong>{categoryGroups.length}</strong>{' '}
-					CATEGORIES
-				</span>
-			</div>
-
-			<h1 class="encyc-title">Welcome to the Specialty Coffee Compendium</h1>
-			<p class="encyc-lead">
-				An open, practical field encyclopedia covering botanical coffee varietals, post-harvest
-				fermentation chemistry, manual brewing geometry, water mineralization, and independent
-				roastery craft. Every entry cross-links into a verified reference graph.
-			</p>
-
-			<div class="encyc-actions">
-				<button type="button" class="pixel-btn" id="cr-home-search-trigger">
-					⌕ SEARCH COMPENDIUM [CTRL+K]
-				</button>
-				<a href={withBase('/varietals/arabica/')} class="pixel-btn pixel-btn--secondary">
-					START AT COFFEA ARABICA →
-				</a>
-			</div>
-		</div>
-	</section>
-
-	<!-- Featured Article Spotlight -->
-	{featured && (
-		<section class="encyc-featured" aria-label="Featured Article">
-			<div class="encyc-section-bar">
-				<span>★ FEATURED ARTICLE</span>
-				<span>{(featured.data.category || 'varietals').toUpperCase()}</span>
-			</div>
-			<div class="encyc-featured__body">
-				<div class="encyc-featured__icon">
-					<PixelSprite
-						category={(featured.data.category as WikiCategory) || 'varietals'}
-						size={52}
-						label="Featured article icon"
-					/>
-				</div>
-				<div class="encyc-featured__copy">
-					<h2 style="margin: 0 0 0.35rem;">
-						<a href={featuredUrl}>{featured.data.title}</a>
-					</h2>
-					<p style="margin: 0 0 0.75rem;">
-						{featured.data.description} — One of the two diploid wild ancestors of{' '}
-						<em>Coffea arabica</em>, prized in specialty cupping rooms for low caffeine content,
-						tiny cherries, and unmistakable marshmallow-like natural sweetness.
-					</p>
-					{featured.data.specs && (
-						<div class="encyc-featured__specs">
-							{Object.entries(featured.data.specs)
-								.slice(0, 4)
-								.map(([k, v]) => (
-									<span class="encyc-spec-pill">
-										<strong>{k}:</strong> {v}
-									</span>
-								))}
-						</div>
-					)}
-					<div style="margin-top: 0.85rem;">
-						<a href={featuredUrl} class="pixel-btn pixel-btn--teal pixel-btn--sm">
-							READ FULL ARTICLE →
-						</a>
-					</div>
-				</div>
-			</div>
-		</section>
-	)}
-
-	<!-- 2-Column Browse by Category Directory -->
-	<section aria-label="Browse by Category">
-		<div class="encyc-dir-header">
-			<h2 style="margin: 0;">Browse by Category</h2>
-			<span style="font-family: var(--cr-font-retro); font-size: 1.2rem; color: var(--cr-ink-muted);">
-				A–Z INDEXED FIELD ENTRIES
+<div class="ledger-wrap not-content">
+	<!-- Editorial Index Masthead (Broadsheet Header + Asymmetric Pixel Art Plate) -->
+	<header class="ledger-masthead" aria-label="Compendium Issue Header">
+		<div class="ledger-masthead__rulebar">
+			<span>ARCHIVE LOG // ISSUE NO. 01 · VOL. IV</span>
+			<span>
+				<strong>{articles.length}</strong> CATALOGED SPECIMENS ·{' '}
+				<strong>{categoryGroups.length}</strong> TAXONOMIES
 			</span>
 		</div>
 
-		<div class="encyc-dir-grid">
-			{categoryGroups.map((group) => {
-				const list = byCategory[group.id] || [];
-				const meta = CATEGORY_META[group.id];
-				return (
-					<article class="encyc-cat-panel">
-						<header class="encyc-cat-panel__head">
-							<img
-								src={withBase(meta.bannerImage)}
-								alt=""
-								aria-hidden="true"
-								class="encyc-cat-panel__bg"
-								loading="lazy"
-								decoding="async"
-							/>
-							<div class="encyc-cat-panel__scrim" aria-hidden="true"></div>
-							<div class="encyc-cat-panel__inner">
-								<div style="display: flex; align-items: center; gap: 0.65rem;">
-									<PixelSprite category={group.id} size={32} label={`${group.heading} icon`} />
-									<div>
-										<h3 style="margin: 0; font-size: 0.98rem;">{group.heading}</h3>
-										<span class="encyc-cat-panel__sub">{group.blurb}</span>
+		<div class="ledger-masthead__split">
+			<div class="ledger-masthead__copy">
+				<h1 class="ledger-masthead__title">The Specialty Coffee Field Compendium</h1>
+				<p class="ledger-masthead__deck">
+					Technical botanical dossiers, post-harvest fermentation tolerances, extraction physics,
+					and water-mineral benchmarks compiled as an open, cross-referenced roastery ledger.
+				</p>
+				<div class="ledger-masthead__actions">
+					<button type="button" class="pixel-btn" id="cr-home-search-trigger">
+						SEARCH ARCHIVE [CTRL+K]
+					</button>
+					<a href={withBase('/varietals/arabica/')} class="pixel-btn pixel-btn--secondary">
+						BROWSE VAR-01: ARABICA →
+					</a>
+					<a href={withBase('/play/')} class="pixel-btn pixel-btn--teal">
+						OPEN CREMALION BENCH →
+					</a>
+				</div>
+			</div>
+
+			<figure class="ledger-masthead__plate" aria-hidden="true">
+				<img
+					src={withBase('/art/wiki-banner.png')}
+					alt=""
+					class="ledger-masthead__plate-img"
+					loading="eager"
+					decoding="async"
+				/>
+				<figcaption class="ledger-masthead__plate-cap">FIG. 00 // BENCHTOP BREW STATION</figcaption>
+			</figure>
+		</div>
+	</header>
+
+	<!-- Asymmetric 2-Column Broadsheet Layout (Left 65% Main Catalog | Right 35% Marginalia) -->
+	<div class="broadsheet-grid">
+		<!-- LEFT MAIN COLUMN (65%): Cupping Ledger & Featured Specimen + Master Index Table -->
+		<div class="broadsheet-main">
+			{featured && (
+				<section class="specimen-spotlight" aria-label="Cupping Ledger and Featured Specimen">
+					<div class="section-ledger-bar">
+						<span>CUPPING LEDGER &amp; FEATURED SPECIMEN</span>
+						<span>FILE [{featuredCode}]</span>
+					</div>
+
+					<div class="specimen-spotlight__body">
+						<div class="specimen-spotlight__header">
+							<div class="specimen-spotlight__title-group">
+								<PixelSprite
+									category={(featured.data.category as WikiCategory) || 'varietals'}
+									size={40}
+									label="Featured specimen icon"
+								/>
+								<div>
+									<div class="specimen-spotlight__kicker">
+										DIPLOID ANCESTOR STUDY · {(featured.data.category || 'varietals').toUpperCase()}
 									</div>
+									<h2 class="specimen-spotlight__title">
+										<a href={featuredUrl}>{featured.data.title}</a>
+									</h2>
 								</div>
-								<span class="encyc-count-pill">{list.length}</span>
 							</div>
-						</header>
+							<a href={featuredUrl} class="pixel-btn pixel-btn--secondary pixel-btn--sm">
+								OPEN DOSSIER →
+							</a>
+						</div>
 
-						<ul class="encyc-article-list">
+						<p class="specimen-spotlight__excerpt">
+							{featured.data.description} — One of the two wild 22-chromosome diploid progenitors of{' '}
+							<em>Coffea arabica</em>, yielding roughly 0.4% dry-weight caffeine alongside dense
+							sucrose sweetness and mild acidity.
+						</p>
+
+						{featured.data.specs && (
+							<div class="specimen-spotlight__table">
+								{Object.entries(featured.data.specs)
+									.slice(0, 6)
+									.map(([k, v]) => (
+										<div class="specimen-spotlight__cell">
+											<span class="specimen-spotlight__key">{k}</span>
+											<span class="specimen-spotlight__val">{v}</span>
+										</div>
+									))}
+							</div>
+						)}
+					</div>
+				</section>
+			)}
+
+			<!-- Compact High-Density Master Index Table Grouped by Category -->
+			<section class="master-index" aria-label="Master Archive Catalog">
+				<div class="master-index__header">
+					<h2>Master Index Ledger</h2>
+					<span>CATALOGED SPECIMENS A–Z</span>
+				</div>
+
+				{categoryGroups.map((group) => {
+					const list = byCategory[group.id] || [];
+					const meta = CATEGORY_META[group.id];
+					const codePrefix = CATEGORY_CODES[group.id];
+					return (
+						<section class="taxonomy-block" aria-labelledby={`tax-${group.id}`}>
+							<header class="taxonomy-strip">
+								<div class="taxonomy-strip__text">
+									<div class="taxonomy-strip__meta">
+										<PixelSprite category={group.id} size={24} label={`${group.heading} emblem`} />
+										<span class="taxonomy-strip__code">SERIES // {codePrefix}</span>
+										<span class="taxonomy-strip__count">{list.length} RECORDS</span>
+									</div>
+									<h3 id={`tax-${group.id}`}>{group.heading}</h3>
+									<p>{group.blurb}</p>
+								</div>
+								<div class="taxonomy-strip__art" aria-hidden="true">
+									<img
+										src={withBase(meta.bannerImage)}
+										alt=""
+										class="taxonomy-strip__img"
+										loading="lazy"
+										decoding="async"
+									/>
+								</div>
+							</header>
+
 							{list.length > 0 ? (
-								list.map((item) => {
-									const href = withBase(`/${item.id.replace(/\/index$/, '')}/`);
-									return (
-										<li>
-											<a href={href} class="encyc-article-link">
-												<span class="encyc-article-title">{item.data.title}</span>
-												{item.data.description && (
-													<span class="encyc-article-desc">{item.data.description}</span>
-												)}
-											</a>
-										</li>
-									);
-								})
+								<table class="catalog-table">
+									<thead>
+										<tr>
+											<th scope="col" class="col-code">CODE</th>
+											<th scope="col" class="col-name">SPECIMEN</th>
+											<th scope="col" class="col-brief">FIELD SPECIFICATION</th>
+										</tr>
+									</thead>
+									<tbody>
+										{list.map((item) => {
+											const slug = item.id.replace(/\/index$/, '');
+											const href = withBase(`/${slug}/`);
+											const code = catalogLookup[slug] || `${codePrefix}-00`;
+											return (
+												<tr>
+													<td class="col-code">
+														<a href={href} class="catalog-code-link">
+															{code}
+														</a>
+													</td>
+													<td class="col-name">
+														<a href={href} class="catalog-title-link">
+															{item.data.title}
+														</a>
+													</td>
+													<td class="col-brief">{item.data.description || '—'}</td>
+												</tr>
+											);
+										})}
+									</tbody>
+								</table>
 							) : (
-								<li class="encyc-article-empty">
-									Catalog slot ready — add entries to <code>src/data/wiki.db</code> via{' '}
-									<code>npm run db</code>.
-								</li>
+								<div class="catalog-empty">
+									Series <code>{codePrefix}</code> initialized in <code>src/data/wiki.db</code>. Zero
+									published slips yet; append entries via <code>npm run db</code>.
+								</div>
 							)}
-						</ul>
-					</article>
-				);
-			})}
+						</section>
+					);
+				})}
+			</section>
 		</div>
-	</section>
 
-	<!-- Footer Suggest a Wiki Entry Box -->
-	<section class="encyc-suggest-box" aria-label="Contribute to the Compendium">
-		<div>
-			<h3 style="margin: 0 0 0.25rem; font-size: 0.95rem;">
-				Help Expand the Specialty Coffee Compendium
-			</h3>
-			<p style="margin: 0; font-size: 0.92rem; color: var(--cr-ink-muted);">
-				Missing a cultivar, fermentation protocol, water mineralization recipe, or micro-roastery?
-				Send a structured field note for inclusion in the archive.
-			</p>
-		</div>
-		<a href={suggestEntryMailto} class="pixel-btn pixel-btn--secondary">
-			✉ SUGGEST A WIKI ENTRY
-		</a>
-	</section>
+		<!-- RIGHT MARGIN COLUMN (35%): Editor's Margin Notes, Recent Additions, Field Note Slip -->
+		<aside class="broadsheet-margin" aria-label="Editorial Marginalia and Recent Additions">
+			<section class="margin-module">
+				<div class="section-ledger-bar">
+					<span>EDITOR'S MARGIN NOTES</span>
+					<span>BENCH DESK</span>
+				</div>
+				<div class="margin-notes-stack">
+					{editorNotes.map((note) => (
+						<article class="margin-note-slip">
+							<div class="margin-note-slip__ref">{note.ref}</div>
+							<h4>{note.title}</h4>
+							<p>{note.body}</p>
+							<a href={withBase(note.link)} class="margin-note-slip__link">
+								{note.linkLabel}
+							</a>
+						</article>
+					))}
+				</div>
+			</section>
+
+			<section class="margin-module">
+				<div class="section-ledger-bar">
+					<span>RECENT ARCHIVE ADDITIONS</span>
+					<span>LATEST 08</span>
+				</div>
+				<ul class="recent-ledger-list">
+					{recentEntries.map((item) => {
+						const slug = item.id.replace(/\/index$/, '');
+						const href = withBase(`/${slug}/`);
+						const code = catalogLookup[slug] || 'REF';
+						return (
+							<li>
+								<a href={href}>
+									<span class="recent-code">{code}</span>
+									<span class="recent-title">{item.data.title}</span>
+									<span class="recent-cat">{String(item.data.category || '').toUpperCase()}</span>
+								</a>
+							</li>
+						);
+					})}
+				</ul>
+			</section>
+
+			<section class="requisition-slip" aria-label="Submit a Field Note">
+				<div class="requisition-slip__head">
+					<span>ARCHIVE FORM // LOG-09</span>
+					<span>FIELD SUBMISSION</span>
+				</div>
+				<h3>Submit a Field Note</h3>
+				<p>
+					Spotted an undocumented cultivar cross, fermentation curve, or grinder burr metric? Dispatch
+					a structured dossier slip for database review.
+				</p>
+				<div class="requisition-slip__tear" aria-hidden="true" />
+				<a href={suggestEntryMailto} class="pixel-btn pixel-btn--secondary" style="width: 100%;">
+					DISPATCH FIELD NOTE (MAILTO) →
+				</a>
+			</section>
+		</aside>
+	</div>
 </div>
 
 <script>
@@ -254,21 +373,86 @@ const suggestEntryMailto = `mailto:compendium@cremalion.coffee?subject=${encodeU
 </script>
 
 <style>
-	.encyc-wrap {
+	.ledger-wrap {
 		display: flex;
 		flex-direction: column;
 		gap: 1.5rem;
-		padding-top: 0.5rem;
+		padding-top: 0.25rem;
 	}
-	.encyc-masthead {
-		position: relative;
-		overflow: hidden;
+
+	/* Masthead */
+	.ledger-masthead {
 		background: var(--cr-surface);
-		border: 3px solid var(--cr-ink);
-		box-shadow: 6px 6px 0 var(--cr-ink);
-		padding: 1.65rem;
+		border: 1px solid var(--cr-rule-strong);
+		border-radius: 2px;
 	}
-	.encyc-masthead__bg {
+	.ledger-masthead__rulebar {
+		display: flex;
+		flex-wrap: wrap;
+		justify-content: space-between;
+		gap: 0.5rem;
+		padding: 0.45rem 1rem;
+		background: var(--cr-parchment);
+		border-bottom: 1px solid var(--cr-rule-strong);
+		font-family: var(--cr-font-mono);
+		font-size: 0.72rem;
+		font-weight: 600;
+		letter-spacing: 0.05em;
+		color: var(--cr-ink-muted);
+	}
+	.ledger-masthead__rulebar strong {
+		color: var(--cr-ink);
+	}
+	.ledger-masthead__split {
+		display: grid;
+		grid-template-columns: 1fr;
+	}
+	@media (min-width: 52rem) {
+		.ledger-masthead__split {
+			grid-template-columns: minmax(0, 1.55fr) minmax(240px, 1fr);
+		}
+	}
+	.ledger-masthead__copy {
+		padding: 1.2rem 1.25rem;
+		display: flex;
+		flex-direction: column;
+		justify-content: center;
+	}
+	.ledger-masthead__title {
+		font-family: var(--cr-font-serif) !important;
+		font-size: clamp(1.75rem, 3.2vw, 2.45rem);
+		font-weight: 600;
+		line-height: 1.12;
+		color: var(--cr-ink);
+		margin: 0 0 0.6rem;
+	}
+	.ledger-masthead__deck {
+		font-size: 0.96rem;
+		line-height: 1.62;
+		color: var(--cr-ink-muted);
+		margin: 0 0 1.05rem;
+		max-width: 60ch;
+	}
+	.ledger-masthead__actions {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.55rem;
+	}
+	.ledger-masthead__plate {
+		position: relative;
+		margin: 0;
+		min-height: 175px;
+		background: var(--cr-walnut);
+		border-top: 1px solid var(--cr-rule-strong);
+		overflow: hidden;
+	}
+	@media (min-width: 52rem) {
+		.ledger-masthead__plate {
+			border-top: 0;
+			border-left: 1px solid var(--cr-rule-strong);
+		}
+	}
+	.ledger-masthead__plate-img {
 		position: absolute;
 		inset: 0;
 		width: 100%;
@@ -276,163 +460,225 @@ const suggestEntryMailto = `mailto:compendium@cremalion.coffee?subject=${encodeU
 		object-fit: cover;
 		object-position: center;
 		image-rendering: pixelated;
-		opacity: 0.34;
-		pointer-events: none;
+		display: block;
 	}
-	.encyc-masthead__scrim {
+	.ledger-masthead__plate-cap {
 		position: absolute;
-		inset: 0;
-		background: linear-gradient(
-			105deg,
-			rgba(255, 250, 240, 0.94) 0%,
-			rgba(244, 235, 217, 0.84) 55%,
-			rgba(244, 235, 217, 0.62) 100%
-		);
-		pointer-events: none;
+		right: 0.55rem;
+		bottom: 0.55rem;
+		font-family: var(--cr-font-mono);
+		font-size: 0.64rem;
+		font-weight: 700;
+		letter-spacing: 0.05em;
+		color: var(--cr-ivory);
+		background: rgba(24, 16, 12, 0.88);
+		border: 1px solid rgba(246, 239, 226, 0.28);
+		padding: 0.14rem 0.42rem;
 	}
-	.encyc-masthead__inner {
-		position: relative;
-		z-index: 1;
+
+	/* Asymmetric Broadsheet Grid (65% Left | 35% Right) */
+	.broadsheet-grid {
+		display: grid;
+		grid-template-columns: 1fr;
+		gap: 1.5rem;
+		align-items: start;
 	}
-	.encyc-masthead__top {
+	@media (min-width: 58rem) {
+		.broadsheet-grid {
+			grid-template-columns: minmax(0, 1.85fr) minmax(270px, 1fr);
+		}
+	}
+
+	.broadsheet-main {
 		display: flex;
-		flex-wrap: wrap;
+		flex-direction: column;
+		gap: 1.5rem;
+	}
+	.broadsheet-margin {
+		display: flex;
+		flex-direction: column;
+		gap: 1.25rem;
+	}
+
+	.section-ledger-bar {
+		display: flex;
 		justify-content: space-between;
 		align-items: center;
 		gap: 0.5rem;
-		border-bottom: 2px solid var(--cr-ink);
-		padding-bottom: 0.65rem;
-		margin-bottom: 0.9rem;
-	}
-	.encyc-tag {
-		font-family: var(--cr-font-display);
-		font-size: 0.7rem;
+		padding: 0.45rem 0.85rem;
 		background: var(--cr-parchment);
-		border: 2px solid var(--cr-ink);
-		padding: 0.2rem 0.5rem;
-	}
-	.encyc-counts {
-		font-family: var(--cr-font-retro);
-		font-size: 1.25rem;
+		border-bottom: 1px solid var(--cr-rule-strong);
+		font-family: var(--cr-font-mono);
+		font-size: 0.7rem;
+		font-weight: 700;
+		letter-spacing: 0.05em;
 		color: var(--cr-ink);
 	}
-	.encyc-title {
-		font-size: clamp(1.35rem, 2.8vw, 2.05rem);
-		line-height: 1.2;
-		margin: 0 0 0.7rem;
+
+	/* Cupping Ledger & Featured Specimen */
+	.specimen-spotlight {
+		background: var(--cr-surface);
+		border: 1px solid var(--cr-rule-strong);
 	}
-	.encyc-lead {
-		margin: 0 0 1.2rem;
-		font-size: 0.98rem;
-		line-height: 1.7;
-		max-width: 72ch;
+	.specimen-spotlight__body {
+		padding: 1rem 1.1rem;
 	}
-	.encyc-actions {
+	.specimen-spotlight__header {
 		display: flex;
 		flex-wrap: wrap;
+		justify-content: space-between;
+		align-items: flex-start;
+		gap: 0.75rem;
+		margin-bottom: 0.65rem;
+	}
+	.specimen-spotlight__title-group {
+		display: flex;
+		align-items: center;
 		gap: 0.75rem;
 	}
-
-	.encyc-featured {
-		background: var(--cr-surface);
-		border: var(--cr-border);
-		box-shadow: var(--cr-shadow);
-	}
-	.encyc-section-bar {
-		display: flex;
-		justify-content: space-between;
-		align-items: center;
-		background: var(--cr-parchment);
-		border-bottom: var(--cr-border);
-		padding: 0.6rem 1rem;
-		font-family: var(--cr-font-display);
-		font-size: 0.74rem;
-	}
-	.encyc-featured__body {
-		display: flex;
-		flex-wrap: wrap;
-		gap: 1.15rem;
-		padding: 1.15rem;
-		align-items: flex-start;
-	}
-	.encyc-featured__icon {
-		background: var(--cr-parchment);
-		border: var(--cr-border);
-		padding: 0.65rem;
-		box-shadow: var(--cr-shadow-sm);
-	}
-	.encyc-featured__copy {
-		flex: 1;
-		min-width: 240px;
-	}
-	.encyc-featured__copy h2 {
-		font-size: 1.45rem;
-		line-height: 1.25;
-	}
-	.encyc-featured__copy h2 a {
+	.specimen-spotlight__kicker {
+		font-family: var(--cr-font-mono);
+		font-size: 0.68rem;
+		font-weight: 700;
+		letter-spacing: 0.05em;
 		color: var(--cr-accent-dark);
+	}
+	.specimen-spotlight__title {
+		margin: 0.1rem 0 0;
+		font-family: var(--cr-font-serif) !important;
+		font-size: 1.5rem;
+		line-height: 1.15;
+	}
+	.specimen-spotlight__title a {
+		color: var(--cr-ink);
 		text-decoration: underline;
-		text-decoration-thickness: 2px;
+		text-decoration-thickness: 1px;
 		text-underline-offset: 3px;
 	}
-	.encyc-featured__copy h2 a:hover {
-		color: var(--cr-teal);
+	.specimen-spotlight__title a:hover {
+		color: var(--cr-accent-dark);
 	}
-	.encyc-featured__copy p {
-		line-height: 1.65;
+	.specimen-spotlight__excerpt {
+		font-family: var(--cr-font-serif);
+		font-size: 1.04rem;
+		line-height: 1.58;
+		color: var(--cr-ink);
+		margin: 0 0 0.9rem;
 	}
-	.encyc-featured__specs {
-		display: flex;
-		flex-wrap: wrap;
-		gap: 0.45rem;
+	.specimen-spotlight__table {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(165px, 1fr));
+		border-top: 1px solid var(--cr-rule);
+		border-left: 1px solid var(--cr-rule);
 	}
-	.encyc-spec-pill {
-		font-size: 0.82rem;
+	.specimen-spotlight__cell {
+		padding: 0.45rem 0.65rem;
+		border-right: 1px solid var(--cr-rule);
+		border-bottom: 1px solid var(--cr-rule);
 		background: var(--cr-canvas);
-		border: 1px solid var(--cr-ink);
-		padding: 0.2rem 0.5rem;
+	}
+	.specimen-spotlight__key {
+		display: block;
+		font-family: var(--cr-font-mono);
+		font-size: 0.64rem;
+		font-weight: 700;
+		text-transform: uppercase;
+		color: var(--cr-ink-muted);
+	}
+	.specimen-spotlight__val {
+		font-family: var(--cr-font-mono);
+		font-size: 0.78rem;
+		color: var(--cr-ink);
 	}
 
-	.encyc-dir-header {
+	/* Master Index Table */
+	.master-index {
+		display: flex;
+		flex-direction: column;
+		gap: 1.25rem;
+	}
+	.master-index__header {
 		display: flex;
 		flex-wrap: wrap;
 		justify-content: space-between;
 		align-items: baseline;
 		gap: 0.5rem;
-		border-bottom: 3px solid var(--cr-ink);
-		padding-bottom: 0.45rem;
-		margin-bottom: 1rem;
+		border-bottom: 1px solid var(--cr-ink);
+		padding-bottom: 0.4rem;
 	}
-	.encyc-dir-grid {
-		display: grid;
-		grid-template-columns: 1fr;
-		gap: 1.15rem;
-		align-items: start;
+	.master-index__header h2 {
+		margin: 0;
+		font-family: var(--cr-font-serif) !important;
+		font-size: 1.5rem;
 	}
-	@media (min-width: 52rem) {
-		.encyc-dir-grid {
-			grid-template-columns: repeat(2, minmax(0, 1fr));
-		}
+	.master-index__header span {
+		font-family: var(--cr-font-mono);
+		font-size: 0.72rem;
+		color: var(--cr-ink-muted);
+		letter-spacing: 0.05em;
 	}
 
-	.encyc-cat-panel {
+	.taxonomy-block {
 		background: var(--cr-surface);
-		border: var(--cr-border);
-		box-shadow: var(--cr-shadow);
-		display: flex;
-		flex-direction: column;
+		border: 1px solid var(--cr-rule-strong);
 	}
-	.encyc-cat-panel__head {
-		position: relative;
-		overflow: hidden;
-		min-height: 112px;
-		padding: 0.9rem 1rem;
+	.taxonomy-strip {
+		display: grid;
+		grid-template-columns: 1fr;
 		background: var(--cr-parchment);
-		border-bottom: var(--cr-border);
+		border-bottom: 1px solid var(--cr-rule-strong);
+	}
+	@media (min-width: 36rem) {
+		.taxonomy-strip {
+			grid-template-columns: minmax(0, 1.35fr) 190px;
+		}
+	}
+	.taxonomy-strip__text {
+		padding: 0.7rem 0.9rem;
+	}
+	.taxonomy-strip__meta {
 		display: flex;
 		align-items: center;
+		gap: 0.5rem;
+		margin-bottom: 0.3rem;
+		font-family: var(--cr-font-mono);
+		font-size: 0.68rem;
+		font-weight: 700;
 	}
-	.encyc-cat-panel__bg {
+	.taxonomy-strip__code {
+		color: var(--cr-accent-dark);
+	}
+	.taxonomy-strip__count {
+		color: var(--cr-ink-muted);
+		margin-left: auto;
+	}
+	.taxonomy-strip__text h3 {
+		margin: 0;
+		font-family: var(--cr-font-serif) !important;
+		font-size: 1.2rem;
+		line-height: 1.2;
+		color: var(--cr-ink);
+	}
+	.taxonomy-strip__text p {
+		margin: 0.2rem 0 0;
+		font-size: 0.82rem;
+		line-height: 1.4;
+		color: var(--cr-ink-muted);
+	}
+	.taxonomy-strip__art {
+		position: relative;
+		min-height: 86px;
+		overflow: hidden;
+		border-top: 1px solid var(--cr-rule);
+		background: var(--cr-walnut);
+	}
+	@media (min-width: 36rem) {
+		.taxonomy-strip__art {
+			border-top: 0;
+			border-left: 1px solid var(--cr-rule-strong);
+		}
+	}
+	.taxonomy-strip__img {
 		position: absolute;
 		inset: 0;
 		width: 100%;
@@ -440,104 +686,197 @@ const suggestEntryMailto = `mailto:compendium@cremalion.coffee?subject=${encodeU
 		object-fit: cover;
 		object-position: center;
 		image-rendering: pixelated;
-		opacity: 0.72;
-		transition: transform 280ms ease, opacity 220ms ease;
-		pointer-events: none;
-	}
-	.encyc-cat-panel:hover .encyc-cat-panel__bg {
-		transform: scale(1.03);
-		opacity: 0.88;
-	}
-	.encyc-cat-panel__scrim {
-		position: absolute;
-		inset: 0;
-		background: linear-gradient(
-			95deg,
-			rgba(255, 250, 240, 0.94) 0%,
-			rgba(244, 235, 217, 0.86) 52%,
-			rgba(244, 235, 217, 0.25) 100%
-		);
-		pointer-events: none;
-	}
-	.encyc-cat-panel__inner {
-		position: relative;
-		z-index: 1;
-		display: flex;
-		justify-content: space-between;
-		align-items: flex-start;
-		gap: 0.75rem;
-		width: 100%;
-	}
-	.encyc-cat-panel__sub {
 		display: block;
-		font-size: 0.82rem;
-		line-height: 1.35;
-		color: var(--cr-ink);
-		font-weight: 500;
-		margin-top: 0.15rem;
-		max-width: 34ch;
-	}
-	.encyc-count-pill {
-		font-family: var(--cr-font-display);
-		font-size: 0.72rem;
-		background: var(--cr-surface);
-		border: var(--cr-border);
-		padding: 0.2rem 0.45rem;
-		flex-shrink: 0;
 	}
 
-	.encyc-article-list {
-		list-style: none;
-		margin: 0;
-		padding: 0.65rem 0.85rem;
-		display: flex;
-		flex-direction: column;
-		gap: 0.5rem;
+	.catalog-table {
+		width: 100%;
+		border-collapse: collapse;
+		font-size: 0.88rem;
 	}
-	.encyc-article-link {
-		display: block;
-		padding: 0.55rem 0.7rem;
+	.catalog-table thead th {
+		text-align: left;
+		padding: 0.38rem 0.75rem;
+		font-family: var(--cr-font-mono);
+		font-size: 0.66rem;
+		font-weight: 700;
+		letter-spacing: 0.05em;
+		color: var(--cr-ink-muted);
 		background: var(--cr-canvas);
-		border: 1px solid #9f8a77;
-		text-decoration: none;
-		color: var(--cr-ink);
+		border-bottom: 1px solid var(--cr-rule);
 	}
-	.encyc-article-link:hover {
-		background: var(--cr-teal-soft);
-		border: 1px solid var(--cr-ink);
-		box-shadow: var(--cr-shadow-sm);
-		transform: translate(-1px, -1px);
+	.catalog-table tbody tr {
+		border-bottom: 1px solid var(--cr-rule);
 	}
-	.encyc-article-title {
-		display: block;
-		font-family: var(--cr-font-display);
-		font-size: 0.82rem;
+	.catalog-table tbody tr:last-child {
+		border-bottom: 0;
+	}
+	.catalog-table tbody tr:hover {
+		background: var(--cr-canvas);
+	}
+	.catalog-table td {
+		padding: 0.42rem 0.75rem;
+		vertical-align: top;
+	}
+	.col-code {
+		width: 78px;
+		white-space: nowrap;
+	}
+	.col-name {
+		width: 180px;
+	}
+	.catalog-code-link {
+		font-family: var(--cr-font-mono);
+		font-size: 0.74rem;
+		font-weight: 700;
 		color: var(--cr-accent-dark);
-		margin-bottom: 0.15rem;
+		text-decoration: none;
 	}
-	.encyc-article-desc {
-		display: block;
-		font-size: 0.84rem;
-		line-height: 1.45;
+	.catalog-title-link {
+		font-family: var(--cr-font-serif);
+		font-size: 0.98rem;
+		font-weight: 600;
 		color: var(--cr-ink);
+		text-decoration: underline;
+		text-decoration-color: var(--cr-rule-strong);
+		text-underline-offset: 2px;
 	}
-	.encyc-article-empty {
-		padding: 0.65rem 0.75rem;
-		background: var(--cr-canvas);
-		border: 1px dashed #9f8a77;
-		font-size: 0.84rem;
+	.catalog-title-link:hover {
+		color: var(--cr-accent-dark);
+	}
+	.col-brief {
+		font-size: 0.83rem;
+		line-height: 1.42;
+		color: var(--cr-ink-muted);
+	}
+	@media (max-width: 34rem) {
+		.col-brief {
+			display: none;
+		}
+	}
+
+	.catalog-empty {
+		padding: 0.7rem 0.85rem;
+		font-family: var(--cr-font-mono);
+		font-size: 0.78rem;
 		color: var(--cr-ink-muted);
 	}
 
-	.encyc-suggest-box {
+	/* Right Margin Modules */
+	.margin-module {
+		background: var(--cr-surface);
+		border: 1px solid var(--cr-rule-strong);
+	}
+	.margin-notes-stack {
 		display: flex;
-		flex-wrap: wrap;
+		flex-direction: column;
+	}
+	.margin-note-slip {
+		padding: 0.85rem 0.95rem;
+		border-bottom: 1px solid var(--cr-rule);
+	}
+	.margin-note-slip:last-child {
+		border-bottom: 0;
+	}
+	.margin-note-slip__ref {
+		font-family: var(--cr-font-mono);
+		font-size: 0.66rem;
+		font-weight: 700;
+		letter-spacing: 0.05em;
+		color: var(--cr-accent-dark);
+		margin-bottom: 0.25rem;
+	}
+	.margin-note-slip h4 {
+		margin: 0 0 0.3rem;
+		font-family: var(--cr-font-serif) !important;
+		font-size: 1.05rem;
+		font-weight: 600;
+		color: var(--cr-ink);
+	}
+	.margin-note-slip p {
+		margin: 0 0 0.45rem;
+		font-size: 0.85rem;
+		line-height: 1.5;
+		color: var(--cr-ink-muted);
+	}
+	.margin-note-slip__link {
+		font-family: var(--cr-font-mono);
+		font-size: 0.72rem;
+		font-weight: 700;
+		color: var(--cr-teal);
+		text-decoration: none;
+	}
+	.margin-note-slip__link:hover {
+		text-decoration: underline;
+	}
+
+	.recent-ledger-list {
+		list-style: none;
+		padding: 0;
+		margin: 0;
+	}
+	.recent-ledger-list li {
+		border-bottom: 1px solid var(--cr-rule);
+	}
+	.recent-ledger-list li:last-child {
+		border-bottom: 0;
+	}
+	.recent-ledger-list a {
+		display: flex;
 		align-items: center;
-		justify-content: space-between;
-		gap: 1rem;
+		gap: 0.5rem;
+		padding: 0.48rem 0.85rem;
+		text-decoration: none;
+		color: var(--cr-ink);
+		font-size: 0.86rem;
+	}
+	.recent-ledger-list a:hover {
+		background: var(--cr-canvas);
+	}
+	.recent-code {
+		font-family: var(--cr-font-mono);
+		font-size: 0.7rem;
+		font-weight: 700;
+		color: var(--cr-accent-dark);
+		min-width: 52px;
+	}
+	.recent-title {
+		flex: 1;
+		font-weight: 600;
+	}
+	.recent-cat {
+		font-family: var(--cr-font-mono);
+		font-size: 0.65rem;
+		color: var(--cr-ink-muted);
+	}
+
+	.requisition-slip {
 		background: var(--cr-parchment);
-		border: var(--cr-border);
-		box-shadow: var(--cr-shadow);
-		padding: 1.1rem 1.25rem;
+		border: 1px solid var(--cr-ink);
+		padding: 0.9rem 1rem;
+	}
+	.requisition-slip__head {
+		display: flex;
+		justify-content: space-between;
+		font-family: var(--cr-font-mono);
+		font-size: 0.66rem;
+		font-weight: 700;
+		color: var(--cr-ink-muted);
+		margin-bottom: 0.45rem;
+	}
+	.requisition-slip h3 {
+		margin: 0 0 0.35rem;
+		font-family: var(--cr-font-serif) !important;
+		font-size: 1.18rem;
+	}
+	.requisition-slip p {
+		margin: 0 0 0.75rem;
+		font-size: 0.84rem;
+		line-height: 1.5;
+		color: var(--cr-ink);
+	}
+	.requisition-slip__tear {
+		border-top: 1px dashed var(--cr-rule-strong);
+		margin-bottom: 0.75rem;
 	}
 </style>

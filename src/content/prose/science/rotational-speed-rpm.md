@@ -1,19 +1,18 @@
-**Rotational Speed (RPM)** measures how many revolutions per minute a coffee grinder's burrs spin. Historically fixed by AC motor gearing around `1,400 RPM`, modern brushless-DC single-dose grinders let baristas dial burr speed anywhere from **`200 RPM` up to `1,800 RPM`**. Changing RPM alters the **shear velocity and bean-feeding dynamics** inside the grinding chamber, reshaping your **particle size distribution (PSD)** without swapping burrs.
+**Rotational Speed (RPM)** measures shaft revolutions per minute turning a grinder's cutting burrs. Traditional commercial AC motors locked fixed burrs near `1,350–1,450 RPM`, whereas modern variable-frequency brushless-DC single-dosers permit wide adjustments from `200` up to `1,800 RPM`. Modifying burr angular velocity changes bean-feeding cadence, impact kinetic energy, and secondary particle regrinding—shifting the shape of **particle size distribution (PSD)** without changing burr steel geometry.
 
-## Physics of Burr Speed & Particle Distribution
+## Impact Fracture Mechanics vs. Fines Generation
 
-When roasted coffee beans drop into spinning flat or conical burrs, two competing forces govern how they fracture:
+Roasted beans enter rotating carrier ribs and pre-breakers via gravity and centrifugal throw:
 
-- **Low RPM (`300–600 RPM`):** Beans enter the pre-breaker teeth cleanly with minimal bounce ("popcorning") and undergo slower, cleaner shear fracture. This produces **significantly fewer sub-100 µm fines** (reducing [Fines Migration](/science/fines-migration/)) and a tighter, more **unimodal** peak—unlocking sparkling flavor separation, crisp [Extraction Yield](/science/extraction-yield/), and tea-like sweetness in ultralight [Washed](/processing/washed/) lots.
-- **High RPM (`1,200–1,600+ RPM`):** High-velocity impacts shatter brittle beans violently and cause partial regrinding inside the chamber, generating **more fines and a wider bimodal spread**. While that can choke delicate pour-overs, extra fines actually increase puck resistance and colloidal body in traditional `9-bar` [Espresso](/brewing/espresso/)—creating thicker crema and syrupy chocolate mouthfeel.
+- **Low Speed (`300–600 RPM`):** Beans drop cleanly into burr teeth with reduced vertical `"popcorning"` bounce, shearing smoothly with far lower secondary grinding—cutting sub-`100 µm` dust ([Fines Migration](/science/fines-migration/)) to build a tighter, more **unimodal** peak that raises clean [Extraction Yield](/science/extraction-yield/) in light [Washed](/processing/washed/) pour-overs.
+- **High Speed (`1,200–1,600+ RPM`):** Rapid kinetic impact pulverizes brittle endosperm along irregular cracks while regrinding fragments inside the chamber, raising fines volume and spreading the bimodal tail. Extra fines boost colloidal crema and hydraulic resistance inside classic `9-bar` [Espresso](/brewing/espresso/) pucks while choking gravity percolation beds.
 
-## Practical Dial-In by Brew Method
+## Target Speeds Across Brew Disciplines
 
-- **Filter Pour-Over (`V60`, `April Brewer`, `Tricolate`):** Start at **`400–600 RPM`**. Notice how drawdown speeds up cleanly by `15–25 seconds`, allowing you to grind slightly finer for higher sweetness without stalling or bitter astringency.
-- **Turbo & Soup Espresso Shots:** Low-to-mid **`500–800 RPM`** keeps coarse pucks uniform and prevents micro-channeling in a [Turbo Shot](/brewing/turbo-shot/) or [Soup Shot](/brewing/soup-shot/).
-- **Classic 9-Bar Medium/Dark Espresso:** Bump up to **`1,100–1,400 RPM`** when you want denser, richer texture and faster shot dialing on [Full City](/varietals/bourbon/) roasts.
+- **Filter (`V60`, `April Brewer`, `Tricolate`):** Calibrate at `400–600 RPM`. Expect drawdown times `15–25 s` shorter, letting baristas tighten burr gap subtly for extra sweetness without bitter astringency.
+- **Low-Pressure Espresso ([Turbo Shot](/brewing/turbo-shot/), [Soup Shot](/brewing/soup-shot/)):** Hold `500–800 RPM` to prevent channel blowouts across coarse low-bar pucks.
+- **Classic 9-Bar Espresso:** Run `1,100–1,400 RPM` for thicker body and creamier milk cut on medium-developed [Bourbon](/varietals/bourbon/) blends. Note that dropping `1,400 → 400 RPM` reduces fines drag immediately (`10-second` gushers unless you grind finer); avoid sub-`250 RPM` dump-feeding on dense pale [Geisha](/varietals/geisha/) or [Stenophylla](/varietals/stenophylla/) beans where low-torque motors risk stalling.
 
-## Common Pitfalls & Troubleshooting
+> **Roaster's Margin Note:** Slow-feeding beans piecemeal into fixed `1,400 RPM` burrs lowers chamber crowding and produces virtually the same low-fines clarity boost (`~15–20 s` faster V60 drawdowns) as dialing variable DC drives down to `500 RPM`.
 
-- **Forgetting to Re-Dial Grind Size After Changing RPM:** Lowering RPM reduces fines, which lowers hydraulic resistance. Dropping from `1,400` to `400 RPM` at the same dial setting will make an espresso shot gush in `10 seconds`—always tighten the burr gap afterward to match your target flow rate.
-- **Motor Stalling at Ultra-Low RPM (`<250 RPM`):** Dense, ultralight [Geisha](/varietals/geisha/) or [Stenophylla](/varietals/stenophylla/) beans demand high torque at low speeds; dump-feeding a full `20g` dose into a `200 RPM` grinder can stall low-torque motors. Slow-feed or stay at `400+ RPM` for dense Nordic roasts.
+**Primary Sources & Further Reading:** Gagné J. *Effects of Grinder RPM and Slow-Feeding on Particle Size Distributions*; Weber Workshops / Lagom P64 *Variable-RPM Burr Velocity Benchmarks*.

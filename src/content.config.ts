@@ -23,6 +23,11 @@ interface SqliteWikiRow {
 	sponsored: boolean;
 	shop_url?: string;
 	updated_at: string | null;
+	verified: number;
+	primary_source_title: string;
+	primary_source_url: string;
+	source_excerpt: string;
+	reviewed_by: string;
 	tags: string[];
 	aliases: string[];
 	specs: Record<string, string>;
@@ -40,7 +45,7 @@ function sqliteDocsLoader(): Loader {
 			let pendingResync = false;
 
 			async function syncAll(syncMdx: boolean) {
-				const { dbExists, entries } = loadAllWikiEntries(projectRoot) as {
+				const { dbExists, entries } = loadAllWikiEntries(projectRoot, { onlyVerified: true }) as {
 					dbExists: boolean;
 					entries: SqliteWikiRow[];
 				};
@@ -93,6 +98,10 @@ function sqliteDocsLoader(): Loader {
 										: undefined,
 								sponsored: entry.sponsored,
 								shop_url: entry.shop_url || undefined,
+								primary_source_title: entry.primary_source_title || undefined,
+								primary_source_url: entry.primary_source_url || undefined,
+								source_excerpt: entry.source_excerpt || undefined,
+								reviewed_by: entry.reviewed_by || undefined,
 							};
 
 							const digest = context.generateDigest(
@@ -211,6 +220,10 @@ export const collections = {
 				specs: z.record(z.string(), z.string()).optional(),
 				sponsored: z.boolean().default(false),
 				shop_url: z.string().optional(),
+				primary_source_title: z.string().optional(),
+				primary_source_url: z.string().optional(),
+				source_excerpt: z.string().optional(),
+				reviewed_by: z.string().optional(),
 			}),
 		}),
 	}),

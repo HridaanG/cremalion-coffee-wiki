@@ -5,7 +5,8 @@
   "scripts": {
     "dev": "astro dev",
     "start": "astro dev",
-    "build": "astro build",
+    "build": "node scripts/verify-sources.mjs && astro build",
+    "verify": "node scripts/verify-sources.mjs",
     "preview": "astro preview",
     "astro": "astro",
     "db": "node scripts/db.mjs"

@@ -58,7 +58,12 @@ export function ensureSchema(db) {
 			roast_points INTEGER NOT NULL,
 			sponsored INTEGER DEFAULT 0,
 			shop_url TEXT,
-			updated_at TEXT DEFAULT (datetime('now'))
+			updated_at TEXT DEFAULT (datetime('now')),
+			verified INTEGER NOT NULL DEFAULT 0,
+			primary_source_title TEXT NOT NULL DEFAULT '',
+			primary_source_url TEXT NOT NULL DEFAULT '',
+			source_excerpt TEXT NOT NULL DEFAULT '',
+			reviewed_by TEXT NOT NULL DEFAULT 'pending'
 		);
 
 		CREATE TABLE IF NOT EXISTS entry_tags (
@@ -95,6 +100,21 @@ export function ensureSchema(db) {
 		CREATE INDEX IF NOT EXISTS idx_entry_tags_tag ON entry_tags(tag);
 		CREATE INDEX IF NOT EXISTS idx_game_prompts_prompt ON game_prompts(prompt);
 	`);
+
+	const cols = new Set(db.prepare('PRAGMA table_info(entries)').all().map((c) => String(c.name)));
+	const migrations = [
+		['verified', 'INTEGER NOT NULL DEFAULT 0'],
+		['primary_source_title', "TEXT NOT NULL DEFAULT ''"],
+		['primary_source_url', "TEXT NOT NULL DEFAULT ''"],
+		['source_excerpt', "TEXT NOT NULL DEFAULT ''"],
+		['reviewed_by', "TEXT NOT NULL DEFAULT 'pending'"],
+	];
+	for (const [col, def] of migrations) {
+		if (!cols.has(col)) {
+			db.exec(`ALTER TABLE entries ADD COLUMN ${col} ${def};`);
+		}
+	}
+	db.exec('CREATE INDEX IF NOT EXISTS idx_entries_verified ON entries(verified);');
 }
 
 export function openWikiDb(projectRoot = process.cwd(), { initialize = false, readonly = false } = {}) {
@@ -193,12 +213,18 @@ export function readProseOrFallback(projectRoot, entry) {
 /**
  * Bulk-loads all entries and relational child records using 5 O(N) queries (zero N+1 queries).
  */
-export function loadAllWikiEntriesFromDb(db, { sortForSnapshot = false } = {}) {
+export function loadAllWikiEntriesFromDb(
+	db,
+	{ sortForSnapshot = false, onlyVerified = false } = {}
+) {
 	const entryOrder = sortForSnapshot ? 'slug ASC' : 'category ASC, slug ASC';
+	const whereClause = onlyVerified ? 'WHERE verified = 1' : '';
 	const entriesRows = db
 		.prepare(
-			`SELECT slug, title, description, category, roast_tier, roast_points, sponsored, shop_url, updated_at
+			`SELECT slug, title, description, category, roast_tier, roast_points, sponsored, shop_url, updated_at,
+			        verified, primary_source_title, primary_source_url, source_excerpt, reviewed_by
 			 FROM entries
+			 ${whereClause}
 			 ORDER BY ${entryOrder}`
 		)
 		.all();
@@ -258,6 +284,11 @@ export function loadAllWikiEntriesFromDb(db, { sortForSnapshot = false } = {}) {
 		sponsored: Boolean(row.sponsored),
 		shop_url: row.shop_url ? String(row.shop_url) : undefined,
 		updated_at: row.updated_at ? String(row.updated_at) : null,
+		verified: Number(row.verified || 0),
+		primary_source_title: row.primary_source_title ? String(row.primary_source_title) : '',
+		primary_source_url: row.primary_source_url ? String(row.primary_source_url) : '',
+		source_excerpt: row.source_excerpt ? String(row.source_excerpt) : '',
+		reviewed_by: row.reviewed_by ? String(row.reviewed_by) : 'pending',
 		tags: tagsMap.get(row.slug) || [],
 		aliases: aliasesMap.get(row.slug) || [],
 		specs: specsMap.get(row.slug) || {},
@@ -289,6 +320,11 @@ export function exportDbSnapshot(db, projectRoot = process.cwd()) {
 		sponsored: entry.sponsored,
 		shop_url: entry.shop_url ?? null,
 		updated_at: entry.updated_at,
+		verified: entry.verified,
+		primary_source_title: entry.primary_source_title,
+		primary_source_url: entry.primary_source_url,
+		source_excerpt: entry.source_excerpt,
+		reviewed_by: entry.reviewed_by,
 		tags: entry.tags,
 		aliases: entry.aliases,
 		specs: entry.specs,

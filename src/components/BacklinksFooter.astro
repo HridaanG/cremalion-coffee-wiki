@@ -41,6 +41,10 @@ const groupedBacklinks = BACKLINK_GROUPS.map((group) => ({
 })).filter((group) => group.items.length > 0);
 
 const currentData = entry.data;
+const primarySourceTitle = currentData.primary_source_title;
+const primarySourceUrl = currentData.primary_source_url;
+const sourceExcerpt = currentData.source_excerpt;
+const reviewedBy = currentData.reviewed_by || 'pending';
 const specsLines = currentData.specs
 	? Object.entries(currentData.specs)
 			.map(([k, v]) => `  ${k}: "${v}"`)
@@ -66,7 +70,30 @@ const mailtoHref = `mailto:compendium@cremalion.coffee?subject=${encodeURICompon
 ---
 
 {isWikiDoc && (
-	<section class="backlinks-box" aria-label="Cross-Referenced in Archive">
+	<>
+		{primarySourceUrl && primarySourceTitle && (
+			<section class="primary-source-card" aria-label="Primary Source and Verification">
+				<div class="primary-source-card__head">
+					<span class="primary-source-card__eyebrow">PRIMARY SOURCE &amp; VERIFICATION</span>
+					<span class="primary-source-card__badge">REVIEWED BY: {reviewedBy.toUpperCase()}</span>
+				</div>
+				<div class="primary-source-card__body">
+					<a
+						href={primarySourceUrl}
+						target="_blank"
+						rel="noopener noreferrer"
+						class="primary-source-card__link"
+					>
+						{primarySourceTitle} ↗
+					</a>
+					{sourceExcerpt && (
+						<blockquote class="primary-source-card__excerpt">{sourceExcerpt}</blockquote>
+					)}
+				</div>
+			</section>
+		)}
+
+		<section class="backlinks-box" aria-label="Cross-Referenced in Archive">
 		<div class="backlinks-box__head">
 			<h2 class="backlinks-box__title">
 				CROSS-REFERENCED IN ARCHIVE // [{backlinks.length} SPECIMENS]
@@ -151,6 +178,7 @@ const mailtoHref = `mailto:compendium@cremalion.coffee?subject=${encodeURICompon
 			</div>
 		</dialog>
 	</section>
+	</>
 )}
 
 <script>

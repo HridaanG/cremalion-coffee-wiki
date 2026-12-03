@@ -1,16 +1,14 @@
-Identified between 1915 and 1937 on a farm near Manhuaçu in Minas Gerais, Brazil, **Caturra** is a spontaneous single-gene dominant dwarf mutation (`Ct` allele) of [Bourbon](/varietals/bourbon/) that shortens stem internodes without altering Bourbon's core sucrose biochemistry.[^1] Its compact canopy enabled growers across Colombia, Guatemala, and Costa Rica to raise planting density toward `5,000` trees per hectare (double that of tall [Typica](/varietals/typica/) orchards) and pick steep mountain parcels cleanly by hand.[^2]
+**Caturra** is a natural, single-gene mutation of [Bourbon](/varietals/bourbon/) discovered in Minas Gerais, Brazil, between 1915 and 1918.[^1] Its compact growth habit, originating from shortened internode spacing, allows farmers to increase planting density per hectare significantly relative to tall Bourbon or [Typica](/varietals/typica/) orchards.[^1]
 
-## Agronomic Management and Leaf-Rust Susceptibility
+## Botanical Characteristics and Pathogen Vulnerability
 
-Caturra carries heavy cherry loads per unit branch length, demanding systematic pruning and potassium-magnesium fertilization; unmanaged biennial over-bearing starves endosperm accumulation, reducing seed bulk density and acid balance. Selectively harvested high-elevation lots (`1,550` to `1,950 masl`) produce crisp green-apple malic brightness balanced over clean [Caramel & Panela](/notes/caramel-panela/) sweetness, performing reliably on washed channels as well as controlled [Honey Process](/processing/honey-process/) patios. Because Caturra lacks genetic resistance to *Hemileia vastatrix* leaf rust, breeders utilized it as recurrent parent for [Catuai](/varietals/catuai/) and Timor-introgressed [Castillo](/varietals/castillo/).[^1]
+Within World Coffee Research morphological classifications, Caturra exhibits dwarf/compact tree stature, green new leaf tips, average seed dimensions (used directly as the size baseline across WCR Arabica reference scales), and medium-to-good yield potential.[^1] Despite compact productivity, Caturra retains very high susceptibility to coffee leaf rust (*Hemileia vastatrix*) and root-knot nematodes, requiring attentive orchard care at mid-to-high elevations.[^1]
 
-## Sieve Grading and Particle Uniformity Targets
+## Sensory Clarity and Processing Match
 
-Biennial fruit load swings frequently yield mixed bean screen sizes (`14` to `18`) within ungraded lots. Screening out small defective peaberries and milling with aligned flat burrs (`~600` to `680 µm`) limits localized bed permeability faults in [V60](/brewing/v60/) and [Kalita Wave](/brewing/kalita-wave/) drippers. Brew `18 g : 288 g` (`1:16`) at `93` to `94 °C` toward a `2:45` completion window and `20.5%` [Extraction Yield](/science/extraction-yield/).[^3][^4]
+Caturra delivers bright, crisp acidity closely aligned with parent Bourbon cup balance across Central American harvests.[^1] Mills process Caturra broadly across clean [Washed](/processing/washed/) fermentation as well as mucilage-dried [Honey Process](/processing/honey-process/) patios, serving cleanly across [V60](/brewing/v60/) percolation and standard [Espresso](/brewing/espresso/) extractions.[^2]
 
-> **Roaster's Margin Note:** Properly nourished Huila Caturra sustains brisk convective heat into yellowing (`12` to `14 °C/min` RoR); always scan tray samples under UV illumination to detect unripe quaker defects from uneven fruiting branches.
+> **Roaster's Margin Note:** Caturra serves as the physical reference seed size (`Average`) in World Coffee Research varietal comparisons; calibrate screen grading and charge weights against dense highland Caturra controls.
 
-[^1]: World Coffee Research (2023), *Arabica Coffee Varieties Catalog: Caturra Lineage & Agronomy*.
-[^2]: Cenicafé (2013), *Manual del Cafetero Colombiano*, Tomo 1: Morfología y Densidad de Siembra en Caturra.
-[^3]: Gagné, J. (2020), *The Physics of Filter Coffee*, Particle Size Distribution and Screen Uniformity Effects.
-[^4]: VST Inc. & Specialty Coffee Association (2016), *Refractometric Extraction Yield Targets for Washed Medium-Density Arabica*.
+[^1]: World Coffee Research, *Arabica Coffee Varieties Catalog: Caturra* (`https://varieties.worldcoffeeresearch.org/varieties/caturra`).
+[^2]: Specialty Coffee Association, *SCA Coffee Standards* (`https://sca.coffee/research/coffee-standards`).

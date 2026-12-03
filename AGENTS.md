@@ -1,3 +1,10 @@
+## Permanent Anti-Slop & Verification Guardrails (Non-Negotiable)
+
+1. **No Generation From Memory:** Never author new wiki entries, chemical constants, botanical genetics, or bibliographic citations from model memory. Only extract structured facts from primary source text explicitly provided by the user or retrieved verbatim from verified primary institutions (World Coffee Research, SCA, NCBI PubMed/PubChem, peer-reviewed journals).
+2. **No Bulk Expansion:** Never add more than `5` new wiki entries in a single run, and default all newly inserted records in `src/data/wiki.db` to `verified = 0` (`reviewed_by = 'pending'`) until their `primary_source_title`, `primary_source_url`, and verbatim `source_excerpt` pass `node scripts/verify-sources.mjs`.
+3. **Game-First Priority:** Keep `/play` (Cremalion) fast, bug-free, and central to the experience; a lean, `100%` source-verified archive beats a large unverified encyclopedia.
+4. **Auto-Deploy Only After Verification:** Only commit and push to `main` after `npm run build` (which chains `node scripts/verify-sources.mjs && astro build`) exits with code `0`.
+
 ## Design & Editorial Guardrails
 
 Always follow [DESIGN.md](./DESIGN.md) before modifying styles, layouts, or prose in `src/content/prose/`.
@@ -8,7 +15,7 @@ Key invariants: archival `#f2ead8` newsprint + `#1e130c` roast ink palette, `1px
 1. **Zero Em Dashes:** Never use em dashes (`—`) or double hyphens (`--`) anywhere in article prose. Use commas, parentheses, semicolons, or separate declarative sentences instead.
 2. **Banned AI Vocabulary & Rhetorical Clichés:** Never use words or constructions including *"delve"*, *"testament"*, *"symphony"*, *"tapestry"*, *"elevate"*, *"renowned"*, *"exquisite"*, *"unlock"*, *"landscape"*, *"beacon"*, *"celebrated"*, *"legendary"*, *"prized"*, *"vibrant"*, *"extraordinary"*, *"remarkable"*, *"not just X, it is Y"*, *"whether you are a... or a..."*, or decorative three-adjective lists.
 3. **Academic Register:** Write in dry, precise, third-person declarative prose modeled on Wikipedia Featured Articles, World Coffee Research (WCR) monographs, and the *Journal of Agricultural and Food Chemistry*. Lead with empirical measurements (altitude in MASL, concentrations in ppm or mg/L, roast temperatures in °C, extraction yield percentages, genetic parentage) and avoid conversational filler or marketing superlatives.
-4. **Wikipedia-Style Citations & Margin Note:** Attach `3` to `6` verifiable inline Markdown footnotes (`[^1]`, `[^2]`) backed by numbered bibliographic definitions (`[^1]: Author/Org (Year), *Publication*, section/DOI`) per article, alongside one empirical `> **Roaster's Margin Note:** ...` blockquote. Link cultivars, volatile compounds, processing protocols, origins, and sensory notes bidirectionally using internal `[Title](/category/slug/)` Markdown links.
+4. **Wikipedia-Style Citations & Margin Note:** Attach verifiable inline Markdown footnotes (`[^1]`, `[^2]`) backed by numbered bibliographic definitions matching every inline reference (zero orphan references, zero unused definitions) alongside one `> **Roaster's Margin Note:** ...` blockquote. Link only to other `verified = 1` entries using internal `[Title](/category/slug/)` Markdown links.
 
 ## Development
 

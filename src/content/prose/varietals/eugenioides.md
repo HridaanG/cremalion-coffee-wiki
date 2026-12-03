@@ -1,16 +1,15 @@
-*Coffea eugenioides* S. Moore is a diploid wild species (`2n = 2x = 22`) endemic to cool Afromontane forest understory zones (`1,000` to `2,200 masl`) across Kenya, Uganda, Burundi, Rwanda, and eastern Democratic Republic of the Congo.[^1] Hybridization between *C. eugenioides* and lowland [Robusta](/varietals/robusta/) produced allotetraploid [Arabica](/varietals/arabica/). Tiny green seeds (`~40%` to `50%` the dry mass of Bourbon) and sparse agricultural yields (`~150` to `250 kg/ha`) restrict commercial production to germplasm reserves and select Colombian estates.[^2]
+*Coffea eugenioides* S. Moore is a wild diploid coffee species (`2n = 2x = 22`) native to cool montane forest ecosystems across East and Central Africa, including Uganda, Kenya, Tanzania, Rwanda, and the Democratic Republic of the Congo.[^1] Molecular cytogenetic studies (GISH and RFLP mapping) establish *C. eugenioides* as one of the two diploid ancestral parent species that naturally hybridized with *Coffea canephora* to originate allotetraploid [Arabica](/varietals/arabica/).[^1]
 
-## Low-Purine Phytochemistry and Sensory Matrix
+## Botanical Provenance and Polyploid Contribution
 
-Chemical assays confirm dry *C. eugenioides* endosperm contains only `0.4%` to `0.6%` caffeine (`caffeine synthase` suppression) and roughly `50%` lower chlorogenic acid concentration than commercial *Arabica*, combined with high soluble sucrose and free glutamic/aspartic amino acids.[^3] Absent alkaloid or phenolic bitterness masking residual carbohydrates, brewed infusions display stevia-like sweetness, cereal milk, toasted marshmallow, and soft [Stone Fruit (Peach & Apricot)](/notes/stone-fruit/) delicacy with minimal astringency. Experimental lots occasionally employ solid-state [Koji Fermentation](/processing/koji-fermentation/) to increase free simple sugars further before light roasting.
+Unlike commercial tetraploid [Bourbon](/varietals/bourbon/) and [Typica](/varietals/typica/) lines, *C. eugenioides* produces sparse agricultural yields and markedly smaller seeds, restricting cultivation primarily to botanical collections and experimental specialty lots.[^1] In polyploid *Arabica*, *C. eugenioides* supplied half the nuclear chromosome complement alongside *C. canephora*.[^1]
 
-## Micro-Seed Roasting and Low-Alkalinity Percolation
+## Processing and Sensory Research Context
 
-Small endosperm volume reduces thermal inertia substantially inside drum roasters: full-dose charges scorch along seams unless initial drop temperature drops `20` to `30 °C` below dense Arabica curves and airflow stays brisk past `192 °C`. In filter extraction, standard `1:17` water ratios dilute body overly thin. Tightening ratio to `15 g : 225 g` (`1:15`) at `91` to `93 °C` inside a zero-bypass [Tricolate](/brewing/tricolate/), paired with low [Water Alkalinity](/science/water-alkalinity/) (`15` to `25 ppm KH`; `~45 ppm GH`), concentrates delicate aromatics without alkaline chalkiness.[^4]
+Rare specialty harvests apply gentle clean [Washed](/processing/washed/) parchment conditioning or controlled fermentation trials tracked via microbial quality protocols, brewing cleanly under calibrated Golden Cup percolation parameters in a [V60](/brewing/v60/).[^2][^3]
 
-> **Roaster's Margin Note:** Small *Eugenioides* beans easily drop through coarse perforated cooling-tray screens (`#12`); evaluate roast development exclusively via ground reflectance rather than whole-bean color because thin silverskin caramelizes prematurely.
+> **Roaster's Margin Note:** Small seed dimensions in diploid *Coffea* accessions require gentler initial drum heat and calibrated water chemistry ([Water Alkalinity](/science/water-alkalinity/)) so delicate sweetness does not flatten or scorch.
 
-[^1]: Davis, A.P., Govaerts, R., Bridson, D.M., & Stoffelen, P. (2006), "An annotated taxonomic conspectus of the genus *Coffea* (Rubiaceae)", *Botanical Journal of the Linnean Society*, 152, 465–512.
-[^2]: World Coffee Research (2023), *Genetic Resources: Coffea eugenioides Wild Parent Species*.
-[^3]: Mazzafera, P. & Carvalho, A. (1992), "Breeding for low caffeine content of coffee (*Coffea* L.) seeds by interspecific hybridization", *Euphytica*, 59, 55–60.
-[^4]: Hendon, C.H. & Colonna-Dashwood, M. (2015), *Water for Coffee*, Low-Alkalinity Profiles for Delicate Low-Acid Lots.
+[^1]: Lashermes, P. et al. (1999), *Molecular characterisation and origin of the Coffea arabica L. genome*, Molecular and General Genetics (`https://pubmed.ncbi.nlm.nih.gov/10102360/`).
+[^2]: Haile, M. & Kang, W.H. (2019), *The Role of Microbes in Coffee Fermentation and Their Impact on Coffee Quality*, Journal of Food Quality (`https://doi.org/10.1155/2019/4836709`).
+[^3]: Specialty Coffee Association, *SCA Coffee Standards* (`https://sca.coffee/research/coffee-standards`).

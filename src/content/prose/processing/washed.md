@@ -1,16 +1,15 @@
-The **Washed Process** (wet method) mechanically strips ripe cherry exocarp via drum or disc pulpers (`despulpado`) and degrades viscous pectin mesocarp inside fermentation vessels ahead of channel washing and solar drying down to `10.5%` to `11.5%` seed moisture.[^1] Removing fermenting fruit sugars completely prior to drying allows unmasked botanical expression of cultivar genetics, mineral soil fertility, and site altitude rather than external microbial ester overlays.[^2]
+The **Washed Process** (wet processing) mechanically depulps ripe coffee cherries to remove the outer skin ahead of tank fermentation, washing away remaining pectin mucilage cleanly prior to parchment drying.[^1] Removing fruit pulp before drying separates inherent cultivar expression and growing-site terroir cleanly from heavy pulp fermentation overlays found in [Natural Process](/processing/natural-process/) lots.[^2]
 
-## Wet-Mill Hygiene vs. Fermentation Overlays
+## Mucilage Degradation and Drying Biochemistry
 
-Clean washed processing depends on flotation separation of low-density insect or unripe fruit (`18` to `22° Brix`), clean oxygenated wash water turnover, and timely end-of-fermentation rinsing (`12` to `24` hours in warm Latin American valleys; `48` to `72` hours across East African [Double Fermentation](/processing/double-fermentation/) tanks).[^1] Unlike sucrose-retaining [Honey Process](/processing/honey-process/) beds or ester-amplifying [Anaerobic Fermentation](/processing/anaerobic-fermentation/) vessels, spotless washed parchment reveals clean [Phosphoric Brightness](/notes/phosphoric-brightness/) in [SL28](/varietals/sl28/) and pure [Bergamot](/notes/bergamot/) / [Jasmine & White Floral](/notes/jasmine-floral/) monoterpenes in Panamanian [Geisha](/varietals/geisha/).[^3]
+During wet fermentation, native yeasts and pectinolytic bacteria secrete enzymes that break down sticky mucilage polysaccharides surrounding the parchment.[^2] Research by Kleinwächter and Selmar demonstrates that subsequent wet-parchment drying drives active metabolic stress responses inside living green [Arabica](/varietals/arabica/) seeds, measurably shifting free glucose and fructose pools ahead of final storage.[^1]
 
-## Dense Matrix Extraction and Water Buffering
+## Sensory Clarity Across Cultivars
 
-Because clean enzymatic degumming leaves cell-wall hemicellulose undamaged, washed highland beans retain compact physical density (`0.72` to `0.75 g/mL`) requiring assertive brewing energy. Brew dense washed harvests between `94 °C` and `96 °C` (`1:16` to `1:16.5`) in a ribbed [V60](/brewing/v60/). Calibrate [Water Alkalinity](/science/water-alkalinity/) cleanly around `25` to `40 ppm KH`; lacking heavy ferment sugars to cushion acid bite, sub-`15 ppm KH` water renders bright washed East African lots overly sharp.[^4]
+Wet processing clarifies floral terpene aromatics ([Bergamot](/notes/bergamot/)) in high-altitude [Geisha](/varietals/geisha/) and accentuates bright [Phosphoric Brightness](/notes/phosphoric-brightness/) in Kenyan [SL28](/varietals/sl28/). Brew cleanly within `18%` to `22%` [Extraction Yield](/science/extraction-yield/) inside a [V60](/brewing/v60/) using balanced mineral water.[^3]
 
-> **Roaster's Margin Note:** Properly conditioned washed parchment dried uniformly to `0.54` to `0.57 aw` sustains vigorous early convective heat transfer (`~202 °C` batch charge) and yields tight color spread between hull and milled grind (`ΔAgtron < 8`).
+> **Roaster's Margin Note:** Spotless washed parchment yields uniform green density, supporting consistent heat conduction across delicate light profiles without scorching sugary fruit residues.
 
-[^1]: World Coffee Research (2021), *Wet Mill Processing & Environmental Water Quality Standards*.
-[^2]: Borém, F.M. (2014), *Handbook of Coffee Post-Harvest Technology*, Enzymatic Pectin Degradation in Wet Tanks.
-[^3]: Illy, A. & Viani, R. (2005), *Espresso Coffee: The Science of Quality*, Comparative Volatile Separation in Wet vs. Dry Methods.
-[^4]: Hendon, C.H. & Colonna-Dashwood, M. (2015), *Water for Coffee*, Bicarbonate Buffering Requirements for Washed Cultivars.
+[^1]: Kleinwächter, M. & Selmar, D. (2010), *Influence of drying on the content of sugars in wet processed green Arabica coffees*, Food Chemistry (`https://doi.org/10.1016/j.foodchem.2009.06.048`).
+[^2]: Haile, M. & Kang, W.H. (2019), *The Role of Microbes in Coffee Fermentation and Their Impact on Coffee Quality*, Journal of Food Quality (`https://doi.org/10.1155/2019/4836709`).
+[^3]: Specialty Coffee Association, *SCA Coffee Standards* (`https://sca.coffee/research/coffee-standards`).

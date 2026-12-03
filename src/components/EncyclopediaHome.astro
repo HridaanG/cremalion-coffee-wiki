@@ -71,14 +71,14 @@ const featuredUrl = featured ? withBase(`/${featuredSlug}/`) : withBase('/');
 const featuredCode = catalogLookup[featuredSlug] || 'VAR-00';
 
 const recentSlugs = [
-	'origins/nyeri',
-	'roasters/sey-coffee',
-	'brewing/soup-shot',
-	'science/rotational-speed-rpm',
 	'varietals/stenophylla',
-	'processing/cryo-maceration',
-	'origins/boquete',
-	'roasters/tim-wendelboe',
+	'science/water-alkalinity',
+	'brewing/turbo-shot',
+	'varietals/sl28',
+	'processing/anaerobic-fermentation',
+	'notes/bergamot',
+	'notes/phosphoric-brightness',
+	'varietals/geisha',
 ];
 const recentEntries = recentSlugs
 	.map((slug) => articles.find((a) => a.id.replace(/\/index$/, '') === slug))
@@ -88,23 +88,23 @@ const editorNotes = [
 	{
 		ref: 'NOTE 01 // WATER CHEMISTRY',
 		title: 'Blame Carbonate Buffer Before the Grinder',
-		body: 'A muddy V60 cupping flat at 1.38% TDS is rarely bad green coffee. Above 65 ppm KH alkalinity, bicarbonate ions strip citric and malic sparkle into flat chalk.',
+		body: 'A muddy V60 cupping flat at 1.38% TDS is rarely bad green coffee. Above 65 ppm KH alkalinity, bicarbonate ions neutralize citric and malic sparkle into flat chalk.',
 		link: '/science/water-alkalinity/',
 		linkLabel: 'Inspect KH Buffer Chart →',
 	},
 	{
-		ref: 'NOTE 02 // RESTING PROTOCOL',
-		title: 'High-Agtron Convection Roasts Need Time',
-		body: 'Dropping coffee cleanly 55 seconds into First Crack leaves rigid cell walls packed with trapped CO2. Cup washed light lots at day 18–24 rather than day 3.',
-		link: '/science/first-crack/',
-		linkLabel: 'Inspect 1C Structural Notes →',
+		ref: 'NOTE 02 // HYDRAULIC RESISTANCE',
+		title: 'Six-Bar Coarse Espresso Avoids Fines Sealing',
+		body: 'Mathematical modeling and 5,000+ instrumented shots show lowering espresso pump pressure to 6 bar with coarser grinds avoids puck choking and lifts extraction uniformity.',
+		link: '/brewing/turbo-shot/',
+		linkLabel: 'Inspect Turbo Shot Physics →',
 	},
 	{
-		ref: 'NOTE 03 // PERCOLATION MATH',
-		title: 'Conical Bypass vs. Flat-Bed Columns',
-		body: 'Standard 60° ribbed cones shed 15–25% of pour water sideways through exposed upper paper. Zero-bypass brewers run tighter 1:18 ratios without channeling.',
-		link: '/science/bypass-brewing/',
-		linkLabel: 'Inspect Bypass Mechanics →',
+		ref: 'NOTE 03 // ACID-MINERAL MATRIX',
+		title: 'Orthophosphate Ionization Drives Kenyan Brightness',
+		body: 'Volcanic Kikuyu red-loam selections such as SL28 concentrate inorganic phosphate salts alongside malic and citric fractions, requiring firmer 40 to 50 ppm KH water buffering.',
+		link: '/notes/phosphoric-brightness/',
+		linkLabel: 'Inspect Phosphoric Monograph →',
 	},
 ];
 

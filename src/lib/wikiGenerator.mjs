@@ -155,9 +155,12 @@ function extractInternalLinks(body, sourceRelPath, validSlugs) {
  * Generates backlinks.json (spoiler-free) and cremalion-pool.json from preloaded SQLite+Markdown records.
  */
 export function syncArtifactsFromEntries(projectRoot, resolvedEntries) {
+	const verifiedEntries = resolvedEntries.filter(
+		(entry) => Number(entry.verified ?? 1) === 1
+	);
 	const dataRoot = path.join(projectRoot, 'src', 'data');
-	const validSlugs = new Set(resolvedEntries.map((entry) => entry.slug));
-	const catalogMap = buildCatalogMap(resolvedEntries);
+	const validSlugs = new Set(verifiedEntries.map((entry) => entry.slug));
+	const catalogMap = buildCatalogMap(verifiedEntries);
 
 	/** @type {Record<string, Array<{ slug: string; url: string; title: string; category: string | null; catalog_code: string }>>} */
 	const backlinks = {};
@@ -165,7 +168,7 @@ export function syncArtifactsFromEntries(projectRoot, resolvedEntries) {
 		backlinks[slug] = [];
 	}
 
-	for (const doc of resolvedEntries) {
+	for (const doc of verifiedEntries) {
 		if (doc.slug === 'index' || doc.slug === 'play') continue;
 		const relPath = `${doc.slug}.md`;
 		const outgoingSlugs = extractInternalLinks(doc.body || '', relPath, validSlugs);
@@ -192,7 +195,7 @@ export function syncArtifactsFromEntries(projectRoot, resolvedEntries) {
 		);
 	}
 
-	const poolEntries = resolvedEntries
+	const poolEntries = verifiedEntries
 		.filter(
 			(doc) =>
 				doc.slug !== 'index' &&
@@ -242,7 +245,7 @@ export function syncArtifactsFromEntries(projectRoot, resolvedEntries) {
 	);
 
 	return {
-		docCount: resolvedEntries.length,
+		docCount: verifiedEntries.length,
 		poolCount: poolEntries.length,
 		backlinksWritten,
 		catalogWritten,
@@ -251,7 +254,7 @@ export function syncArtifactsFromEntries(projectRoot, resolvedEntries) {
 }
 
 export function generateWikiArtifacts(projectRoot = process.cwd()) {
-	const { dbExists, entries } = loadAllWikiEntries(projectRoot);
+	const { dbExists, entries } = loadAllWikiEntries(projectRoot, { onlyVerified: true });
 	if (!dbExists) {
 		return {
 			docCount: 0,

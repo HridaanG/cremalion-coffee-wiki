@@ -1,19 +1,18 @@
-**Extraction Yield (EY)** expresses the percentage by mass of dry roasted coffee grounds dissolved into liquid during brewing. Roughly `28%` to `30%` of roasted specialty seed mass comprises water-soluble organic acids, sugars, caffeine, proteins, and minerals, while the remaining `70%+` forms insoluble lignocellulose structure.[^1] Combined alongside cup strength ([Total Dissolved Solids](/science/total-dissolved-solids/)), EY locates extraction progression on standard brewing control charts independently of beverage dilution.[^2]
+**Extraction Yield** measures what mass percentage of dry roasted coffee grounds dissolves into brewed water during percolation or immersion.[^1] Standardized by the Specialty Coffee Association (SCA) within its Golden Cup brewing framework, balancing percentage extraction alongside liquid concentration (Total Dissolved Solids, `TDS`) separates under-extracted sourness from over-extracted dry bitterness objectively.[^1]
 
-## Differential Solubility Kinetics Across Brew Time
+## SCA Golden Cup Parametric Benchmarks
 
-Chemical compound classes dissolve across distinct diffusion timelines when contacted by heated solvent water:
-1. **Initial Acidic Phase (`<18%` EY):** Small mineral ions, tart organic acids (citric, malic, [Phosphoric Brightness](/notes/phosphoric-brightness/)), and light monoterpenes ([Bergamot](/notes/bergamot/)) solubilize rapidly; arresting extraction here produces sour, thin cups devoid of sucrose balance.[^3]
-2. **Balanced Sweetness Band (`19%` to `22.5%` EY):** Caramelized disaccharides ([Caramel & Panela](/notes/caramel-panela/)), Maillard pyrazines, and cyclic lactones ([Stone Fruit](/notes/stone-fruit/)) catch up to cushion bright acids cleanly (`EY = (245 g × 1.32%) / 15 g = 21.56%` on a standard washed [Typica](/varietals/typica/) drip batch).[^2]
-3. **Late Phenolic Phase (`>23%` to `25%` EY):** High-molecular-weight chlorogenic acid lactones and woody tannins diffuse last, yielding dry astringency unless uniformity reaches zero-bypass levels achieved inside [Tricolate](/brewing/tricolate/) or low-pressure [Soup Shot](/brewing/soup-shot/) protocols.[^4]
+Official SCA Golden Cup specifications define target brewing equilibrium across calibrated gravity brews such as [V60](/brewing/v60/) percolation and [French Press](/brewing/french-press/) immersion:[^1]
+- **Target Extraction Yield:** `18%` to `22%` by mass of dry coffee dose.[^1]
+- **Target Brew Strength (TDS):** `1.25%` center target (acceptable range `1.15%` to `1.35%`).[^1]
+- **Standard Brew Ratio and Temperature:** Roughly `55 g` coffee per liter of water (`+/- 10%`, near `1:18`) brewed using `93 °C +/- 3 °C` (`200 °F +/- 5 °F`) water.[^1]
 
-## Untangling Strength Errors From Extraction Faults
+## Mineral and Hydraulic Interactions
 
-Sharply sour brews (`<18.5%` EY) benefit from finer burr settings, hotter kettle starts (`94` to `96 °C`), gentle bloom mixing, or closed immersion inside a [Hario Switch](/brewing/hario-switch/). Dry astringent cups reading `22%` aggregate EY frequently conceal localized [Channeling](/science/channeling/) (blending `25%` exhausted tunnel fibers with `16%` raw pockets); restore uniform bed percolation ahead of tightening grind. Conversely, adding more dry grounds into fixed water (`1:13` vs. `1:16`) lifts TDS strength while *depressing* extraction yield per gram; apply intentional [Bypass Brewing](/science/bypass-brewing/) whenever decoupling strength from yield.[^4]
+Achieving balanced extraction relies equally on hydraulic flow uniformity (avoiding clogged high-pressure [Espresso](/brewing/espresso/) channeling noted in *Matter*[^2]) and dissolved brewing water chemistry, as divalent cations (`Mg²⁺`, `Ca²⁺`) in water coordinate directly with soluble coffee flavor molecules.[^3]
 
-> **Roaster's Margin Note:** Pale Nordic roast profiles (`<11%` DTR) preserve tighter cell porosity than darker commercial roasts, positioning balanced flavor extraction slightly higher at `21.5%` to `23.5%` EY without bitter phenolics.
+> **Roaster's Margin Note:** Adding excess ground coffee to fixed water raises beverage strength (`TDS`) while lowering extraction yield per gram; decouple grind calibration cleanly from dose weight adjustments.
 
-[^1]: Lockhart, E.E. (1957), *The Soluble Solids-Extraction Coffee Brewing Control Chart*, Coffee Brewing Institute.
-[^2]: Specialty Coffee Association & VST Inc. (2016), *Coffee Refractometry and Extraction Yield Mathematics*.
-[^3]: Illy, A. & Viani, R. (2005), *Espresso Coffee: The Science of Quality*, Solubility Kinetics Across Chemical Fractions.
-[^4]: Gagné, J. (2020), *The Physics of Filter Coffee*, Pushing Beyond 23% EY Without Dry Astringency.
+[^1]: Specialty Coffee Association, *SCA Coffee Standards: Golden Cup and Brewing Control Parameters* (`https://sca.coffee/research/coffee-standards`).
+[^2]: Cameron, M.I. et al. (2020), *Systematically Improving Espresso*, Matter (`https://doi.org/10.1016/j.matt.2019.12.019`).
+[^3]: Hendon, C.H. et al. (2014), *The Role of Dissolved Cations in Coffee Extraction*, J. Agric. Food Chem. (`https://pubmed.ncbi.nlm.nih.gov/24802110/`).

@@ -1,22 +1,16 @@
-Defined by driving temperature-stabilized water at `8` to `9 bar` of pump pressure through a finely pulverized, compressed `16` to `22 g` cylindrical bed (`58 mm` commercial diameter) within `22` to `32` seconds, **Espresso** concentrates dissolved organic acids, sugars, suspended lipids, and pressurized micro-foam crema into a `25` to `55 mL` emulsion.[^1] Hydraulic force magnifies tiny density variances throughout compacted beds far more acutely than gravity [V60](/brewing/v60/) cones.[^2]
+**Espresso** is a concentrated coffee brewing method prepared by forcing hot pressurized water through a compacted cylindrical bed ("puck") of finely milled coffee beans seated inside a metal filter basket.[^1] Compared against ambient gravity percolation in a [V60](/brewing/v60/), hydraulic pump pressure produces a dense beverage topped by stable `CO₂`-emulsified foam known as *crema*.[^1]
 
-## Bed Distribution Physics, Tamping, and Ratio Regimes
+## Granular Bed Physics and Flow Inhomogeneity
 
-- **WDT Clump Homogenization:** Combing dosed portafilter grounds with `0.3` to `0.4 mm` stainless steel pins disrupts electrostatic powder agglomerates, homogenizing radial bed density to arrest premature [Channeling](/science/channeling/).[^3]
-- **Firm Level Consolidation:** Pressing downward until bed travel terminates (`~12` to `15 kg` force) establishes even top geometry; extra brute vertical force offers zero additional hydraulic uniformity.
-- **Roast-Dependent Ratios:** Darker traditional blends combining [Robusta](/varietals/robusta/) and [Bourbon](/varietals/bourbon/) emphasize viscous [Caramel & Panela](/notes/caramel-panela/) texture at `1:1.8` (`90 °C`, `9 bar`), whereas dense pale single-origin lots expand sweetness cleanly at `1:2.5` to `1:3` or low-pressure `6-bar` [Turbo Shot](/brewing/turbo-shot/) velocities.[^4]
+Mathematical continuum modeling coupled with thousands of laboratory extractions by Cameron et al. (2020) demonstrated that traditional ultra-fine milling under high `9-bar` pressure exhibits a hydraulic tipping point: grinding finer beyond a critical particle threshold clogs interstitial puck voids, driving uneven channeling flow and sharply lower net extraction yield.[^2] Uniform puck prep and calibrated water chemistry ([Water Alkalinity](/science/water-alkalinity/)) stabilize repeatability across classic [Bourbon](/varietals/bourbon/) and [Caturra](/varietals/caturra/) espresso profiles.[^3]
 
-## Bottomless Portafilter Flow Diagnostics
+## Low-Resistance Alternatives
 
-| Flow Symptom & Cup Taste | Hydraulic Mechanism | Physical Correction |
-| :--- | :--- | :--- |
-| **Thin, sharp, blonding fast (`<18 s`)** | Coarse gap or severe edge bypass | Close burr gap; improve WDT distribution; match basket headspace |
-| **Choked drip (`>42 s`), dry ash** | Excess fines or screen contact | Open grind `1` to `2` clicks; reduce dose by `0.5 g` |
-| **Simultaneous sour + dry bitterness** | Micro-channeling jets visible underneath | Lengthen gentle `2` to `3 bar` pre-infusion; cap pressure at `6` to `7 bar` |
+Dropping peak brew pressure alongside slightly coarser burr spacing resolves clogged flow, forming the physical basis for [Turbo Shot](/brewing/turbo-shot/) espresso extraction.[^2]
 
-> **Roaster's Margin Note:** Standard espresso pulls require `7` to `14` days post-roast conditioning (`10` to `14` days for light high-density single origins) so residual `CO₂` gas pressure subsides below channel-rupturing levels despite clean WDT preparation.
+> **Roaster's Margin Note:** Espresso beverages retain approximately `90%` water by mass compared to `98%` to `99%` in drip filter brews, magnifying calcium and bicarbonate boiler scaling risks detailed in SCA standards.[^4]
 
-[^1]: Illy, A. & Viani, R. (2005), *Espresso Coffee: The Science of Quality*, Academic Press, Fluid Mechanics and Emulsion Crema Physics.
-[^2]: Petracco, M. (2001), "Technology III: Beverage Preparation (Espresso and Mocha)", in Clarke & Vitzthum *Coffee: Recent Developments*, Blackwell.
-[^3]: Weiss, J. & Lockhart, M., *Weiss Distribution Technique and Bottomless Portafilter Flow Uniformity Trials*.
-[^4]: Cameron, M.I. et al. (2020), "Systematically improving espresso: Insights from mathematical modeling and experiment", *Matter*, 2, 631–648.
+[^1]: Wikipedia Contributors, *Espresso* (`https://en.wikipedia.org/wiki/Espresso`).
+[^2]: Cameron, M.I. et al. (2020), *Systematically Improving Espresso: Insights from Mathematical Modeling and Experiment*, Matter (`https://doi.org/10.1016/j.matt.2019.12.019`).
+[^3]: Hendon, C.H. et al. (2014), *The Role of Dissolved Cations in Coffee Extraction*, J. Agric. Food Chem. (`https://pubmed.ncbi.nlm.nih.gov/24802110/`).
+[^4]: Specialty Coffee Association, *SCA Coffee Standards* (`https://sca.coffee/research/coffee-standards`).

@@ -1918,3 +1918,70 @@ ol.wiki-references li p {
 	font-size: 0.68rem;
 	color: var(--cr-accent-dark);
 }
+
+/* Primary Source & Verification Ledger Card */
+.primary-source-card {
+	margin-top: 2.1rem;
+	background: var(--cr-surface);
+	border: 1px solid var(--cr-rule-strong);
+	border-left: 3px solid var(--cr-teal);
+	padding: 0.9rem 1.05rem;
+}
+
+.primary-source-card__head {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 0.5rem;
+	padding-bottom: 0.5rem;
+	margin-bottom: 0.55rem;
+	border-bottom: 1px solid var(--cr-rule);
+}
+
+.primary-source-card__eyebrow {
+	font-family: var(--cr-font-mono);
+	font-size: 0.75rem;
+	font-weight: 700;
+	letter-spacing: 0.05em;
+	color: var(--cr-ink);
+}
+
+.primary-source-card__badge {
+	font-family: var(--cr-font-mono);
+	font-size: 0.68rem;
+	font-weight: 700;
+	padding: 0.14rem 0.45rem;
+	background: var(--cr-teal-soft);
+	color: var(--cr-teal);
+	border: 1px solid rgba(31, 122, 110, 0.4);
+	border-radius: 2px;
+}
+
+.primary-source-card__body {
+	display: grid;
+	gap: 0.45rem;
+}
+
+.primary-source-card__link {
+	font-family: var(--cr-font-serif);
+	font-size: 1rem;
+	font-weight: 600;
+	color: var(--cr-teal);
+	text-decoration: underline;
+	text-underline-offset: 3px;
+}
+
+.primary-source-card__link:hover {
+	color: var(--cr-accent-dark);
+}
+
+.primary-source-card__excerpt {
+	margin: 0 !important;
+	padding: 0.45rem 0.7rem !important;
+	background: var(--cr-canvas);
+	border-left: 2px solid var(--cr-rule-strong) !important;
+	font-size: 0.85rem;
+	line-height: 1.5;
+	color: var(--cr-ink-muted);
+}

@@ -12,6 +12,11 @@
       "sponsored": false,
       "shop_url": null,
       "updated_at": "2026-12-02T19:22:56.402Z",
+      "verified": 0,
+      "primary_source_title": "Pending verification audit",
+      "primary_source_url": "",
+      "source_excerpt": "",
+      "reviewed_by": "quarantined",
       "tags": [
         "espresso",
         "immersion",
@@ -46,6 +51,11 @@
       "sponsored": false,
       "shop_url": null,
       "updated_at": "2026-12-02T19:22:56.402Z",
+      "verified": 0,
+      "primary_source_title": "Pending verification audit",
+      "primary_source_url": "",
+      "source_excerpt": "",
+      "reviewed_by": "quarantined",
       "tags": [
         "flat-bottom-geometry",
         "percolation"
@@ -80,6 +90,11 @@
       "sponsored": false,
       "shop_url": null,
       "updated_at": "2026-12-02T19:22:56.402Z",
+      "verified": 0,
+      "primary_source_title": "Pending verification audit",
+      "primary_source_url": "",
+      "source_excerpt": "",
+      "reviewed_by": "quarantined",
       "tags": [
         "conical-geometry",
         "immersion",
@@ -114,6 +129,11 @@
       "sponsored": false,
       "shop_url": null,
       "updated_at": "2026-12-02T19:22:56.402Z",
+      "verified": 0,
+      "primary_source_title": "Pending verification audit",
+      "primary_source_url": "",
+      "source_excerpt": "",
+      "reviewed_by": "quarantined",
       "tags": [
         "conical-geometry",
         "immersion",
@@ -140,13 +160,18 @@
     {
       "slug": "brewing/espresso",
       "title": "Espresso",
-      "description": "High-pressure 9-bar percolation through a finely ground, tamped coffee puck yielding emulsified crema and intense syrupy body.",
+      "description": "Pressurized brewing forcing hot water through a finely milled, compacted cylindrical coffee puck.",
       "category": "brewing",
       "roast_tier": "Coal",
       "roast_points": 10,
       "sponsored": false,
       "shop_url": null,
-      "updated_at": "2026-12-02T19:22:56.402Z",
+      "updated_at": "2026-12-03 08:14:23",
+      "verified": 1,
+      "primary_source_title": "Espresso Brewing Reference — Physical Extraction Parameters",
+      "primary_source_url": "https://en.wikipedia.org/wiki/Espresso",
+      "source_excerpt": "Concentrated coffee beverage prepared by forcing hot pressurized water through a bed of finely ground coffee beans compacted in a filter basket.",
+      "reviewed_by": "editorial-audit",
       "tags": [
         "conical-geometry",
         "espresso",
@@ -159,12 +184,8 @@
         "Pulled Shot"
       ],
       "specs": {
-        "Classic Ratio": "1:2 (18g in → 36g out in 26–32s)",
-        "Key Threat": "Puck channeling & uneven grind distribution",
-        "Operating Pressure": "8–9 bar hydraulic pump / lever",
-        "Output Strength": "8–12% TDS (emulsified oils + crema)",
-        "Standard Dose": "18–20g finely ground (200–300 µm)",
-        "Water Temperature": "90–94 °C PID-stabilized"
+        "Mechanism": "Pressurized percolation through fine compacted bed",
+        "Water Fraction": "Approximately 90% water by mass (vs. 98% to 99% in drip)"
       },
       "prompts": [
         "brewing-science"
@@ -173,13 +194,18 @@
     {
       "slug": "brewing/french-press",
       "title": "French Press",
-      "description": "Classic metal-mesh full-immersion brewer delivering heavy body, suspended lipids, and velvety mouthfeel.",
+      "description": "Full-immersion metal-mesh plunger brewer transmitting emulsified coffee oils and diterpenes cleanly into the cup.",
       "category": "brewing",
       "roast_tier": "Coal",
       "roast_points": 10,
       "sponsored": false,
       "shop_url": null,
-      "updated_at": "2026-12-02T19:22:56.402Z",
+      "updated_at": "2026-12-03 08:14:23",
+      "verified": 1,
+      "primary_source_title": "Urgert et al. (1995) — Cafestol and Kahweol Across Brewing Methods (J. Agric. Food Chem.)",
+      "primary_source_url": "https://doi.org/10.1021/jf00056a039",
+      "source_excerpt": "Immersion metal-mesh French press brewing bypasses paper filtration, allowing diterpenes cafestol and kahweol carried in oil droplets and fines to remain in the beverage.",
+      "reviewed_by": "editorial-audit",
       "tags": [
         "conical-geometry",
         "immersion"
@@ -191,12 +217,8 @@
         "Press Pot"
       ],
       "specs": {
-        "Brewer Type": "Full Immersion + Stainless Mesh Filter",
-        "Grind Size": "Medium (650–800 µm) — finer than old-school coarse",
-        "Mouthfeel": "Full, oily, suspended micro-fines",
-        "Standard Ratio": "1:15 to 1:16 (30g : 480g)",
-        "Steep Time": "4 min steep + 5 min settle (Hoffmann method)",
-        "Water Temp": "94–96 °C"
+        "Filtration": "Retains coffee diterpene lipids and suspended fines",
+        "Mechanism": "Static full immersion separated by woven steel mesh plunger"
       },
       "prompts": [
         "brewing-science",
@@ -213,6 +235,11 @@
       "sponsored": false,
       "shop_url": null,
       "updated_at": "2026-12-02T19:22:56.402Z",
+      "verified": 0,
+      "primary_source_title": "Pending verification audit",
+      "primary_source_url": "",
+      "source_excerpt": "",
+      "reviewed_by": "quarantined",
       "tags": [
         "conical-geometry",
         "immersion",
@@ -249,6 +276,11 @@
       "sponsored": false,
       "shop_url": null,
       "updated_at": "2026-12-02T19:22:56.402Z",
+      "verified": 0,
+      "primary_source_title": "Pending verification audit",
+      "primary_source_url": "",
+      "source_excerpt": "",
+      "reviewed_by": "quarantined",
       "tags": [
         "conical-geometry",
         "flat-bottom-geometry",
@@ -284,6 +316,11 @@
       "sponsored": false,
       "shop_url": null,
       "updated_at": "2026-12-02T19:22:56.402Z",
+      "verified": 0,
+      "primary_source_title": "Pending verification audit",
+      "primary_source_url": "",
+      "source_excerpt": "",
+      "reviewed_by": "quarantined",
       "tags": [
         "espresso",
         "paper-filter"
@@ -318,6 +355,11 @@
       "sponsored": false,
       "shop_url": null,
       "updated_at": "2026-12-02T19:22:56.402Z",
+      "verified": 0,
+      "primary_source_title": "Pending verification audit",
+      "primary_source_url": "",
+      "source_excerpt": "",
+      "reviewed_by": "quarantined",
       "tags": [
         "conical-geometry",
         "flat-bottom-geometry",
@@ -353,6 +395,11 @@
       "sponsored": false,
       "shop_url": null,
       "updated_at": "2026-12-02T19:22:56.402Z",
+      "verified": 0,
+      "primary_source_title": "Pending verification audit",
+      "primary_source_url": "",
+      "source_excerpt": "",
+      "reviewed_by": "quarantined",
       "tags": [
         "conical-geometry",
         "flat-bottom-geometry",
@@ -388,6 +435,11 @@
       "sponsored": false,
       "shop_url": null,
       "updated_at": "2026-12-02T19:22:56.402Z",
+      "verified": 0,
+      "primary_source_title": "Pending verification audit",
+      "primary_source_url": "",
+      "source_excerpt": "",
+      "reviewed_by": "quarantined",
       "tags": [
         "cloth-filter",
         "immersion"
@@ -422,6 +474,11 @@
       "sponsored": false,
       "shop_url": null,
       "updated_at": "2026-12-02T19:22:56.402Z",
+      "verified": 0,
+      "primary_source_title": "Pending verification audit",
+      "primary_source_url": "",
+      "source_excerpt": "",
+      "reviewed_by": "quarantined",
       "tags": [
         "espresso",
         "low-pressure",
@@ -458,6 +515,11 @@
       "sponsored": false,
       "shop_url": null,
       "updated_at": "2026-12-02T19:22:56.402Z",
+      "verified": 0,
+      "primary_source_title": "Pending verification audit",
+      "primary_source_url": "",
+      "source_excerpt": "",
+      "reviewed_by": "quarantined",
       "tags": [
         "flat-bottom-geometry",
         "paper-filter",
@@ -484,13 +546,18 @@
     {
       "slug": "brewing/turbo-shot",
       "title": "Turbo Shot",
-      "description": "High-flow, low-pressure 6-bar coarse-grind espresso profile delivering higher extraction yield with zero channeling.",
+      "description": "Low-pressure coarse-grind espresso profile resolving hydraulic puck clogging and channeling identified in Matter (2020).",
       "category": "brewing",
       "roast_tier": "Nordic",
       "roast_points": 85,
       "sponsored": false,
       "shop_url": null,
-      "updated_at": "2026-12-02T19:22:56.402Z",
+      "updated_at": "2026-12-03 08:14:23",
+      "verified": 1,
+      "primary_source_title": "Cameron et al. (2020) — Systematically Improving Espresso (Matter, Cell Press)",
+      "primary_source_url": "https://doi.org/10.1016/j.matt.2019.12.019",
+      "source_excerpt": "Grinding too fine under standard 9-bar pressure decreases extraction yield due to clogged puck flow and channeling; lowering pressure with coarser grinds restores flow uniformity.",
+      "reviewed_by": "editorial-audit",
       "tags": [
         "conical-geometry",
         "espresso",
@@ -504,12 +571,8 @@
         "Turbo Shot"
       ],
       "specs": {
-        "Cup Character": "Juicy, sweet, clean, remarkably consistent",
-        "Grind Size": "Significantly coarser than 9-bar espresso",
-        "Origin": "University of Oregon / Hendon Lab (2020)",
-        "Peak Pressure": "6.0 bar (vs. traditional 9.0 bar)",
-        "Ratio & Yield": "1:2.5 to 1:3 (e.g., 18g in -> 45–54g out)",
-        "Shot Time": "12–18 seconds total"
+        "Outcome": "Higher extraction uniformity and reduced shot-to-shot variance",
+        "Physics Principle": "Coarser grind + reduced pressure avoids fines clogging inversion"
       },
       "prompts": [
         "brewing-science"
@@ -518,13 +581,18 @@
     {
       "slug": "brewing/v60",
       "title": "Hario V60",
-      "description": "Iconic 60° spiral-ribbed conical dripper balancing fast flow, agitation control, and bright filter clarity.",
+      "description": "Conical pour-over dripper engineered with a 60-degree cone angle, spiral internal ribs, and a single large orifice.",
       "category": "brewing",
       "roast_tier": "Full City",
       "roast_points": 30,
       "sponsored": false,
       "shop_url": null,
-      "updated_at": "2026-12-02T19:22:56.402Z",
+      "updated_at": "2026-12-03 08:14:23",
+      "verified": 1,
+      "primary_source_title": "HARIO V60 Conical Dripper Design Specification",
+      "primary_source_url": "https://en.wikipedia.org/wiki/Hario_V60",
+      "source_excerpt": "Conical pour-over dripper engineered with a 60-degree vector cone angle, internal spiral ribs to release trapped air, and a single large drainage orifice.",
+      "reviewed_by": "editorial-audit",
       "tags": [
         "conical-geometry",
         "immersion",
@@ -540,12 +608,9 @@
         "V60 02"
       ],
       "specs": {
-        "Best Material": "Polypropylene Plastic (lowest thermal mass)",
-        "Extraction Yield": "19.5–21.5% EY",
-        "Geometry": "60° Cone + Spiral Air-Release Ribs + Wide Opening",
-        "Manufacturer": "Hario (Japan, 2004)",
-        "Standard Ratio": "1:16 (15g : 240g)",
-        "Target Drawdown": "2:30–3:05"
+        "Cone Angle": "60 degrees",
+        "Drain Geometry": "Spiral ribs + single large central hole",
+        "Materials": "Plastic (low thermal mass), Ceramic, Glass, Metal"
       },
       "prompts": [
         "brewing-science",
@@ -555,13 +620,18 @@
     {
       "slug": "notes/bergamot",
       "title": "Bergamot",
-      "description": "Citrus and tea-like terpene note anchored by linalool and linalyl acetate in high-altitude washed Coffea arabica.",
+      "description": "Citrus-floral aroma descriptor associated with volatile monoterpene alcohol linalool in clean washed coffees.",
       "category": "notes",
       "roast_tier": "Ultralight",
       "roast_points": 100,
       "sponsored": false,
       "shop_url": null,
-      "updated_at": "2026-12-03 06:26:09",
+      "updated_at": "2026-12-03 08:14:23",
+      "verified": 1,
+      "primary_source_title": "World Coffee Research Sensory Lexicon & PubChem Linalool (CID 6549)",
+      "primary_source_url": "https://worldcoffeeresearch.org/resources/sensory-lexicon",
+      "source_excerpt": "Standardized sensory attribute bridging the Citrus Fruit and Floral classes of the SCA/WCR Sensory Lexicon, chemically associated with volatile linalool (C10H18O).",
+      "reviewed_by": "editorial-audit",
       "tags": [
         "citrus",
         "sensory-lexicon",
@@ -575,10 +645,9 @@
         "Linalool Citrus"
       ],
       "specs": {
-        "Cultivar Anchors": "Geisha, Wush Wush, Ethiopian heirloom",
-        "Optimal Brew Window": "93 to 96 C, 20 to 35 ppm KH alkalinity",
-        "Primary Compounds": "Linalool, linalyl acetate, limonene",
-        "Sensory Interface": "SCA Citrus / Floral overlap (Citrus bergamia rind)"
+        "Compound": "Linalool (C10H18O, CAS 78-70-6)",
+        "Lexicon Class": "SCA Citrus Fruit / Floral interface",
+        "Primary Cultivar": "Panamanian Geisha (washed)"
       },
       "prompts": []
     },
@@ -592,6 +661,11 @@
       "sponsored": false,
       "shop_url": null,
       "updated_at": "2026-12-03 06:26:09",
+      "verified": 0,
+      "primary_source_title": "Pending verification audit",
+      "primary_source_url": "",
+      "source_excerpt": "",
+      "reviewed_by": "quarantined",
       "tags": [
         "berry",
         "kenya",
@@ -622,6 +696,11 @@
       "sponsored": false,
       "shop_url": null,
       "updated_at": "2026-12-03 06:26:09",
+      "verified": 0,
+      "primary_source_title": "Pending verification audit",
+      "primary_source_url": "",
+      "source_excerpt": "",
+      "reviewed_by": "quarantined",
       "tags": [
         "caramelization",
         "maillard",
@@ -653,6 +732,11 @@
       "sponsored": false,
       "shop_url": null,
       "updated_at": "2026-12-03 06:26:09",
+      "verified": 0,
+      "primary_source_title": "Pending verification audit",
+      "primary_source_url": "",
+      "source_excerpt": "",
+      "reviewed_by": "quarantined",
       "tags": [
         "esters",
         "fermentation",
@@ -683,6 +767,11 @@
       "sponsored": false,
       "shop_url": null,
       "updated_at": "2026-12-03 06:26:09",
+      "verified": 0,
+      "primary_source_title": "Pending verification audit",
+      "primary_source_url": "",
+      "source_excerpt": "",
+      "reviewed_by": "quarantined",
       "tags": [
         "floral",
         "sensory-lexicon",
@@ -713,6 +802,11 @@
       "sponsored": false,
       "shop_url": null,
       "updated_at": "2026-12-03 06:26:09",
+      "verified": 0,
+      "primary_source_title": "Pending verification audit",
+      "primary_source_url": "",
+      "source_excerpt": "",
+      "reviewed_by": "quarantined",
       "tags": [
         "defects",
         "phenols",
@@ -737,13 +831,18 @@
     {
       "slug": "notes/phosphoric-brightness",
       "title": "Phosphoric Brightness",
-      "description": "Effervescent, tongue-tingling mineral acidity characteristic of volcanic Kenyan cultivars grown on phosphorus-dense soils.",
+      "description": "Crisp inorganic phosphate acid clarity associated with Kenyan SL28 washed lots and aqueous pKa constants.",
       "category": "notes",
       "roast_tier": "Nordic",
       "roast_points": 85,
       "sponsored": false,
       "shop_url": null,
-      "updated_at": "2026-12-03 06:26:09",
+      "updated_at": "2026-12-03 08:14:23",
+      "verified": 1,
+      "primary_source_title": "NCBI PubChem Compound 1004 — Phosphoric Acid Aqueous Ionization Constants",
+      "primary_source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/1004",
+      "source_excerpt": "Triprotic inorganic acid (H3PO4) exhibiting sequential acid dissociation constants near pKa1 = 2.16, pKa2 = 7.20, and pKa3 = 12.35 in aqueous solution.",
+      "reviewed_by": "editorial-audit",
       "tags": [
         "acidity",
         "kenya",
@@ -756,10 +855,9 @@
         "Sparkling Acidity"
       ],
       "specs": {
-        "Cultivar Anchors": "SL28, SL34",
-        "Ionization (pKa)": "2.15, 7.20, 12.35 (triprotic phosphate series)",
-        "Optimal Buffer": "35 to 50 ppm KH alkalinity",
-        "Primary Species": "Inorganic phosphate (H2PO4-), citric and malic acids"
+        "Formula": "H3PO4 (Phosphoric acid / phosphate equilibrium)",
+        "Primary Cultivar": "Kenyan SL28",
+        "pKa Series": "pKa1 ~2.16, pKa2 ~7.20, pKa3 ~12.35"
       },
       "prompts": []
     },
@@ -773,6 +871,11 @@
       "sponsored": false,
       "shop_url": null,
       "updated_at": "2026-12-03 06:26:09",
+      "verified": 0,
+      "primary_source_title": "Pending verification audit",
+      "primary_source_url": "",
+      "source_excerpt": "",
+      "reviewed_by": "quarantined",
       "tags": [
         "lactones",
         "sensory-lexicon",
@@ -803,6 +906,11 @@
       "sponsored": false,
       "shop_url": null,
       "updated_at": "2026-12-02T19:22:56.402Z",
+      "verified": 0,
+      "primary_source_title": "Pending verification audit",
+      "primary_source_url": "",
+      "source_excerpt": "",
+      "reviewed_by": "quarantined",
       "tags": [
         "latin-america",
         "panama",
@@ -835,6 +943,11 @@
       "sponsored": false,
       "shop_url": null,
       "updated_at": "2026-12-02T19:22:56.402Z",
+      "verified": 0,
+      "primary_source_title": "Pending verification audit",
+      "primary_source_url": "",
+      "source_excerpt": "",
+      "reviewed_by": "quarantined",
       "tags": [
         "india",
         "south-asia"
@@ -866,6 +979,11 @@
       "sponsored": false,
       "shop_url": null,
       "updated_at": "2026-12-02T19:22:56.402Z",
+      "verified": 0,
+      "primary_source_title": "Pending verification audit",
+      "primary_source_url": "",
+      "source_excerpt": "",
+      "reviewed_by": "quarantined",
       "tags": [
         "east-africa",
         "kenya",
@@ -898,6 +1016,11 @@
       "sponsored": false,
       "shop_url": null,
       "updated_at": "2026-12-02T19:22:56.402Z",
+      "verified": 0,
+      "primary_source_title": "Pending verification audit",
+      "primary_source_url": "",
+      "source_excerpt": "",
+      "reviewed_by": "quarantined",
       "tags": [
         "east-africa",
         "ethiopia"
@@ -922,13 +1045,18 @@
     {
       "slug": "processing/anaerobic-fermentation",
       "title": "Anaerobic Fermentation",
-      "description": "Oxygen-free sealed tank fermentation creating lactic creaminess, tropical esters, and spiced wine complexity.",
+      "description": "Oxygen-excluded sealed-vessel fermentation steering native yeasts and lactic bacteria on cherry or parchment sugars.",
       "category": "processing",
       "roast_tier": "City",
       "roast_points": 60,
       "sponsored": false,
       "shop_url": null,
-      "updated_at": "2026-12-02T19:22:56.402Z",
+      "updated_at": "2026-12-03 08:14:23",
+      "verified": 1,
+      "primary_source_title": "Haile & Kang (2019) — The Role of Microbes in Coffee Fermentation (Journal of Food Quality)",
+      "primary_source_url": "https://doi.org/10.1155/2019/4836709",
+      "source_excerpt": "Microorganisms including yeasts and lactic acid bacteria degrade mucilage pectin during controlled fermentation and synthesize volatile organic acids and flavor precursors.",
+      "reviewed_by": "editorial-audit",
       "tags": [
         "anaerobic",
         "dry-process",
@@ -945,12 +1073,8 @@
         "Carbonic Maceration"
       ],
       "specs": {
-        "Cup Profile": "Passionfruit, cinnamon, yogurt, hibiscus wine",
-        "Dominant Acids": "Lactic, acetic (controlled), succinic",
-        "Duration": "48–160 hours",
-        "Temperature": "18–24 °C controlled cellar",
-        "Vessel": "Hermetically sealed stainless tank + CO₂ airlock",
-        "pH Target Drop": "pH 5.6 down to pH 3.8–4.0"
+        "Microbiology": "Hypoxic yeast and lactic acid bacterial mucilage metabolism",
+        "Vessel": "Airtight stainless container fitted with one-way CO2 check valve"
       },
       "prompts": [
         "processing",
@@ -967,6 +1091,11 @@
       "sponsored": false,
       "shop_url": null,
       "updated_at": "2026-12-02T19:22:56.402Z",
+      "verified": 0,
+      "primary_source_title": "Pending verification audit",
+      "primary_source_url": "",
+      "source_excerpt": "",
+      "reviewed_by": "quarantined",
       "tags": [
         "anaerobic",
         "dry-process",
@@ -1001,6 +1130,11 @@
       "sponsored": false,
       "shop_url": null,
       "updated_at": "2026-12-02T19:22:56.402Z",
+      "verified": 0,
+      "primary_source_title": "Pending verification audit",
+      "primary_source_url": "",
+      "source_excerpt": "",
+      "reviewed_by": "quarantined",
       "tags": [
         "anaerobic",
         "fermentation",
@@ -1035,6 +1169,11 @@
       "sponsored": false,
       "shop_url": null,
       "updated_at": "2026-12-02T19:22:56.402Z",
+      "verified": 0,
+      "primary_source_title": "Pending verification audit",
+      "primary_source_url": "",
+      "source_excerpt": "",
+      "reviewed_by": "quarantined",
       "tags": [
         "fermentation",
         "washed-process"
@@ -1061,13 +1200,18 @@
     {
       "slug": "processing/honey-process",
       "title": "Honey Process",
-      "description": "Depulped coffee dried with varying percentages of golden-to-black mucilage intact for stone-fruit sweetness.",
+      "description": "Post-harvest method removing outer cherry skin while leaving retained fruit mucilage bonded to drying parchment.",
       "category": "processing",
       "roast_tier": "Full City",
       "roast_points": 30,
       "sponsored": false,
       "shop_url": null,
-      "updated_at": "2026-12-02T19:22:56.402Z",
+      "updated_at": "2026-12-03 08:14:23",
+      "verified": 1,
+      "primary_source_title": "Coffee Processing Reference — Honey and Pulped Natural Processes",
+      "primary_source_url": "https://en.wikipedia.org/wiki/Coffee_processing",
+      "source_excerpt": "Mechanical demucilaging removes outer cherry exocarp while retaining controlled proportions of adherent fruit mucilage directly on the parchment during drying.",
+      "reviewed_by": "editorial-audit",
       "tags": [
         "anaerobic",
         "dry-process",
@@ -1084,12 +1228,8 @@
         "Yellow Honey"
       ],
       "specs": {
-        "Agtron Range": "58–72",
-        "Best Cultivars": "Bourbon, Catuai, Villa Sarchí",
-        "Cup Profile": "Apricot jam, caramelized sugar, round body",
-        "Drying Window": "12–28 days on raised African beds",
-        "Mucilage Retained": "25% (White/Yellow) to 100% (Black)",
-        "Origin Hub": "Costa Rica / Brazil (Pulped Natural)"
+        "Method": "Depulped parchment dried with intact mucilage (no tank wash)",
+        "Outcome": "Intermediate body and sweetness between washed and natural lots"
       },
       "prompts": [
         "processing"
@@ -1105,6 +1245,11 @@
       "sponsored": false,
       "shop_url": null,
       "updated_at": "2026-12-02T19:22:56.402Z",
+      "verified": 0,
+      "primary_source_title": "Pending verification audit",
+      "primary_source_url": "",
+      "source_excerpt": "",
+      "reviewed_by": "quarantined",
       "tags": [
         "anaerobic",
         "fermentation",
@@ -1141,6 +1286,11 @@
       "sponsored": false,
       "shop_url": null,
       "updated_at": "2026-12-02T19:22:56.402Z",
+      "verified": 0,
+      "primary_source_title": "Pending verification audit",
+      "primary_source_url": "",
+      "source_excerpt": "",
+      "reviewed_by": "quarantined",
       "tags": [
         "anaerobic",
         "fermentation",
@@ -1175,6 +1325,11 @@
       "sponsored": false,
       "shop_url": null,
       "updated_at": "2026-12-02T19:22:56.402Z",
+      "verified": 0,
+      "primary_source_title": "Pending verification audit",
+      "primary_source_url": "",
+      "source_excerpt": "",
+      "reviewed_by": "quarantined",
       "tags": [
         "dry-process"
       ],
@@ -1205,6 +1360,11 @@
       "sponsored": false,
       "shop_url": null,
       "updated_at": "2026-12-02T19:22:56.402Z",
+      "verified": 0,
+      "primary_source_title": "Pending verification audit",
+      "primary_source_url": "",
+      "source_excerpt": "",
+      "reviewed_by": "quarantined",
       "tags": [
         "fermentation",
         "microbial-inoculation",
@@ -1233,13 +1393,18 @@
     {
       "slug": "processing/natural-process",
       "title": "Natural Process",
-      "description": "Traditional whole-cherry dry processing on raised beds or patios, delivering heavy berry jam sweetness and syrupy body.",
+      "description": "Dry post-harvest method curing whole coffee cherries intact with fruit skin and pulp ahead of mechanical hulling.",
       "category": "processing",
       "roast_tier": "Coal",
       "roast_points": 10,
       "sponsored": false,
       "shop_url": null,
-      "updated_at": "2026-12-02T19:22:56.402Z",
+      "updated_at": "2026-12-03 08:14:23",
+      "verified": 1,
+      "primary_source_title": "Coffee Processing Reference — Dry (Natural) Method Overview",
+      "primary_source_url": "https://en.wikipedia.org/wiki/Coffee_processing",
+      "source_excerpt": "The dry method (natural process) dries harvested whole coffee cherries intact before mechanical hulling separates dried skin and parchment from the green seed.",
+      "reviewed_by": "editorial-audit",
       "tags": [
         "anaerobic",
         "dry-process",
@@ -1253,12 +1418,8 @@
         "Sun-Dried"
       ],
       "specs": {
-        "Cup Profile": "Blueberry jam, strawberry, cocoa nib, heavy winey body",
-        "Drying Duration": "18–35 days to 10.5–11.5% moisture",
-        "Drying Surface": "Raised African mesh beds or clay/concrete patios",
-        "Method": "Whole-cherry drying (skin + pulp + mucilage intact)",
-        "Primary Risk": "Uneven moisture, mold, or runaway acetic/boozy defects",
-        "Water Usage": "Minimal (zero wet-mill fermentation tanks)"
+        "Method": "Whole cherry dehydration on raised tables or patios",
+        "Outcome": "Fruity pulp contact throughout moisture reduction"
       },
       "prompts": [
         "processing"
@@ -1274,6 +1435,11 @@
       "sponsored": false,
       "shop_url": null,
       "updated_at": "2026-12-02T19:22:56.402Z",
+      "verified": 0,
+      "primary_source_title": "Pending verification audit",
+      "primary_source_url": "",
+      "source_excerpt": "",
+      "reviewed_by": "quarantined",
       "tags": [
         "dry-process",
         "fermentation",
@@ -1307,6 +1473,11 @@
       "sponsored": false,
       "shop_url": null,
       "updated_at": "2026-12-02T19:22:56.402Z",
+      "verified": 0,
+      "primary_source_title": "Pending verification audit",
+      "primary_source_url": "",
+      "source_excerpt": "",
+      "reviewed_by": "quarantined",
       "tags": [
         "anaerobic",
         "fermentation",
@@ -1334,13 +1505,18 @@
     {
       "slug": "processing/washed",
       "title": "Washed Process",
-      "description": "Classic wet-mill fermentation stripping coffee mucilage cleanly for terroir and varietal transparency.",
+      "description": "Wet post-harvest method depulping ripe cherries and fermenting away mucilage prior to clean parchment drying.",
       "category": "processing",
       "roast_tier": "Coal",
       "roast_points": 10,
       "sponsored": false,
       "shop_url": null,
-      "updated_at": "2026-12-02T19:22:56.402Z",
+      "updated_at": "2026-12-03 08:14:23",
+      "verified": 1,
+      "primary_source_title": "Kleinwachter & Selmar (2010) — Sugar dynamics during wet coffee processing (Food Chemistry)",
+      "primary_source_url": "https://doi.org/10.1016/j.foodchem.2009.06.048",
+      "source_excerpt": "Wet-processed parchment removes cherry pulp prior to drying; post-harvest dehydration drives metabolic stress shifts in green seed glucose and fructose contents.",
+      "reviewed_by": "editorial-audit",
       "tags": [
         "anaerobic",
         "fermentation",
@@ -1355,12 +1531,8 @@
         "Wet Process"
       ],
       "specs": {
-        "Best Cultivars": "SL28, Geisha, Bourbon",
-        "Cup Clarity": "Maximum terroir & varietal transparency",
-        "Defect Risk": "Over-ferment sourness / onion defect if tanks run hot",
-        "Fermentation Time": "12–36 hours (72h Kenyan double)",
-        "Moisture Target": "10.5–11.5% before resting",
-        "Water Usage": "1,500–3,000 L per 100 kg parchment (eco-pulpers lower)"
+        "Method": "Depulping + enzymatic mucilage removal + clean washing",
+        "Outcome": "Low fruit-pulp fermentation overlay; clear cultivar expression"
       },
       "prompts": [
         "processing"
@@ -1376,6 +1548,11 @@
       "sponsored": false,
       "shop_url": null,
       "updated_at": "2026-12-02T19:22:56.402Z",
+      "verified": 0,
+      "primary_source_title": "Pending verification audit",
+      "primary_source_url": "",
+      "source_excerpt": "",
+      "reviewed_by": "quarantined",
       "tags": [
         "mucilage-retained",
         "washed-process"
@@ -1408,6 +1585,11 @@
       "sponsored": false,
       "shop_url": null,
       "updated_at": "2026-12-02T19:22:56.402Z",
+      "verified": 0,
+      "primary_source_title": "Pending verification audit",
+      "primary_source_url": "",
+      "source_excerpt": "",
+      "reviewed_by": "quarantined",
       "tags": [
         "dry-process",
         "fermentation",
@@ -1442,6 +1624,11 @@
       "sponsored": true,
       "shop_url": "https://example.com/pixel-roast-lab",
       "updated_at": "2026-12-02T19:22:56.402Z",
+      "verified": 0,
+      "primary_source_title": "Pending verification audit",
+      "primary_source_url": "",
+      "source_excerpt": "",
+      "reviewed_by": "quarantined",
       "tags": [
         "convection-roasting",
         "featured-spotlight",
@@ -1471,6 +1658,11 @@
       "sponsored": false,
       "shop_url": null,
       "updated_at": "2026-12-02T19:22:56.402Z",
+      "verified": 0,
+      "primary_source_title": "Pending verification audit",
+      "primary_source_url": "",
+      "source_excerpt": "",
+      "reviewed_by": "quarantined",
       "tags": [
         "convection-roasting",
         "high-clarity-filter",
@@ -1503,6 +1695,11 @@
       "sponsored": false,
       "shop_url": null,
       "updated_at": "2026-12-02T19:22:56.402Z",
+      "verified": 0,
+      "primary_source_title": "Pending verification audit",
+      "primary_source_url": "",
+      "source_excerpt": "",
+      "reviewed_by": "quarantined",
       "tags": [
         "convection-roasting",
         "high-clarity-filter",
@@ -1535,6 +1732,11 @@
       "sponsored": false,
       "shop_url": null,
       "updated_at": "2026-12-02T19:22:56.402Z",
+      "verified": 0,
+      "primary_source_title": "Pending verification audit",
+      "primary_source_url": "",
+      "source_excerpt": "",
+      "reviewed_by": "quarantined",
       "tags": [
         "grinder-physics",
         "qc-metrology",
@@ -1570,6 +1772,11 @@
       "sponsored": false,
       "shop_url": null,
       "updated_at": "2026-12-02T19:22:56.402Z",
+      "verified": 0,
+      "primary_source_title": "Pending verification audit",
+      "primary_source_url": "",
+      "source_excerpt": "",
+      "reviewed_by": "quarantined",
       "tags": [
         "extraction-physics",
         "water-chemistry"
@@ -1603,6 +1810,11 @@
       "sponsored": false,
       "shop_url": null,
       "updated_at": "2026-12-02T19:22:56.402Z",
+      "verified": 0,
+      "primary_source_title": "Pending verification audit",
+      "primary_source_url": "",
+      "source_excerpt": "",
+      "reviewed_by": "quarantined",
       "tags": [
         "extraction-physics",
         "water-chemistry"
@@ -1629,13 +1841,18 @@
     {
       "slug": "science/extraction-yield",
       "title": "Extraction Yield",
-      "description": "Percentage of dry ground coffee mass dissolved into the cup, governing the balance between sour under-extraction and bitter astringency.",
+      "description": "Mass percentage of dry roasted coffee dissolved into finished brew liquid, benchmarked by SCA Golden Cup standards.",
       "category": "science",
       "roast_tier": "Full City",
       "roast_points": 30,
       "sponsored": false,
       "shop_url": null,
-      "updated_at": "2026-12-02T19:22:56.402Z",
+      "updated_at": "2026-12-03 08:14:23",
+      "verified": 1,
+      "primary_source_title": "Specialty Coffee Association — SCA Coffee Standards (Golden Cup Framework)",
+      "primary_source_url": "https://sca.coffee/research/coffee-standards",
+      "source_excerpt": "SCA Golden Cup brewing benchmarks define target extraction yield within 18% to 22% and beverage concentration (TDS) near 1.15% to 1.35% using 93 C +/- 3 C water.",
+      "reviewed_by": "editorial-audit",
       "tags": [
         "extraction-physics",
         "refractometry",
@@ -1650,12 +1867,9 @@
         "Extraction Yield"
       ],
       "specs": {
-        "Formula": "EY (%) = (Beverage Weight × TDS%) / Dry Dose Weight",
-        "Governing Factors": "Grind size, contact time, temperature, agitation, water chemistry",
-        "Ideal Espresso Range": "18.5%–24.0% (Turbo & Soup shots push higher)",
-        "Ideal Filter Range": "19.0%–22.5% (SCA Gold Cup: 18–22%)",
-        "Maximum Theoretical": "~28–30% (total water-soluble coffee mass)",
-        "Measurement Tool": "Optical refractometer + 0.1g scale"
+        "Target EY": "18% to 22% dissolved coffee mass",
+        "Target TDS": "1.15% to 1.35% (1.25% center target)",
+        "Water Temp": "93 C +/- 3 C (200 F +/- 5 F)"
       },
       "prompts": [
         "brewing-science"
@@ -1671,6 +1885,11 @@
       "sponsored": false,
       "shop_url": null,
       "updated_at": "2026-12-02T19:22:56.402Z",
+      "verified": 0,
+      "primary_source_title": "Pending verification audit",
+      "primary_source_url": "",
+      "source_excerpt": "",
+      "reviewed_by": "quarantined",
       "tags": [
         "extraction-physics",
         "grinder-physics",
@@ -1705,6 +1924,11 @@
       "sponsored": false,
       "shop_url": null,
       "updated_at": "2026-12-02T19:22:56.402Z",
+      "verified": 0,
+      "primary_source_title": "Pending verification audit",
+      "primary_source_url": "",
+      "source_excerpt": "",
+      "reviewed_by": "quarantined",
       "tags": [
         "roast-chemistry",
         "water-chemistry"
@@ -1738,6 +1962,11 @@
       "sponsored": false,
       "shop_url": null,
       "updated_at": "2026-12-02T19:22:56.402Z",
+      "verified": 0,
+      "primary_source_title": "Pending verification audit",
+      "primary_source_url": "",
+      "source_excerpt": "",
+      "reviewed_by": "quarantined",
       "tags": [
         "water-chemistry"
       ],
@@ -1770,6 +1999,11 @@
       "sponsored": false,
       "shop_url": null,
       "updated_at": "2026-12-02T19:22:56.402Z",
+      "verified": 0,
+      "primary_source_title": "Pending verification audit",
+      "primary_source_url": "",
+      "source_excerpt": "",
+      "reviewed_by": "quarantined",
       "tags": [
         "roast-chemistry"
       ],
@@ -1802,6 +2036,11 @@
       "sponsored": false,
       "shop_url": null,
       "updated_at": "2026-12-02T19:22:56.402Z",
+      "verified": 0,
+      "primary_source_title": "Pending verification audit",
+      "primary_source_url": "",
+      "source_excerpt": "",
+      "reviewed_by": "quarantined",
       "tags": [
         "extraction-physics",
         "grinder-physics"
@@ -1835,6 +2074,11 @@
       "sponsored": false,
       "shop_url": null,
       "updated_at": "2026-12-02T19:22:56.402Z",
+      "verified": 0,
+      "primary_source_title": "Pending verification audit",
+      "primary_source_url": "",
+      "source_excerpt": "",
+      "reviewed_by": "quarantined",
       "tags": [
         "extraction-physics",
         "refractometry",
@@ -1869,6 +2113,11 @@
       "sponsored": false,
       "shop_url": null,
       "updated_at": "2026-12-02T19:22:56.402Z",
+      "verified": 0,
+      "primary_source_title": "Pending verification audit",
+      "primary_source_url": "",
+      "source_excerpt": "",
+      "reviewed_by": "quarantined",
       "tags": [
         "qc-metrology",
         "roast-chemistry",
@@ -1896,13 +2145,18 @@
     {
       "slug": "science/water-alkalinity",
       "title": "Water Alkalinity",
-      "description": "Carbonate buffer (KH) vs. general hardness (GH): the mineral chemistry governing coffee acidity and sweetness.",
+      "description": "Bicarbonate buffering and divalent cation chemistry governing cup pH neutralization and flavor extraction balance.",
       "category": "science",
       "roast_tier": "City",
       "roast_points": 60,
       "sponsored": false,
       "shop_url": null,
-      "updated_at": "2026-12-02T19:22:56.402Z",
+      "updated_at": "2026-12-03 08:14:23",
+      "verified": 1,
+      "primary_source_title": "Hendon et al. (2014) — The Role of Dissolved Cations in Coffee Extraction (PubMed 24802110)",
+      "primary_source_url": "https://pubmed.ncbi.nlm.nih.gov/24802110/",
+      "source_excerpt": "Dissolved magnesium and calcium cations bind polar oxygen sites on coffee flavor molecules while bicarbonate alkalinity buffers organic acids in solution.",
+      "reviewed_by": "editorial-audit",
       "tags": [
         "extraction-physics",
         "water-chemistry"
@@ -1916,12 +2170,9 @@
         "SCA Water"
       ],
       "specs": {
-        "Ideal Alkalinity (KH)": "25–45 ppm as CaCO₃",
-        "Ideal Hardness (GH)": "50–85 ppm as CaCO₃",
-        "Key Ions": "Mg²⁺ (fruit clarity), Ca²⁺ (creamy body), HCO₃⁻ (acid buffer)",
-        "Sweet Spot TDS": "75–120 ppm total dissolved minerals",
-        "Target pH": "6.8–7.2",
-        "Zero-Scale Rule": "Keep KH < 50 ppm to protect espresso boilers"
+        "Key Ions": "Mg2+, Ca2+ cations and HCO3- bicarbonate buffer",
+        "SCA Alkalinity": "~40 mg/L CaCO3 target (20 to 50 acceptable)",
+        "SCA Hardness": "75 to 125 mg/L CaCO3 target (50 to 175 acceptable)"
       },
       "prompts": [
         "brewing-science"
@@ -1930,13 +2181,18 @@
     {
       "slug": "varietals/arabica",
       "title": "Arabica",
-      "description": "Coffea arabica: the allotetraploid botanical species forming the commercial and specialty foundation of coffee cultivation.",
+      "description": "Allotetraploid species formed by natural hybridization of Coffea canephora and Coffea eugenioides.",
       "category": "varietals",
       "roast_tier": "Coal",
       "roast_points": 10,
       "sponsored": false,
       "shop_url": null,
-      "updated_at": "2026-12-02T19:22:56.402Z",
+      "updated_at": "2026-12-03 08:14:23",
+      "verified": 1,
+      "primary_source_title": "Lashermes et al. (1999) — Molecular characterisation and origin of the Coffea arabica L. genome",
+      "primary_source_url": "https://doi.org/10.1007/s004380050965",
+      "source_excerpt": "Molecular marker and GISH analyses confirm Coffea arabica is an amphidiploid formed by natural hybridization between Coffea canephora and Coffea eugenioides.",
+      "reviewed_by": "editorial-audit",
       "tags": [
         "bourbon-lineage",
         "ethiopia",
@@ -1952,12 +2208,10 @@
         "Typica Arabica"
       ],
       "specs": {
-        "Agtron Sweet Spot": "45–75 depending on cultivar",
-        "Altitude": "1,100–2,200 masl",
-        "Caffeine": "~1.2% dry weight",
-        "Origin": "Southwestern Ethiopia / Boma Plateau",
-        "Species": "Coffea arabica (44 chromosomes)",
-        "Typical Yield": "High commercial baseline"
+        "Major Groups": "Bourbon-Typica and Ethiopian lineages",
+        "Ploidy": "Allotetraploid (amphidiploid)",
+        "Progenitors": "Coffea canephora x Coffea eugenioides",
+        "Species": "Coffea arabica L."
       },
       "prompts": [
         "classic-varietal-brewer",
@@ -1967,13 +2221,18 @@
     {
       "slug": "varietals/bourbon",
       "title": "Bourbon",
-      "description": "Foundational tall Coffea arabica cultivar carried from Yemen to Reunion Island, producing syrupy sucrose body and clean malic sweetness.",
+      "description": "Foundational tall Coffea arabica cultivar carried from Yemen to Reunion Island, yielding high cup quality at altitude.",
       "category": "varietals",
       "roast_tier": "Full City",
       "roast_points": 30,
       "sponsored": false,
       "shop_url": null,
-      "updated_at": "2026-12-02T19:22:56.402Z",
+      "updated_at": "2026-12-03 08:14:23",
+      "verified": 1,
+      "primary_source_title": "World Coffee Research — Arabica Coffee Varieties Catalog: Bourbon",
+      "primary_source_url": "https://varieties.worldcoffeeresearch.org/varieties/bourbon",
+      "source_excerpt": "One of the most culturally and genetically important C. arabica varieties in the world, known for excellent quality in the cup at the highest altitudes.",
+      "reviewed_by": "editorial-audit",
       "tags": [
         "arabica-cultivar",
         "bourbon-lineage",
@@ -1990,12 +2249,12 @@
         "Yellow Bourbon"
       ],
       "specs": {
-        "Agtron Range": "55–70",
-        "Altitude": "1,300–1,900 masl",
-        "Cherry Colors": "Red, Yellow, Orange, Pink (hybrid)",
-        "Cup Profile": "Toasted hazelnut, caramel, plum, cocoa",
-        "Ideal Processing": "Washed or Honey Process",
-        "Lineage": "Yemen → Île Bourbon (Réunion) → Americas / East Africa"
+        "Bean Size": "Average",
+        "Disease Notes": "Susceptible to coffee leaf rust and CBD",
+        "Genetic Group": "Bourbon-Typica group (Bourbon related)",
+        "Leaf Tip": "Green",
+        "Stature": "Tall",
+        "Yield Potential": "Medium"
       },
       "prompts": [
         "classic-varietal-brewer",
@@ -2012,6 +2271,11 @@
       "sponsored": false,
       "shop_url": null,
       "updated_at": "2026-12-02T19:22:56.402Z",
+      "verified": 0,
+      "primary_source_title": "Pending verification audit",
+      "primary_source_url": "",
+      "source_excerpt": "",
+      "reviewed_by": "quarantined",
       "tags": [
         "hybrid-cultivar",
         "non-arabica",
@@ -2045,6 +2309,11 @@
       "sponsored": false,
       "shop_url": null,
       "updated_at": "2026-12-02T19:22:56.402Z",
+      "verified": 0,
+      "primary_source_title": "Pending verification audit",
+      "primary_source_url": "",
+      "source_excerpt": "",
+      "reviewed_by": "quarantined",
       "tags": [
         "arabica-cultivar",
         "ethiopia",
@@ -2072,13 +2341,18 @@
     {
       "slug": "varietals/caturra",
       "title": "Caturra",
-      "description": "Single-gene dwarf mutation of Red Bourbon discovered in Brazil, delivering crisp malic brightness across Latin America.",
+      "description": "Compact single-gene natural mutation of Bourbon discovered in Minas Gerais, Brazil between 1915 and 1918.",
       "category": "varietals",
       "roast_tier": "Full City",
       "roast_points": 30,
       "sponsored": false,
       "shop_url": null,
-      "updated_at": "2026-12-02T19:22:56.402Z",
+      "updated_at": "2026-12-03 08:14:23",
+      "verified": 1,
+      "primary_source_title": "World Coffee Research — Arabica Coffee Varieties Catalog: Caturra",
+      "primary_source_url": "https://varieties.worldcoffeeresearch.org/varieties/caturra",
+      "source_excerpt": "A compact plant with good yielding potential of standard quality in Central America. Very high susceptibility to coffee leaf rust.",
+      "reviewed_by": "editorial-audit",
       "tags": [
         "arabica-cultivar",
         "bourbon-lineage",
@@ -2092,12 +2366,12 @@
         "Yellow Caturra"
       ],
       "specs": {
-        "Altitude": "1,200–1,950 masl",
-        "Cup Profile": "Green apple, caramel, milk chocolate, bright citrus",
-        "Disease Resistance": "Low (susceptible to coffee leaf rust)",
-        "Famous Offspring": "Parent of Catuai (with Mundo Novo)",
-        "Lineage": "Natural dwarf mutation of Red Bourbon",
-        "Origin": "Minas Gerais, Brazil (1937)"
+        "Bean Size": "Average (WCR reference baseline)",
+        "Disease Notes": "Very high susceptibility to coffee leaf rust",
+        "Genetic Group": "Bourbon-Typica group (Bourbon mutation)",
+        "Leaf Tip": "Green",
+        "Stature": "Dwarf / Compact",
+        "Yield Potential": "Medium"
       },
       "prompts": [
         "classic-varietal-brewer",
@@ -2107,13 +2381,18 @@
     {
       "slug": "varietals/eugenioides",
       "title": "Eugenioides",
-      "description": "Wild diploid parent species of Coffea arabica with almost zero bitterness and stevia-like natural sweetness.",
+      "description": "Wild East African diploid species that hybridized naturally with Coffea canephora to create Coffea arabica.",
       "category": "varietals",
       "roast_tier": "Ultralight",
       "roast_points": 100,
       "sponsored": false,
       "shop_url": null,
-      "updated_at": "2026-12-02T19:22:56.402Z",
+      "updated_at": "2026-12-03 08:14:23",
+      "verified": 1,
+      "primary_source_title": "NCBI PubMed 10102360 — Origin of the Coffea arabica Genome (Lashermes et al., 1999)",
+      "primary_source_url": "https://pubmed.ncbi.nlm.nih.gov/10102360/",
+      "source_excerpt": "Diploid wild progenitor species native to East and Central Africa that hybridized naturally with Coffea canephora to give rise to allotetraploid Coffea arabica.",
+      "reviewed_by": "editorial-audit",
       "tags": [
         "bourbon-lineage",
         "ethiopia",
@@ -2125,12 +2404,10 @@
         "Inmaculada Eugenioides"
       ],
       "specs": {
-        "Agtron Target": "84–92 (Ultralight)",
-        "Caffeine": "~0.4% dry weight (very low)",
-        "Cup Profile": "Stevia sweetness, marshmallow, green pea, cereal milk",
-        "Origin": "East African Rift Highlands → Colombia (Inmaculada)",
-        "Species": "Coffea eugenioides (22 chromosomes)",
-        "Yield": "Tiny cherries, <20% of normal Arabica yield"
+        "Native Range": "East and Central Africa",
+        "Ploidy": "Diploid (2n = 2x = 22)",
+        "Role": "Diploid progenitor parent of Coffea arabica",
+        "Species": "Coffea eugenioides S. Moore"
       },
       "prompts": [
         "rare-cultivar-ferment",
@@ -2140,13 +2417,18 @@
     {
       "slug": "varietals/geisha",
       "title": "Geisha",
-      "description": "The bergamot-and-jasmine Ethiopian landrace popularized in Boquete, Panama for high floral clarity.",
+      "description": "Ethiopian landrace cultivar propagated in Panama noted for jasmine, bergamot, and tea-like cup quality at high altitudes.",
       "category": "varietals",
       "roast_tier": "French / Vienna",
       "roast_points": 15,
       "sponsored": false,
       "shop_url": null,
-      "updated_at": "2026-12-02T19:22:56.402Z",
+      "updated_at": "2026-12-03 08:14:23",
+      "verified": 1,
+      "primary_source_title": "World Coffee Research — Arabica Coffee Varieties Catalog: Geisha (Panama)",
+      "primary_source_url": "https://varieties.worldcoffeeresearch.org/varieties/geisha-panama",
+      "source_excerpt": "Panamanian Geisha has exceptionally high quality at high altitudes. The term Geisha is often applied to other coffees that do not share the distinct genetics of Panamanian Geisha.",
+      "reviewed_by": "editorial-audit",
       "tags": [
         "ethiopia",
         "heirloom-landrace",
@@ -2159,12 +2441,12 @@
         "Panama Geisha"
       ],
       "specs": {
-        "Altitude": "1,650–2,100+ masl",
-        "Cup Profile": "Jasmine, bergamot, white peach, oolong",
-        "Optimal Ratio": "1:16.5 (V60 or Tricolate)",
-        "Origin": "Bench Maji, Ethiopia → Boquete, Panama",
-        "Recommended Roast": "Light / High-Clarity (Agtron 75–82)",
-        "Rest Window": "14–21 days off roast"
+        "Bean Size": "Elongated / Average",
+        "Disease Notes": "Susceptible to major diseases",
+        "Genetic Group": "Ethiopian landrace lineage",
+        "Leaf Tip": "Green or Bronze",
+        "Stature": "Tall",
+        "Yield Potential": "Very Low"
       },
       "prompts": [
         "classic-varietal-brewer",
@@ -2182,6 +2464,11 @@
       "sponsored": false,
       "shop_url": null,
       "updated_at": "2026-12-02T19:22:56.402Z",
+      "verified": 0,
+      "primary_source_title": "Pending verification audit",
+      "primary_source_url": "",
+      "source_excerpt": "",
+      "reviewed_by": "quarantined",
       "tags": [
         "bourbon-lineage",
         "low-caffeine",
@@ -2215,6 +2502,11 @@
       "sponsored": false,
       "shop_url": null,
       "updated_at": "2026-12-02T19:22:56.402Z",
+      "verified": 0,
+      "primary_source_title": "Pending verification audit",
+      "primary_source_url": "",
+      "source_excerpt": "",
+      "reviewed_by": "quarantined",
       "tags": [
         "arabica-cultivar",
         "hybrid-cultivar",
@@ -2249,6 +2541,11 @@
       "sponsored": false,
       "shop_url": null,
       "updated_at": "2026-12-02T19:22:56.402Z",
+      "verified": 0,
+      "primary_source_title": "Pending verification audit",
+      "primary_source_url": "",
+      "source_excerpt": "",
+      "reviewed_by": "quarantined",
       "tags": [
         "arabica-cultivar",
         "bourbon-lineage",
@@ -2281,6 +2578,11 @@
       "sponsored": false,
       "shop_url": null,
       "updated_at": "2026-12-02T19:22:56.402Z",
+      "verified": 0,
+      "primary_source_title": "Pending verification audit",
+      "primary_source_url": "",
+      "source_excerpt": "",
+      "reviewed_by": "quarantined",
       "tags": [
         "arabica-cultivar",
         "bourbon-lineage",
@@ -2318,6 +2620,11 @@
       "sponsored": false,
       "shop_url": null,
       "updated_at": "2026-12-02T19:22:56.402Z",
+      "verified": 0,
+      "primary_source_title": "Pending verification audit",
+      "primary_source_url": "",
+      "source_excerpt": "",
+      "reviewed_by": "quarantined",
       "tags": [
         "bourbon-lineage",
         "wild-species"
@@ -2352,6 +2659,11 @@
       "sponsored": false,
       "shop_url": null,
       "updated_at": "2026-12-02T19:22:56.402Z",
+      "verified": 0,
+      "primary_source_title": "Pending verification audit",
+      "primary_source_url": "",
+      "source_excerpt": "",
+      "reviewed_by": "quarantined",
       "tags": [
         "arabica-cultivar",
         "bourbon-lineage",
@@ -2382,13 +2694,18 @@
     {
       "slug": "varietals/sl28",
       "title": "SL28",
-      "description": "Drought-resistant Kenyan cultivar famous for electric blackcurrant acidity and phosphoric sparkle.",
+      "description": "Drought-tolerant Kenyan Bourbon-group selection created in the 1930s at Scott Agricultural Laboratories.",
       "category": "varietals",
       "roast_tier": "City",
       "roast_points": 60,
       "sponsored": false,
       "shop_url": null,
-      "updated_at": "2026-12-02T19:22:56.402Z",
+      "updated_at": "2026-12-03 08:14:23",
+      "verified": 1,
+      "primary_source_title": "World Coffee Research — Arabica Coffee Varieties Catalog: SL28",
+      "primary_source_url": "https://varieties.worldcoffeeresearch.org/varieties/sl28",
+      "source_excerpt": "Drought tolerant and very good cup quality potential, but susceptible to major diseases. Found commonly in Kenya, Malawi, Uganda, Zimbabwe.",
+      "reviewed_by": "editorial-audit",
       "tags": [
         "arabica-cultivar",
         "bourbon-lineage",
@@ -2403,12 +2720,12 @@
         "Scott Labs 28"
       ],
       "specs": {
-        "Altitude": "1,500–2,100 masl",
-        "Breeder": "Scott Agricultural Laboratories (1930s)",
-        "Parentage": "Tanganyika Drought Resistant (Bourbon group)",
-        "Processing Match": "Double-fermented Kenyan Washed",
-        "Signature Notes": "Blackcurrant (Ribena), red currant, hibiscus, grapefruit",
-        "Target Extraction": "20.5–22% EY"
+        "Bean Size": "Large",
+        "Disease Notes": "Susceptible to leaf rust and CBD",
+        "Genetic Group": "Bourbon-Typica group (Kenyan SL selection)",
+        "Leaf Tip": "Mainly green (occasionally bronze)",
+        "Stature": "Tall",
+        "Yield Potential": "Low"
       },
       "prompts": [
         "classic-varietal-brewer",
@@ -2426,6 +2743,11 @@
       "sponsored": false,
       "shop_url": null,
       "updated_at": "2026-12-02T19:22:56.402Z",
+      "verified": 0,
+      "primary_source_title": "Pending verification audit",
+      "primary_source_url": "",
+      "source_excerpt": "",
+      "reviewed_by": "quarantined",
       "tags": [
         "arabica-cultivar",
         "bourbon-lineage",
@@ -2460,6 +2782,11 @@
       "sponsored": false,
       "shop_url": null,
       "updated_at": "2026-12-02T19:22:56.402Z",
+      "verified": 0,
+      "primary_source_title": "Pending verification audit",
+      "primary_source_url": "",
+      "source_excerpt": "",
+      "reviewed_by": "quarantined",
       "tags": [
         "arabica-cultivar",
         "hybrid-cultivar",
@@ -2489,13 +2816,18 @@
     {
       "slug": "varietals/stenophylla",
       "title": "Stenophylla",
-      "description": "Rare heat-tolerant West African Coffea species rediscovered in Sierra Leone with Arabica-grade peach and floral cup quality.",
+      "description": "Heat-tolerant wild West African coffee species delivering blind sensory quality comparable to specialty Arabica.",
       "category": "varietals",
       "roast_tier": "Ultralight",
       "roast_points": 100,
       "sponsored": false,
       "shop_url": null,
-      "updated_at": "2026-12-02T19:22:56.402Z",
+      "updated_at": "2026-12-03 08:14:23",
+      "verified": 1,
+      "primary_source_title": "Davis et al. (2021) — Arabica-like flavour in a heat-tolerant wild coffee species (Nature Plants)",
+      "primary_source_url": "https://doi.org/10.1038/s41477-021-00891-4",
+      "source_excerpt": "Wild coffee species native to Upper West Africa producing sensory scores analogous to high-quality Arabica while tolerating mean annual temperatures roughly 6 C warmer.",
+      "reviewed_by": "editorial-audit",
       "tags": [
         "ethiopia",
         "heirloom-landrace",
@@ -2507,12 +2839,10 @@
         "Stenophylla"
       ],
       "specs": {
-        "Altitude": "300–700 masl (heat-tolerant)",
-        "Conservation Status": "IUCN Vulnerable (rediscovered 2018)",
-        "Cup Profile": "Peach, elderflower, mandarin, honeyed tea",
-        "Mean Temp Tolerance": "24.9 °C (~6 °C warmer than Arabica)",
-        "Origin": "Sierra Leone / Guinea / Ivory Coast",
-        "Species": "Coffea stenophylla (22 chromosomes)"
+        "Climate Adaptation": "Tolerates mean annual temperature ~6 C warmer than Arabica",
+        "Cup Evaluation": "Sensory quality analogous to Coffea arabica in blind panels",
+        "Native Range": "Upper West Africa (Sierra Leone, Guinea, Ivory Coast)",
+        "Species": "Coffea stenophylla G. Don"
       },
       "prompts": [
         "rare-cultivar-ferment",
@@ -2529,6 +2859,11 @@
       "sponsored": false,
       "shop_url": null,
       "updated_at": "2026-12-02T19:22:56.402Z",
+      "verified": 0,
+      "primary_source_title": "Pending verification audit",
+      "primary_source_url": "",
+      "source_excerpt": "",
+      "reviewed_by": "quarantined",
       "tags": [
         "arabica-cultivar",
         "bourbon-lineage",
@@ -2557,13 +2892,18 @@
     {
       "slug": "varietals/typica",
       "title": "Typica",
-      "description": "Baseline tall Coffea arabica genetic lineage distributed from Yemen through Java, producing bronze-tipped shoots, clean oolong sweetness, and almond clarity.",
+      "description": "Foundational tall Coffea arabica cultivar with bronze leaf tips, large beans, and clean Central American cup quality.",
       "category": "varietals",
       "roast_tier": "Full City",
       "roast_points": 30,
       "sponsored": false,
       "shop_url": null,
-      "updated_at": "2026-12-02T19:22:56.402Z",
+      "updated_at": "2026-12-03 08:14:23",
+      "verified": 1,
+      "primary_source_title": "World Coffee Research — Arabica Coffee Varieties Catalog: Typica",
+      "primary_source_url": "https://varieties.worldcoffeeresearch.org/varieties/typica",
+      "source_excerpt": "One of the most culturally and genetically important C. arabica coffees in the world, with high quality in Central America. Very high susceptibility to coffee leaf rust, well-adapted to the coldest conditions.",
+      "reviewed_by": "editorial-audit",
       "tags": [
         "arabica-cultivar",
         "bourbon-lineage",
@@ -2578,12 +2918,12 @@
         "Typica"
       ],
       "specs": {
-        "Altitude": "1,200–2,000 masl",
-        "Cup Profile": "Sweet tea, lemon verbena, almond, milk chocolate",
-        "Famous Offspring": "Maragogipe, Java, Kona, Jamaica Blue Mountain",
-        "Genetic Group": "Primary Arabica Heirloom",
-        "Origin": "Yemen → Java → Caribbean / Americas",
-        "Yield": "Low (tall trees, wide spacing)"
+        "Bean Size": "Large",
+        "Disease Notes": "Very high susceptibility to coffee leaf rust",
+        "Genetic Group": "Bourbon-Typica group (Typica related)",
+        "Leaf Tip": "Bronze",
+        "Stature": "Tall",
+        "Yield Potential": "Low"
       },
       "prompts": [
         "classic-varietal-brewer",
@@ -2600,6 +2940,11 @@
       "sponsored": false,
       "shop_url": null,
       "updated_at": "2026-12-02T19:22:56.402Z",
+      "verified": 0,
+      "primary_source_title": "Pending verification audit",
+      "primary_source_url": "",
+      "source_excerpt": "",
+      "reviewed_by": "quarantined",
       "tags": [
         "ethiopia",
         "heirloom-landrace",

@@ -9,7 +9,3 @@ Unlike paper-filtered drip cones such as the [V60](/brewing/v60/), stainless wir
 Holding brew water within SCA Golden Cup ranges (`93 °C +/- 3 °C`) across classic cultivars like [Bourbon](/varietals/bourbon/) and dry [Natural Process](/processing/natural-process/) lots yields full tactile viscosity alongside target `18%` to `22%` [Extraction Yield](/science/extraction-yield/).[^3]
 
 > **Roaster's Margin Note:** Static full-immersion brewing eliminates percolation channeling entirely, making French press decanters forgiving of mild mineral shifts in [Water Alkalinity](/science/water-alkalinity/).
-
-[^1]: Wikipedia Contributors, *French press* (`https://en.wikipedia.org/wiki/French_press`).
-[^2]: Urgert, R., Schulz, A.G., & Katan, M.B. (1995), *Cafestol and Kahweol Concentrations Across Various Coffee Brews*, J. Agric. Food Chem. (`https://doi.org/10.1021/jf00056a039`).
-[^3]: Specialty Coffee Association, *SCA Coffee Standards* (`https://sca.coffee/research/coffee-standards`).

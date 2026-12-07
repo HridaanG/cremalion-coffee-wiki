@@ -9,8 +9,3 @@
 Phosphoric brightness pairs with deep blackcurrant and winey acidity characteristic of Kenyan [SL28](/varietals/sl28/) washed coffees grown across medium-to-high East African elevations.[^4] Brewing cleanly within `18%` to `22%` [Extraction Yield](/science/extraction-yield/) on a [V60](/brewing/v60/) or low-pressure [Turbo Shot](/brewing/turbo-shot/) with balanced [Water Alkalinity](/science/water-alkalinity/) keeps crisp fruit acidity focused rather than hollow.[^2]
 
 > **Roaster's Margin Note:** Excessively low alkalinity (`<20 mg/L`) leaves bright East African phosphoric cups tasting sharply unbalanced, whereas overly alkaline water flattens acidity entirely.
-
-[^1]: World Coffee Research, *Sensory Lexicon* (`https://worldcoffeeresearch.org/resources/sensory-lexicon`).
-[^2]: Specialty Coffee Association, *SCA Coffee Standards* (`https://sca.coffee/research/coffee-standards`).
-[^3]: National Center for Biotechnology Information, *PubChem Compound Summary for CID 1004: Phosphoric Acid* (`https://pubchem.ncbi.nlm.nih.gov/compound/1004`).
-[^4]: World Coffee Research, *Arabica Coffee Varieties Catalog: SL28* (`https://varieties.worldcoffeeresearch.org/varieties/sl28`).

@@ -9,8 +9,3 @@ Mathematical continuum modeling coupled with thousands of laboratory extractions
 Dropping peak brew pressure alongside slightly coarser burr spacing resolves clogged flow, forming the physical basis for [Turbo Shot](/brewing/turbo-shot/) espresso extraction.[^2]
 
 > **Roaster's Margin Note:** Espresso beverages retain approximately `90%` water by mass compared to `98%` to `99%` in drip filter brews, magnifying calcium and bicarbonate boiler scaling risks detailed in SCA standards.[^4]
-
-[^1]: Wikipedia Contributors, *Espresso* (`https://en.wikipedia.org/wiki/Espresso`).
-[^2]: Cameron, M.I. et al. (2020), *Systematically Improving Espresso: Insights from Mathematical Modeling and Experiment*, Matter (`https://doi.org/10.1016/j.matt.2019.12.019`).
-[^3]: Hendon, C.H. et al. (2014), *The Role of Dissolved Cations in Coffee Extraction*, J. Agric. Food Chem. (`https://pubmed.ncbi.nlm.nih.gov/24802110/`).
-[^4]: Specialty Coffee Association, *SCA Coffee Standards* (`https://sca.coffee/research/coffee-standards`).

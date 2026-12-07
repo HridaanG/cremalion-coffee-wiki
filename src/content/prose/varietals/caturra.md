@@ -9,6 +9,3 @@ Within World Coffee Research morphological classifications, Caturra exhibits dwa
 Caturra delivers bright, crisp acidity closely aligned with parent Bourbon cup balance across Central American harvests.[^1] Mills process Caturra broadly across clean [Washed](/processing/washed/) fermentation as well as mucilage-dried [Honey Process](/processing/honey-process/) patios, serving cleanly across [V60](/brewing/v60/) percolation and standard [Espresso](/brewing/espresso/) extractions.[^2]
 
 > **Roaster's Margin Note:** Caturra serves as the physical reference seed size (`Average`) in World Coffee Research varietal comparisons; calibrate screen grading and charge weights against dense highland Caturra controls.
-
-[^1]: World Coffee Research, *Arabica Coffee Varieties Catalog: Caturra* (`https://varieties.worldcoffeeresearch.org/varieties/caturra`).
-[^2]: Specialty Coffee Association, *SCA Coffee Standards* (`https://sca.coffee/research/coffee-standards`).

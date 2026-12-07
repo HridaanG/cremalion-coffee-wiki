@@ -9,6 +9,3 @@ Whereas traditional *Coffea arabica* cultivars such as [Bourbon](/varietals/bour
 Rigorous sensory panels evaluated cleanly processed lots (`Washed` and `Natural Process` preparations) using standardized specialty cupping scales, noting natural sweetness, medium-high acidity, and fruit notes comparable to clean washed *Arabica* brewed within SCA [Extraction Yield](/science/extraction-yield/) targets on [V60](/brewing/v60/) cones.[^1][^2]
 
 > **Roaster's Margin Note:** Keep *C. stenophylla* sensory evaluations anchored to uniform grind and clean buffered water ([Water Alkalinity](/science/water-alkalinity/)) per standard SCA protocols.
-
-[^1]: Davis, A.P. et al. (2021), *Arabica-like flavour in a heat-tolerant wild coffee species*, Nature Plants (`https://doi.org/10.1038/s41477-021-00891-4`).
-[^2]: Specialty Coffee Association, *SCA Coffee Standards* (`https://sca.coffee/research/coffee-standards`).

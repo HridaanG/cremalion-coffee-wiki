@@ -1,0 +1,875 @@
+---
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import { getCollection } from 'astro:content';
+import catalogMap from '../../data/catalog.json';
+import PixelSprite from '../../components/PixelSprite.astro';
+import { CATEGORY_CODES, CATEGORY_META, type WikiCategory } from '../../lib/coffeeMeta';
+import { withBase } from '../../lib/url';
+
+export function getStaticPaths() {
+	const categories: WikiCategory[] = [
+		'varietals',
+		'processing',
+		'brewing',
+		'science',
+		'origins',
+		'roasters',
+		'notes',
+	];
+	return categories.map((category) => ({ params: { category } }));
+}
+
+const category = Astro.params.category as WikiCategory;
+const meta = CATEGORY_META[category];
+const codePrefix = CATEGORY_CODES[category];
+const catalogLookup = catalogMap as Record<string, string>;
+
+const allDocs = await getCollection('docs');
+const domainEntries = allDocs
+	.filter((doc) => {
+		const slug = doc.id.replace(/\/index$/, '');
+		return (
+			slug !== 'index' &&
+			slug !== 'play' &&
+			slug !== '404' &&
+			doc.data.category === category
+		);
+	})
+	.sort((a, b) => a.data.title.localeCompare(b.data.title));
+
+const rows = domainEntries.map((doc) => {
+	const slug = doc.id.replace(/\/index$/, '');
+	const code = catalogLookup[slug] || `${codePrefix}-00`;
+	const specPairs = doc.data.specs ? Object.entries(doc.data.specs) : [];
+	const firstSpec = specPairs[0];
+	const keySpecLabel = firstSpec ? `${firstSpec[0]}: ${firstSpec[1]}` : doc.data.description || 'Field record';
+	const keySpecShort = firstSpec ? String(firstSpec[1]) : doc.data.description || '—';
+	const keySpecName = firstSpec ? String(firstSpec[0]) : 'Note';
+	const rawChar = (doc.data.title || slug).trim().charAt(0).toUpperCase();
+	const letter = /^[A-Z]$/.test(rawChar) ? rawChar : '#';
+	const tags = Array.isArray(doc.data.tags) ? doc.data.tags.map(String) : [];
+	const aliases = Array.isArray(doc.data.aliases) ? doc.data.aliases.map(String) : [];
+	const sourceTitle = doc.data.primary_source_title || 'Verified Primary Source';
+	const sourceUrl = doc.data.primary_source_url || '';
+	const refCount = Number(doc.data.citation_count || 0);
+	const searchBlob = [
+		doc.data.title,
+		code,
+		doc.data.description || '',
+		keySpecLabel,
+		sourceTitle,
+		...tags,
+		...aliases,
+	]
+		.join(' ')
+		.toLowerCase();
+
+	return {
+		slug,
+		href: withBase(`/${slug}/`),
+		code,
+		title: doc.data.title,
+		description: doc.data.description || '',
+		isKeystone: Boolean(doc.data.is_keystone),
+		letter,
+		keySpecName,
+		keySpecShort,
+		keySpecLabel,
+		tags,
+		sourceTitle,
+		sourceUrl,
+		refCount,
+		searchBlob,
+	};
+});
+
+const letterCounts = new Map<string, number>();
+for (const r of rows) {
+	letterCounts.set(r.letter, (letterCounts.get(r.letter) || 0) + 1);
+}
+const alphabet = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('');
+if ((letterCounts.get('#') || 0) > 0) {
+	alphabet.unshift('#');
+}
+
+const tagFrequency = new Map<string, number>();
+for (const r of rows) {
+	for (const t of r.tags) {
+		tagFrequency.set(t, (tagFrequency.get(t) || 0) + 1);
+	}
+}
+const topTags = Array.from(tagFrequency.entries())
+	.sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
+	.slice(0, 18);
+---
+
+<StarlightPage
+	frontmatter={{
+		title: meta.label,
+		description: meta.description,
+		tableOfContents: false,
+		prev: false,
+		next: false,
+	}}
+	hasSidebar={true}
+>
+	<div class="hub-wrap not-content">
+		<!-- Domain Hub Banner & Identity Ledger -->
+		<header class="hub-hero">
+			<div class="hub-hero__rulebar">
+				<span>DOMAIN INDEX // SERIES {codePrefix}</span>
+				<span>
+					<strong>{rows.length}</strong> VERIFIED SPECIMEN{rows.length === 1 ? '' : 'S'}
+				</span>
+			</div>
+
+			<div class="hub-hero__split">
+				<div class="hub-hero__copy">
+					<div class="hub-hero__eyebrow">
+						<PixelSprite category={category} size={28} label={`${meta.label} icon`} />
+						<span>{meta.sceneLabel}</span>
+					</div>
+					<h1 class="hub-hero__title">{meta.label}</h1>
+					<p class="hub-hero__desc">{meta.description}</p>
+					<div class="hub-hero__actions">
+						<a href={withBase('/')} class="pixel-btn pixel-btn--secondary pixel-btn--sm">
+							← COMPENDIUM INDEX
+						</a>
+						<a href={withBase('/play/')} class="pixel-btn pixel-btn--teal pixel-btn--sm">
+							PLAY CREMALION →
+						</a>
+					</div>
+				</div>
+
+				<figure class="hub-hero__plate" aria-hidden="true">
+					<img
+						src={withBase(meta.bannerImage)}
+						alt=""
+						class="hub-hero__plate-img"
+						loading="eager"
+						decoding="async"
+					/>
+					<figcaption class="hub-hero__plate-cap">
+						SERIES {codePrefix} // {meta.shortLabel}
+					</figcaption>
+				</figure>
+			</div>
+		</header>
+
+		<!-- Filter & A-Z Controls -->
+		<section class="hub-controls" aria-label="Filter and Sort Domain Records">
+			<div class="hub-controls__top">
+				<div class="hub-search-field">
+					<label for="hub-search-input" class="sr-only">
+						Filter entries in {meta.label}
+					</label>
+					<span class="hub-search-prefix">FILTER //</span>
+					<input
+						id="hub-search-input"
+						type="search"
+						class="hub-search-input"
+						placeholder={`Filter ${rows.length} entries by title, alias, spec, or source...`}
+						autocomplete="off"
+					/>
+				</div>
+
+				<div class="hub-status-readout" id="hub-status-readout">
+					Showing <strong id="hub-visible-count">{rows.length}</strong> of{' '}
+					<strong>{rows.length}</strong> verified
+				</div>
+
+				<button type="button" id="hub-reset-filters" class="pixel-btn pixel-btn--secondary pixel-btn--sm" hidden>
+					RESET FILTERS
+				</button>
+			</div>
+
+			<!-- A-Z Alphabetical Jump Bar -->
+			<div class="hub-az-bar" role="group" aria-label="Filter entries alphabetically by initial letter">
+				<button type="button" class="hub-az-btn is-active" data-letter="ALL">ALL</button>
+				{alphabet.map((ltr) => {
+					const count = letterCounts.get(ltr) || 0;
+					return (
+						<button
+							type="button"
+							class="hub-az-btn"
+							data-letter={ltr}
+							disabled={count === 0}
+							title={count > 0 ? `${count} entries starting with ${ltr}` : `0 entries (${ltr})`}
+						>
+							{ltr}
+						</button>
+					);
+				})}
+			</div>
+
+			<!-- Tag Filter Pills -->
+			{topTags.length > 0 && (
+				<div class="hub-tag-bar" role="group" aria-label="Filter entries by tag">
+					<span class="hub-tag-label">TAGS:</span>
+					<button type="button" class="hub-tag-pill is-active" data-tag="ALL">
+						ALL TAGS
+					</button>
+					{topTags.map(([tag, count]) => (
+						<button type="button" class="hub-tag-pill" data-tag={tag}>
+							#{tag} <span class="hub-tag-pill__n">({count})</span>
+						</button>
+					))}
+				</div>
+			)}
+		</section>
+
+		<!-- High-Density Sortable Ledger Table -->
+		{rows.length > 0 ? (
+			<section class="hub-table-frame" aria-label="Verified Domain Specimen Table">
+				<table class="hub-ledger-table" id="hub-ledger-table">
+					<thead>
+						<tr>
+							<th scope="col" aria-sort="ascending">
+								<button type="button" class="hub-sort-btn is-active" data-sort="title" data-dir="asc">
+									Entry Title <span class="sort-ind">▲</span>
+								</button>
+							</th>
+							<th scope="col" aria-sort="none">
+								<button type="button" class="hub-sort-btn" data-sort="spec" data-dir="asc">
+									Key Spec <span class="sort-ind">⇅</span>
+								</button>
+							</th>
+							<th scope="col">Tags</th>
+							<th scope="col" aria-sort="none">
+								<button type="button" class="hub-sort-btn" data-sort="source" data-dir="asc">
+									Verified Source <span class="sort-ind">⇅</span>
+								</button>
+							</th>
+						</tr>
+					</thead>
+					<tbody id="hub-table-body">
+						{rows.map((row) => (
+							<tr
+								data-letter={row.letter}
+								data-tags={row.tags.join('|')}
+								data-search={row.searchBlob}
+								data-title={row.title.toLowerCase()}
+								data-spec={row.keySpecLabel.toLowerCase()}
+								data-source={row.sourceTitle.toLowerCase()}
+							>
+								<td class="col-entry">
+									<div class="hub-entry-top">
+										<span class="hub-code">{row.code}</span>
+										<a href={row.href} class="hub-entry-link">
+											{row.title}
+										</a>
+										{row.isKeystone && <span class="hub-keystone-tag">KEYSTONE</span>}
+									</div>
+									{row.description && <div class="hub-entry-desc">{row.description}</div>}
+								</td>
+								<td class="col-spec">
+									<span class="hub-spec-key">{row.keySpecName}</span>
+									<span class="hub-spec-val">{row.keySpecShort}</span>
+								</td>
+								<td class="col-tags">
+									<div class="hub-row-tags">
+										{row.tags.slice(0, 4).map((t) => (
+											<button
+												type="button"
+												class="hub-row-tag"
+												data-pick-tag={t}
+												title={`Filter by #${t}`}
+											>
+												#{t}
+											</button>
+										))}
+									</div>
+								</td>
+								<td class="col-source">
+									{row.sourceUrl ? (
+										<a
+											href={row.sourceUrl}
+											target="_blank"
+											rel="noopener noreferrer"
+											class="hub-source-link"
+										>
+											{row.sourceTitle} ↗
+										</a>
+									) : (
+										<span>{row.sourceTitle}</span>
+									)}
+									<span class="hub-ref-badge">
+										{row.refCount} citation{row.refCount === 1 ? '' : 's'}
+									</span>
+								</td>
+							</tr>
+						))}
+					</tbody>
+				</table>
+				<div id="hub-empty-filter" class="hub-empty-state" hidden>
+					No verified entries match the active letter, tag, or search filter.
+				</div>
+			</section>
+		) : (
+			<section class="hub-empty-domain">
+				<h2>Zero Verified Entries Live in {meta.label}</h2>
+				<p>
+					Records in <code>src/data/wiki.db</code> for <code>{category}</code> remain quarantined (
+					<code>verified = 0</code>) until non-root primary sources, deep URLs, and verbatim
+					excerpts are vetted against <code>verify-sources.mjs</code>.
+				</p>
+			</section>
+		)}
+	</div>
+</StarlightPage>
+
+<script>
+	const searchInput = document.getElementById('hub-search-input') as HTMLInputElement | null;
+	const tbody = document.getElementById('hub-table-body') as HTMLTableSectionElement | null;
+	const visibleCountEl = document.getElementById('hub-visible-count');
+	const emptyFilterEl = document.getElementById('hub-empty-filter');
+	const resetBtn = document.getElementById('hub-reset-filters') as HTMLButtonElement | null;
+	const azButtons = Array.from(document.querySelectorAll<HTMLButtonElement>('.hub-az-btn'));
+	const tagButtons = Array.from(document.querySelectorAll<HTMLButtonElement>('.hub-tag-pill'));
+	const sortButtons = Array.from(document.querySelectorAll<HTMLButtonElement>('.hub-sort-btn'));
+
+	let activeLetter = 'ALL';
+	let activeTag = 'ALL';
+	let activeQuery = '';
+
+	const allRows = tbody ? Array.from(tbody.querySelectorAll<HTMLTableRowElement>('tr')) : [];
+
+	function applyFilters() {
+		if (!tbody) return;
+		let shown = 0;
+		for (const row of allRows) {
+			const rowLetter = row.dataset.letter || '';
+			const rowTags = (row.dataset.tags || '').split('|').filter(Boolean);
+			const rowSearch = row.dataset.search || '';
+
+			const matchesLetter = activeLetter === 'ALL' || rowLetter === activeLetter;
+			const matchesTag = activeTag === 'ALL' || rowTags.includes(activeTag);
+			const matchesQuery = !activeQuery || rowSearch.includes(activeQuery);
+
+			const isVisible = matchesLetter && matchesTag && matchesQuery;
+			row.hidden = !isVisible;
+			if (isVisible) shown += 1;
+		}
+		if (visibleCountEl) visibleCountEl.textContent = String(shown);
+		if (emptyFilterEl) emptyFilterEl.hidden = shown > 0;
+		if (resetBtn) {
+			resetBtn.hidden = activeLetter === 'ALL' && activeTag === 'ALL' && activeQuery === '';
+		}
+	}
+
+	function setActiveLetter(letter: string) {
+		activeLetter = letter;
+		azButtons.forEach((btn) => {
+			btn.classList.toggle('is-active', btn.dataset.letter === letter);
+		});
+		applyFilters();
+	}
+
+	function setActiveTag(tag: string) {
+		activeTag = tag;
+		tagButtons.forEach((btn) => {
+			btn.classList.toggle('is-active', btn.dataset.tag === tag);
+		});
+		applyFilters();
+	}
+
+	azButtons.forEach((btn) => {
+		btn.addEventListener('click', () => {
+			if (btn.disabled) return;
+			const picked = btn.dataset.letter || 'ALL';
+			setActiveLetter(activeLetter === picked && picked !== 'ALL' ? 'ALL' : picked);
+		});
+	});
+
+	tagButtons.forEach((btn) => {
+		btn.addEventListener('click', () => {
+			const picked = btn.dataset.tag || 'ALL';
+			setActiveTag(activeTag === picked && picked !== 'ALL' ? 'ALL' : picked);
+		});
+	});
+
+	document.querySelectorAll<HTMLButtonElement>('[data-pick-tag]').forEach((btn) => {
+		btn.addEventListener('click', () => {
+			const picked = btn.dataset.pickTag || 'ALL';
+			setActiveTag(activeTag === picked ? 'ALL' : picked);
+		});
+	});
+
+	if (searchInput) {
+		searchInput.addEventListener('input', () => {
+			activeQuery = searchInput.value.trim().toLowerCase();
+			applyFilters();
+		});
+	}
+
+	if (resetBtn) {
+		resetBtn.addEventListener('click', () => {
+			activeQuery = '';
+			if (searchInput) searchInput.value = '';
+			setActiveLetter('ALL');
+			setActiveTag('ALL');
+		});
+	}
+
+	sortButtons.forEach((btn) => {
+		btn.addEventListener('click', () => {
+			if (!tbody) return;
+			const key = btn.dataset.sort as 'title' | 'spec' | 'source';
+			const currentDir = btn.dataset.dir === 'desc' ? 'desc' : 'asc';
+			const nextDir = btn.classList.contains('is-active')
+				? currentDir === 'asc'
+					? 'desc'
+					: 'asc'
+				: 'asc';
+
+			sortButtons.forEach((other) => {
+				other.classList.remove('is-active');
+				const th = other.closest('th');
+				if (th) th.setAttribute('aria-sort', 'none');
+				const ind = other.querySelector('.sort-ind');
+				if (ind) ind.textContent = '⇅';
+			});
+
+			btn.classList.add('is-active');
+			btn.dataset.dir = nextDir;
+			const th = btn.closest('th');
+			if (th) th.setAttribute('aria-sort', nextDir === 'asc' ? 'ascending' : 'descending');
+			const ind = btn.querySelector('.sort-ind');
+			if (ind) ind.textContent = nextDir === 'asc' ? '▲' : '▼';
+
+			allRows.sort((a, b) => {
+				const va = (a.dataset[key] || '').trim();
+				const vb = (b.dataset[key] || '').trim();
+				const cmp = va.localeCompare(vb);
+				return nextDir === 'asc' ? cmp : -cmp;
+			});
+
+			const frag = document.createDocumentFragment();
+			for (const r of allRows) frag.appendChild(r);
+			tbody.appendChild(frag);
+		});
+	});
+</script>
+
+<style>
+	.sr-only {
+		position: absolute;
+		width: 1px;
+		height: 1px;
+		padding: 0;
+		margin: -1px;
+		overflow: hidden;
+		clip: rect(0, 0, 0, 0);
+		border: 0;
+	}
+
+	.hub-wrap {
+		display: flex;
+		flex-direction: column;
+		gap: 1.25rem;
+	}
+
+	/* Header Banner */
+	.hub-hero {
+		background: var(--cr-surface);
+		border: 1px solid var(--cr-rule-strong);
+		border-radius: 2px;
+	}
+	.hub-hero__rulebar {
+		display: flex;
+		flex-wrap: wrap;
+		justify-content: space-between;
+		gap: 0.5rem;
+		padding: 0.42rem 0.9rem;
+		background: var(--cr-parchment);
+		border-bottom: 1px solid var(--cr-rule-strong);
+		font-family: var(--cr-font-mono);
+		font-size: 0.7rem;
+		font-weight: 700;
+		letter-spacing: 0.05em;
+		color: var(--cr-ink-muted);
+	}
+	.hub-hero__rulebar strong {
+		color: var(--cr-ink);
+	}
+	.hub-hero__split {
+		display: grid;
+		grid-template-columns: 1fr;
+	}
+	@media (min-width: 48rem) {
+		.hub-hero__split {
+			grid-template-columns: minmax(0, 1.5fr) minmax(200px, 0.9fr);
+		}
+	}
+	.hub-hero__copy {
+		padding: 1rem 1.15rem;
+		display: flex;
+		flex-direction: column;
+		justify-content: center;
+	}
+	.hub-hero__eyebrow {
+		display: flex;
+		align-items: center;
+		gap: 0.45rem;
+		font-family: var(--cr-font-mono);
+		font-size: 0.68rem;
+		font-weight: 700;
+		letter-spacing: 0.05em;
+		color: var(--cr-accent-dark);
+		margin-bottom: 0.3rem;
+	}
+	.hub-hero__title {
+		margin: 0 0 0.4rem;
+		font-family: var(--cr-font-serif) !important;
+		font-size: clamp(1.65rem, 3vw, 2.2rem);
+		line-height: 1.14;
+		color: var(--cr-ink);
+	}
+	.hub-hero__desc {
+		margin: 0 0 0.85rem;
+		font-size: 0.92rem;
+		line-height: 1.55;
+		color: var(--cr-ink-muted);
+	}
+	.hub-hero__actions {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.5rem;
+	}
+	.hub-hero__plate {
+		position: relative;
+		margin: 0;
+		min-height: 150px;
+		background: var(--cr-walnut);
+		border-top: 1px solid var(--cr-rule-strong);
+		overflow: hidden;
+	}
+	@media (min-width: 48rem) {
+		.hub-hero__plate {
+			border-top: 0;
+			border-left: 1px solid var(--cr-rule-strong);
+		}
+	}
+	.hub-hero__plate-img {
+		position: absolute;
+		inset: 0;
+		width: 100%;
+		height: 100%;
+		object-fit: cover;
+		image-rendering: pixelated;
+		display: block;
+	}
+	.hub-hero__plate-cap {
+		position: absolute;
+		right: 0.5rem;
+		bottom: 0.5rem;
+		font-family: var(--cr-font-mono);
+		font-size: 0.62rem;
+		font-weight: 700;
+		color: var(--cr-ivory);
+		background: rgba(24, 16, 12, 0.9);
+		border: 1px solid rgba(246, 239, 226, 0.25);
+		padding: 0.12rem 0.4rem;
+	}
+
+	/* Controls Box */
+	.hub-controls {
+		background: var(--cr-surface);
+		border: 1px solid var(--cr-rule-strong);
+		padding: 0.85rem 0.95rem;
+		display: flex;
+		flex-direction: column;
+		gap: 0.7rem;
+	}
+	.hub-controls__top {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		gap: 0.65rem;
+	}
+	.hub-search-field {
+		flex: 1 1 260px;
+		display: flex;
+		align-items: center;
+		gap: 0.45rem;
+		padding: 0.42rem 0.65rem;
+		background: var(--cr-canvas);
+		border: 1px solid var(--cr-ink);
+		border-radius: 2px;
+	}
+	.hub-search-field:focus-within {
+		border-color: var(--cr-accent);
+		background: #fffdf7;
+	}
+	.hub-search-prefix {
+		font-family: var(--cr-font-mono);
+		font-size: 0.67rem;
+		font-weight: 700;
+		color: var(--cr-accent-dark);
+	}
+	.hub-search-input {
+		flex: 1;
+		min-width: 0;
+		border: 0;
+		background: transparent;
+		font-family: var(--cr-font-body);
+		font-size: 0.88rem;
+		color: var(--cr-ink);
+		outline: none;
+	}
+	.hub-status-readout {
+		font-family: var(--cr-font-mono);
+		font-size: 0.72rem;
+		color: var(--cr-ink-muted);
+		white-space: nowrap;
+	}
+	.hub-status-readout strong {
+		color: var(--cr-ink);
+	}
+
+	/* A-Z Bar */
+	.hub-az-bar {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.2rem;
+		padding-top: 0.45rem;
+		border-top: 1px solid var(--cr-rule);
+	}
+	.hub-az-btn {
+		font-family: var(--cr-font-mono);
+		font-size: 0.67rem;
+		font-weight: 700;
+		padding: 0.16rem 0.35rem;
+		background: var(--cr-canvas);
+		color: var(--cr-ink);
+		border: 1px solid var(--cr-rule-strong);
+		border-radius: 2px;
+		cursor: pointer;
+	}
+	.hub-az-btn:hover:not(:disabled) {
+		background: var(--cr-parchment);
+		border-color: var(--cr-ink);
+	}
+	.hub-az-btn.is-active {
+		background: var(--cr-ink);
+		color: var(--cr-ivory);
+		border-color: var(--cr-ink);
+	}
+	.hub-az-btn:disabled {
+		opacity: 0.32;
+		cursor: default;
+	}
+
+	/* Tag Pills */
+	.hub-tag-bar {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		gap: 0.32rem;
+		padding-top: 0.45rem;
+		border-top: 1px solid var(--cr-rule);
+	}
+	.hub-tag-label {
+		font-family: var(--cr-font-mono);
+		font-size: 0.66rem;
+		font-weight: 700;
+		color: var(--cr-ink-muted);
+		margin-right: 0.2rem;
+	}
+	.hub-tag-pill {
+		font-family: var(--cr-font-mono);
+		font-size: 0.68rem;
+		font-weight: 600;
+		padding: 0.16rem 0.48rem;
+		background: var(--cr-canvas);
+		color: var(--cr-ink);
+		border: 1px solid var(--cr-rule);
+		border-radius: 2px;
+		cursor: pointer;
+	}
+	.hub-tag-pill:hover {
+		border-color: var(--cr-teal);
+		color: var(--cr-teal);
+	}
+	.hub-tag-pill.is-active {
+		background: var(--cr-teal);
+		color: #ffffff;
+		border-color: var(--cr-teal);
+	}
+	.hub-tag-pill__n {
+		opacity: 0.78;
+	}
+
+	/* Sortable Ledger Table */
+	.hub-table-frame {
+		background: var(--cr-surface);
+		border: 1px solid var(--cr-rule-strong);
+		overflow-x: auto;
+	}
+	.hub-ledger-table {
+		width: 100%;
+		border-collapse: collapse;
+		font-size: 0.86rem;
+	}
+	.hub-ledger-table thead th {
+		text-align: left;
+		background: var(--cr-parchment);
+		border-bottom: 1px solid var(--cr-rule-strong);
+		padding: 0.45rem 0.7rem;
+		font-family: var(--cr-font-mono);
+		font-size: 0.68rem;
+		font-weight: 700;
+		letter-spacing: 0.04em;
+		color: var(--cr-ink);
+		white-space: nowrap;
+	}
+	.hub-sort-btn {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.3rem;
+		background: transparent;
+		border: 0;
+		padding: 0;
+		font: inherit;
+		color: inherit;
+		cursor: pointer;
+	}
+	.hub-sort-btn.is-active {
+		color: var(--cr-accent-dark);
+	}
+	.sort-ind {
+		font-size: 0.65rem;
+	}
+	.hub-ledger-table tbody tr {
+		border-bottom: 1px solid var(--cr-rule);
+	}
+	.hub-ledger-table tbody tr:last-child {
+		border-bottom: 0;
+	}
+	.hub-ledger-table tbody tr:hover {
+		background: var(--cr-canvas);
+	}
+	.hub-ledger-table td {
+		padding: 0.55rem 0.7rem;
+		vertical-align: top;
+	}
+	.col-entry {
+		min-width: 220px;
+	}
+	.hub-entry-top {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: baseline;
+		gap: 0.42rem;
+	}
+	.hub-code {
+		font-family: var(--cr-font-mono);
+		font-size: 0.7rem;
+		font-weight: 700;
+		color: var(--cr-accent-dark);
+	}
+	.hub-entry-link {
+		font-family: var(--cr-font-serif);
+		font-size: 1rem;
+		font-weight: 700;
+		color: var(--cr-ink);
+		text-decoration: underline;
+		text-decoration-color: var(--cr-rule-strong);
+		text-underline-offset: 2px;
+	}
+	.hub-entry-link:hover {
+		color: var(--cr-accent-dark);
+	}
+	.hub-keystone-tag {
+		font-family: var(--cr-font-mono);
+		font-size: 0.58rem;
+		font-weight: 700;
+		padding: 0.04rem 0.3rem;
+		background: var(--cr-teal-soft);
+		color: var(--cr-teal);
+		border: 1px solid rgba(31, 122, 110, 0.35);
+		border-radius: 2px;
+	}
+	.hub-entry-desc {
+		margin-top: 0.2rem;
+		font-size: 0.8rem;
+		line-height: 1.4;
+		color: var(--cr-ink-muted);
+	}
+	.col-spec {
+		min-width: 155px;
+	}
+	.hub-spec-key {
+		display: block;
+		font-family: var(--cr-font-mono);
+		font-size: 0.63rem;
+		font-weight: 700;
+		text-transform: uppercase;
+		color: var(--cr-ink-muted);
+	}
+	.hub-spec-val {
+		font-family: var(--cr-font-mono);
+		font-size: 0.76rem;
+		color: var(--cr-ink);
+	}
+	.col-tags {
+		min-width: 145px;
+	}
+	.hub-row-tags {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.25rem;
+	}
+	.hub-row-tag {
+		font-family: var(--cr-font-mono);
+		font-size: 0.65rem;
+		padding: 0.08rem 0.32rem;
+		background: var(--cr-canvas);
+		color: var(--cr-ink-muted);
+		border: 1px solid var(--cr-rule);
+		border-radius: 2px;
+		cursor: pointer;
+		white-space: nowrap;
+	}
+	.hub-row-tag:hover {
+		color: var(--cr-teal);
+		border-color: var(--cr-teal);
+	}
+	.col-source {
+		min-width: 195px;
+	}
+	.hub-source-link {
+		display: block;
+		font-size: 0.8rem;
+		line-height: 1.38;
+		color: var(--cr-teal);
+		text-decoration: underline;
+		text-underline-offset: 2px;
+	}
+	.hub-source-link:hover {
+		color: var(--cr-accent-dark);
+	}
+	.hub-ref-badge {
+		display: inline-block;
+		margin-top: 0.22rem;
+		font-family: var(--cr-font-mono);
+		font-size: 0.64rem;
+		font-weight: 700;
+		color: var(--cr-ink-muted);
+	}
+
+	.hub-empty-state,
+	.hub-empty-domain {
+		padding: 1.2rem 1.1rem;
+		background: var(--cr-surface);
+		border: 1px solid var(--cr-rule-strong);
+		font-size: 0.88rem;
+		color: var(--cr-ink-muted);
+	}
+	.hub-empty-domain h2 {
+		margin: 0 0 0.45rem;
+		font-family: var(--cr-font-serif) !important;
+		font-size: 1.25rem;
+		color: var(--cr-ink);
+	}
+</style>

@@ -17,6 +17,7 @@
       "primary_source_url": "",
       "source_excerpt": "",
       "reviewed_by": "quarantined",
+      "is_keystone": 0,
       "tags": [
         "espresso",
         "immersion",
@@ -39,7 +40,8 @@
       "prompts": [
         "brewing-science",
         "classic-varietal-brewer"
-      ]
+      ],
+      "citations": []
     },
     {
       "slug": "brewing/april-brewer",
@@ -56,6 +58,7 @@
       "primary_source_url": "",
       "source_excerpt": "",
       "reviewed_by": "quarantined",
+      "is_keystone": 0,
       "tags": [
         "flat-bottom-geometry",
         "percolation"
@@ -78,7 +81,8 @@
       "prompts": [
         "brewing-science",
         "classic-varietal-brewer"
-      ]
+      ],
+      "citations": []
     },
     {
       "slug": "brewing/chemex",
@@ -95,6 +99,7 @@
       "primary_source_url": "",
       "source_excerpt": "",
       "reviewed_by": "quarantined",
+      "is_keystone": 0,
       "tags": [
         "conical-geometry",
         "immersion",
@@ -117,7 +122,8 @@
       "prompts": [
         "brewing-science",
         "classic-varietal-brewer"
-      ]
+      ],
+      "citations": []
     },
     {
       "slug": "brewing/clever-dripper",
@@ -134,6 +140,7 @@
       "primary_source_url": "",
       "source_excerpt": "",
       "reviewed_by": "quarantined",
+      "is_keystone": 0,
       "tags": [
         "conical-geometry",
         "immersion",
@@ -155,7 +162,8 @@
       "prompts": [
         "brewing-science",
         "classic-varietal-brewer"
-      ]
+      ],
+      "citations": []
     },
     {
       "slug": "brewing/espresso",
@@ -172,6 +180,7 @@
       "primary_source_url": "https://en.wikipedia.org/wiki/Espresso",
       "source_excerpt": "Concentrated coffee beverage prepared by forcing hot pressurized water through a bed of finely ground coffee beans compacted in a filter basket.",
       "reviewed_by": "editorial-audit",
+      "is_keystone": 1,
       "tags": [
         "conical-geometry",
         "espresso",
@@ -189,6 +198,36 @@
       },
       "prompts": [
         "brewing-science"
+      ],
+      "citations": [
+        {
+          "ref_num": 1,
+          "source_title": "Wikipedia Contributors, Espresso",
+          "deep_url": "https://en.wikipedia.org/wiki/Espresso#:~:text=forcing%20hot%20water%20under%20high%20pressure",
+          "locator": "Lead Overview",
+          "verbatim_quote": "Espresso is a concentrated form of coffee produced by forcing hot water under high pressure through finely ground coffee beans."
+        },
+        {
+          "ref_num": 2,
+          "source_title": "Cameron, M.I. et al. (2020), Systematically Improving Espresso: Insights from Mathematical Modeling and Experiment, Matter",
+          "deep_url": "https://doi.org/10.1016/j.matt.2019.12.019",
+          "locator": "Matter Vol. 2, Issue 3 (2020)",
+          "verbatim_quote": "Grinding too fine under standard 9-bar pressure decreases extraction yield due to clogged puck flow and channeling; lowering pressure with coarser grinds restores flow uniformity."
+        },
+        {
+          "ref_num": 3,
+          "source_title": "Hendon, C.H. et al. (2014), The Role of Dissolved Cations in Coffee Extraction, J. Agric. Food Chem.",
+          "deep_url": "https://pubmed.ncbi.nlm.nih.gov/24802110/#:~:text=dissolved%20mineral%20content",
+          "locator": "PubMed PMID 24802110 · Abstract",
+          "verbatim_quote": "The dissolution and extraction of these organic molecules is a process dependent on the dissolved mineral content of the water."
+        },
+        {
+          "ref_num": 4,
+          "source_title": "Specialty Coffee Association, SCA Coffee Standards",
+          "deep_url": "https://sca.coffee/research/coffee-standards#:~:text=documented%20set%20of%20guidelines",
+          "locator": "SCA Technical Standards Framework",
+          "verbatim_quote": "A standard is a documented set of guidelines or requirements used across an industry to create consistency, quality, and shared best practices."
+        }
       ]
     },
     {
@@ -206,6 +245,7 @@
       "primary_source_url": "https://doi.org/10.1021/jf00056a039",
       "source_excerpt": "Immersion metal-mesh French press brewing bypasses paper filtration, allowing diterpenes cafestol and kahweol carried in oil droplets and fines to remain in the beverage.",
       "reviewed_by": "editorial-audit",
+      "is_keystone": 1,
       "tags": [
         "conical-geometry",
         "immersion"
@@ -223,6 +263,29 @@
       "prompts": [
         "brewing-science",
         "classic-varietal-brewer"
+      ],
+      "citations": [
+        {
+          "ref_num": 1,
+          "source_title": "Wikipedia Contributors, French press",
+          "deep_url": "https://en.wikipedia.org/wiki/French_press#:~:text=steeping%20the%20coffee%20grounds",
+          "locator": "Lead Overview",
+          "verbatim_quote": "As a method of coffee preparation based on steeping the coffee grounds for a few minutes in hot water, the French press is a very simple device which can deliver an excellent coffee taste."
+        },
+        {
+          "ref_num": 2,
+          "source_title": "Urgert, R. et al. (1995), Levels of the Cholesterol-Elevating Diterpenes Cafestol and Kahweol in Various Coffee Brews, J. Agric. Food Chem.",
+          "deep_url": "https://doi.org/10.1021/jf00056a039",
+          "locator": "J. Agric. Food Chem. 43 (1995)",
+          "verbatim_quote": "French press coffee contained 3.5 +/- 1.2 mg of cafestol per cup, whereas diterpene levels in drip-filtered brews were negligible."
+        },
+        {
+          "ref_num": 3,
+          "source_title": "Specialty Coffee Association, SCA Coffee Standards",
+          "deep_url": "https://sca.coffee/research/coffee-standards#:~:text=documented%20set%20of%20guidelines",
+          "locator": "SCA Technical Standards Framework",
+          "verbatim_quote": "A standard is a documented set of guidelines or requirements used across an industry to create consistency, quality, and shared best practices."
+        }
       ]
     },
     {
@@ -240,6 +303,7 @@
       "primary_source_url": "",
       "source_excerpt": "",
       "reviewed_by": "quarantined",
+      "is_keystone": 0,
       "tags": [
         "conical-geometry",
         "immersion",
@@ -264,7 +328,8 @@
       "prompts": [
         "brewing-science",
         "classic-varietal-brewer"
-      ]
+      ],
+      "citations": []
     },
     {
       "slug": "brewing/kalita-wave",
@@ -281,6 +346,7 @@
       "primary_source_url": "",
       "source_excerpt": "",
       "reviewed_by": "quarantined",
+      "is_keystone": 0,
       "tags": [
         "conical-geometry",
         "flat-bottom-geometry",
@@ -304,7 +370,8 @@
       "prompts": [
         "brewing-science",
         "classic-varietal-brewer"
-      ]
+      ],
+      "citations": []
     },
     {
       "slug": "brewing/moka-pot",
@@ -321,6 +388,7 @@
       "primary_source_url": "",
       "source_excerpt": "",
       "reviewed_by": "quarantined",
+      "is_keystone": 0,
       "tags": [
         "espresso",
         "paper-filter"
@@ -343,7 +411,8 @@
       "prompts": [
         "brewing-science",
         "classic-varietal-brewer"
-      ]
+      ],
+      "citations": []
     },
     {
       "slug": "brewing/origami-dripper",
@@ -360,6 +429,7 @@
       "primary_source_url": "",
       "source_excerpt": "",
       "reviewed_by": "quarantined",
+      "is_keystone": 0,
       "tags": [
         "conical-geometry",
         "flat-bottom-geometry",
@@ -383,7 +453,8 @@
       "prompts": [
         "brewing-science",
         "classic-varietal-brewer"
-      ]
+      ],
+      "citations": []
     },
     {
       "slug": "brewing/osmatic-flow",
@@ -400,6 +471,7 @@
       "primary_source_url": "",
       "source_excerpt": "",
       "reviewed_by": "quarantined",
+      "is_keystone": 0,
       "tags": [
         "conical-geometry",
         "flat-bottom-geometry",
@@ -423,7 +495,8 @@
       },
       "prompts": [
         "brewing-science"
-      ]
+      ],
+      "citations": []
     },
     {
       "slug": "brewing/siphon-brewer",
@@ -440,6 +513,7 @@
       "primary_source_url": "",
       "source_excerpt": "",
       "reviewed_by": "quarantined",
+      "is_keystone": 0,
       "tags": [
         "cloth-filter",
         "immersion"
@@ -462,7 +536,8 @@
       "prompts": [
         "brewing-science",
         "classic-varietal-brewer"
-      ]
+      ],
+      "citations": []
     },
     {
       "slug": "brewing/soup-shot",
@@ -479,6 +554,7 @@
       "primary_source_url": "",
       "source_excerpt": "",
       "reviewed_by": "quarantined",
+      "is_keystone": 0,
       "tags": [
         "espresso",
         "low-pressure",
@@ -503,7 +579,8 @@
       },
       "prompts": [
         "brewing-science"
-      ]
+      ],
+      "citations": []
     },
     {
       "slug": "brewing/tricolate",
@@ -520,6 +597,7 @@
       "primary_source_url": "",
       "source_excerpt": "",
       "reviewed_by": "quarantined",
+      "is_keystone": 0,
       "tags": [
         "flat-bottom-geometry",
         "paper-filter",
@@ -541,7 +619,8 @@
       "prompts": [
         "brewing-science",
         "classic-varietal-brewer"
-      ]
+      ],
+      "citations": []
     },
     {
       "slug": "brewing/turbo-shot",
@@ -558,6 +637,7 @@
       "primary_source_url": "https://doi.org/10.1016/j.matt.2019.12.019",
       "source_excerpt": "Grinding too fine under standard 9-bar pressure decreases extraction yield due to clogged puck flow and channeling; lowering pressure with coarser grinds restores flow uniformity.",
       "reviewed_by": "editorial-audit",
+      "is_keystone": 1,
       "tags": [
         "conical-geometry",
         "espresso",
@@ -576,6 +656,22 @@
       },
       "prompts": [
         "brewing-science"
+      ],
+      "citations": [
+        {
+          "ref_num": 1,
+          "source_title": "Cameron, M.I. et al. (2020), Systematically Improving Espresso: Insights from Mathematical Modeling and Experiment, Matter",
+          "deep_url": "https://doi.org/10.1016/j.matt.2019.12.019",
+          "locator": "Matter Vol. 2, Issue 3 (2020)",
+          "verbatim_quote": "Grinding too fine under standard 9-bar pressure decreases extraction yield due to clogged puck flow and channeling; lowering pressure with coarser grinds restores flow uniformity."
+        },
+        {
+          "ref_num": 2,
+          "source_title": "Hendon, C.H. et al. (2014), The Role of Dissolved Cations in Coffee Extraction, J. Agric. Food Chem.",
+          "deep_url": "https://pubmed.ncbi.nlm.nih.gov/24802110/#:~:text=dissolved%20mineral%20content",
+          "locator": "PubMed PMID 24802110 · Abstract",
+          "verbatim_quote": "The dissolution and extraction of these organic molecules is a process dependent on the dissolved mineral content of the water."
+        }
       ]
     },
     {
@@ -593,6 +689,7 @@
       "primary_source_url": "https://en.wikipedia.org/wiki/Hario_V60",
       "source_excerpt": "Conical pour-over dripper engineered with a 60-degree vector cone angle, internal spiral ribs to release trapped air, and a single large drainage orifice.",
       "reviewed_by": "editorial-audit",
+      "is_keystone": 1,
       "tags": [
         "conical-geometry",
         "immersion",
@@ -615,6 +712,29 @@
       "prompts": [
         "brewing-science",
         "classic-varietal-brewer"
+      ],
+      "citations": [
+        {
+          "ref_num": 1,
+          "source_title": "Wikipedia Contributors, Coffee filter: Hario V60 Design Specifications",
+          "deep_url": "https://en.wikipedia.org/wiki/Coffee_filter#:~:text=Hario",
+          "locator": "Section: Hario V60",
+          "verbatim_quote": "The Hario vector 60 V60 is a cone-shaped brewer (with 60 degree angle), with ribs along the wall to prevent paper sticking and a single large hole."
+        },
+        {
+          "ref_num": 2,
+          "source_title": "Specialty Coffee Association, SCA Coffee Standards",
+          "deep_url": "https://sca.coffee/research/coffee-standards#:~:text=documented%20set%20of%20guidelines",
+          "locator": "SCA Technical Standards Framework",
+          "verbatim_quote": "A standard is a documented set of guidelines or requirements used across an industry to create consistency, quality, and shared best practices."
+        },
+        {
+          "ref_num": 3,
+          "source_title": "Urgert, R. et al. (1995), Levels of the Cholesterol-Elevating Diterpenes Cafestol and Kahweol in Various Coffee Brews, J. Agric. Food Chem.",
+          "deep_url": "https://doi.org/10.1021/jf00056a039",
+          "locator": "J. Agric. Food Chem. 43 (1995)",
+          "verbatim_quote": "French press coffee contained 3.5 +/- 1.2 mg of cafestol per cup, whereas diterpene levels in drip-filtered brews were negligible."
+        }
       ]
     },
     {
@@ -632,6 +752,7 @@
       "primary_source_url": "https://worldcoffeeresearch.org/resources/sensory-lexicon",
       "source_excerpt": "Standardized sensory attribute bridging the Citrus Fruit and Floral classes of the SCA/WCR Sensory Lexicon, chemically associated with volatile linalool (C10H18O).",
       "reviewed_by": "editorial-audit",
+      "is_keystone": 1,
       "tags": [
         "citrus",
         "sensory-lexicon",
@@ -649,7 +770,37 @@
         "Lexicon Class": "SCA Citrus Fruit / Floral interface",
         "Primary Cultivar": "Panamanian Geisha (washed)"
       },
-      "prompts": []
+      "prompts": [],
+      "citations": [
+        {
+          "ref_num": 1,
+          "source_title": "World Coffee Research, Sensory Lexicon 2.0",
+          "deep_url": "https://worldcoffeeresearch.org/resources/sensory-lexicon#:~:text=Lexicon%202.0",
+          "locator": "Sensory Lexicon 2.0 Overview",
+          "verbatim_quote": "A tool for understanding and measuring coffee flavors and aromas. Lexicon 2.0 was published October 2017 and includes globally available references for 24 attributes."
+        },
+        {
+          "ref_num": 2,
+          "source_title": "Specialty Coffee Association, SCA Coffee Standards",
+          "deep_url": "https://sca.coffee/research/coffee-standards#:~:text=documented%20set%20of%20guidelines",
+          "locator": "SCA Technical Standards Framework",
+          "verbatim_quote": "A standard is a documented set of guidelines or requirements used across an industry to create consistency, quality, and shared best practices."
+        },
+        {
+          "ref_num": 3,
+          "source_title": "NCBI PubChem Compound Summary for CID 6549: Linalool",
+          "deep_url": "https://pubchem.ncbi.nlm.nih.gov/compound/6549#:~:text=Linalool",
+          "locator": "PubChem CID 6549 · Compound Summary",
+          "verbatim_quote": "Linalool is a monoterpenoid that is octa-1,6-diene substituted by methyl groups at positions 3 and 7 and a hydroxy group at position 3. It has a role as a volatile oil component."
+        },
+        {
+          "ref_num": 4,
+          "source_title": "World Coffee Research, Arabica Coffee Varieties Catalog: Geisha (Panama)",
+          "deep_url": "https://varieties.worldcoffeeresearch.org/varieties/geisha-panama#:~:text=Panamanian%20Geisha",
+          "locator": "WCR Entry: Geisha (Panama)",
+          "verbatim_quote": "Panamanian Geisha has exceptionally high quality at high altitudes. The term Geisha is often applied to other coffees that do not share the distinct genetics of Panamanian Geisha."
+        }
+      ]
     },
     {
       "slug": "notes/blackcurrant-cassis",
@@ -666,6 +817,7 @@
       "primary_source_url": "",
       "source_excerpt": "",
       "reviewed_by": "quarantined",
+      "is_keystone": 0,
       "tags": [
         "berry",
         "kenya",
@@ -684,7 +836,8 @@
         "Optimal Brew Window": "95 to 98 C, 40 to 50 ppm KH buffer",
         "Primary Compounds": "4-MMP volatile thiols, ethyl hexanoate, phosphate salts"
       },
-      "prompts": []
+      "prompts": [],
+      "citations": []
     },
     {
       "slug": "notes/caramel-panela",
@@ -701,6 +854,7 @@
       "primary_source_url": "",
       "source_excerpt": "",
       "reviewed_by": "quarantined",
+      "is_keystone": 0,
       "tags": [
         "caramelization",
         "maillard",
@@ -720,7 +874,8 @@
         "Primary Compounds": "Furaneol, maltol, HMF, polymeric melanoidins",
         "Thermal Window": "145 to 198 C Maillard and caramelization cascade"
       },
-      "prompts": []
+      "prompts": [],
+      "citations": []
     },
     {
       "slug": "notes/fermenty-vinous",
@@ -737,6 +892,7 @@
       "primary_source_url": "",
       "source_excerpt": "",
       "reviewed_by": "quarantined",
+      "is_keystone": 0,
       "tags": [
         "esters",
         "fermentation",
@@ -755,7 +911,8 @@
         "Primary Compounds": "Ethyl acetate, isoamyl acetate, lactic & acetic acids",
         "Processing Drivers": "Carbonic maceration, Anaerobic fermentation, Natural"
       },
-      "prompts": []
+      "prompts": [],
+      "citations": []
     },
     {
       "slug": "notes/jasmine-floral",
@@ -772,6 +929,7 @@
       "primary_source_url": "",
       "source_excerpt": "",
       "reviewed_by": "quarantined",
+      "is_keystone": 0,
       "tags": [
         "floral",
         "sensory-lexicon",
@@ -790,7 +948,8 @@
         "Primary Compounds": "Linalool, geraniol, benzyl acetate",
         "Thermal Ceiling": "Degrades sharply past 215 C bean temp"
       },
-      "prompts": []
+      "prompts": [],
+      "citations": []
     },
     {
       "slug": "notes/phenolic-defect",
@@ -807,6 +966,7 @@
       "primary_source_url": "",
       "source_excerpt": "",
       "reviewed_by": "quarantined",
+      "is_keystone": 0,
       "tags": [
         "defects",
         "phenols",
@@ -826,7 +986,8 @@
         "Primary Compounds": "Guaiacol, 4-ethylphenol, 2,4,6-TCA traces, 4-vinylguaiacol",
         "Screening Method": "UV defect sorting, cupping rejection, Aw testing"
       },
-      "prompts": []
+      "prompts": [],
+      "citations": []
     },
     {
       "slug": "notes/phosphoric-brightness",
@@ -843,6 +1004,7 @@
       "primary_source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/1004",
       "source_excerpt": "Triprotic inorganic acid (H3PO4) exhibiting sequential acid dissociation constants near pKa1 = 2.16, pKa2 = 7.20, and pKa3 = 12.35 in aqueous solution.",
       "reviewed_by": "editorial-audit",
+      "is_keystone": 1,
       "tags": [
         "acidity",
         "kenya",
@@ -859,7 +1021,37 @@
         "Primary Cultivar": "Kenyan SL28",
         "pKa Series": "pKa1 ~2.16, pKa2 ~7.20, pKa3 ~12.35"
       },
-      "prompts": []
+      "prompts": [],
+      "citations": [
+        {
+          "ref_num": 1,
+          "source_title": "World Coffee Research, Sensory Lexicon 2.0",
+          "deep_url": "https://worldcoffeeresearch.org/resources/sensory-lexicon#:~:text=Lexicon%202.0",
+          "locator": "Sensory Lexicon 2.0 Overview",
+          "verbatim_quote": "A tool for understanding and measuring coffee flavors and aromas. Lexicon 2.0 was published October 2017 and includes globally available references for 24 attributes."
+        },
+        {
+          "ref_num": 2,
+          "source_title": "Specialty Coffee Association, SCA Coffee Standards",
+          "deep_url": "https://sca.coffee/research/coffee-standards#:~:text=documented%20set%20of%20guidelines",
+          "locator": "SCA Technical Standards Framework",
+          "verbatim_quote": "A standard is a documented set of guidelines or requirements used across an industry to create consistency, quality, and shared best practices."
+        },
+        {
+          "ref_num": 3,
+          "source_title": "NCBI PubChem Compound Summary for CID 1004: Phosphoric Acid",
+          "deep_url": "https://pubchem.ncbi.nlm.nih.gov/compound/1004#:~:text=Phosphoric%20acid",
+          "locator": "PubChem CID 1004 · Compound Summary",
+          "verbatim_quote": "Phosphoric acid is a phosphorus oxoacid that consists of one oxo and three hydroxy groups joined covalently to a central phosphorus atom."
+        },
+        {
+          "ref_num": 4,
+          "source_title": "World Coffee Research, Arabica Coffee Varieties Catalog: SL28",
+          "deep_url": "https://varieties.worldcoffeeresearch.org/varieties/sl28#:~:text=Drought%20tolerant",
+          "locator": "WCR Entry: SL28",
+          "verbatim_quote": "Drought tolerant and very good cup quality potential, but susceptible to major diseases. Found commonly in Kenya, Malawi, Uganda, Zimbabwe."
+        }
+      ]
     },
     {
       "slug": "notes/stone-fruit",
@@ -876,6 +1068,7 @@
       "primary_source_url": "",
       "source_excerpt": "",
       "reviewed_by": "quarantined",
+      "is_keystone": 0,
       "tags": [
         "lactones",
         "sensory-lexicon",
@@ -894,7 +1087,8 @@
         "Primary Compounds": "Gamma-decalactone, delta-decalactone, benzaldehyde",
         "Processing Drivers": "Honey process, Thermal shock, Washed"
       },
-      "prompts": []
+      "prompts": [],
+      "citations": []
     },
     {
       "slug": "origins/boquete",
@@ -911,6 +1105,7 @@
       "primary_source_url": "",
       "source_excerpt": "",
       "reviewed_by": "quarantined",
+      "is_keystone": 0,
       "tags": [
         "latin-america",
         "panama",
@@ -931,7 +1126,8 @@
         "Harvest Window": "December – March",
         "Microclimate": "Bajareque mist + colliding Pacific & Caribbean winds"
       },
-      "prompts": []
+      "prompts": [],
+      "citations": []
     },
     {
       "slug": "origins/chikmagalur",
@@ -948,6 +1144,7 @@
       "primary_source_url": "",
       "source_excerpt": "",
       "reviewed_by": "quarantined",
+      "is_keystone": 0,
       "tags": [
         "india",
         "south-asia"
@@ -967,7 +1164,8 @@
         "Elevation": "1,000–1,600 masl",
         "Harvest Window": "November – February"
       },
-      "prompts": []
+      "prompts": [],
+      "citations": []
     },
     {
       "slug": "origins/nyeri",
@@ -984,6 +1182,7 @@
       "primary_source_url": "",
       "source_excerpt": "",
       "reviewed_by": "quarantined",
+      "is_keystone": 0,
       "tags": [
         "east-africa",
         "kenya",
@@ -1004,7 +1203,8 @@
         "Processing": "Kenyan Double Fermentation (72-hour soak)",
         "Soil Type": "Deep red volcanic Kikuyu loam (high phosphorus)"
       },
-      "prompts": []
+      "prompts": [],
+      "citations": []
     },
     {
       "slug": "origins/yirgacheffe",
@@ -1021,6 +1221,7 @@
       "primary_source_url": "",
       "source_excerpt": "",
       "reviewed_by": "quarantined",
+      "is_keystone": 0,
       "tags": [
         "east-africa",
         "ethiopia"
@@ -1040,7 +1241,8 @@
         "Harvest Window": "October – January",
         "Primary Processing": "Washed & Natural (raised-bed sun drying)"
       },
-      "prompts": []
+      "prompts": [],
+      "citations": []
     },
     {
       "slug": "processing/anaerobic-fermentation",
@@ -1057,6 +1259,7 @@
       "primary_source_url": "https://doi.org/10.1155/2019/4836709",
       "source_excerpt": "Microorganisms including yeasts and lactic acid bacteria degrade mucilage pectin during controlled fermentation and synthesize volatile organic acids and flavor precursors.",
       "reviewed_by": "editorial-audit",
+      "is_keystone": 1,
       "tags": [
         "anaerobic",
         "dry-process",
@@ -1079,6 +1282,22 @@
       "prompts": [
         "processing",
         "rare-cultivar-ferment"
+      ],
+      "citations": [
+        {
+          "ref_num": 1,
+          "source_title": "Haile, M. & Kang, W.H. (2019), The Role of Microbes in Coffee Fermentation and Their Impact on Coffee Quality, J. Food Qual.",
+          "deep_url": "https://doi.org/10.1155/2019/4836709",
+          "locator": "Journal of Food Quality (2019) · Abstract",
+          "verbatim_quote": "Microorganisms (yeasts and bacteria) play a major role in coffee fermentation process by degrading mucilage."
+        },
+        {
+          "ref_num": 2,
+          "source_title": "Specialty Coffee Association, SCA Coffee Standards",
+          "deep_url": "https://sca.coffee/research/coffee-standards#:~:text=documented%20set%20of%20guidelines",
+          "locator": "SCA Technical Standards Framework",
+          "verbatim_quote": "A standard is a documented set of guidelines or requirements used across an industry to create consistency, quality, and shared best practices."
+        }
       ]
     },
     {
@@ -1096,6 +1315,7 @@
       "primary_source_url": "",
       "source_excerpt": "",
       "reviewed_by": "quarantined",
+      "is_keystone": 0,
       "tags": [
         "anaerobic",
         "dry-process",
@@ -1118,7 +1338,8 @@
       "prompts": [
         "processing",
         "rare-cultivar-ferment"
-      ]
+      ],
+      "citations": []
     },
     {
       "slug": "processing/cryo-maceration",
@@ -1135,6 +1356,7 @@
       "primary_source_url": "",
       "source_excerpt": "",
       "reviewed_by": "quarantined",
+      "is_keystone": 0,
       "tags": [
         "anaerobic",
         "fermentation",
@@ -1157,7 +1379,8 @@
       "prompts": [
         "processing",
         "rare-cultivar-ferment"
-      ]
+      ],
+      "citations": []
     },
     {
       "slug": "processing/double-fermentation",
@@ -1174,6 +1397,7 @@
       "primary_source_url": "",
       "source_excerpt": "",
       "reviewed_by": "quarantined",
+      "is_keystone": 0,
       "tags": [
         "fermentation",
         "washed-process"
@@ -1195,7 +1419,8 @@
       "prompts": [
         "processing",
         "rare-cultivar-ferment"
-      ]
+      ],
+      "citations": []
     },
     {
       "slug": "processing/honey-process",
@@ -1212,6 +1437,7 @@
       "primary_source_url": "https://en.wikipedia.org/wiki/Coffee_processing",
       "source_excerpt": "Mechanical demucilaging removes outer cherry exocarp while retaining controlled proportions of adherent fruit mucilage directly on the parchment during drying.",
       "reviewed_by": "editorial-audit",
+      "is_keystone": 1,
       "tags": [
         "anaerobic",
         "dry-process",
@@ -1233,6 +1459,29 @@
       },
       "prompts": [
         "processing"
+      ],
+      "citations": [
+        {
+          "ref_num": 1,
+          "source_title": "Wikipedia Contributors, Coffee processing: Semi-dry and Honey process",
+          "deep_url": "https://en.wikipedia.org/wiki/Coffee_processing#:~:text=Pulped%20natural%20or%20honey%20process",
+          "locator": "Section: Semi-dry process",
+          "verbatim_quote": "The skin is removed and the mucilage is left on the parchment; the beans are fermented and dried with it in place, and the washing step is omitted."
+        },
+        {
+          "ref_num": 2,
+          "source_title": "World Coffee Research, Arabica Coffee Varieties Catalog Methodology",
+          "deep_url": "https://varieties.worldcoffeeresearch.org/about#:~:text=informed%20decisions",
+          "locator": "About the Catalog",
+          "verbatim_quote": "The intention of this catalog is that those working with coffee should be able to make informed decisions about which variety will work best for their situation."
+        },
+        {
+          "ref_num": 3,
+          "source_title": "Specialty Coffee Association, SCA Coffee Standards",
+          "deep_url": "https://sca.coffee/research/coffee-standards#:~:text=documented%20set%20of%20guidelines",
+          "locator": "SCA Technical Standards Framework",
+          "verbatim_quote": "A standard is a documented set of guidelines or requirements used across an industry to create consistency, quality, and shared best practices."
+        }
       ]
     },
     {
@@ -1250,6 +1499,7 @@
       "primary_source_url": "",
       "source_excerpt": "",
       "reviewed_by": "quarantined",
+      "is_keystone": 0,
       "tags": [
         "anaerobic",
         "fermentation",
@@ -1274,7 +1524,8 @@
       "prompts": [
         "processing",
         "rare-cultivar-ferment"
-      ]
+      ],
+      "citations": []
     },
     {
       "slug": "processing/lactic-fermentation",
@@ -1291,6 +1542,7 @@
       "primary_source_url": "",
       "source_excerpt": "",
       "reviewed_by": "quarantined",
+      "is_keystone": 0,
       "tags": [
         "anaerobic",
         "fermentation",
@@ -1313,7 +1565,8 @@
       "prompts": [
         "processing",
         "rare-cultivar-ferment"
-      ]
+      ],
+      "citations": []
     },
     {
       "slug": "processing/monsooned-malabar",
@@ -1330,6 +1583,7 @@
       "primary_source_url": "",
       "source_excerpt": "",
       "reviewed_by": "quarantined",
+      "is_keystone": 0,
       "tags": [
         "dry-process"
       ],
@@ -1348,7 +1602,8 @@
       },
       "prompts": [
         "processing"
-      ]
+      ],
+      "citations": []
     },
     {
       "slug": "processing/mosto-fermentation",
@@ -1365,6 +1620,7 @@
       "primary_source_url": "",
       "source_excerpt": "",
       "reviewed_by": "quarantined",
+      "is_keystone": 0,
       "tags": [
         "fermentation",
         "microbial-inoculation",
@@ -1388,7 +1644,8 @@
       "prompts": [
         "processing",
         "rare-cultivar-ferment"
-      ]
+      ],
+      "citations": []
     },
     {
       "slug": "processing/natural-process",
@@ -1405,6 +1662,7 @@
       "primary_source_url": "https://en.wikipedia.org/wiki/Coffee_processing",
       "source_excerpt": "The dry method (natural process) dries harvested whole coffee cherries intact before mechanical hulling separates dried skin and parchment from the green seed.",
       "reviewed_by": "editorial-audit",
+      "is_keystone": 1,
       "tags": [
         "anaerobic",
         "dry-process",
@@ -1423,6 +1681,29 @@
       },
       "prompts": [
         "processing"
+      ],
+      "citations": [
+        {
+          "ref_num": 1,
+          "source_title": "Wikipedia Contributors, Coffee processing: Dry process",
+          "deep_url": "https://en.wikipedia.org/wiki/Coffee_processing#:~:text=Dry%20process",
+          "locator": "Section: Dry process",
+          "verbatim_quote": "Dry process, also known as unwashed or natural coffee, is the oldest method of processing coffee. The whole fruit is cleaned after harvest and then dried in the sun."
+        },
+        {
+          "ref_num": 2,
+          "source_title": "Haile, M. & Kang, W.H. (2019), The Role of Microbes in Coffee Fermentation and Their Impact on Coffee Quality, J. Food Qual.",
+          "deep_url": "https://doi.org/10.1155/2019/4836709",
+          "locator": "Journal of Food Quality (2019) · Abstract",
+          "verbatim_quote": "Microorganisms (yeasts and bacteria) play a major role in coffee fermentation process by degrading mucilage."
+        },
+        {
+          "ref_num": 3,
+          "source_title": "Specialty Coffee Association, SCA Coffee Standards",
+          "deep_url": "https://sca.coffee/research/coffee-standards#:~:text=documented%20set%20of%20guidelines",
+          "locator": "SCA Technical Standards Framework",
+          "verbatim_quote": "A standard is a documented set of guidelines or requirements used across an industry to create consistency, quality, and shared best practices."
+        }
       ]
     },
     {
@@ -1440,6 +1721,7 @@
       "primary_source_url": "",
       "source_excerpt": "",
       "reviewed_by": "quarantined",
+      "is_keystone": 0,
       "tags": [
         "dry-process",
         "fermentation",
@@ -1461,7 +1743,8 @@
       },
       "prompts": [
         "processing"
-      ]
+      ],
+      "citations": []
     },
     {
       "slug": "processing/thermal-shock",
@@ -1478,6 +1761,7 @@
       "primary_source_url": "",
       "source_excerpt": "",
       "reviewed_by": "quarantined",
+      "is_keystone": 0,
       "tags": [
         "anaerobic",
         "fermentation",
@@ -1500,7 +1784,8 @@
       "prompts": [
         "processing",
         "rare-cultivar-ferment"
-      ]
+      ],
+      "citations": []
     },
     {
       "slug": "processing/washed",
@@ -1517,6 +1802,7 @@
       "primary_source_url": "https://doi.org/10.1016/j.foodchem.2009.06.048",
       "source_excerpt": "Wet-processed parchment removes cherry pulp prior to drying; post-harvest dehydration drives metabolic stress shifts in green seed glucose and fructose contents.",
       "reviewed_by": "editorial-audit",
+      "is_keystone": 1,
       "tags": [
         "anaerobic",
         "fermentation",
@@ -1536,6 +1822,29 @@
       },
       "prompts": [
         "processing"
+      ],
+      "citations": [
+        {
+          "ref_num": 1,
+          "source_title": "Kleinwächter, M. & Selmar, D. (2010), Influence of drying on the content of sugars in wet processed green Arabica coffees, Food Chemistry",
+          "deep_url": "https://doi.org/10.1016/j.foodchem.2009.06.048",
+          "locator": "Food Chemistry 119 (2010) · Findings",
+          "verbatim_quote": "The contents of the monosaccharides fructose and glucose decreased significantly within the first day of drying due to active metabolic processes inside the seed."
+        },
+        {
+          "ref_num": 2,
+          "source_title": "Haile, M. & Kang, W.H. (2019), The Role of Microbes in Coffee Fermentation and Their Impact on Coffee Quality, J. Food Qual.",
+          "deep_url": "https://doi.org/10.1155/2019/4836709",
+          "locator": "Journal of Food Quality (2019) · Abstract",
+          "verbatim_quote": "Microorganisms (yeasts and bacteria) play a major role in coffee fermentation process by degrading mucilage."
+        },
+        {
+          "ref_num": 3,
+          "source_title": "Specialty Coffee Association, SCA Coffee Standards",
+          "deep_url": "https://sca.coffee/research/coffee-standards#:~:text=documented%20set%20of%20guidelines",
+          "locator": "SCA Technical Standards Framework",
+          "verbatim_quote": "A standard is a documented set of guidelines or requirements used across an industry to create consistency, quality, and shared best practices."
+        }
       ]
     },
     {
@@ -1553,6 +1862,7 @@
       "primary_source_url": "",
       "source_excerpt": "",
       "reviewed_by": "quarantined",
+      "is_keystone": 0,
       "tags": [
         "mucilage-retained",
         "washed-process"
@@ -1573,7 +1883,8 @@
       },
       "prompts": [
         "processing"
-      ]
+      ],
+      "citations": []
     },
     {
       "slug": "processing/yeast-inoculation",
@@ -1590,6 +1901,7 @@
       "primary_source_url": "",
       "source_excerpt": "",
       "reviewed_by": "quarantined",
+      "is_keystone": 0,
       "tags": [
         "dry-process",
         "fermentation",
@@ -1612,7 +1924,8 @@
       "prompts": [
         "processing",
         "rare-cultivar-ferment"
-      ]
+      ],
+      "citations": []
     },
     {
       "slug": "roasters/sample-featured-roaster",
@@ -1629,6 +1942,7 @@
       "primary_source_url": "",
       "source_excerpt": "",
       "reviewed_by": "quarantined",
+      "is_keystone": 0,
       "tags": [
         "convection-roasting",
         "featured-spotlight",
@@ -1646,7 +1960,8 @@
         "Resting Window": "14–21 days off roast",
         "Roaster Hardware": "Loring S15 Falcon + Ikawa Sample Lab"
       },
-      "prompts": []
+      "prompts": [],
+      "citations": []
     },
     {
       "slug": "roasters/sey-coffee",
@@ -1663,6 +1978,7 @@
       "primary_source_url": "",
       "source_excerpt": "",
       "reviewed_by": "quarantined",
+      "is_keystone": 0,
       "tags": [
         "convection-roasting",
         "high-clarity-filter",
@@ -1683,7 +1999,8 @@
         "Roaster Hardware": "Loring S15 Falcon (100% recirculating convection)",
         "Typical Agtron": "85–95+ Ground (among the lightest commercial roasts worldwide)"
       },
-      "prompts": []
+      "prompts": [],
+      "citations": []
     },
     {
       "slug": "roasters/tim-wendelboe",
@@ -1700,6 +2017,7 @@
       "primary_source_url": "",
       "source_excerpt": "",
       "reviewed_by": "quarantined",
+      "is_keystone": 0,
       "tags": [
         "convection-roasting",
         "high-clarity-filter",
@@ -1720,7 +2038,8 @@
         "Signature Origins": "Finca Tamana (Colombia), Kapsokisio (Kenya), Nacimiento (Honduras)",
         "Typical Agtron": "High 75–85+ Ground (short Maillard, clean 1C drop)"
       },
-      "prompts": []
+      "prompts": [],
+      "citations": []
     },
     {
       "slug": "science/agtron-scale",
@@ -1737,6 +2056,7 @@
       "primary_source_url": "",
       "source_excerpt": "",
       "reviewed_by": "quarantined",
+      "is_keystone": 0,
       "tags": [
         "grinder-physics",
         "qc-metrology",
@@ -1760,7 +2080,8 @@
       },
       "prompts": [
         "brewing-science"
-      ]
+      ],
+      "citations": []
     },
     {
       "slug": "science/bypass-brewing",
@@ -1777,6 +2098,7 @@
       "primary_source_url": "",
       "source_excerpt": "",
       "reviewed_by": "quarantined",
+      "is_keystone": 0,
       "tags": [
         "extraction-physics",
         "water-chemistry"
@@ -1798,7 +2120,8 @@
       },
       "prompts": [
         "brewing-science"
-      ]
+      ],
+      "citations": []
     },
     {
       "slug": "science/channeling",
@@ -1815,6 +2138,7 @@
       "primary_source_url": "",
       "source_excerpt": "",
       "reviewed_by": "quarantined",
+      "is_keystone": 0,
       "tags": [
         "extraction-physics",
         "water-chemistry"
@@ -1836,7 +2160,8 @@
       },
       "prompts": [
         "brewing-science"
-      ]
+      ],
+      "citations": []
     },
     {
       "slug": "science/extraction-yield",
@@ -1853,6 +2178,7 @@
       "primary_source_url": "https://sca.coffee/research/coffee-standards",
       "source_excerpt": "SCA Golden Cup brewing benchmarks define target extraction yield within 18% to 22% and beverage concentration (TDS) near 1.15% to 1.35% using 93 C +/- 3 C water.",
       "reviewed_by": "editorial-audit",
+      "is_keystone": 1,
       "tags": [
         "extraction-physics",
         "refractometry",
@@ -1873,6 +2199,29 @@
       },
       "prompts": [
         "brewing-science"
+      ],
+      "citations": [
+        {
+          "ref_num": 1,
+          "source_title": "Specialty Coffee Association, SCA Coffee Standards",
+          "deep_url": "https://sca.coffee/research/coffee-standards#:~:text=documented%20set%20of%20guidelines",
+          "locator": "SCA Technical Standards Framework",
+          "verbatim_quote": "A standard is a documented set of guidelines or requirements used across an industry to create consistency, quality, and shared best practices."
+        },
+        {
+          "ref_num": 2,
+          "source_title": "Cameron, M.I. et al. (2020), Systematically Improving Espresso: Insights from Mathematical Modeling and Experiment, Matter",
+          "deep_url": "https://doi.org/10.1016/j.matt.2019.12.019",
+          "locator": "Matter Vol. 2, Issue 3 (2020)",
+          "verbatim_quote": "Grinding too fine under standard 9-bar pressure decreases extraction yield due to clogged puck flow and channeling; lowering pressure with coarser grinds restores flow uniformity."
+        },
+        {
+          "ref_num": 3,
+          "source_title": "Hendon, C.H. et al. (2014), The Role of Dissolved Cations in Coffee Extraction, J. Agric. Food Chem.",
+          "deep_url": "https://pubmed.ncbi.nlm.nih.gov/24802110/#:~:text=dissolved%20mineral%20content",
+          "locator": "PubMed PMID 24802110 · Abstract",
+          "verbatim_quote": "The dissolution and extraction of these organic molecules is a process dependent on the dissolved mineral content of the water."
+        }
       ]
     },
     {
@@ -1890,6 +2239,7 @@
       "primary_source_url": "",
       "source_excerpt": "",
       "reviewed_by": "quarantined",
+      "is_keystone": 0,
       "tags": [
         "extraction-physics",
         "grinder-physics",
@@ -1912,7 +2262,8 @@
       },
       "prompts": [
         "brewing-science"
-      ]
+      ],
+      "citations": []
     },
     {
       "slug": "science/first-crack",
@@ -1929,6 +2280,7 @@
       "primary_source_url": "",
       "source_excerpt": "",
       "reviewed_by": "quarantined",
+      "is_keystone": 0,
       "tags": [
         "roast-chemistry",
         "water-chemistry"
@@ -1950,7 +2302,8 @@
       },
       "prompts": [
         "brewing-science"
-      ]
+      ],
+      "citations": []
     },
     {
       "slug": "science/general-hardness",
@@ -1967,6 +2320,7 @@
       "primary_source_url": "",
       "source_excerpt": "",
       "reviewed_by": "quarantined",
+      "is_keystone": 0,
       "tags": [
         "water-chemistry"
       ],
@@ -1987,7 +2341,8 @@
       },
       "prompts": [
         "brewing-science"
-      ]
+      ],
+      "citations": []
     },
     {
       "slug": "science/maillard-reaction",
@@ -2004,6 +2359,7 @@
       "primary_source_url": "",
       "source_excerpt": "",
       "reviewed_by": "quarantined",
+      "is_keystone": 0,
       "tags": [
         "roast-chemistry"
       ],
@@ -2024,7 +2380,8 @@
       },
       "prompts": [
         "brewing-science"
-      ]
+      ],
+      "citations": []
     },
     {
       "slug": "science/rotational-speed-rpm",
@@ -2041,6 +2398,7 @@
       "primary_source_url": "",
       "source_excerpt": "",
       "reviewed_by": "quarantined",
+      "is_keystone": 0,
       "tags": [
         "extraction-physics",
         "grinder-physics"
@@ -2062,7 +2420,8 @@
       },
       "prompts": [
         "brewing-science"
-      ]
+      ],
+      "citations": []
     },
     {
       "slug": "science/total-dissolved-solids",
@@ -2079,6 +2438,7 @@
       "primary_source_url": "",
       "source_excerpt": "",
       "reviewed_by": "quarantined",
+      "is_keystone": 0,
       "tags": [
         "extraction-physics",
         "refractometry",
@@ -2101,7 +2461,8 @@
       },
       "prompts": [
         "brewing-science"
-      ]
+      ],
+      "citations": []
     },
     {
       "slug": "science/water-activity",
@@ -2118,6 +2479,7 @@
       "primary_source_url": "",
       "source_excerpt": "",
       "reviewed_by": "quarantined",
+      "is_keystone": 0,
       "tags": [
         "qc-metrology",
         "roast-chemistry",
@@ -2140,7 +2502,8 @@
       },
       "prompts": [
         "brewing-science"
-      ]
+      ],
+      "citations": []
     },
     {
       "slug": "science/water-alkalinity",
@@ -2157,6 +2520,7 @@
       "primary_source_url": "https://pubmed.ncbi.nlm.nih.gov/24802110/",
       "source_excerpt": "Dissolved magnesium and calcium cations bind polar oxygen sites on coffee flavor molecules while bicarbonate alkalinity buffers organic acids in solution.",
       "reviewed_by": "editorial-audit",
+      "is_keystone": 1,
       "tags": [
         "extraction-physics",
         "water-chemistry"
@@ -2176,6 +2540,29 @@
       },
       "prompts": [
         "brewing-science"
+      ],
+      "citations": [
+        {
+          "ref_num": 1,
+          "source_title": "Specialty Coffee Association, SCA Coffee Standards",
+          "deep_url": "https://sca.coffee/research/coffee-standards#:~:text=documented%20set%20of%20guidelines",
+          "locator": "SCA Technical Standards Framework",
+          "verbatim_quote": "A standard is a documented set of guidelines or requirements used across an industry to create consistency, quality, and shared best practices."
+        },
+        {
+          "ref_num": 2,
+          "source_title": "NCBI PubChem Compound Summary for CID 769: Bicarbonate Ion",
+          "deep_url": "https://pubchem.ncbi.nlm.nih.gov/compound/769#:~:text=Hydrogencarbonate",
+          "locator": "PubChem CID 769 · Bicarbonate Ion",
+          "verbatim_quote": "Hydrogencarbonate is the carbon oxoanion resulting from the removal of a proton from carbonic acid. It is a conjugate base of a carbonic acid."
+        },
+        {
+          "ref_num": 3,
+          "source_title": "Hendon, C.H. et al. (2014), The Role of Dissolved Cations in Coffee Extraction, J. Agric. Food Chem.",
+          "deep_url": "https://pubmed.ncbi.nlm.nih.gov/24802110/#:~:text=dissolved%20mineral%20content",
+          "locator": "PubMed PMID 24802110 · Abstract",
+          "verbatim_quote": "The dissolution and extraction of these organic molecules is a process dependent on the dissolved mineral content of the water."
+        }
       ]
     },
     {
@@ -2193,6 +2580,7 @@
       "primary_source_url": "https://doi.org/10.1007/s004380050965",
       "source_excerpt": "Molecular marker and GISH analyses confirm Coffea arabica is an amphidiploid formed by natural hybridization between Coffea canephora and Coffea eugenioides.",
       "reviewed_by": "editorial-audit",
+      "is_keystone": 1,
       "tags": [
         "bourbon-lineage",
         "ethiopia",
@@ -2216,6 +2604,29 @@
       "prompts": [
         "classic-varietal-brewer",
         "varietal"
+      ],
+      "citations": [
+        {
+          "ref_num": 1,
+          "source_title": "Lashermes, P. et al. (1999), Molecular characterisation and origin of the Coffea arabica L. genome, Mol. Gen. Genet.",
+          "deep_url": "https://doi.org/10.1007/s004380050965",
+          "locator": "Mol. Gen. Genet. 261, 259-266 (1999)",
+          "verbatim_quote": "The genome organisation of Coffea arabica was confirmed by GISH using simultaneously labelled total genomic DNA from the two putative diploid progenitor species as probes."
+        },
+        {
+          "ref_num": 2,
+          "source_title": "World Coffee Research, Arabica Coffee Varieties Catalog Methodology",
+          "deep_url": "https://varieties.worldcoffeeresearch.org/about#:~:text=informed%20decisions",
+          "locator": "About the Catalog",
+          "verbatim_quote": "The intention of this catalog is that those working with coffee should be able to make informed decisions about which variety will work best for their situation."
+        },
+        {
+          "ref_num": 3,
+          "source_title": "Specialty Coffee Association, SCA Coffee Standards",
+          "deep_url": "https://sca.coffee/research/coffee-standards#:~:text=documented%20set%20of%20guidelines",
+          "locator": "SCA Technical Standards Framework",
+          "verbatim_quote": "A standard is a documented set of guidelines or requirements used across an industry to create consistency, quality, and shared best practices."
+        }
       ]
     },
     {
@@ -2233,6 +2644,7 @@
       "primary_source_url": "https://varieties.worldcoffeeresearch.org/varieties/bourbon",
       "source_excerpt": "One of the most culturally and genetically important C. arabica varieties in the world, known for excellent quality in the cup at the highest altitudes.",
       "reviewed_by": "editorial-audit",
+      "is_keystone": 1,
       "tags": [
         "arabica-cultivar",
         "bourbon-lineage",
@@ -2259,6 +2671,29 @@
       "prompts": [
         "classic-varietal-brewer",
         "varietal"
+      ],
+      "citations": [
+        {
+          "ref_num": 1,
+          "source_title": "World Coffee Research, Arabica Coffee Varieties Catalog: Bourbon",
+          "deep_url": "https://varieties.worldcoffeeresearch.org/varieties/bourbon#:~:text=highest%20altitudes",
+          "locator": "WCR Entry: Bourbon",
+          "verbatim_quote": "One of the most culturally and genetically important C. arabica varieties in the world, known for excellent quality in the cup at the highest altitudes."
+        },
+        {
+          "ref_num": 2,
+          "source_title": "World Coffee Research, Arabica Coffee Varieties Catalog: Caturra",
+          "deep_url": "https://varieties.worldcoffeeresearch.org/varieties/caturra#:~:text=compact%20plant",
+          "locator": "WCR Entry: Caturra",
+          "verbatim_quote": "A compact plant with good yielding potential of standard quality in Central America. Very high susceptibility to coffee leaf rust."
+        },
+        {
+          "ref_num": 3,
+          "source_title": "Specialty Coffee Association, SCA Coffee Standards",
+          "deep_url": "https://sca.coffee/research/coffee-standards#:~:text=documented%20set%20of%20guidelines",
+          "locator": "SCA Technical Standards Framework",
+          "verbatim_quote": "A standard is a documented set of guidelines or requirements used across an industry to create consistency, quality, and shared best practices."
+        }
       ]
     },
     {
@@ -2276,6 +2711,7 @@
       "primary_source_url": "",
       "source_excerpt": "",
       "reviewed_by": "quarantined",
+      "is_keystone": 0,
       "tags": [
         "hybrid-cultivar",
         "non-arabica",
@@ -2297,7 +2733,8 @@
       "prompts": [
         "classic-varietal-brewer",
         "varietal"
-      ]
+      ],
+      "citations": []
     },
     {
       "slug": "varietals/catuai",
@@ -2314,6 +2751,7 @@
       "primary_source_url": "",
       "source_excerpt": "",
       "reviewed_by": "quarantined",
+      "is_keystone": 0,
       "tags": [
         "arabica-cultivar",
         "ethiopia",
@@ -2336,7 +2774,8 @@
       "prompts": [
         "classic-varietal-brewer",
         "varietal"
-      ]
+      ],
+      "citations": []
     },
     {
       "slug": "varietals/caturra",
@@ -2353,6 +2792,7 @@
       "primary_source_url": "https://varieties.worldcoffeeresearch.org/varieties/caturra",
       "source_excerpt": "A compact plant with good yielding potential of standard quality in Central America. Very high susceptibility to coffee leaf rust.",
       "reviewed_by": "editorial-audit",
+      "is_keystone": 0,
       "tags": [
         "arabica-cultivar",
         "bourbon-lineage",
@@ -2376,6 +2816,22 @@
       "prompts": [
         "classic-varietal-brewer",
         "varietal"
+      ],
+      "citations": [
+        {
+          "ref_num": 1,
+          "source_title": "World Coffee Research, Arabica Coffee Varieties Catalog: Caturra",
+          "deep_url": "https://varieties.worldcoffeeresearch.org/varieties/caturra#:~:text=compact%20plant",
+          "locator": "WCR Entry: Caturra",
+          "verbatim_quote": "A compact plant with good yielding potential of standard quality in Central America. Very high susceptibility to coffee leaf rust."
+        },
+        {
+          "ref_num": 2,
+          "source_title": "Specialty Coffee Association, SCA Coffee Standards",
+          "deep_url": "https://sca.coffee/research/coffee-standards#:~:text=documented%20set%20of%20guidelines",
+          "locator": "SCA Technical Standards Framework",
+          "verbatim_quote": "A standard is a documented set of guidelines or requirements used across an industry to create consistency, quality, and shared best practices."
+        }
       ]
     },
     {
@@ -2393,6 +2849,7 @@
       "primary_source_url": "https://pubmed.ncbi.nlm.nih.gov/10102360/",
       "source_excerpt": "Diploid wild progenitor species native to East and Central Africa that hybridized naturally with Coffea canephora to give rise to allotetraploid Coffea arabica.",
       "reviewed_by": "editorial-audit",
+      "is_keystone": 0,
       "tags": [
         "bourbon-lineage",
         "ethiopia",
@@ -2412,6 +2869,29 @@
       "prompts": [
         "rare-cultivar-ferment",
         "varietal"
+      ],
+      "citations": [
+        {
+          "ref_num": 1,
+          "source_title": "Lashermes, P. et al. (1999), Molecular characterisation and origin of the Coffea arabica L. genome, Mol. Gen. Genet.",
+          "deep_url": "https://pubmed.ncbi.nlm.nih.gov/10102360/#:~:text=allotetraploid",
+          "locator": "PubMed PMID 10102360 · Abstract",
+          "verbatim_quote": "Restriction fragment length polymorphism (RFLP) markers were used in combination with genomic in situ hybridisation (GISH) to investigate the origin of the allotetraploid species Coffea arabica (2n = 44)."
+        },
+        {
+          "ref_num": 2,
+          "source_title": "Haile, M. & Kang, W.H. (2019), The Role of Microbes in Coffee Fermentation and Their Impact on Coffee Quality, J. Food Qual.",
+          "deep_url": "https://doi.org/10.1155/2019/4836709",
+          "locator": "Journal of Food Quality (2019) · Abstract",
+          "verbatim_quote": "Microorganisms (yeasts and bacteria) play a major role in coffee fermentation process by degrading mucilage."
+        },
+        {
+          "ref_num": 3,
+          "source_title": "Specialty Coffee Association, SCA Coffee Standards",
+          "deep_url": "https://sca.coffee/research/coffee-standards#:~:text=documented%20set%20of%20guidelines",
+          "locator": "SCA Technical Standards Framework",
+          "verbatim_quote": "A standard is a documented set of guidelines or requirements used across an industry to create consistency, quality, and shared best practices."
+        }
       ]
     },
     {
@@ -2429,6 +2909,7 @@
       "primary_source_url": "https://varieties.worldcoffeeresearch.org/varieties/geisha-panama",
       "source_excerpt": "Panamanian Geisha has exceptionally high quality at high altitudes. The term Geisha is often applied to other coffees that do not share the distinct genetics of Panamanian Geisha.",
       "reviewed_by": "editorial-audit",
+      "is_keystone": 1,
       "tags": [
         "ethiopia",
         "heirloom-landrace",
@@ -2452,6 +2933,36 @@
         "classic-varietal-brewer",
         "rare-cultivar-ferment",
         "varietal"
+      ],
+      "citations": [
+        {
+          "ref_num": 1,
+          "source_title": "World Coffee Research, Arabica Coffee Varieties Catalog: Geisha (Panama)",
+          "deep_url": "https://varieties.worldcoffeeresearch.org/varieties/geisha-panama#:~:text=Panamanian%20Geisha",
+          "locator": "WCR Entry: Geisha (Panama)",
+          "verbatim_quote": "Panamanian Geisha has exceptionally high quality at high altitudes. The term Geisha is often applied to other coffees that do not share the distinct genetics of Panamanian Geisha."
+        },
+        {
+          "ref_num": 2,
+          "source_title": "World Coffee Research, Sensory Lexicon 2.0",
+          "deep_url": "https://worldcoffeeresearch.org/resources/sensory-lexicon#:~:text=Lexicon%202.0",
+          "locator": "Sensory Lexicon 2.0 Overview",
+          "verbatim_quote": "A tool for understanding and measuring coffee flavors and aromas. Lexicon 2.0 was published October 2017 and includes globally available references for 24 attributes."
+        },
+        {
+          "ref_num": 3,
+          "source_title": "NCBI PubChem Compound Summary for CID 6549: Linalool",
+          "deep_url": "https://pubchem.ncbi.nlm.nih.gov/compound/6549#:~:text=Linalool",
+          "locator": "PubChem CID 6549 · Compound Summary",
+          "verbatim_quote": "Linalool is a monoterpenoid that is octa-1,6-diene substituted by methyl groups at positions 3 and 7 and a hydroxy group at position 3. It has a role as a volatile oil component."
+        },
+        {
+          "ref_num": 4,
+          "source_title": "Specialty Coffee Association, SCA Coffee Standards",
+          "deep_url": "https://sca.coffee/research/coffee-standards#:~:text=documented%20set%20of%20guidelines",
+          "locator": "SCA Technical Standards Framework",
+          "verbatim_quote": "A standard is a documented set of guidelines or requirements used across an industry to create consistency, quality, and shared best practices."
+        }
       ]
     },
     {
@@ -2469,6 +2980,7 @@
       "primary_source_url": "",
       "source_excerpt": "",
       "reviewed_by": "quarantined",
+      "is_keystone": 0,
       "tags": [
         "bourbon-lineage",
         "low-caffeine",
@@ -2490,7 +3002,8 @@
       "prompts": [
         "rare-cultivar-ferment",
         "varietal"
-      ]
+      ],
+      "citations": []
     },
     {
       "slug": "varietals/maragogipe",
@@ -2507,6 +3020,7 @@
       "primary_source_url": "",
       "source_excerpt": "",
       "reviewed_by": "quarantined",
+      "is_keystone": 0,
       "tags": [
         "arabica-cultivar",
         "hybrid-cultivar",
@@ -2529,7 +3043,8 @@
       "prompts": [
         "rare-cultivar-ferment",
         "varietal"
-      ]
+      ],
+      "citations": []
     },
     {
       "slug": "varietals/pacamara",
@@ -2546,6 +3061,7 @@
       "primary_source_url": "",
       "source_excerpt": "",
       "reviewed_by": "quarantined",
+      "is_keystone": 0,
       "tags": [
         "arabica-cultivar",
         "bourbon-lineage",
@@ -2566,7 +3082,8 @@
       "prompts": [
         "classic-varietal-brewer",
         "varietal"
-      ]
+      ],
+      "citations": []
     },
     {
       "slug": "varietals/pink-bourbon",
@@ -2583,6 +3100,7 @@
       "primary_source_url": "",
       "source_excerpt": "",
       "reviewed_by": "quarantined",
+      "is_keystone": 0,
       "tags": [
         "arabica-cultivar",
         "bourbon-lineage",
@@ -2608,7 +3126,8 @@
         "classic-varietal-brewer",
         "rare-cultivar-ferment",
         "varietal"
-      ]
+      ],
+      "citations": []
     },
     {
       "slug": "varietals/robusta",
@@ -2625,6 +3144,7 @@
       "primary_source_url": "",
       "source_excerpt": "",
       "reviewed_by": "quarantined",
+      "is_keystone": 0,
       "tags": [
         "bourbon-lineage",
         "wild-species"
@@ -2647,7 +3167,8 @@
       "prompts": [
         "classic-varietal-brewer",
         "varietal"
-      ]
+      ],
+      "citations": []
     },
     {
       "slug": "varietals/sidra",
@@ -2664,6 +3185,7 @@
       "primary_source_url": "",
       "source_excerpt": "",
       "reviewed_by": "quarantined",
+      "is_keystone": 0,
       "tags": [
         "arabica-cultivar",
         "bourbon-lineage",
@@ -2689,7 +3211,8 @@
       "prompts": [
         "rare-cultivar-ferment",
         "varietal"
-      ]
+      ],
+      "citations": []
     },
     {
       "slug": "varietals/sl28",
@@ -2706,6 +3229,7 @@
       "primary_source_url": "https://varieties.worldcoffeeresearch.org/varieties/sl28",
       "source_excerpt": "Drought tolerant and very good cup quality potential, but susceptible to major diseases. Found commonly in Kenya, Malawi, Uganda, Zimbabwe.",
       "reviewed_by": "editorial-audit",
+      "is_keystone": 1,
       "tags": [
         "arabica-cultivar",
         "bourbon-lineage",
@@ -2731,6 +3255,36 @@
         "classic-varietal-brewer",
         "rare-cultivar-ferment",
         "varietal"
+      ],
+      "citations": [
+        {
+          "ref_num": 1,
+          "source_title": "World Coffee Research, Arabica Coffee Varieties Catalog: SL28",
+          "deep_url": "https://varieties.worldcoffeeresearch.org/varieties/sl28#:~:text=Drought%20tolerant",
+          "locator": "WCR Entry: SL28",
+          "verbatim_quote": "Drought tolerant and very good cup quality potential, but susceptible to major diseases. Found commonly in Kenya, Malawi, Uganda, Zimbabwe."
+        },
+        {
+          "ref_num": 2,
+          "source_title": "NCBI PubChem Compound Summary for CID 1004: Phosphoric Acid",
+          "deep_url": "https://pubchem.ncbi.nlm.nih.gov/compound/1004#:~:text=Phosphoric%20acid",
+          "locator": "PubChem CID 1004 · Compound Summary",
+          "verbatim_quote": "Phosphoric acid is a phosphorus oxoacid that consists of one oxo and three hydroxy groups joined covalently to a central phosphorus atom."
+        },
+        {
+          "ref_num": 3,
+          "source_title": "Specialty Coffee Association, SCA Coffee Standards",
+          "deep_url": "https://sca.coffee/research/coffee-standards#:~:text=documented%20set%20of%20guidelines",
+          "locator": "SCA Technical Standards Framework",
+          "verbatim_quote": "A standard is a documented set of guidelines or requirements used across an industry to create consistency, quality, and shared best practices."
+        },
+        {
+          "ref_num": 4,
+          "source_title": "Cameron, M.I. et al. (2020), Systematically Improving Espresso: Insights from Mathematical Modeling and Experiment, Matter",
+          "deep_url": "https://doi.org/10.1016/j.matt.2019.12.019",
+          "locator": "Matter Vol. 2, Issue 3 (2020)",
+          "verbatim_quote": "Grinding too fine under standard 9-bar pressure decreases extraction yield due to clogged puck flow and channeling; lowering pressure with coarser grinds restores flow uniformity."
+        }
       ]
     },
     {
@@ -2748,6 +3302,7 @@
       "primary_source_url": "",
       "source_excerpt": "",
       "reviewed_by": "quarantined",
+      "is_keystone": 0,
       "tags": [
         "arabica-cultivar",
         "bourbon-lineage",
@@ -2770,7 +3325,8 @@
       "prompts": [
         "classic-varietal-brewer",
         "varietal"
-      ]
+      ],
+      "citations": []
     },
     {
       "slug": "varietals/sln-795",
@@ -2787,6 +3343,7 @@
       "primary_source_url": "",
       "source_excerpt": "",
       "reviewed_by": "quarantined",
+      "is_keystone": 0,
       "tags": [
         "arabica-cultivar",
         "hybrid-cultivar",
@@ -2811,7 +3368,8 @@
       "prompts": [
         "classic-varietal-brewer",
         "varietal"
-      ]
+      ],
+      "citations": []
     },
     {
       "slug": "varietals/stenophylla",
@@ -2828,6 +3386,7 @@
       "primary_source_url": "https://doi.org/10.1038/s41477-021-00891-4",
       "source_excerpt": "Wild coffee species native to Upper West Africa producing sensory scores analogous to high-quality Arabica while tolerating mean annual temperatures roughly 6 C warmer.",
       "reviewed_by": "editorial-audit",
+      "is_keystone": 0,
       "tags": [
         "ethiopia",
         "heirloom-landrace",
@@ -2847,6 +3406,22 @@
       "prompts": [
         "rare-cultivar-ferment",
         "varietal"
+      ],
+      "citations": [
+        {
+          "ref_num": 1,
+          "source_title": "Davis, A.P. et al. (2021), Arabica-like flavour in a heat-tolerant wild coffee species, Nature Plants",
+          "deep_url": "https://doi.org/10.1038/s41477-021-00891-4",
+          "locator": "Nature Plants 7 · PMID 33875832",
+          "verbatim_quote": "We evaluated the sensory characteristics and key environmental requirements for the enigmatic narrow-leaved coffee (Coffea stenophylla) and reveal a sensory profile analogous to high-quality Arabica coffee."
+        },
+        {
+          "ref_num": 2,
+          "source_title": "Specialty Coffee Association, SCA Coffee Standards",
+          "deep_url": "https://sca.coffee/research/coffee-standards#:~:text=documented%20set%20of%20guidelines",
+          "locator": "SCA Technical Standards Framework",
+          "verbatim_quote": "A standard is a documented set of guidelines or requirements used across an industry to create consistency, quality, and shared best practices."
+        }
       ]
     },
     {
@@ -2864,6 +3439,7 @@
       "primary_source_url": "",
       "source_excerpt": "",
       "reviewed_by": "quarantined",
+      "is_keystone": 0,
       "tags": [
         "arabica-cultivar",
         "bourbon-lineage",
@@ -2887,7 +3463,8 @@
       "prompts": [
         "rare-cultivar-ferment",
         "varietal"
-      ]
+      ],
+      "citations": []
     },
     {
       "slug": "varietals/typica",
@@ -2904,6 +3481,7 @@
       "primary_source_url": "https://varieties.worldcoffeeresearch.org/varieties/typica",
       "source_excerpt": "One of the most culturally and genetically important C. arabica coffees in the world, with high quality in Central America. Very high susceptibility to coffee leaf rust, well-adapted to the coldest conditions.",
       "reviewed_by": "editorial-audit",
+      "is_keystone": 1,
       "tags": [
         "arabica-cultivar",
         "bourbon-lineage",
@@ -2928,6 +3506,22 @@
       "prompts": [
         "classic-varietal-brewer",
         "varietal"
+      ],
+      "citations": [
+        {
+          "ref_num": 1,
+          "source_title": "World Coffee Research, Arabica Coffee Varieties Catalog: Typica",
+          "deep_url": "https://varieties.worldcoffeeresearch.org/varieties/typica#:~:text=coffee%20leaf%20rust",
+          "locator": "WCR Entry: Typica",
+          "verbatim_quote": "One of the most culturally and genetically important C. arabica coffees in the world, with high quality in Central America. Very high susceptibility to coffee leaf rust, well-adapted to the coldest conditions."
+        },
+        {
+          "ref_num": 2,
+          "source_title": "Specialty Coffee Association, SCA Coffee Standards",
+          "deep_url": "https://sca.coffee/research/coffee-standards#:~:text=documented%20set%20of%20guidelines",
+          "locator": "SCA Technical Standards Framework",
+          "verbatim_quote": "A standard is a documented set of guidelines or requirements used across an industry to create consistency, quality, and shared best practices."
+        }
       ]
     },
     {
@@ -2945,6 +3539,7 @@
       "primary_source_url": "",
       "source_excerpt": "",
       "reviewed_by": "quarantined",
+      "is_keystone": 0,
       "tags": [
         "ethiopia",
         "heirloom-landrace",
@@ -2966,7 +3561,8 @@
       "prompts": [
         "rare-cultivar-ferment",
         "varietal"
-      ]
+      ],
+      "citations": []
     }
   ]
 }

@@ -9,7 +9,3 @@ Density functional theory (DFT) modeling by Hendon et al. (2014) demonstrated th
 To balance extraction efficiency and flavor clarity across dense washed cultivars like [Geisha](/varietals/geisha/) and [SL28](/varietals/sl28/) within target `18%` to `22%` [Extraction Yield](/science/extraction-yield/), SCA water standards monitor both total mineral hardness (`50` to `175 mg/L CaCO₃`, target `75` to `125 mg/L`) and total alkalinity (`20` to `50 mg/L CaCO₃`, target near `40 mg/L`).[^1][^2]
 
 > **Roaster's Margin Note:** High carbonate hardness combined with excess calcium concentrates limescale precipitation inside espresso boilers operating at high steam pressures.
-
-[^1]: Specialty Coffee Association, *SCA Coffee Standards: Water Quality Parameters* (`https://sca.coffee/research/coffee-standards`).
-[^2]: PubChem / USDA Water Reference, *Carbonate Hardness and Total Alkalinity Definitions* (`https://pubchem.ncbi.nlm.nih.gov/compound/1004`).
-[^3]: Hendon, C.H. et al. (2014), *The Role of Dissolved Cations in Coffee Extraction*, Journal of Agricultural and Food Chemistry (`https://pubmed.ncbi.nlm.nih.gov/24802110/`).

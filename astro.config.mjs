@@ -255,31 +255,52 @@ export default defineConfig({
 				{ label: 'Encyclopedia Index', slug: 'index' },
 				{
 					label: 'Varietals',
-					items: [{ autogenerate: { directory: 'varietals' } }],
+					items: [
+						{ label: 'Domain Index (Browse All)', link: '/varietals/' },
+						{ autogenerate: { directory: 'varietals' } },
+					],
 				},
 				{
 					label: 'Processing',
-					items: [{ autogenerate: { directory: 'processing' } }],
+					items: [
+						{ label: 'Domain Index (Browse All)', link: '/processing/' },
+						{ autogenerate: { directory: 'processing' } },
+					],
 				},
 				{
 					label: 'Brewing & Extraction',
-					items: [{ autogenerate: { directory: 'brewing' } }],
+					items: [
+						{ label: 'Domain Index (Browse All)', link: '/brewing/' },
+						{ autogenerate: { directory: 'brewing' } },
+					],
 				},
 				{
 					label: 'Water & Science',
-					items: [{ autogenerate: { directory: 'science' } }],
+					items: [
+						{ label: 'Domain Index (Browse All)', link: '/science/' },
+						{ autogenerate: { directory: 'science' } },
+					],
 				},
 				{
 					label: 'Origins & Terroir',
-					items: [{ autogenerate: { directory: 'origins' } }],
+					items: [
+						{ label: 'Domain Index (Browse All)', link: '/origins/' },
+						{ autogenerate: { directory: 'origins' } },
+					],
 				},
 				{
 					label: 'Roasters',
-					items: [{ autogenerate: { directory: 'roasters' } }],
+					items: [
+						{ label: 'Domain Index (Browse All)', link: '/roasters/' },
+						{ autogenerate: { directory: 'roasters' } },
+					],
 				},
 				{
 					label: 'Tasting Notes',
-					items: [{ autogenerate: { directory: 'notes' } }],
+					items: [
+						{ label: 'Domain Index (Browse All)', link: '/notes/' },
+						{ autogenerate: { directory: 'notes' } },
+					],
 				},
 			],
 		}),

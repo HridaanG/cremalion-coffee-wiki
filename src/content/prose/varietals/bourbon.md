@@ -9,7 +9,3 @@ According to World Coffee Research morphological descriptors, standard Bourbon e
 High-altitude Bourbon grows slowly and achieves high cup quality, traditionally noted for brown sugar sweetness and balanced fruit clarity.[^1] Producers process ripe Bourbon cherries cleanly via [Washed](/processing/washed/) tanks, sun-dried [Natural Process](/processing/natural-process/) patios, or mucilage-retaining [Honey Process](/processing/honey-process/) beds, brewing reliably in both [V60](/brewing/v60/) percolation and [Espresso](/brewing/espresso/) extractions calibrated near SCA Golden Cup ranges.[^3]
 
 > **Roaster's Margin Note:** Evaluate clean washed Bourbon lots near standard SCA [Extraction Yield](/science/extraction-yield/) targets (`18%` to `22%`) before adjusting roast development time ratios.
-
-[^1]: World Coffee Research, *Arabica Coffee Varieties Catalog: Bourbon* (`https://varieties.worldcoffeeresearch.org/varieties/bourbon`).
-[^2]: World Coffee Research, *Arabica Coffee Varieties Catalog: Caturra Lineage* (`https://varieties.worldcoffeeresearch.org/varieties/caturra`).
-[^3]: Specialty Coffee Association, *SCA Coffee Standards* (`https://sca.coffee/research/coffee-standards`).

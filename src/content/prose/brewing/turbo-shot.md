@@ -9,6 +9,3 @@ When dry coffee beds are compressed tightly at fine grind settings and subjected
 High-uniformity flow benefits dense, brightly acidic cultivars such as Kenyan [SL28](/varietals/sl28/) and aromatic [Geisha](/varietals/geisha/), extracting clean sweetness reliably without sour channeling when paired with soft [Water Alkalinity](/science/water-alkalinity/) (`25` to `40 ppm KH`).[^2]
 
 > **Roaster's Margin Note:** Faster low-resistance Turbo flow minimizes bitter over-extracted channel pockets, highlighting how granular uniformity rivals roast darkness in controlling perceived astringency.
-
-[^1]: Cameron, M.I. et al. (2020), *Systematically Improving Espresso: Insights from Mathematical Modeling and Experiment*, Matter (`https://doi.org/10.1016/j.matt.2019.12.019`).
-[^2]: Hendon, C.H. et al. (2014), *The Role of Dissolved Cations in Coffee Extraction*, J. Agric. Food Chem. (`https://pubmed.ncbi.nlm.nih.gov/24802110/`).

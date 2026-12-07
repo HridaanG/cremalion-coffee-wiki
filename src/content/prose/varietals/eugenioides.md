@@ -9,7 +9,3 @@ Unlike commercial tetraploid [Bourbon](/varietals/bourbon/) and [Typica](/variet
 Rare specialty harvests apply gentle clean [Washed](/processing/washed/) parchment conditioning or controlled fermentation trials tracked via microbial quality protocols, brewing cleanly under calibrated Golden Cup percolation parameters in a [V60](/brewing/v60/).[^2][^3]
 
 > **Roaster's Margin Note:** Small seed dimensions in diploid *Coffea* accessions require gentler initial drum heat and calibrated water chemistry ([Water Alkalinity](/science/water-alkalinity/)) so delicate sweetness does not flatten or scorch.
-
-[^1]: Lashermes, P. et al. (1999), *Molecular characterisation and origin of the Coffea arabica L. genome*, Molecular and General Genetics (`https://pubmed.ncbi.nlm.nih.gov/10102360/`).
-[^2]: Haile, M. & Kang, W.H. (2019), *The Role of Microbes in Coffee Fermentation and Their Impact on Coffee Quality*, Journal of Food Quality (`https://doi.org/10.1155/2019/4836709`).
-[^3]: Specialty Coffee Association, *SCA Coffee Standards* (`https://sca.coffee/research/coffee-standards`).

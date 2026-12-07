@@ -232,7 +232,7 @@ function handleFind(db, args) {
 
 	const rows = db
 		.prepare(
-			`SELECT slug, title, category, verified, reviewed_by, roast_tier
+			`SELECT slug, title, category, verified, is_keystone, reviewed_by, roast_tier
 			 FROM entries
 			 WHERE (${whereClause})
 			 ORDER BY category ASC, slug ASC`
@@ -250,6 +250,7 @@ function handleFind(db, args) {
 		title: row.title,
 		category: row.category,
 		verified: Number(row.verified || 0),
+		keystone: Number(row.is_keystone || 0),
 		reviewed_by: row.reviewed_by,
 		tags: (tagsMap.get(row.slug) || []).join(', '),
 		roast_tier: row.roast_tier,
@@ -262,12 +263,14 @@ function handleFind(db, args) {
 function handleStats(db, projectRoot) {
 	const totalEntries = db.prepare('SELECT COUNT(*) AS count FROM entries').get().count;
 	const verifiedEntries = db.prepare('SELECT COUNT(*) AS count FROM entries WHERE verified = 1').get().count;
+	const keystoneEntries = db.prepare('SELECT COUNT(*) AS count FROM entries WHERE verified = 1 AND is_keystone = 1').get().count;
 	const quarantinedEntries = totalEntries - verifiedEntries;
 	const totalTagsLinks = db.prepare('SELECT COUNT(*) AS count FROM entry_tags').get().count;
 	const distinctTags = db.prepare('SELECT COUNT(DISTINCT tag) AS count FROM entry_tags').get().count;
 	const totalAliases = db.prepare('SELECT COUNT(*) AS count FROM aliases').get().count;
 	const totalSpecs = db.prepare('SELECT COUNT(*) AS count FROM specs').get().count;
 	const totalPrompts = db.prepare('SELECT COUNT(*) AS count FROM game_prompts').get().count;
+	const totalCitations = db.prepare('SELECT COUNT(*) AS count FROM citations').get().count;
 
 	const proseDir = getProseDir(projectRoot);
 	const allSlugs = db.prepare('SELECT slug FROM entries').all();
@@ -279,8 +282,9 @@ function handleStats(db, projectRoot) {
 	}
 
 	console.log('\n=== CREMALION WIKI DATABASE STATS ===');
-	console.log(`Total Entries      : ${totalEntries} (${verifiedEntries} verified, ${quarantinedEntries} quarantined)`);
+	console.log(`Total Entries      : ${totalEntries} (${verifiedEntries} verified, ${keystoneEntries} keystone, ${quarantinedEntries} quarantined)`);
 	console.log(`Prose Coverage     : ${prosePresent} with Markdown prose, ${totalEntries - prosePresent} DB Spec Sheet fallback`);
+	console.log(`Citations          : ${totalCitations}`);
 	console.log(`Aliases            : ${totalAliases}`);
 	console.log(`Specs              : ${totalSpecs}`);
 	console.log(`Game Prompts Links : ${totalPrompts}`);

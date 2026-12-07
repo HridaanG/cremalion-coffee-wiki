@@ -9,8 +9,3 @@ Aromatic similarity between specialty washed coffee and *Citrus bergamia* rind a
 Bergamot clarity appears prominently in high-altitude [Washed](/processing/washed/) [Geisha](/varietals/geisha/) harvests alongside delicate peach and jasmine aromatics.[^4] Brewed in a paper-filtered [V60](/brewing/v60/) using balanced mineral [Water Alkalinity](/science/water-alkalinity/) (`~40 mg/L`), bright citrus top notes stay separated without bicarbonate muting.[^2]
 
 > **Roaster's Margin Note:** Volatile monoterpenes flatten rapidly when brewed with excessively alkaline tap water or heavily masked by unfiltered lipid sediment.
-
-[^1]: World Coffee Research, *Sensory Lexicon* (`https://worldcoffeeresearch.org/resources/sensory-lexicon`).
-[^2]: Specialty Coffee Association, *SCA Coffee Standards and Coffee Taster's Flavor Wheel* (`https://sca.coffee/research/coffee-standards`).
-[^3]: National Center for Biotechnology Information, *PubChem Compound Summary for CID 6549: Linalool* (`https://pubchem.ncbi.nlm.nih.gov/compound/6549`).
-[^4]: World Coffee Research, *Arabica Coffee Varieties Catalog: Geisha (Panama)* (`https://varieties.worldcoffeeresearch.org/varieties/geisha-panama`).

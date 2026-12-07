@@ -44,37 +44,116 @@ function readBaselineVerifiedCount(projectRoot) {
 	}
 }
 
-function checkFootnotes(rawBody) {
-	const cleaned = stripYamlFrontmatter(rawBody);
-	const defIds = new Set();
-	const defCounts = new Map();
-	const refIds = new Set();
-	const refRegex = /\[\^([A-Za-z0-9_-]+)\](?!:)/g;
-	const defRegex = /^\[\^([A-Za-z0-9_-]+)\]:/gm;
+function stripCode(markdown) {
+	return markdown
+		.replace(/```[\s\S]*?```/g, '')
+		.replace(/~~~[\s\S]*?~~~/g, '')
+		.replace(/`[^`\n]+`/g, '');
+}
 
-	for (const match of cleaned.matchAll(defRegex)) {
-		const id = match[1];
-		defIds.add(id);
-		defCounts.set(id, (defCounts.get(id) || 0) + 1);
+function validateDeepUrl(rawUrl, contextLabel) {
+	const url = String(rawUrl || '').trim();
+	if (!url.startsWith('https://')) {
+		return `${contextLabel}: URL must start with https:// (got "${url}")`;
 	}
-	for (const match of cleaned.matchAll(refRegex)) {
-		refIds.add(match[1]);
+	const lowerUrl = url.toLowerCase();
+	for (const blocked of BLOCKED_URL_PATTERNS) {
+		if (lowerUrl.includes(blocked)) {
+			return `${contextLabel}: URL contains blocked domain/pattern "${blocked}" (${url})`;
+		}
+	}
+	let parsed;
+	try {
+		parsed = new URL(url);
+	} catch {
+		return `${contextLabel}: URL is malformed (${url})`;
+	}
+	if (parsed.pathname === '/' || parsed.pathname === '') {
+		return `${contextLabel}: URL points to a root homepage instead of a specific subpage, DOI, or PDF (${url})`;
+	}
+	return null;
+}
+
+function extractInlineCitationNums(rawBody) {
+	const cleaned = stripCode(stripYamlFrontmatter(rawBody));
+	const legacyDefRegex = /^\[\^([A-Za-z0-9_-]+)\]:/gm;
+	const legacyDefs = [];
+	for (const match of cleaned.matchAll(legacyDefRegex)) {
+		legacyDefs.push(match[1]);
 	}
 
+	const refNums = new Set();
+	// Matches [^1] or standalone [1] (excluding link definitions [1]: or links [1](...) or [1][...])
+	const inlineRegex = /\[\^([0-9]+)\](?!:)|(?<![!\[])\[([0-9]+)\](?![\(:[\]])/g;
+	for (const match of cleaned.matchAll(inlineRegex)) {
+		const num = Number(match[1] ?? match[2]);
+		if (Number.isInteger(num) && num > 0) {
+			refNums.add(num);
+		}
+	}
+
+	return { refNums, legacyDefs };
+}
+
+function checkCitationsIntegrity(entry, rawBody) {
 	const errors = [];
-	for (const [id, count] of defCounts.entries()) {
-		if (count > 1) {
-			errors.push(`Duplicate footnote definition [^${id}]`);
+	const citations = Array.isArray(entry.citations) ? entry.citations : [];
+	if (citations.length === 0) {
+		errors.push('Missing citations rows in SQLite `citations` table');
+	}
+
+	const dbRefNums = new Set();
+	for (const c of citations) {
+		const num = Number(c.ref_num);
+		if (!Number.isInteger(num) || num <= 0) {
+			errors.push(`Invalid citation ref_num "${c.ref_num}"`);
+			continue;
+		}
+		if (dbRefNums.has(num)) {
+			errors.push(`Duplicate citation row in DB for ref_num=${num}`);
+		}
+		dbRefNums.add(num);
+
+		const urlError = validateDeepUrl(c.deep_url, `${entry.slug} citation [${num}]`);
+		if (urlError) {
+			errors.push(urlError.replace(`${entry.slug}: `, ''));
+		}
+
+		const srcTitle = String(c.source_title || '').trim();
+		const locator = String(c.locator || '').trim();
+		const quote = String(c.verbatim_quote || '').trim();
+		if (!srcTitle) {
+			errors.push(`Citation [${num}] is missing source_title`);
+		}
+		if (quote.length < 20) {
+			errors.push(`Citation [${num}] verbatim_quote is too short (${quote.length} chars, minimum 20)`);
+		}
+		for (const [field, val] of [
+			['source_title', srcTitle],
+			['locator', locator],
+			['verbatim_quote', quote],
+		]) {
+			if (!val) continue;
+			if (/—|--/.test(val)) {
+				errors.push(`Citation [${num}] ${field} contains forbidden em dash or double hyphen`);
+			}
 		}
 	}
-	for (const refId of refIds) {
-		if (!defIds.has(refId)) {
-			errors.push(`Inline footnote [^${refId}] is missing matching definition [^${refId}]:`);
+
+	const { refNums: inlineNums, legacyDefs } = extractInlineCitationNums(rawBody);
+	if (legacyDefs.length > 0) {
+		errors.push(
+			`Prose contains legacy Markdown footnote definitions (${legacyDefs.map((id) => `[^${id}]:`).join(', ')}); store footnotes strictly in the SQLite citations table`
+		);
+	}
+	for (const num of inlineNums) {
+		if (!dbRefNums.has(num)) {
+			errors.push(`Inline citation [${num}] has no matching row in SQLite citations table`);
 		}
 	}
-	for (const defId of defIds) {
-		if (!refIds.has(defId)) {
-			errors.push(`Unused footnote definition [^${defId}]: is never cited inline`);
+	for (const num of dbRefNums) {
+		if (!inlineNums.has(num)) {
+			errors.push(`Citation row [${num}] in SQLite citations table is never cited inline in prose`);
 		}
 	}
 	return errors;
@@ -111,18 +190,10 @@ function main() {
 		const title = String(entry.primary_source_title || '').trim();
 		const excerpt = String(entry.source_excerpt || '').trim();
 
-		// Rule 1: Valid HTTPS primary source URL without placeholder/hallucinated domains.
-		if (!url.startsWith('https://')) {
-			failures.push(`${entry.slug}: primary_source_url must start with https:// (got "${url}")`);
-		} else {
-			const lowerUrl = url.toLowerCase();
-			for (const blocked of BLOCKED_URL_PATTERNS) {
-				if (lowerUrl.includes(blocked)) {
-					failures.push(
-						`${entry.slug}: primary_source_url contains blocked domain/pattern "${blocked}" (${url})`
-					);
-				}
-			}
+		// Rule 1: Valid HTTPS deep primary source URL without placeholder/hallucinated domains or root homepages.
+		const primaryUrlError = validateDeepUrl(url, `${entry.slug} primary_source_url`);
+		if (primaryUrlError) {
+			failures.push(primaryUrlError);
 		}
 
 		if (!title) {
@@ -169,8 +240,8 @@ function main() {
 			failures.push(`${entry.slug}: prose contains banned AI filler word "${proseBanned[0]}"`);
 		}
 
-		const fnErrors = checkFootnotes(rawProse);
-		for (const err of fnErrors) {
+		const citationErrors = checkCitationsIntegrity(entry, rawProse);
+		for (const err of citationErrors) {
 			failures.push(`${entry.slug}: ${err}`);
 		}
 

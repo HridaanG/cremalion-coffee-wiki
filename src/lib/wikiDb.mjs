@@ -63,7 +63,8 @@ export function ensureSchema(db) {
 			primary_source_title TEXT NOT NULL DEFAULT '',
 			primary_source_url TEXT NOT NULL DEFAULT '',
 			source_excerpt TEXT NOT NULL DEFAULT '',
-			reviewed_by TEXT NOT NULL DEFAULT 'pending'
+			reviewed_by TEXT NOT NULL DEFAULT 'pending',
+			is_keystone INTEGER NOT NULL DEFAULT 0
 		);
 
 		CREATE TABLE IF NOT EXISTS entry_tags (
@@ -95,10 +96,22 @@ export function ensureSchema(db) {
 			FOREIGN KEY (slug) REFERENCES entries(slug) ON DELETE CASCADE
 		);
 
+		CREATE TABLE IF NOT EXISTS citations (
+			slug TEXT NOT NULL,
+			ref_num INTEGER NOT NULL,
+			source_title TEXT NOT NULL,
+			deep_url TEXT NOT NULL,
+			locator TEXT DEFAULT '',
+			verbatim_quote TEXT NOT NULL,
+			PRIMARY KEY (slug, ref_num),
+			FOREIGN KEY (slug) REFERENCES entries(slug) ON DELETE CASCADE
+		);
+
 		CREATE INDEX IF NOT EXISTS idx_entries_category ON entries(category);
 		CREATE INDEX IF NOT EXISTS idx_entries_roast_tier ON entries(roast_tier);
 		CREATE INDEX IF NOT EXISTS idx_entry_tags_tag ON entry_tags(tag);
 		CREATE INDEX IF NOT EXISTS idx_game_prompts_prompt ON game_prompts(prompt);
+		CREATE INDEX IF NOT EXISTS idx_citations_slug ON citations(slug);
 	`);
 
 	const cols = new Set(db.prepare('PRAGMA table_info(entries)').all().map((c) => String(c.name)));
@@ -108,6 +121,7 @@ export function ensureSchema(db) {
 		['primary_source_url', "TEXT NOT NULL DEFAULT ''"],
 		['source_excerpt', "TEXT NOT NULL DEFAULT ''"],
 		['reviewed_by', "TEXT NOT NULL DEFAULT 'pending'"],
+		['is_keystone', 'INTEGER NOT NULL DEFAULT 0'],
 	];
 	for (const [col, def] of migrations) {
 		if (!cols.has(col)) {
@@ -115,6 +129,7 @@ export function ensureSchema(db) {
 		}
 	}
 	db.exec('CREATE INDEX IF NOT EXISTS idx_entries_verified ON entries(verified);');
+	db.exec('CREATE INDEX IF NOT EXISTS idx_entries_keystone ON entries(is_keystone);');
 }
 
 export function openWikiDb(projectRoot = process.cwd(), { initialize = false, readonly = false } = {}) {
@@ -222,7 +237,7 @@ export function loadAllWikiEntriesFromDb(
 	const entriesRows = db
 		.prepare(
 			`SELECT slug, title, description, category, roast_tier, roast_points, sponsored, shop_url, updated_at,
-			        verified, primary_source_title, primary_source_url, source_excerpt, reviewed_by
+			        verified, primary_source_title, primary_source_url, source_excerpt, reviewed_by, is_keystone
 			 FROM entries
 			 ${whereClause}
 			 ORDER BY ${entryOrder}`
@@ -274,6 +289,31 @@ export function loadAllWikiEntriesFromDb(
 		list.push(row.prompt);
 	}
 
+	const citationsMap = new Map();
+	const hasCitationsTable = db
+		.prepare("SELECT 1 AS ok FROM sqlite_master WHERE type = 'table' AND name = 'citations'")
+		.get();
+	if (hasCitationsTable) {
+		for (const row of db
+			.prepare(
+				'SELECT slug, ref_num, source_title, deep_url, locator, verbatim_quote FROM citations ORDER BY slug ASC, ref_num ASC'
+			)
+			.all()) {
+			let list = citationsMap.get(row.slug);
+			if (!list) {
+				list = [];
+				citationsMap.set(row.slug, list);
+			}
+			list.push({
+				ref_num: Number(row.ref_num),
+				source_title: String(row.source_title),
+				deep_url: String(row.deep_url),
+				locator: row.locator ? String(row.locator) : '',
+				verbatim_quote: String(row.verbatim_quote),
+			});
+		}
+	}
+
 	return entriesRows.map((row) => ({
 		slug: String(row.slug),
 		title: String(row.title),
@@ -289,10 +329,12 @@ export function loadAllWikiEntriesFromDb(
 		primary_source_url: row.primary_source_url ? String(row.primary_source_url) : '',
 		source_excerpt: row.source_excerpt ? String(row.source_excerpt) : '',
 		reviewed_by: row.reviewed_by ? String(row.reviewed_by) : 'pending',
+		is_keystone: Number(row.is_keystone || 0),
 		tags: tagsMap.get(row.slug) || [],
 		aliases: aliasesMap.get(row.slug) || [],
 		specs: specsMap.get(row.slug) || {},
 		prompts: promptsMap.get(row.slug) || [],
+		citations: citationsMap.get(row.slug) || [],
 	}));
 }
 
@@ -325,10 +367,12 @@ export function exportDbSnapshot(db, projectRoot = process.cwd()) {
 		primary_source_url: entry.primary_source_url,
 		source_excerpt: entry.source_excerpt,
 		reviewed_by: entry.reviewed_by,
+		is_keystone: entry.is_keystone,
 		tags: entry.tags,
 		aliases: entry.aliases,
 		specs: entry.specs,
 		prompts: entry.prompts,
+		citations: entry.citations,
 	}));
 
 	const snapshot = {

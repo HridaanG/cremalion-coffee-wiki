@@ -12,13 +12,25 @@ interface BacklinkEntry {
 	catalog_code?: string;
 }
 
+const HUB_SLUGS = new Set([
+	'varietals',
+	'processing',
+	'brewing',
+	'science',
+	'origins',
+	'roasters',
+	'notes',
+]);
+
 const { entry, id } = Astro.locals.starlightRoute;
 const normalizedSlug = (id || entry.id || 'index').replace(/\/index$/, '') || 'index';
 const isWikiDoc =
 	normalizedSlug !== 'index' &&
 	normalizedSlug !== 'play' &&
 	!normalizedSlug.endsWith('/404') &&
-	normalizedSlug !== '404';
+	normalizedSlug !== '404' &&
+	!Astro.params.category &&
+	!HUB_SLUGS.has(normalizedSlug);
 
 const backlinks: BacklinkEntry[] =
 	(backlinksMap as Record<string, BacklinkEntry[]>)[normalizedSlug] || [];
@@ -221,4 +233,28 @@ const mailtoHref = `mailto:compendium@cremalion.coffee?subject=${encodeURICompon
 			}
 		});
 	}
+
+	// Keep inline citation hover popovers within viewport bounds.
+	const clampCitePopover = (wrap: Element) => {
+		const pop = wrap.querySelector<HTMLElement>('.cite-preview');
+		if (!pop) return;
+		pop.style.setProperty('--preview-left', '0px');
+		pop.classList.remove('cite-preview--below');
+		const rect = pop.getBoundingClientRect();
+		const margin = 12;
+		if (rect.top < 76) {
+			pop.classList.add('cite-preview--below');
+		}
+		if (rect.right > window.innerWidth - margin) {
+			const shift = window.innerWidth - margin - rect.right;
+			pop.style.setProperty('--preview-left', `${Math.round(shift)}px`);
+		} else if (rect.left < margin) {
+			const shift = margin - rect.left;
+			pop.style.setProperty('--preview-left', `${Math.round(shift)}px`);
+		}
+	};
+	document.querySelectorAll('.wiki-cite-wrap').forEach((wrap) => {
+		wrap.addEventListener('mouseenter', () => clampCitePopover(wrap));
+		wrap.addEventListener('focusin', () => clampCitePopover(wrap));
+	});
 </script>

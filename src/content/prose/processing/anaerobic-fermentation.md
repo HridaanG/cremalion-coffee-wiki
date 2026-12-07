@@ -9,6 +9,3 @@ Haile and Kang note that fermentative yeasts and bacteria degrade mucilage polys
 High-clarity cultivars such as [Geisha](/varietals/geisha/) or resilient [Bourbon](/varietals/bourbon/) selections subjected to anaerobic tank trials often extract swiftly during [V60](/brewing/v60/) brewing, rewarding balanced mineral buffering ([Water Alkalinity](/science/water-alkalinity/)) within SCA [Extraction Yield](/science/extraction-yield/) margins.[^2]
 
 > **Roaster's Margin Note:** Organic acids and residual simple sugars absorbed during closed-tank soaking accelerate non-enzymatic browning once green beans cross `150 °C` inside the roaster drum.
-
-[^1]: Haile, M. & Kang, W.H. (2019), *The Role of Microbes in Coffee Fermentation and Their Impact on Coffee Quality*, Journal of Food Quality (`https://doi.org/10.1155/2019/4836709`).
-[^2]: Specialty Coffee Association, *SCA Coffee Standards* (`https://sca.coffee/research/coffee-standards`).

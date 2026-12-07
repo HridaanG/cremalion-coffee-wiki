@@ -6,7 +6,8 @@ import { withBase } from '../../lib/url';
 const { hasSidebar, entry, id } = Astro.locals.starlightRoute;
 const normalizedId = (id || entry.id || '').replace(/\/index$/, '');
 const isPlayPage = normalizedId === 'play';
-const rawCategory = entry?.data?.category as WikiCategory | undefined;
+const paramCategory = Astro.params.category as WikiCategory | undefined;
+const rawCategory = (entry?.data?.category || paramCategory) as WikiCategory | undefined;
 const catMeta = !isPlayPage && rawCategory ? CATEGORY_META[rawCategory] : undefined;
 ---
 

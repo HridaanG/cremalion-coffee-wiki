@@ -13,6 +13,14 @@ import {
 } from './lib/wikiDb.mjs';
 import { syncArtifactsFromEntries } from './lib/wikiGenerator.mjs';
 
+interface CitationRow {
+	ref_num: number;
+	source_title: string;
+	deep_url: string;
+	locator: string;
+	verbatim_quote: string;
+}
+
 interface SqliteWikiRow {
 	slug: string;
 	title: string;
@@ -28,10 +36,119 @@ interface SqliteWikiRow {
 	primary_source_url: string;
 	source_excerpt: string;
 	reviewed_by: string;
+	is_keystone: number;
 	tags: string[];
 	aliases: string[];
 	specs: Record<string, string>;
 	prompts: string[];
+	citations: CitationRow[];
+}
+
+function escapeHtmlText(str: string): string {
+	return String(str)
+		.replace(/&/g, '&amp;')
+		.replace(/</g, '&lt;')
+		.replace(/>/g, '&gt;');
+}
+
+function escapeHtmlAttr(str: string): string {
+	return escapeHtmlText(str).replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+}
+
+function injectDbCitationsIntoRenderedHtml(
+	rendered: { html: string; metadata?: Record<string, unknown> },
+	citations: CitationRow[]
+) {
+	if (!citations || citations.length === 0) return rendered;
+	const sorted = [...citations].sort((a, b) => a.ref_num - b.ref_num);
+	const byNum = new Map<number, CitationRow>(sorted.map((c) => [Number(c.ref_num), c]));
+	const occCount = new Map<number, number>();
+	const protectedTags = new Set(['code', 'pre', 'a', 'script', 'style']);
+	let protectedDepth = 0;
+
+	const tokens = rendered.html.split(/(<[^>]+>)/g);
+	const transformedHtml = tokens
+		.map((tok) => {
+			if (tok.startsWith('<')) {
+				const tagMatch = tok.match(/^<\s*(\/?)\s*([a-zA-Z0-9-]+)/);
+				if (tagMatch) {
+					const isClose = tagMatch[1] === '/';
+					const tagName = tagMatch[2].toLowerCase();
+					const selfClosing = tok.endsWith('/>');
+					if (protectedTags.has(tagName) && !selfClosing) {
+						protectedDepth = isClose ? Math.max(0, protectedDepth - 1) : protectedDepth + 1;
+					}
+				}
+				return tok;
+			}
+			if (protectedDepth > 0 || (!tok.includes('[') && !tok.includes(']'))) {
+				return tok;
+			}
+			return tok.replace(
+				/\[\^([0-9]+)\]|(?<![!\[])\[([0-9]+)\](?![\(:[\]])/g,
+				(full, caretNum, bracketNum) => {
+					const num = Number(caretNum ?? bracketNum);
+					const c = byNum.get(num);
+					if (!c) return full;
+					const nextCount = (occCount.get(num) || 0) + 1;
+					occCount.set(num, nextCount);
+					const citeId = nextCount === 1 ? `cite-${num}` : `cite-${num}-${nextCount}`;
+					const locHtml = c.locator
+						? `<span class="cite-preview__locator">${escapeHtmlText(c.locator)}</span>`
+						: '';
+					return (
+						`<span class="wiki-cite-wrap">` +
+						`<sup class="wiki-cite"><a id="${citeId}" href="#ref-${num}" class="cite-sup" data-ref="${num}">[${num}]</a></sup>` +
+						`<span class="cite-preview" role="tooltip">` +
+						`<span class="cite-preview__title">${escapeHtmlText(c.source_title)}</span>` +
+						locHtml +
+						`<span class="cite-preview__quote">“${escapeHtmlText(c.verbatim_quote)}”</span>` +
+						`</span>` +
+						`</span>`
+					);
+				}
+			);
+		})
+		.join('');
+
+	const refItemsHtml = sorted
+		.map((c) => {
+			const locSpan = c.locator
+				? `<span class="wiki-ref-locator">${escapeHtmlText(c.locator)}</span>`
+				: '';
+			return (
+				`<li id="ref-${c.ref_num}" class="wiki-ref-item">` +
+				`<a href="#cite-${c.ref_num}" class="wiki-ref-back" aria-label="Jump back to citation ${c.ref_num}">^</a>` +
+				`<span class="wiki-ref-body">` +
+				`<a href="${escapeHtmlAttr(c.deep_url)}" target="_blank" rel="noopener noreferrer" class="wiki-ref-ext">${escapeHtmlText(c.source_title)} ↗</a>` +
+				locSpan +
+				`<span class="wiki-ref-quote">“${escapeHtmlText(c.verbatim_quote)}”</span>` +
+				`</span>` +
+				`</li>`
+			);
+		})
+		.join('');
+
+	const refsSection =
+		`\n<section class="wiki-references-section" aria-label="References">` +
+		`<h2 id="references" class="wiki-references__heading">References</h2>` +
+		`<ol class="wiki-references">${refItemsHtml}</ol>` +
+		`</section>`;
+
+	const nextMetadata = rendered.metadata ? { ...rendered.metadata } : {};
+	const existingHeadings = Array.isArray(nextMetadata.headings)
+		? [...(nextMetadata.headings as Array<{ depth: number; slug: string; text: string }>)]
+		: [];
+	if (!existingHeadings.some((h) => h.slug === 'references')) {
+		existingHeadings.push({ depth: 2, slug: 'references', text: 'References' });
+	}
+	nextMetadata.headings = existingHeadings;
+
+	return {
+		...rendered,
+		html: `${transformedHtml}${refsSection}`,
+		metadata: nextMetadata,
+	};
 }
 
 function sqliteDocsLoader(): Loader {
@@ -102,6 +219,9 @@ function sqliteDocsLoader(): Loader {
 								primary_source_url: entry.primary_source_url || undefined,
 								source_excerpt: entry.source_excerpt || undefined,
 								reviewed_by: entry.reviewed_by || undefined,
+								updated_at: entry.updated_at || undefined,
+								is_keystone: Boolean(entry.is_keystone),
+								citation_count: Array.isArray(entry.citations) ? entry.citations.length : 0,
 							};
 
 							const digest = context.generateDigest(
@@ -109,6 +229,7 @@ function sqliteDocsLoader(): Loader {
 									base: context.config.base,
 									data: publicData,
 									body: markdownBody,
+									citations: entry.citations || [],
 								})
 							);
 
@@ -123,7 +244,11 @@ function sqliteDocsLoader(): Loader {
 									data: publicData,
 									filePath: virtualFilePath,
 								});
-								const rendered = await context.renderMarkdown(markdownBody);
+								const baseRendered = await context.renderMarkdown(markdownBody);
+								const rendered = injectDbCitationsIntoRenderedHtml(
+									baseRendered,
+									entry.citations || []
+								);
 								context.store.set({
 									id: entry.slug,
 									data: parsedData,
@@ -224,6 +349,9 @@ export const collections = {
 				primary_source_url: z.string().optional(),
 				source_excerpt: z.string().optional(),
 				reviewed_by: z.string().optional(),
+				updated_at: z.string().optional(),
+				is_keystone: z.boolean().default(false),
+				citation_count: z.number().default(0),
 			}),
 		}),
 	}),

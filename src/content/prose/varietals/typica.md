@@ -9,6 +9,3 @@ Cataloged in the World Coffee Research varieties database as a tall cultivar wit
 Cleanly processed [Washed](/processing/washed/) Typica lots from Central America produce clean, sweet, delicate acidity cleanly expressed in gravity drip cones such as the [V60](/brewing/v60/) using balanced [Water Alkalinity](/science/water-alkalinity/) and standard Golden Cup water temperatures (`93 °C +/- 3 °C`).[^1][^2]
 
 > **Roaster's Margin Note:** Low per-tree cherry load in Typica orchards produces large uniform seeds; track bean temperature evenly across drum yellowing ahead of first crack.
-
-[^1]: World Coffee Research, *Arabica Coffee Varieties Catalog: Typica* (`https://varieties.worldcoffeeresearch.org/varieties/typica`).
-[^2]: Specialty Coffee Association, *SCA Coffee Standards* (`https://sca.coffee/research/coffee-standards`).

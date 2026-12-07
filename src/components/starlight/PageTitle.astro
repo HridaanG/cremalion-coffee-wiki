@@ -6,6 +6,8 @@ import { CATEGORY_META, type WikiCategory } from '../../lib/coffeeMeta';
 const PAGE_TITLE_ID = '_top';
 const { entry, id } = Astro.locals.starlightRoute;
 const normalizedId = (id || entry.id || '').replace(/\/index$/, '');
+const paramCat = Astro.params.category as WikiCategory | undefined;
+const isCategoryHub = Boolean(paramCat && CATEGORY_META[paramCat]);
 const isPlayPage = normalizedId === 'play';
 
 const {
@@ -19,12 +21,16 @@ const {
 	description,
 } = entry.data;
 
+const effectiveCategory = (category || paramCat) as WikiCategory | undefined;
 const catalogCode = (catalogMap as Record<string, string>)[normalizedId];
-const catMeta = category ? CATEGORY_META[category as WikiCategory] : undefined;
-const showSpecCard = !isPlayPage && Boolean(specs || sponsored || category || (tags && tags.length > 0));
+const catMeta = effectiveCategory ? CATEGORY_META[effectiveCategory] : undefined;
+const showSpecCard =
+	!isPlayPage &&
+	!isCategoryHub &&
+	Boolean(specs || sponsored || category || (tags && tags.length > 0));
 ---
 
-{!isPlayPage && (
+{!isPlayPage && !isCategoryHub && (
 	<header class="entry-editorial-head">
 		{catMeta && (
 			<div class="entry-editorial-head__kicker">

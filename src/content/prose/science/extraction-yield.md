@@ -12,7 +12,3 @@ Official SCA Golden Cup specifications define target brewing equilibrium across 
 Achieving balanced extraction relies equally on hydraulic flow uniformity (avoiding clogged high-pressure [Espresso](/brewing/espresso/) channeling noted in *Matter*[^2]) and dissolved brewing water chemistry, as divalent cations (`Mg²⁺`, `Ca²⁺`) in water coordinate directly with soluble coffee flavor molecules.[^3]
 
 > **Roaster's Margin Note:** Adding excess ground coffee to fixed water raises beverage strength (`TDS`) while lowering extraction yield per gram; decouple grind calibration cleanly from dose weight adjustments.
-
-[^1]: Specialty Coffee Association, *SCA Coffee Standards: Golden Cup and Brewing Control Parameters* (`https://sca.coffee/research/coffee-standards`).
-[^2]: Cameron, M.I. et al. (2020), *Systematically Improving Espresso*, Matter (`https://doi.org/10.1016/j.matt.2019.12.019`).
-[^3]: Hendon, C.H. et al. (2014), *The Role of Dissolved Cations in Coffee Extraction*, J. Agric. Food Chem. (`https://pubmed.ncbi.nlm.nih.gov/24802110/`).

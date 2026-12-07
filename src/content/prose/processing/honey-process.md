@@ -9,7 +9,3 @@ Without submerged wet fermentation breaking down sticky pectin chains ahead of d
 Well-cured honey lots balance syrupy body with gentle acidity across calibrated [V60](/brewing/v60/) percolation and medium-ratio [Espresso](/brewing/espresso/) extractions targeting standard `18%` to `22%` [Extraction Yield](/science/extraction-yield/).[^3]
 
 > **Roaster's Margin Note:** Adherent caramelizing sugars around cured honey greens brown sooner ahead of first crack than stripped washed greens; check ground sample color against visual roast curves carefully.
-
-[^1]: Wikipedia Contributors, *Coffee processing: Honey and Pulped Natural processes* (`https://en.wikipedia.org/wiki/Coffee_processing`).
-[^2]: World Coffee Research, *Arabica Coffee Varieties Catalog* (`https://varieties.worldcoffeeresearch.org/`).
-[^3]: Specialty Coffee Association, *SCA Coffee Standards* (`https://sca.coffee/research/coffee-standards`).

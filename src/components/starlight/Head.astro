@@ -1,15 +1,98 @@
 ---
-const { head } = Astro.locals.starlightRoute;
+import { withBase } from '../../lib/url';
+
+const { head, entry, id } = Astro.locals.starlightRoute;
 
 const pixelBeanFaviconDataUri =
 	"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' shape-rendering='crispEdges'%3E%3Crect width='16' height='16' fill='%23f4ebd9'/%3E%3Crect x='5' y='2' width='6' height='1' fill='%232c1a12'/%3E%3Crect x='3' y='3' width='2' height='1' fill='%232c1a12'/%3E%3Crect x='11' y='3' width='2' height='1' fill='%232c1a12'/%3E%3Crect x='2' y='4' width='1' height='8' fill='%232c1a12'/%3E%3Crect x='13' y='4' width='1' height='8' fill='%232c1a12'/%3E%3Crect x='3' y='12' width='2' height='1' fill='%232c1a12'/%3E%3Crect x='11' y='12' width='2' height='1' fill='%232c1a12'/%3E%3Crect x='5' y='13' width='6' height='1' fill='%232c1a12'/%3E%3Crect x='5' y='3' width='6' height='10' fill='%23d96b27'/%3E%3Crect x='3' y='4' width='10' height='8' fill='%23d96b27'/%3E%3Crect x='7' y='4' width='2' height='3' fill='%232c1a12'/%3E%3Crect x='8' y='7' width='2' height='2' fill='%232c1a12'/%3E%3Crect x='7' y='9' width='2' height='3' fill='%232c1a12'/%3E%3C/svg%3E";
 
-const filteredHead = head.filter(
-	(item) => !(item.tag === 'link' && item.attrs?.rel === 'shortcut icon')
+const normalizedSlug = (id || entry?.id || 'index').replace(/\/index$/, '') || 'index';
+const siteOrigin = Astro.site || Astro.url;
+const canonicalUrl = new URL(Astro.url.pathname, siteOrigin).toString();
+const ogImageUrl = new URL(withBase('/og-default.png'), siteOrigin).toString();
+
+const pageTitle = String(entry?.data?.title || 'COFFEE COMPENDIUM');
+const pageDescription = String(
+	entry?.data?.description ||
+		'Primary-source verified specialty coffee encyclopedia and playable Cremalion trivia arcade.'
 );
+
+const isPlayPage = normalizedSlug === 'play';
+const isWikiDoc =
+	normalizedSlug !== 'index' &&
+	normalizedSlug !== 'play' &&
+	normalizedSlug !== 'contribute' &&
+	!normalizedSlug.endsWith('/404') &&
+	normalizedSlug !== '404' &&
+	!Astro.params.category &&
+	Boolean(entry?.data?.category);
+
+const jsonLd = isPlayPage
+	? {
+			'@context': 'https://schema.org',
+			'@type': 'VideoGame',
+			name: 'Cremalion',
+			description: pageDescription,
+			url: canonicalUrl,
+			gamePlatform: 'Web Browser',
+			applicationCategory: 'Game',
+			genre: 'Trivia',
+			image: ogImageUrl,
+		}
+	: isWikiDoc
+		? {
+				'@context': 'https://schema.org',
+				'@type': ['ScholarlyArticle', 'DefinedTerm'],
+				name: pageTitle,
+				headline: pageTitle,
+				description: pageDescription,
+				url: canonicalUrl,
+				image: ogImageUrl,
+				inDefinedTermSet: {
+					'@type': 'DefinedTermSet',
+					name: 'Specialty Coffee Compendium',
+					url: new URL(withBase('/'), siteOrigin).toString(),
+				},
+				...(entry?.data?.primary_source_url
+					? {
+							citation: {
+								'@type': 'CreativeWork',
+								name: entry.data.primary_source_title || entry.data.primary_source_url,
+								url: entry.data.primary_source_url,
+							},
+						}
+					: {}),
+			}
+		: null;
+
+const filteredHead = head.filter((item) => {
+	if (item.tag === 'link' && (item.attrs?.rel === 'shortcut icon' || item.attrs?.rel === 'canonical')) {
+		return false;
+	}
+	if (
+		item.tag === 'meta' &&
+		(item.attrs?.property?.toString().startsWith('og:') ||
+			item.attrs?.name?.toString().startsWith('twitter:'))
+	) {
+		return false;
+	}
+	return true;
+});
 ---
 
 <link rel="icon" type="image/svg+xml" href={pixelBeanFaviconDataUri} />
+<link rel="canonical" href={canonicalUrl} />
+<meta property="og:type" content={isWikiDoc ? 'article' : 'website'} />
+<meta property="og:site_name" content="COFFEE COMPENDIUM" />
+<meta property="og:title" content={pageTitle} />
+<meta property="og:description" content={pageDescription} />
+<meta property="og:url" content={canonicalUrl} />
+<meta property="og:image" content={ogImageUrl} />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content={pageTitle} />
+<meta name="twitter:description" content={pageDescription} />
+<meta name="twitter:image" content={ogImageUrl} />
+{jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
 {filteredHead.map(({ tag: Tag, attrs, content }) => (
 	<Tag {...attrs} set:html={content} />
 ))}

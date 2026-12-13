@@ -1,0 +1,119 @@
+---
+interface Props {
+	webmSrc?: string;
+	mp4Src?: string;
+	externalVideoUrl?: string;
+	poster?: string;
+	caption?: string;
+	ariaLabel?: string;
+	width?: number;
+	height?: number;
+}
+
+const {
+	webmSrc,
+	mp4Src,
+	externalVideoUrl,
+	poster,
+	caption,
+	ariaLabel,
+	width,
+	height,
+} = Astro.props;
+
+const hasVideo = Boolean(externalVideoUrl || webmSrc || mp4Src);
+const externalType = externalVideoUrl?.toLowerCase().endsWith('.webm')
+	? 'video/webm'
+	: externalVideoUrl?.toLowerCase().endsWith('.mp4')
+		? 'video/mp4'
+		: undefined;
+---
+
+{hasVideo && (
+	<figure class="specimen-media">
+		<div class="specimen-media__frame">
+			<video
+				class="specimen-media__video"
+				data-specimen-video
+				autoplay
+				loop
+				muted
+				playsinline
+				preload="metadata"
+				poster={poster}
+				width={width}
+				height={height}
+				aria-label={ariaLabel || caption || 'Specimen demonstration loop'}
+			>
+				{externalVideoUrl && <source src={externalVideoUrl} type={externalType} />}
+				{webmSrc && <source src={webmSrc} type="video/webm" />}
+				{mp4Src && <source src={mp4Src} type="video/mp4" />}
+			</video>
+		</div>
+		{caption && <figcaption class="specimen-media__caption">{caption}</figcaption>}
+	</figure>
+)}
+
+<script>
+	const reducedMotionMq = window.matchMedia('(prefers-reduced-motion: reduce)');
+	const videos = Array.from(document.querySelectorAll<HTMLVideoElement>('[data-specimen-video]'));
+
+	if (videos.length > 0) {
+		const syncReducedMotion = () => {
+			if (reducedMotionMq.matches) {
+				videos.forEach((video) => {
+					video.removeAttribute('autoplay');
+					video.pause();
+				});
+			}
+		};
+		syncReducedMotion();
+		reducedMotionMq.addEventListener('change', syncReducedMotion);
+
+		if ('IntersectionObserver' in window) {
+			const observer = new IntersectionObserver(
+				(entries) => {
+					for (const entry of entries) {
+						const video = entry.target as HTMLVideoElement;
+						if (reducedMotionMq.matches || !entry.isIntersecting) {
+							video.pause();
+						} else if (video.paused) {
+							void video.play().catch(() => {
+								// Ignore autoplay policy rejection
+							});
+						}
+					}
+				},
+				{ threshold: 0.15 }
+			);
+			videos.forEach((video) => observer.observe(video));
+		}
+	}
+</script>
+
+<style>
+	.specimen-media {
+		margin: 1.35rem 0;
+		background: var(--cr-surface);
+		border: 1px solid var(--cr-rule-strong);
+		border-radius: 2px;
+		overflow: hidden;
+	}
+	.specimen-media__frame {
+		background: #18100c;
+		line-height: 0;
+	}
+	.specimen-media__video {
+		width: 100%;
+		height: auto;
+		display: block;
+	}
+	.specimen-media__caption {
+		padding: 0.5rem 0.75rem;
+		border-top: 1px solid var(--cr-rule);
+		background: var(--cr-parchment);
+		font-family: var(--cr-font-mono);
+		font-size: 0.72rem;
+		color: var(--cr-ink-muted);
+	}
+</style>

@@ -1,7 +1,8 @@
 ---
+import { Picture } from 'astro:assets';
+import type { ImageMetadata } from 'astro';
 import MobileMenuToggle from '@astrojs/starlight/components/MobileMenuToggle.astro';
 import { CATEGORY_META, type WikiCategory } from '../../lib/coffeeMeta';
-import { withBase } from '../../lib/url';
 
 const { hasSidebar, entry, id } = Astro.locals.starlightRoute;
 const normalizedId = (id || entry.id || '').replace(/\/index$/, '');
@@ -9,6 +10,11 @@ const isPlayPage = normalizedId === 'play';
 const paramCategory = Astro.params.category as WikiCategory | undefined;
 const rawCategory = (entry?.data?.category || paramCategory) as WikiCategory | undefined;
 const catMeta = !isPlayPage && rawCategory ? CATEGORY_META[rawCategory] : undefined;
+const artModules = import.meta.glob<{ default: ImageMetadata }>('../../assets/art/cat-*.png', {
+	eager: true,
+});
+const catFileName = catMeta?.bannerImage.split('/').pop();
+const catBannerAsset = catFileName ? artModules[`../../assets/art/${catFileName}`]?.default : undefined;
 ---
 
 <div
@@ -16,12 +22,16 @@ const catMeta = !isPlayPage && rawCategory ? CATEGORY_META[rawCategory] : undefi
 	data-arcade={isPlayPage ? 'true' : undefined}
 	data-wiki-category={catMeta ? catMeta.id : undefined}
 >
-	{catMeta && (
+	{catMeta && catBannerAsset && (
 		<div class="wiki-cat-backdrop" aria-hidden="true">
-			<img
-				src={withBase(catMeta.bannerImage)}
+			<Picture
+				src={catBannerAsset}
+				formats={['avif', 'webp']}
+				width={catBannerAsset.width}
+				height={catBannerAsset.height}
 				alt=""
 				class="wiki-cat-backdrop__img"
+				style="image-rendering: pixelated; image-rendering: crisp-edges;"
 				loading="eager"
 				decoding="async"
 			/>

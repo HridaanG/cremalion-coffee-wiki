@@ -77,15 +77,22 @@ const DUST_MOTES = [
 	{ left: '91%', top: '25%', delay: '3.6s', dur: '7.6s' },
 ];
 
+export interface ZoneImageAsset {
+	src: string;
+	width?: number;
+	height?: number;
+}
+
 interface Props {
 	score: number;
+	zoneImages?: Partial<Record<1 | 2 | 3 | 4, ZoneImageAsset>>;
 }
 
 /**
  * Full-bleed pixel-art roastery stage with 0.8s zone crossfades, 14s subtle drift,
  * edge vignetting, and lightweight ambient pixel particles (zero opaque sidebars).
  */
-export function RoasteryBackdrop({ score }: Props) {
+export function RoasteryBackdrop({ score, zoneImages }: Props) {
 	const activeZone = getRoasteryZone(score);
 	const showDustMotes = activeZone.floor >= 3;
 	const showEmberGlow = activeZone.floor <= 2;
@@ -100,15 +107,20 @@ export function RoasteryBackdrop({ score }: Props) {
 			<div className="roastery-drift-layer">
 				{ROASTERY_ZONES.map((zone) => {
 					const isActive = zone.floor === activeZone.floor;
+					const asset = zoneImages?.[zone.floor];
+					const src = asset?.src || withBase(zone.imagePath);
 					return (
 						<img
 							key={zone.floor}
-							src={withBase(zone.imagePath)}
+							src={src}
+							width={asset?.width}
+							height={asset?.height}
 							alt=""
 							draggable={false}
 							data-zone-plate={zone.floor}
 							data-active={isActive ? 'true' : 'false'}
 							className={`roastery-bg-plate ${isActive ? 'roastery-bg-plate--active' : ''}`}
+							style={{ imageRendering: 'pixelated' }}
 							loading="eager"
 							decoding="async"
 						/>

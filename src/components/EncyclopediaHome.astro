@@ -1,5 +1,12 @@
 ---
+import { Picture } from 'astro:assets';
+import type { ImageMetadata } from 'astro';
 import { getCollection } from 'astro:content';
+import wikiBanner from '../assets/art/wiki-banner.png';
+
+const catArtModules = import.meta.glob<{ default: ImageMetadata }>('../assets/art/cat-*.png', {
+	eager: true,
+});
 import catalogMap from '../data/catalog.json';
 import poolData from '../data/cremalion-pool.json';
 import PixelSprite from './PixelSprite.astro';
@@ -194,10 +201,14 @@ const suggestEntryMailto = `mailto:compendium@cremalion.coffee?subject=${encodeU
 			</div>
 
 			<figure class="ledger-masthead__plate" aria-hidden="true">
-				<img
-					src={withBase('/art/wiki-banner.png')}
+				<Picture
+					src={wikiBanner}
+					formats={['avif', 'webp']}
+					width={wikiBanner.width}
+					height={wikiBanner.height}
 					alt=""
 					class="ledger-masthead__plate-img"
+					style="image-rendering: pixelated; image-rendering: crisp-edges;"
 					loading="eager"
 					decoding="async"
 				/>
@@ -223,6 +234,8 @@ const suggestEntryMailto = `mailto:compendium@cremalion.coffee?subject=${encodeU
 						const meta = CATEGORY_META[group.id];
 						const codePrefix = CATEGORY_CODES[group.id];
 						const hubUrl = withBase(`/${group.id}/`);
+						const catFileName = meta.bannerImage.split('/').pop() || `cat-${group.id}.png`;
+						const catThumbAsset = catArtModules[`../assets/art/${catFileName}`]?.default;
 						return (
 							<article class="domain-card" aria-labelledby={`domain-${group.id}`}>
 								<div class="domain-card__head">
@@ -242,15 +255,21 @@ const suggestEntryMailto = `mailto:compendium@cremalion.coffee?subject=${encodeU
 										</h3>
 										<p class="domain-card__blurb">{group.blurb}</p>
 									</div>
-									<a href={hubUrl} class="domain-card__thumb" tabindex="-1" aria-hidden="true">
-										<img
-											src={withBase(meta.bannerImage)}
-											alt=""
-											class="domain-card__thumb-img"
-											loading="eager"
-											decoding="sync"
-										/>
-									</a>
+									{catThumbAsset && (
+										<a href={hubUrl} class="domain-card__thumb" tabindex="-1" aria-hidden="true">
+											<Picture
+												src={catThumbAsset}
+												formats={['avif', 'webp']}
+												width={catThumbAsset.width}
+												height={catThumbAsset.height}
+												alt=""
+												class="domain-card__thumb-img"
+												style="image-rendering: pixelated; image-rendering: crisp-edges;"
+												loading="eager"
+												decoding="sync"
+											/>
+										</a>
+									)}
 								</div>
 
 								{keystones.length > 0 ? (

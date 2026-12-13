@@ -28,7 +28,12 @@ import { withBase } from '../../lib/url';
 import { AgtronDial } from './AgtronDial';
 import { CremalionMascot, type MascotMood } from './CremalionMascot';
 import { CuppingBowlPip } from './CuppingBowlPip';
-import { getRoasteryZone, RoasteryBackdrop, type RoasteryZoneInfo } from './RoasteryBackdrop';
+import {
+	getRoasteryZone,
+	RoasteryBackdrop,
+	type RoasteryZoneInfo,
+	type ZoneImageAsset,
+} from './RoasteryBackdrop';
 
 const pool = rawPool as unknown as CremalionPoolData;
 
@@ -98,7 +103,11 @@ async function copyTextSafe(text: string): Promise<boolean> {
 	}
 }
 
-export function CremalionGame() {
+export function CremalionGame({
+	zoneImages,
+}: {
+	zoneImages?: Partial<Record<1 | 2 | 3 | 4, ZoneImageAsset>>;
+} = {}) {
 	const entries = pool.entries;
 	const basePrompts = pool.prompts;
 
@@ -612,7 +621,7 @@ export function CremalionGame() {
 
 	return (
 		<div className="cremalion-stage not-content">
-			<RoasteryBackdrop score={totalScore} />
+			<RoasteryBackdrop score={totalScore} zoneImages={zoneImages} />
 
 			<div className="rc-foreground">
 				{/* Whisper-Minimal Corner HUD Plates: leaves upper & middle 80%+ completely open */}

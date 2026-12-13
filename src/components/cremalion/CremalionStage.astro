@@ -1,0 +1,40 @@
+---
+import { getImage } from 'astro:assets';
+import zone1 from '../../assets/art/zone-1-bunker.png';
+import zone2 from '../../assets/art/zone-2-roastlab.png';
+import zone3 from '../../assets/art/zone-3-cafebar.png';
+import zone4 from '../../assets/art/zone-4-loft.png';
+import { CremalionGame } from './CremalionGame';
+
+const [z1, z2, z3, z4] = await Promise.all([
+	getImage({ src: zone1, format: 'webp', width: 1440 }),
+	getImage({ src: zone2, format: 'webp', width: 1440 }),
+	getImage({ src: zone3, format: 'webp', width: 1440 }),
+	getImage({ src: zone4, format: 'webp', width: 1440 }),
+]);
+
+const zoneImages: Record<1 | 2 | 3 | 4, { src: string; width?: number; height?: number }> = {
+	1: {
+		src: z1.src,
+		width: Number(z1.attributes.width) || zone1.width,
+		height: Number(z1.attributes.height) || zone1.height,
+	},
+	2: {
+		src: z2.src,
+		width: Number(z2.attributes.width) || zone2.width,
+		height: Number(z2.attributes.height) || zone2.height,
+	},
+	3: {
+		src: z3.src,
+		width: Number(z3.attributes.width) || zone3.width,
+		height: Number(z3.attributes.height) || zone3.height,
+	},
+	4: {
+		src: z4.src,
+		width: Number(z4.attributes.width) || zone4.width,
+		height: Number(z4.attributes.height) || zone4.height,
+	},
+};
+---
+
+<CremalionGame client:load zoneImages={zoneImages} />

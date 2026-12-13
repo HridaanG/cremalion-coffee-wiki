@@ -2,6 +2,7 @@
 import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
 import react from '@astrojs/react';
+import sitemap from '@astrojs/sitemap';
 import { satteri } from '@astrojs/markdown-satteri';
 import { generateWikiArtifacts } from './src/lib/wikiGenerator.mjs';
 
@@ -305,5 +306,6 @@ export default defineConfig({
 			],
 		}),
 		react(),
+		sitemap(),
 	],
 });

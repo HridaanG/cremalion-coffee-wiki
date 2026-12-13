@@ -502,8 +502,19 @@ const FOUNDING_CONTRIBUTORS = [
 	const params = new URLSearchParams(window.location.search);
 	const slugParam = (params.get('slug') || '').trim();
 	const termParam = (params.get('term') || '').trim();
+	const categoryParam = (params.get('category') || '').trim().toLowerCase();
 	const promptParam = (params.get('prompt') || '').trim();
 	const tabParam = (params.get('tab') || '').trim().toLowerCase();
+
+	const VALID_DOMAINS = new Set([
+		'varietals',
+		'processing',
+		'brewing',
+		'science',
+		'origins',
+		'notes',
+		'roasters',
+	]);
 
 	const tabBtnLog = document.getElementById('tab-btn-log') as HTMLButtonElement | null;
 	const tabBtnSpec = document.getElementById('tab-btn-specimen') as HTMLButtonElement | null;
@@ -563,16 +574,24 @@ const FOUNDING_CONTRIBUTORS = [
 	if (termParam && specTitleEl) {
 		specTitleEl.value = termParam;
 	}
-	if (promptParam && specDomainEl) {
-		if (promptParam.includes('processing')) specDomainEl.value = 'processing';
-		else if (
+	if (categoryParam && VALID_DOMAINS.has(categoryParam) && specDomainEl) {
+		specDomainEl.value = categoryParam;
+	} else if (promptParam && specDomainEl) {
+		if (promptParam.includes('processing') || promptParam.includes('ferment')) {
+			specDomainEl.value = 'processing';
+		} else if (
 			promptParam.includes('science') ||
 			promptParam.includes('acid') ||
-			promptParam.includes('aroma')
+			promptParam.includes('aroma') ||
+			promptParam.includes('compound')
 		) {
 			specDomainEl.value = 'science';
-		} else if (promptParam.includes('brew')) {
+		} else if (promptParam.includes('brew') || promptParam.includes('cafe-drink')) {
 			specDomainEl.value = 'brewing';
+		} else if (promptParam.includes('country') || promptParam.includes('region')) {
+			specDomainEl.value = 'origins';
+		} else if (promptParam.includes('tasting-note') || promptParam.includes('note')) {
+			specDomainEl.value = 'notes';
 		} else {
 			specDomainEl.value = 'varietals';
 		}

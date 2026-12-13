@@ -1,4 +1,4 @@
-import type { RoastTier, WikiCategory } from '../lib/coffeeMeta';
+import { normalizeRoastTier, type RoastTier, type WikiCategory } from '../lib/coffeeMeta';
 
 export interface PixelRect {
 	x: number;
@@ -208,97 +208,263 @@ export const CATEGORY_SPRITES: Record<WikiCategory, SpriteDefinition> = {
 	},
 };
 
-export const BEAN_GRID: string[] = [
-	'................',
-	'................',
-	'.....KKKKKK.....',
-	'...KKHHHHHHKK...',
-	'..KHHMMMMMMSSK..',
-	'..KHMMMKMMMMMK..',
-	'.KHMMMMKMMMMMSK.',
-	'.KHMMMMMKMMMMSK.',
-	'.KHMMMMMKMMMMSK.',
-	'.KHMMMMKMMMMMSK.',
-	'.KHMMMMKMMMMSSK.',
-	'..KMMMMKMMMSSK..',
-	'..KMMSSKMMSSSK..',
-	'...KKSSSSSSKK...',
-	'.....KKKKKK.....',
-	'................',
-];
-
-export const BEAN_PALETTES: Record<RoastTier, Record<string, string>> = {
+export const BEAN_SPRITES: Record<RoastTier, SpriteDefinition> = {
+	'Green Bean': {
+		// Pale sage unroasted raw seed with silver-skin crease and idle pixel dots
+		grid: [
+			'....d...........',
+			'................',
+			'......KKKKK.....',
+			'....KKLLLLLKK...',
+			'...KLLMMMMWMMK..',
+			'..KLLMMMWWMMMSK.',
+			'..KLMMMWMMMMSSK.',
+			'..KMMMWWMMMMSSK.',
+			'..KMMMWMMMMSSSK.',
+			'...KMMWMMMSSSK..',
+			'...KKSSSSSSKK...',
+			'.....KKKKKK.....',
+			'.............D..',
+			'..D.............',
+			'................',
+			'................',
+		],
+		palette: {
+			K: '#2a3620',
+			L: '#c7d6b1',
+			M: '#99ae7e',
+			S: '#72875b',
+			W: '#eef3e3',
+			D: '#7d9468',
+			d: '#c7d6b1',
+		},
+	},
 	Coal: {
-		K: '#1a0f0a',
-		H: '#4f433d',
-		M: '#2c1a12',
-		S: '#140b07',
+		// Jagged charred charcoal briquette with red ember cracks and rising dark smoke pixels
+		grid: [
+			'...Q......P.....',
+			'....P......Q....',
+			'..P....KKK......',
+			'.....KKCAAKK....',
+			'...KKCACCCAEK...',
+			'..KAAACCCEFECK..',
+			'..KCCCEEFCCCK...',
+			'.KCCCEFCCAECCK..',
+			'.KCAAKCEECCCK...',
+			'..KCCCKEFFCCK...',
+			'..KCCCEECCACK...',
+			'...KCCAECCCK....',
+			'...KKCCCCKK.....',
+			'.....KKKK.......',
+			'................',
+			'................',
+		],
+		palette: {
+			K: '#120c0a',
+			C: '#29211d',
+			A: '#453a35',
+			E: '#df4523',
+			F: '#ff8c38',
+			P: '#5c524d',
+			Q: '#7d726c',
+		},
 	},
-	'French / Vienna': {
-		K: '#2c1a12',
-		H: '#b88360',
-		M: '#5c311b',
-		S: '#3d1e0f',
+	French: {
+		// Glossy dark mahogany bean dripping specular oil droplets plus a cheeky pixel monocle
+		grid: [
+			'................',
+			'....KKKKKK......',
+			'..KKBHHHHBKK....',
+			'.KBHBBBBBBBBK...',
+			'.KBBBBGGGGGGK...',
+			'.KBBBGLLLLLLGK..',
+			'.KBBBGLLHHLLGK..',
+			'.KBBBGGGGGGGGK..',
+			'.KBBBBKBBBBGOK..',
+			'.KDDDDKBBBBO.G..',
+			'..KDDDKDDDO..G..',
+			'...KKKDDDDK.....',
+			'....OKKKKK......',
+			'....O....O......',
+			'.........D......',
+			'................',
+		],
+		palette: {
+			K: '#1a0b05',
+			B: '#522510',
+			D: '#301307',
+			H: '#fff3de',
+			O: '#823f1b',
+			G: '#e2be76',
+			L: '#9fe8df',
+		},
 	},
-	'Full City': {
-		K: '#2c1a12',
-		H: '#e6985e',
-		M: '#9c4c1c',
-		S: '#6b3110',
+	'Medium-Dark': {
+		// Rich roasted espresso-brown bean with clean center seam and soft warm steam curl
+		grid: [
+			'.......w........',
+			'......W.........',
+			'.......W........',
+			'.....KKKKKK.....',
+			'...KKHHHHMMKK...',
+			'..KHHMMMMKMMMK..',
+			'.KHMMMMMMKMMMSK.',
+			'.KHMMMMMKMMMMMK.',
+			'.KMMMMMMKMMMMSK.',
+			'.KMMMMMKMMMMSSK.',
+			'.KMMMMMKMMMSSSK.',
+			'..KMMMMKMMSSSK..',
+			'...KKSSKSSSKK...',
+			'.....KKKKKK.....',
+			'................',
+			'................',
+		],
+		palette: {
+			K: '#241108',
+			H: '#b86832',
+			M: '#7d3c18',
+			S: '#52240c',
+			W: '#f6efe2',
+			w: '#cbb89d',
+		},
 	},
 	City: {
-		K: '#2c1a12',
-		H: '#f5be6b',
-		M: '#c97a2b',
-		S: '#915014',
+		// Warm caramel-amber bean paired with a tiny brass cupping-spoon glint
+		grid: [
+			'................',
+			'............WW..',
+			'....KKKKK..YBB..',
+			'..KKHHHHMKKBB...',
+			'.KHHMMMMMKBB....',
+			'.KHMMMMMKBBK....',
+			'.KMMMMMKMBK.....',
+			'.KMMMMKMMK......',
+			'.KMMMMKMMMK.....',
+			'.KMMMSKKWYYK....',
+			'..KMSSKYYYYK....',
+			'..KSSSKBYYBK....',
+			'...KKKKKBBK.....',
+			'........KK......',
+			'................',
+			'................',
+		],
+		palette: {
+			K: '#2c1a12',
+			H: '#f5bd64',
+			M: '#c97a2b',
+			S: '#8f4e12',
+			B: '#b88628',
+			Y: '#edd07e',
+			W: '#fffaf0',
+		},
 	},
 	Nordic: {
-		K: '#2c1a12',
-		H: '#96ece2',
-		M: '#d69f56',
-		S: '#a67130',
+		// Pale Scandinavian-tan bean framed by delicate floral/frost 4-pixel diamond motes
+		grid: [
+			'..T..........T..',
+			'.T.T........T.T.',
+			'..T...KKKK...T..',
+			'....KKHHHHKK....',
+			'...KHHMMMMMMK...',
+			'..KHMMMMKMMMMK..',
+			'..KHMMMKMMMMMK..',
+			'..KMMMMKMMMMSK..',
+			'..KMMMMKMMMSSK..',
+			'...KMMMKMMSSK...',
+			'...KKSSKSSKK....',
+			'.....KKKKKK.....',
+			'.F............F.',
+			'F.F..........F.F',
+			'.F............F.',
+			'................',
+		],
+		palette: {
+			K: '#3d2817',
+			H: '#f7e5c1',
+			M: '#d6a664',
+			S: '#a87a3d',
+			T: '#2a9d8f',
+			F: '#9ef0e6',
+		},
 	},
 	Ultralight: {
-		K: '#1b4742',
-		H: '#fffaf0',
-		M: '#e8c488',
-		S: '#2a9d8f',
+		// Luminous cinnamon-gold bean wearing a pixel golden crema crown with radiating rays
+		grid: [
+			'..R....W....R...',
+			'...R..C.C..R....',
+			'....KCWCWCK.....',
+			'....KCCCCCK.....',
+			'....KKKKKKK.....',
+			'..KKHHHHHHMKK...',
+			'.KHHMMMMKMMMMK..',
+			'RKMMMMMKMMMMMSR.',
+			'.KMMMMMKMMMMSSK.',
+			'.KMMMMKMMMMSSSK.',
+			'..KMMMKMMMSSSK..',
+			'...KKSSKSSSKK...',
+			'....KKKKKKKK....',
+			'..R..........R..',
+			'.R............R.',
+			'................',
+		],
+		palette: {
+			K: '#4a2f10',
+			H: '#fff7d9',
+			M: '#ebb959',
+			S: '#c48528',
+			C: '#ffd166',
+			W: '#fffaf0',
+			R: '#e2be76',
+		},
 	},
 };
 
 export const BEAN_PARTICLES: Record<RoastTier, PixelRect[]> = {
+	'Green Bean': [
+		{ x: 1, y: 5, fill: '#99ae7e' },
+		{ x: 14, y: 10, fill: '#c7d6b1' },
+	],
 	Coal: [
-		{ x: 4, y: 0, fill: '#7d736d' },
-		{ x: 11, y: 1, fill: '#9e928b' },
-		{ x: 1, y: 3, fill: '#6b6059' },
+		{ x: 6, y: 0, fill: '#5c524d' },
+		{ x: 12, y: 1, fill: '#7d726c' },
+		{ x: 1, y: 4, fill: '#df4523' },
 	],
-	'French / Vienna': [
-		{ x: 4, y: 4, fill: '#fffaf0' },
-		{ x: 5, y: 4, fill: '#fffaf0' },
-		{ x: 12, y: 2, fill: '#d96b27' },
+	French: [
+		{ x: 2, y: 1, fill: '#fff3de' },
+		{ x: 13, y: 13, fill: '#823f1b' },
 	],
-	'Full City': [
-		{ x: 2, y: 1, fill: '#d96b27' },
-		{ x: 13, y: 2, fill: '#e6a82e' },
+	'Medium-Dark': [
+		{ x: 8, y: 0, fill: '#f6efe2' },
+		{ x: 13, y: 3, fill: '#d96b27' },
 	],
 	City: [
-		{ x: 1, y: 2, fill: '#e6a82e' },
-		{ x: 14, y: 1, fill: '#fffaf0' },
+		{ x: 14, y: 0, fill: '#fffaf0' },
+		{ x: 1, y: 12, fill: '#edd07e' },
 	],
 	Nordic: [
-		{ x: 1, y: 1, fill: '#2a9d8f' },
-		{ x: 14, y: 2, fill: '#2a9d8f' },
-		{ x: 13, y: 13, fill: '#64c9bd' },
+		{ x: 7, y: 1, fill: '#9ef0e6' },
+		{ x: 14, y: 7, fill: '#2a9d8f' },
 	],
 	Ultralight: [
-		{ x: 1, y: 1, fill: '#2a9d8f' },
-		{ x: 14, y: 1, fill: '#2a9d8f' },
-		{ x: 1, y: 14, fill: '#ffd166' },
-		{ x: 14, y: 14, fill: '#2a9d8f' },
-		{ x: 7, y: 0, fill: '#2a9d8f' },
-		{ x: 8, y: 15, fill: '#ffd166' },
+		{ x: 0, y: 7, fill: '#fffaf0' },
+		{ x: 15, y: 7, fill: '#fffaf0' },
+		{ x: 7, y: 14, fill: '#ffd166' },
 	],
 };
+
+export function getBeanSprite(rawTier?: string | null): {
+	tier: RoastTier;
+	rects: PixelRect[];
+	particles: PixelRect[];
+} {
+	const tier = normalizeRoastTier(rawTier);
+	const def = BEAN_SPRITES[tier] || BEAN_SPRITES['Medium-Dark'];
+	return {
+		tier,
+		rects: gridToRects(def.grid, def.palette),
+		particles: BEAN_PARTICLES[tier] || [],
+	};
+}
 
 export function gridToRects(grid: string[], palette: Record<string, string>): PixelRect[] {
 	const rects: PixelRect[] = [];

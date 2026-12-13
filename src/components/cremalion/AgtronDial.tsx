@@ -1,26 +1,29 @@
 import type { RoastTier } from '../../lib/coffeeMeta';
 
 export const TIER_AGTRON_MIDPOINT: Record<RoastTier, number> = {
-	Coal: 26,
-	'French / Vienna': 36,
-	'Full City': 50,
-	City: 63,
-	Nordic: 77,
-	Ultralight: 90,
+	'Green Bean': 20,
+	Coal: 25,
+	French: 35,
+	'Medium-Dark': 48,
+	City: 62,
+	Nordic: 78,
+	Ultralight: 92,
 };
 
-const PRESETS: { tier: RoastTier; code: string; agtron: number }[] = [
-	{ tier: 'Coal', code: 'COAL', agtron: 26 },
-	{ tier: 'French / Vienna', code: 'FR/V', agtron: 36 },
-	{ tier: 'Full City', code: 'FULL', agtron: 50 },
-	{ tier: 'City', code: 'CITY', agtron: 63 },
-	{ tier: 'Nordic', code: 'NRDC', agtron: 77 },
-	{ tier: 'Ultralight', code: 'ULT', agtron: 90 },
+const PRESETS: { tier: RoastTier; code: string; agtron: string }[] = [
+	{ tier: 'Green Bean', code: 'GRN', agtron: 'Unroasted' },
+	{ tier: 'Coal', code: 'COAL', agtron: '25' },
+	{ tier: 'French', code: 'FRNC', agtron: '35' },
+	{ tier: 'Medium-Dark', code: 'M-DK', agtron: '48' },
+	{ tier: 'City', code: 'CITY', agtron: '62' },
+	{ tier: 'Nordic', code: 'NRDC', agtron: '78' },
+	{ tier: 'Ultralight', code: 'ULT', agtron: '92' },
 ];
 
 interface Props {
 	activeTier: RoastTier | null;
 	previewTier: RoastTier | null;
+	sweeping?: boolean;
 	onPreviewTier: (tier: RoastTier | null) => void;
 }
 
@@ -32,19 +35,26 @@ function agtronToAngle(agtron: number): number {
 
 /**
  * Interactive analog Agtron Gourmet NIR Spectrometer Dial mounted on the
- * Roaster's Cupping Console. Sweeps across 20–95 Agtron on each shot reveal.
+ * Roaster's Cupping Console. Sweeps over 1.1s across 20-95 Agtron on each reveal.
  */
-export function AgtronDial({ activeTier, previewTier, onPreviewTier }: Props) {
+export function AgtronDial({ activeTier, previewTier, sweeping = false, onPreviewTier }: Props) {
 	const displayTier = activeTier || previewTier;
 	const reading = displayTier ? TIER_AGTRON_MIDPOINT[displayTier] : null;
 	const needleAngle = reading !== null ? agtronToAngle(reading) : -74;
+	const readoutText = sweeping
+		? 'SCANNING NIR...'
+		: displayTier === 'Green Bean'
+		? 'UNROASTED'
+		: reading !== null
+		? `${reading} GOURMET`
+		: '-- STANDING BY';
 
 	return (
 		<div className="rc-agtron-panel" aria-label="Agtron Spectrometer Dial">
 			<div className="rc-agtron-header">
 				<span>AGTRON NIR</span>
 				<span className="rc-agtron-readout" data-testid="agtron-dial-readout">
-					{reading !== null ? `${reading} GOURMET` : '-- STANDING BY'}
+					{readoutText}
 				</span>
 			</div>
 
@@ -62,9 +72,10 @@ export function AgtronDial({ activeTier, previewTier, onPreviewTier }: Props) {
 				{/* Meter Faceplate */}
 				<rect x="4" y="4" width="172" height="88" rx="2" fill="#18100c" stroke="#6f511c" strokeWidth="1" />
 
-				{/* Subtle Calibrated Roast Arc Bands */}
-				<path d="M 24 82 A 66 66 0 0 1 42 36" fill="none" stroke="#4f433d" strokeWidth="6" />
-				<path d="M 43 35 A 66 66 0 0 1 68 20" fill="none" stroke="#7a3e22" strokeWidth="6" />
+				{/* Subtle Calibrated Roast Arc Bands (Green -> Coal -> French -> Med-Dark -> City -> Nordic -> Ultralight) */}
+				<path d="M 24 82 A 66 66 0 0 1 31 53" fill="none" stroke="#7d9468" strokeWidth="6" />
+				<path d="M 32 51 A 66 66 0 0 1 44 34" fill="none" stroke="#4f433d" strokeWidth="6" />
+				<path d="M 45 33 A 66 66 0 0 1 68 20" fill="none" stroke="#7a3e22" strokeWidth="6" />
 				<path d="M 70 20 A 66 66 0 0 1 95 16" fill="none" stroke="#c2551a" strokeWidth="6" />
 				<path d="M 97 16 A 66 66 0 0 1 122 23" fill="none" stroke="#d19926" strokeWidth="6" />
 				<path d="M 124 24 A 66 66 0 0 1 143 41" fill="none" stroke="#1f7a6e" strokeWidth="6" />
@@ -77,7 +88,7 @@ export function AgtronDial({ activeTier, previewTier, onPreviewTier }: Props) {
 
 				{/* Sweeping Mechanical Needle */}
 				<g
-					className="rc-agtron-needle"
+					className={`rc-agtron-needle ${sweeping ? 'rc-agtron-needle--sweeping' : ''}`}
 					style={{ transform: `rotate(${needleAngle}deg)` }}
 				>
 					<line
@@ -106,7 +117,7 @@ export function AgtronDial({ activeTier, previewTier, onPreviewTier }: Props) {
 							type="button"
 							className={`rc-agtron-tick-btn ${isActive ? 'rc-agtron-tick-btn--active' : ''}`}
 							onClick={() => onPreviewTier(previewTier === preset.tier ? null : preset.tier)}
-							title={`${preset.tier}: ~${preset.agtron} Agtron`}
+							title={`${preset.tier}: ${preset.agtron === 'Unroasted' ? 'Unroasted' : `Agtron ${preset.agtron}`}`}
 						>
 							{preset.code}
 						</button>

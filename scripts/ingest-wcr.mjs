@@ -98,17 +98,17 @@ const TITLE_OVERRIDES = {
 };
 
 const TIER_CALIBRATION = {
-	bourbon: { tier: 'Full City', points: 30, prompts: ['varietal', 'classic-varietal-brewer'], keystone: true },
-	typica: { tier: 'Full City', points: 30, prompts: ['varietal', 'classic-varietal-brewer'], keystone: true },
-	geisha: { tier: 'French / Vienna', points: 15, prompts: ['varietal', 'rare-cultivar-ferment'], keystone: true },
+	bourbon: { tier: 'Medium-Dark', points: 30, prompts: ['varietal', 'classic-varietal-brewer'], keystone: true },
+	typica: { tier: 'Medium-Dark', points: 30, prompts: ['varietal', 'classic-varietal-brewer'], keystone: true },
+	geisha: { tier: 'French', points: 15, prompts: ['varietal', 'rare-cultivar-ferment'], keystone: true },
 	sl28: { tier: 'City', points: 60, prompts: ['varietal', 'classic-varietal-brewer'], keystone: true },
-	caturra: { tier: 'Full City', points: 30, prompts: ['varietal', 'classic-varietal-brewer'], keystone: false },
+	caturra: { tier: 'Medium-Dark', points: 30, prompts: ['varietal', 'classic-varietal-brewer'], keystone: false },
 	sl34: { tier: 'City', points: 60, prompts: ['varietal', 'classic-varietal-brewer'], keystone: false },
 	pacamara: { tier: 'City', points: 60, prompts: ['varietal', 'classic-varietal-brewer'], keystone: true },
 	pacas: { tier: 'City', points: 60, prompts: ['varietal', 'classic-varietal-brewer'], keystone: false },
-	catuai: { tier: 'Full City', points: 30, prompts: ['varietal', 'classic-varietal-brewer'], keystone: false },
+	catuai: { tier: 'Medium-Dark', points: 30, prompts: ['varietal', 'classic-varietal-brewer'], keystone: false },
 	maragogipe: { tier: 'City', points: 60, prompts: ['varietal', 'classic-varietal-brewer'], keystone: false },
-	'mundo-novo': { tier: 'Full City', points: 30, prompts: ['varietal', 'classic-varietal-brewer'], keystone: false },
+	'mundo-novo': { tier: 'Medium-Dark', points: 30, prompts: ['varietal', 'classic-varietal-brewer'], keystone: false },
 	java: { tier: 'City', points: 60, prompts: ['varietal', 'classic-varietal-brewer'], keystone: false },
 	'ruiru-11': { tier: 'Nordic', points: 85, prompts: ['varietal', 'rare-cultivar-ferment'], keystone: false },
 	batian: { tier: 'Nordic', points: 85, prompts: ['varietal', 'rare-cultivar-ferment'], keystone: false },

@@ -2,11 +2,52 @@ import type { RoastTier } from './coffeeMeta';
 import type { PoolEntry, PromptDef } from './cremalionMatcher';
 
 export const DAILY_EPOCH_UTC = '2026-12-13';
-const TELEMETRY_STORAGE_KEY = 'cremalion-telemetry-v1';
+const TELEMETRY_STORAGE_KEY = 'cremalion-telemetry-v2';
+const LEGACY_TELEMETRY_KEY = 'cremalion-telemetry-v1';
 
 export type GameMode = 'daily' | 'endless';
+export type DifficultyTier = 'easy' | 'medium' | 'hard';
+
+export interface DifficultyConfig {
+	id: DifficultyTier;
+	label: string;
+	shortLabel: string;
+	tierName: string;
+	roundSeconds: number;
+	description: string;
+}
+
+export const DIFFICULTY_CONFIG: Record<DifficultyTier, DifficultyConfig> = {
+	easy: {
+		id: 'easy',
+		label: 'Easy · Cafe',
+		shortLabel: 'EASY · CAFE',
+		tierName: 'Cafe',
+		roundSeconds: 30,
+		description: 'Broad coffee origins, brew methods, espresso drinks, and tasting notes.',
+	},
+	medium: {
+		id: 'medium',
+		label: 'Medium · Barista',
+		shortLabel: 'MEDIUM · BARISTA',
+		tierName: 'Barista',
+		roundSeconds: 25,
+		description: 'Specialty cultivars, chemical compounds, subregions, and fermentation craft.',
+	},
+	hard: {
+		id: 'hard',
+		label: 'Hard · Q-Grader',
+		shortLabel: 'HARD · Q-GRADER',
+		tierName: 'Q-Grader',
+		roundSeconds: 20,
+		description: 'Attribute-driven botanical and PubChem molecular prompts from the verified archive.',
+	},
+};
+
+export const DIFFICULTY_ORDER: DifficultyTier[] = ['easy', 'medium', 'hard'];
 
 export interface FlightPrompt extends PromptDef {
+	difficulty: DifficultyTier;
 	eligibleSlugs: string[];
 	targetEntry: PoolEntry;
 }
@@ -24,6 +65,7 @@ export interface StoredRoundOutcome {
 
 export interface StoredDailyRun {
 	dateKey: string;
+	difficulty: DifficultyTier;
 	dailyNumber: number;
 	totalScore: number;
 	casualMode: boolean;
@@ -31,108 +73,22 @@ export interface StoredDailyRun {
 	outcomes: StoredRoundOutcome[];
 }
 
-export interface CremalionTelemetry {
+export interface DifficultyTelemetry {
 	completedDailyDates: string[];
 	currentStreak: number;
 	bestStreak: number;
 	bestScore: number;
+}
+
+export interface CremalionTelemetry {
 	discoveredSlugs: string[];
+	byDifficulty: Record<DifficultyTier, DifficultyTelemetry>;
 	dailyRuns: Record<string, StoredDailyRun>;
 }
 
-interface PromptTemplate extends PromptDef {
-	match: (entry: PoolEntry) => boolean;
+export function getDailyRunKey(dateKey: string, difficulty: DifficultyTier): string {
+	return `${dateKey}-${difficulty}`;
 }
-
-const PROMPT_CATALOG: PromptTemplate[] = [
-	{
-		id: 'varietal',
-		question: 'Name a specialty coffee varietal or species',
-		hint: 'Think beyond the supermarket bag: heirloom, hybrid, or wild Coffea lineage.',
-		match: (e) => e.prompts.includes('varietal'),
-	},
-	{
-		id: 'processing',
-		question: 'Name a coffee processing or fermentation method',
-		hint: 'How cherry fruit and mucilage are transformed before green milling.',
-		match: (e) => e.prompts.includes('processing'),
-	},
-	{
-		id: 'brewing-science',
-		question: 'Name a manual coffee brewer or extraction concept',
-		hint: 'Immersion, flat-bottom, conical, water chemistry, or coffee compounds.',
-		match: (e) => e.prompts.includes('brewing-science'),
-	},
-	{
-		id: 'rare-cultivar-ferment',
-		question: 'Name an ultra-rare coffee cultivar or experimental fermentation',
-		hint: 'Careful of the obvious competition-lot trap; reach deeper into the lab.',
-		match: (e) => e.prompts.includes('rare-cultivar-ferment'),
-	},
-	{
-		id: 'classic-varietal-brewer',
-		question: 'Name a classic coffee varietal or pour-over brewer',
-		hint: 'Foundational cultivars and iconic benchtop drippers.',
-		match: (e) => e.prompts.includes('classic-varietal-brewer'),
-	},
-	{
-		id: 'rust-resistant-cultivar',
-		question: 'Name a leaf-rust-resistant or tolerant Arabica cultivar',
-		hint: 'Selections rated Intermediate or Highly Resistant against Hemileia vastatrix in WCR.',
-		match: (e) =>
-			e.category === 'varietals' &&
-			/highly resistant|intermediate resistance/i.test(e.specs?.['Leaf Rust Resistance'] || ''),
-	},
-	{
-		id: 'volatile-aroma-compound',
-		question: 'Name a volatile coffee aroma compound',
-		hint: 'Monoterpenes, thiols, furanones, diketones, or phenols cataloged in PubChem.',
-		match: (e) =>
-			e.category === 'science' &&
-			/volatile|monoterpene|methoxyphenol|furan thiol|furanone|diketone/i.test(
-				e.specs?.['Scientific Discipline'] || ''
-			),
-	},
-	{
-		id: 'coffee-acid-chemistry',
-		question: 'Name an organic, inorganic, or phenolic acid in coffee',
-		hint: 'Acids driving cup brightness, astringency, or fermentation balance.',
-		match: (e) =>
-			e.category === 'science' && /acid/i.test(e.specs?.['Scientific Discipline'] || e.title),
-	},
-	{
-		id: 'hybrid-cultivar',
-		question: 'Name a bred or introgressed hybrid coffee cultivar',
-		hint: 'F1 hybrids, Sarchimors, Catimors, or intentional crossbred selections.',
-		match: (e) =>
-			e.category === 'varietals' &&
-			/hybrid|introgressed|catimor|sarchimor|\bx\b/i.test(e.specs?.['Genetic Lineage'] || ''),
-	},
-	{
-		id: 'compact-arabica',
-		question: 'Name a dwarf or compact-stature Arabica cultivar',
-		hint: 'Short-internode cultivars suited to higher planting density.',
-		match: (e) =>
-			e.category === 'varietals' && /dwarf|compact/i.test(e.specs?.Stature || ''),
-	},
-	{
-		id: 'large-seed-cultivar',
-		question: 'Name a Large or Very Large bean-size Arabica cultivar',
-		hint: 'Cultivars graded Large or Very Large on the WCR seed reference scale.',
-		match: (e) =>
-			e.category === 'varietals' && /large/i.test(e.specs?.['Bean Screen Size'] || ''),
-	},
-	{
-		id: 'heirloom-wild-coffee',
-		question: 'Name an heirloom landrace or wild diploid Coffea species',
-		hint: 'Ethiopian landraces, heritage lineages, or wild non-Arabica Coffea taxa.',
-		match: (e) =>
-			e.category === 'varietals' &&
-			/ethiopian|landrace|diploid|wild|bourbon-typica/i.test(
-				`${e.specs?.['Genetic Lineage'] || ''} ${e.specs?.Species || ''}`
-			),
-	},
-];
 
 export function getUtcDateKey(date = new Date()): string {
 	return date.toISOString().slice(0, 10);
@@ -182,16 +138,19 @@ function shuffleWithRng<T>(items: T[], rng: () => number): T[] {
 }
 
 /**
- * Deterministically builds a 5-round flight with zero duplicate prompts and zero duplicate target slugs.
+ * Deterministically builds a 5-round flight for a given difficulty and date/mode
+ * with zero duplicate prompts and zero duplicate target slugs.
  */
 export function buildFlight({
 	mode,
+	difficulty,
 	dateKey,
 	entries,
 	basePrompts,
 	roundCount = 5,
 }: {
 	mode: GameMode;
+	difficulty: DifficultyTier;
 	dateKey: string;
 	entries: PoolEntry[];
 	basePrompts: PromptDef[];
@@ -199,52 +158,28 @@ export function buildFlight({
 }): FlightPrompt[] {
 	const seed =
 		mode === 'daily'
-			? hashString32(`cremalion-daily-${dateKey}`)
+			? hashString32(`cremalion-daily-${dateKey}-${difficulty}`)
 			: (Math.floor(Math.random() * 0xffffffff) ^ Date.now()) >>> 0;
 	const rng = mulberry32(seed);
 
-	// Merge any unexpected base prompts while prioritizing our full curated catalog.
-	const catalogById = new Map<string, PromptTemplate>();
-	for (const p of PROMPT_CATALOG) {
-		catalogById.set(p.id, p);
-	}
-	for (const bp of basePrompts) {
-		if (!catalogById.has(bp.id)) {
-			catalogById.set(bp.id, {
-				...bp,
-				match: (e) => e.prompts.includes(bp.id),
-			});
-		}
-	}
+	const tierPrompts = basePrompts.filter(
+		(bp) => (bp.difficulty || 'medium') === difficulty
+	);
+	const promptPool = tierPrompts.length >= roundCount ? tierPrompts : basePrompts;
 
-	const viablePrompts = Array.from(catalogById.values())
+	const viablePrompts = promptPool
 		.map((tmpl) => ({
 			tmpl,
-			eligible: entries.filter((e) => tmpl.match(e)),
+			eligible: entries.filter((e) => e.prompts.includes(tmpl.id)),
 		}))
 		.filter((item) => item.eligible.length >= 4);
 
-	// Prefer prompts that have at least one Ultralight target while still mixing domains cleanly.
-	const withUltralight = shuffleWithRng(
-		viablePrompts.filter((v) => v.eligible.some((e) => e.roast_tier === 'Ultralight')),
-		rng
-	);
-	const withoutUltralight = shuffleWithRng(
-		viablePrompts.filter((v) => !v.eligible.some((e) => e.roast_tier === 'Ultralight')),
-		rng
-	);
-
-	// Interleave up to 1 non-Ultralight domain prompt (e.g. processing/acids) when available for domain breadth.
-	const candidateOrder =
-		withoutUltralight.length > 0
-			? [...withUltralight.slice(0, 4), withoutUltralight[0], ...withUltralight.slice(4), ...withoutUltralight.slice(1)]
-			: withUltralight;
-
+	const shuffled = shuffleWithRng(viablePrompts, rng);
 	const selected: FlightPrompt[] = [];
 	const usedPromptIds = new Set<string>();
 	const usedTargetSlugs = new Set<string>();
 
-	for (const item of candidateOrder) {
+	for (const item of shuffled) {
 		if (selected.length >= roundCount) break;
 		if (usedPromptIds.has(item.tmpl.id)) continue;
 
@@ -263,6 +198,7 @@ export function buildFlight({
 
 		selected.push({
 			id: item.tmpl.id,
+			difficulty: item.tmpl.difficulty || difficulty,
 			question: item.tmpl.question,
 			hint: item.tmpl.hint,
 			eligibleSlugs: item.eligible.map((e) => e.slug),
@@ -270,8 +206,7 @@ export function buildFlight({
 		});
 	}
 
-	// Shuffle final round order so non-Ultralight prompt (if included) isn't locked to Round 5.
-	return shuffleWithRng(selected, rng);
+	return selected;
 }
 
 export function computeStreaks(completedDailyDates: string[], todayKey: string): {
@@ -312,36 +247,109 @@ export function computeStreaks(completedDailyDates: string[], todayKey: string):
 	return { currentStreak, bestStreak: Math.max(bestStreak, currentStreak) };
 }
 
-export function loadTelemetry(todayKey: string): CremalionTelemetry {
-	const empty: CremalionTelemetry = {
+function emptyDiffTelemetry(): DifficultyTelemetry {
+	return {
 		completedDailyDates: [],
 		currentStreak: 0,
 		bestStreak: 0,
 		bestScore: 0,
+	};
+}
+
+export function createEmptyTelemetry(): CremalionTelemetry {
+	return {
 		discoveredSlugs: [],
+		byDifficulty: {
+			easy: emptyDiffTelemetry(),
+			medium: emptyDiffTelemetry(),
+			hard: emptyDiffTelemetry(),
+		},
 		dailyRuns: {},
 	};
+}
 
+export function loadTelemetry(todayKey: string): CremalionTelemetry {
+	const empty = createEmptyTelemetry();
 	if (typeof window === 'undefined') return empty;
+
 	try {
-		const raw = window.localStorage.getItem(TELEMETRY_STORAGE_KEY);
-		if (!raw) return empty;
-		const parsed = JSON.parse(raw) as Partial<CremalionTelemetry>;
-		const completedDailyDates = Array.isArray(parsed.completedDailyDates)
-			? Array.from(new Set(parsed.completedDailyDates.map(String))).sort()
-			: [];
-		const streaks = computeStreaks(completedDailyDates, todayKey);
-		return {
-			completedDailyDates,
-			currentStreak: streaks.currentStreak,
-			bestStreak: Math.max(Number(parsed.bestStreak || 0), streaks.bestStreak),
-			bestScore: Math.max(0, Number(parsed.bestScore || 0)),
-			discoveredSlugs: Array.isArray(parsed.discoveredSlugs)
-				? Array.from(new Set(parsed.discoveredSlugs.map(String)))
-				: [],
-			dailyRuns:
-				parsed.dailyRuns && typeof parsed.dailyRuns === 'object' ? parsed.dailyRuns : {},
-		};
+		const rawV2 = window.localStorage.getItem(TELEMETRY_STORAGE_KEY);
+		if (rawV2) {
+			const parsed = JSON.parse(rawV2) as Partial<CremalionTelemetry>;
+			const byDifficulty: Record<DifficultyTier, DifficultyTelemetry> = {
+				easy: emptyDiffTelemetry(),
+				medium: emptyDiffTelemetry(),
+				hard: emptyDiffTelemetry(),
+			};
+
+			for (const diff of DIFFICULTY_ORDER) {
+				const rawDiff = parsed.byDifficulty?.[diff];
+				const dates = Array.isArray(rawDiff?.completedDailyDates)
+					? Array.from(new Set(rawDiff.completedDailyDates.map(String))).sort()
+					: [];
+				const streaks = computeStreaks(dates, todayKey);
+				byDifficulty[diff] = {
+					completedDailyDates: dates,
+					currentStreak: streaks.currentStreak,
+					bestStreak: Math.max(Number(rawDiff?.bestStreak || 0), streaks.bestStreak),
+					bestScore: Math.max(0, Number(rawDiff?.bestScore || 0)),
+				};
+			}
+
+			return {
+				discoveredSlugs: Array.isArray(parsed.discoveredSlugs)
+					? Array.from(new Set(parsed.discoveredSlugs.map(String)))
+					: [],
+				byDifficulty,
+				dailyRuns:
+					parsed.dailyRuns && typeof parsed.dailyRuns === 'object' ? parsed.dailyRuns : {},
+			};
+		}
+
+		// Graceful migration from v1 telemetry into medium difficulty
+		const rawV1 = window.localStorage.getItem(LEGACY_TELEMETRY_KEY);
+		if (rawV1) {
+			const parsed = JSON.parse(rawV1) as {
+				completedDailyDates?: string[];
+				bestStreak?: number;
+				bestScore?: number;
+				discoveredSlugs?: string[];
+				dailyRuns?: Record<string, Omit<StoredDailyRun, 'difficulty'>>;
+			};
+			const medDates = Array.isArray(parsed.completedDailyDates)
+				? Array.from(new Set(parsed.completedDailyDates.map(String))).sort()
+				: [];
+			const streaks = computeStreaks(medDates, todayKey);
+			const migratedRuns: Record<string, StoredDailyRun> = {};
+			if (parsed.dailyRuns && typeof parsed.dailyRuns === 'object') {
+				for (const [k, run] of Object.entries(parsed.dailyRuns)) {
+					const runKey = getDailyRunKey(k, 'medium');
+					migratedRuns[runKey] = {
+						...run,
+						difficulty: 'medium',
+					};
+				}
+			}
+
+			return {
+				discoveredSlugs: Array.isArray(parsed.discoveredSlugs)
+					? Array.from(new Set(parsed.discoveredSlugs.map(String)))
+					: [],
+				byDifficulty: {
+					easy: emptyDiffTelemetry(),
+					medium: {
+						completedDailyDates: medDates,
+						currentStreak: streaks.currentStreak,
+						bestStreak: Math.max(Number(parsed.bestStreak || 0), streaks.bestStreak),
+						bestScore: Math.max(0, Number(parsed.bestScore || 0)),
+					},
+					hard: emptyDiffTelemetry(),
+				},
+				dailyRuns: migratedRuns,
+			};
+		}
+
+		return empty;
 	} catch {
 		return empty;
 	}
@@ -358,6 +366,7 @@ export function saveTelemetry(next: CremalionTelemetry): void {
 
 export function formatShareRoastSheet({
 	mode,
+	difficulty,
 	dailyNumber,
 	totalScore,
 	tierEmojis,
@@ -368,6 +377,7 @@ export function formatShareRoastSheet({
 	playUrl,
 }: {
 	mode: GameMode;
+	difficulty: DifficultyTier;
 	dailyNumber: number;
 	totalScore: number;
 	tierEmojis: string[];
@@ -377,12 +387,15 @@ export function formatShareRoastSheet({
 	totalSpecimens: number;
 	playUrl: string;
 }): string {
+	const diffCfg = DIFFICULTY_CONFIG[difficulty];
 	const header =
 		mode === 'daily'
-			? `CREMALION Daily #${dailyNumber} · ${totalScore}/500`
-			: `CREMALION Endless · ${totalScore}/500`;
+			? `CREMALION Daily #${dailyNumber} (${diffCfg.label}) · ${totalScore}/500`
+			: `CREMALION Endless (${diffCfg.label}) · ${totalScore}/500`;
 	const pips = tierEmojis.join(' ');
-	const modeBadge = casualMode ? 'Casual (Zen)' : 'Hardcore (25s)';
+	const modeBadge = casualMode
+		? 'Slow Bar (Untimed)'
+		: `Scorch (${diffCfg.roundSeconds}s)`;
 	return `${header}\n${pips}\nMode: ${modeBadge} · Streak: ${currentStreak}d · ${discoveredCount}/${totalSpecimens} Discovered\n${playUrl}`;
 }
 

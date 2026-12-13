@@ -193,7 +193,7 @@ function migrate(projectRoot = process.cwd()) {
 			const category = String(data.category || slug.split('/')[0] || 'varietals');
 			const title = String(data.title || slug);
 			const description = typeof data.description === 'string' ? data.description.trim() : '';
-			const roastTier = String(data.roast_tier || 'Full City');
+			const roastTier = String(data.roast_tier || 'Medium-Dark');
 			const roastPoints = typeof data.roast_points === 'number' ? data.roast_points : 30;
 			const sponsored = data.sponsored ? 1 : 0;
 			const shopUrl = data.shop_url ? String(data.shop_url) : null;

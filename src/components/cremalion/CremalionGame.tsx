@@ -8,12 +8,17 @@ import {
 import {
 	buildFlight,
 	computeStreaks,
+	createEmptyTelemetry,
+	DIFFICULTY_CONFIG,
+	DIFFICULTY_ORDER,
 	formatShareRoastSheet,
 	getDailyNumber,
+	getDailyRunKey,
 	getUtcDateKey,
 	loadTelemetry,
 	saveTelemetry,
 	type CremalionTelemetry,
+	type DifficultyTier,
 	type FlightPrompt,
 	type GameMode,
 	type StoredDailyRun,
@@ -25,10 +30,12 @@ import {
 } from '../../lib/cremalionMatcher';
 import { soundEngine } from '../../lib/soundEngine';
 import { withBase } from '../../lib/url';
+import { PixelBean } from '../PixelBean';
 import { AgtronDial } from './AgtronDial';
 import { CremalionMascot, type MascotMood } from './CremalionMascot';
 import { CuppingBowlPip } from './CuppingBowlPip';
 import {
+	getMilestoneWhisper,
 	getRoasteryZone,
 	RoasteryBackdrop,
 	type RoasteryZoneInfo,
@@ -37,7 +44,9 @@ import {
 
 const pool = rawPool as unknown as CremalionPoolData;
 
-const ROUND_SECONDS = 25;
+const REVEAL_SWEEP_MS = 1100;
+const REVEAL_PAUSE_MS = 300;
+const REVEAL_TOTAL_MS = REVEAL_SWEEP_MS + REVEAL_PAUSE_MS; // 1.4s kinetic reveal
 
 interface RoundOutcome {
 	promptId: string;
@@ -51,31 +60,46 @@ interface RoundOutcome {
 }
 
 const FLAVOR_TAGS: Record<RoastTier, string> = {
+	'Green Bean': 'Unroasted Seed',
 	Coal: 'Diner Default',
-	'French / Vienna': '"Too Clever" Trap',
-	'Full City': 'Third-Wave Classic',
+	French: '"Too Clever" Trap',
+	'Medium-Dark': 'Third-Wave Classic',
 	City: 'Specialty Fluent',
 	Nordic: 'Deep-Cut Roaster',
-	Ultralight: 'Archival Gem',
+	Ultralight: 'One in a Cremalion',
+};
+
+const TIER_QUIPS: Record<RoastTier, string> = {
+	'Green Bean': 'Pulled raw from the cooling tray. Zero Maillard development.',
+	Coal: 'Second crack obliterated the origin. Everybody guesses this first.',
+	French: 'The "Too Clever" trap. Glossy oil sheen, predictable cafe-nerd flex.',
+	'Medium-Dark': 'Clean third-wave comfort roast with rounded bittersweet body.',
+	City: 'Sweet spot clarity. Balanced acidity and distinct origin character.',
+	Nordic: 'High-elevation transparency. Delicate aromatics, zero roast mask.',
+	Ultralight: 'One in a Cremalion. Rare archival specimen at peak Agtron clarity.',
 };
 
 const PIP_COLORS: Record<RoastTier, string> = {
+	'Green Bean': '#72875b',
 	Coal: '#4f433d',
-	'French / Vienna': '#7d3e24',
-	'Full City': '#c2551a',
+	French: '#7d3e24',
+	'Medium-Dark': '#c2551a',
 	City: '#d19926',
 	Nordic: '#1f7a6e',
 	Ultralight: '#b88628',
 };
 
-function playTierSound(tier: RoastTier): void {
-	if (tier === 'Coal' || tier === 'French / Vienna') {
-		soundEngine.playTrapBuzz();
-	} else if (tier === 'Nordic' || tier === 'Ultralight') {
-		soundEngine.playRareArpeggio();
-	} else {
-		soundEngine.playGoodChime();
-	}
+function getContributeHref(term: string, category?: string, promptId?: string): string {
+	const params = new URLSearchParams();
+	if (term) params.set('term', term);
+	if (category) params.set('category', category);
+	if (promptId) params.set('prompt', promptId);
+	params.set('tab', 'specimen');
+	return withBase(`/contribute/?${params.toString()}`);
+}
+
+function getEntryWikiHref(entry: PoolEntry): string {
+	return withBase(entry.wikiUrl || entry.url);
 }
 
 async function copyTextSafe(text: string): Promise<boolean> {
@@ -119,42 +143,43 @@ export function CremalionGame({
 	const [utcDateKey] = useState(() => getUtcDateKey());
 	const dailyNumber = useMemo(() => getDailyNumber(utcDateKey), [utcDateKey]);
 
+	const [difficulty, setDifficulty] = useState<DifficultyTier>('easy');
 	const [mode, setMode] = useState<GameMode>('daily');
 	const [flight, setFlight] = useState<FlightPrompt[]>(() =>
 		buildFlight({
 			mode: 'daily',
+			difficulty: 'easy',
 			dateKey: getUtcDateKey(),
 			entries,
 			basePrompts,
 		})
 	);
 
+	const roundSeconds = DIFFICULTY_CONFIG[difficulty].roundSeconds;
+
 	const [roundIndex, setRoundIndex] = useState(0);
 	const [input, setInput] = useState('');
 	const [muted, setMuted] = useState(false);
-	const [zenMode, setZenMode] = useState(false); // false = Hardcore (25s), true = Casual (Zen)
-	const [timeLeftMs, setTimeLeftMs] = useState(ROUND_SECONDS * 1000);
+	const [slowBarMode, setSlowBarMode] = useState(false); // false = Scorch Timer, true = Slow Bar (Untimed)
+	const [timeLeftMs, setTimeLeftMs] = useState(DIFFICULTY_CONFIG.easy.roundSeconds * 1000);
 	const [outcomes, setOutcomes] = useState<RoundOutcome[]>([]);
 	const [unmatchedTerms, setUnmatchedTerms] = useState<{ term: string; promptId: string }[]>([]);
 	const [lastUnrecognized, setLastUnrecognized] = useState<{ term: string; promptId: string } | null>(null);
-	const [phase, setPhase] = useState<'input' | 'revealed'>('input');
+	const [phase, setPhase] = useState<'input' | 'revealing' | 'revealed'>('input');
+	const [revealingOutcome, setRevealingOutcome] = useState<RoundOutcome | null>(null);
 	const [activeOutcome, setActiveOutcome] = useState<RoundOutcome | null>(null);
 	const [dialPreviewTier, setDialPreviewTier] = useState<RoastTier | null>(null);
+	const [tierSlamShakeKey, setTierSlamShakeKey] = useState(0);
+	const [tierSlamActive, setTierSlamActive] = useState(false);
 
-	const [telemetry, setTelemetry] = useState<CremalionTelemetry>(() => ({
-		completedDailyDates: [],
-		currentStreak: 0,
-		bestStreak: 0,
-		bestScore: 0,
-		discoveredSlugs: [],
-		dailyRuns: {},
-	}));
+	const [telemetry, setTelemetry] = useState<CremalionTelemetry>(() => createEmptyTelemetry());
 
 	const [displayScore, setDisplayScore] = useState(0);
 	const [wrongShakeKey, setWrongShakeKey] = useState(0);
 	const [wrongFlash, setWrongFlash] = useState(false);
 	const [errorMsg, setErrorMsg] = useState<string | null>(null);
 	const [ascensionToast, setAscensionToast] = useState<RoasteryZoneInfo | null>(null);
+	const [activeWhisper, setActiveWhisper] = useState<string | null>(null);
 
 	const [activeArchiveTab, setActiveArchiveTab] = useState(0);
 	const [copiedShare, setCopiedShare] = useState(false);
@@ -163,12 +188,29 @@ export function CremalionGame({
 	const nextBtnRef = useRef<HTMLButtonElement>(null);
 	const prevScoreRef = useRef(0);
 	const prevFloorRef = useRef(1);
+	const prevMilestoneRef = useRef(0);
+	const lastScorchSecondRef = useRef<number | null>(null);
 	const wrongTimerRef = useRef<number | null>(null);
 	const toastTimerRef = useRef<number | null>(null);
+	const whisperTimerRef = useRef<number | null>(null);
+	const revealTimerRef = useRef<number | null>(null);
+	const slamTimerRef = useRef<number | null>(null);
 	const recordedRunRef = useRef<string | null>(null);
+
+	const clearRevealTimers = useCallback(() => {
+		if (revealTimerRef.current) {
+			window.clearTimeout(revealTimerRef.current);
+			revealTimerRef.current = null;
+		}
+		if (slamTimerRef.current) {
+			window.clearTimeout(slamTimerRef.current);
+			slamTimerRef.current = null;
+		}
+	}, []);
 
 	const hydrateCompletedDaily = useCallback(
 		(storedRun: StoredDailyRun, dailyFlight: FlightPrompt[]) => {
+			clearRevealTimers();
 			const restoredOutcomes: RoundOutcome[] = storedRun.outcomes.map((so, idx) => {
 				const fallbackTarget = dailyFlight[idx]?.targetEntry || entries[0];
 				return {
@@ -184,15 +226,16 @@ export function CremalionGame({
 			});
 			prevScoreRef.current = storedRun.totalScore;
 			setDisplayScore(storedRun.totalScore);
-			setZenMode(storedRun.casualMode);
+			setSlowBarMode(storedRun.casualMode);
 			setOutcomes(restoredOutcomes);
 			setRoundIndex(0);
+			setRevealingOutcome(null);
 			setActiveOutcome(null);
 			setPhase('input');
 			setActiveArchiveTab(0);
-			recordedRunRef.current = `daily-${storedRun.dateKey}`;
+			recordedRunRef.current = `daily-${storedRun.dateKey}-${storedRun.difficulty}`;
 		},
-		[entries, entriesBySlug]
+		[entries, entriesBySlug, clearRevealTimers]
 	);
 
 	// Hydrate persisted mute state, daily telemetry, and any completed daily run on mount.
@@ -200,10 +243,12 @@ export function CremalionGame({
 		setMuted(soundEngine.isMuted());
 		const loaded = loadTelemetry(utcDateKey);
 		setTelemetry(loaded);
-		const existingDaily = loaded.dailyRuns[utcDateKey];
+		const runKey = getDailyRunKey(utcDateKey, 'easy');
+		const existingDaily = loaded.dailyRuns[runKey];
 		if (existingDaily && existingDaily.outcomes.length === 5) {
 			const dailyFlight = buildFlight({
 				mode: 'daily',
+				difficulty: 'easy',
 				dateKey: utcDateKey,
 				entries,
 				basePrompts,
@@ -215,12 +260,16 @@ export function CremalionGame({
 		return () => {
 			if (wrongTimerRef.current) window.clearTimeout(wrongTimerRef.current);
 			if (toastTimerRef.current) window.clearTimeout(toastTimerRef.current);
+			if (whisperTimerRef.current) window.clearTimeout(whisperTimerRef.current);
+			clearRevealTimers();
 		};
-	}, [utcDateKey, entries, basePrompts, hydrateCompletedDaily]);
+	}, [utcDateKey, entries, basePrompts, hydrateCompletedDaily, clearRevealTimers]);
 
 	const isFinished = outcomes.length === flight.length && phase === 'input';
 	const currentPrompt = flight[roundIndex];
-	const dailyCompletedToday = Boolean(telemetry.dailyRuns[utcDateKey]);
+	const currentDiffTelemetry = telemetry.byDifficulty[difficulty];
+	const dailyCompletedForDifficulty = (diff: DifficultyTier) =>
+		Boolean(telemetry.dailyRuns[getDailyRunKey(utcDateKey, diff)]);
 
 	const totalScore = useMemo(
 		() => outcomes.reduce((sum, item) => sum + item.points, 0),
@@ -229,13 +278,13 @@ export function CremalionGame({
 
 	const activeZone = useMemo(() => getRoasteryZone(totalScore), [totalScore]);
 
-	// Persist completed run telemetry (Daily streak/run lock vs Endless best score only).
+	// Persist completed run telemetry per difficulty.
 	useEffect(() => {
 		if (!isFinished || outcomes.length !== flight.length) return;
 		const runSignature =
 			mode === 'daily'
-				? `daily-${utcDateKey}`
-				: `endless-${outcomes.map((o) => `${o.promptId}:${o.entry?.slug || 'x'}`).join('|')}`;
+				? `daily-${utcDateKey}-${difficulty}`
+				: `endless-${difficulty}-${outcomes.map((o) => `${o.promptId}:${o.entry?.slug || 'x'}`).join('|')}`;
 		if (recordedRunRef.current === runSignature) return;
 		recordedRunRef.current = runSignature;
 
@@ -246,20 +295,25 @@ export function CremalionGame({
 			const discoveredSlugs = Array.from(
 				new Set([...prev.discoveredSlugs, ...newlyMatchedSlugs])
 			);
-			const bestScore = Math.max(prev.bestScore, totalScore);
 
-			let completedDailyDates = prev.completedDailyDates;
+			const prevDiff = prev.byDifficulty[difficulty];
+			const bestScore = Math.max(prevDiff.bestScore, totalScore);
+			let completedDailyDates = prevDiff.completedDailyDates;
 			let dailyRuns = prev.dailyRuns;
 
 			if (mode === 'daily') {
-				completedDailyDates = Array.from(new Set([...prev.completedDailyDates, utcDateKey])).sort();
+				completedDailyDates = Array.from(
+					new Set([...prevDiff.completedDailyDates, utcDateKey])
+				).sort();
+				const runKey = getDailyRunKey(utcDateKey, difficulty);
 				dailyRuns = {
 					...prev.dailyRuns,
-					[utcDateKey]: {
+					[runKey]: {
 						dateKey: utcDateKey,
+						difficulty,
 						dailyNumber,
 						totalScore,
-						casualMode: zenMode,
+						casualMode: slowBarMode,
 						completedAt: new Date().toISOString(),
 						outcomes: outcomes.map((o) => ({
 							promptId: o.promptId,
@@ -277,18 +331,24 @@ export function CremalionGame({
 
 			const streaks = computeStreaks(completedDailyDates, utcDateKey);
 			const next: CremalionTelemetry = {
-				completedDailyDates,
-				currentStreak: streaks.currentStreak,
-				bestStreak: Math.max(prev.bestStreak, streaks.bestStreak),
-				bestScore,
 				discoveredSlugs,
+				byDifficulty: {
+					...prev.byDifficulty,
+					[difficulty]: {
+						completedDailyDates,
+						currentStreak: streaks.currentStreak,
+						bestStreak: Math.max(prevDiff.bestStreak, streaks.bestStreak),
+						bestScore,
+					},
+				},
 				dailyRuns,
 			};
 			saveTelemetry(next);
 			return next;
 		});
-	}, [isFinished, outcomes, flight.length, mode, utcDateKey, dailyNumber, totalScore, zenMode]);
+	}, [isFinished, outcomes, flight.length, mode, difficulty, utcDateKey, dailyNumber, totalScore, slowBarMode]);
 
+	// Animated score odometer
 	useEffect(() => {
 		const start = prevScoreRef.current;
 		const end = totalScore;
@@ -313,6 +373,7 @@ export function CremalionGame({
 		return () => window.cancelAnimationFrame(frameId);
 	}, [totalScore]);
 
+	// Zone ascension toast
 	useEffect(() => {
 		if (activeZone.floor > prevFloorRef.current) {
 			setAscensionToast(activeZone);
@@ -324,8 +385,22 @@ export function CremalionGame({
 		prevFloorRef.current = activeZone.floor;
 	}, [activeZone]);
 
+	// Atmospheric milestone whispers at 100, 225, 350, 425
 	useEffect(() => {
-		if (phase !== 'input' || isFinished || zenMode) return;
+		const milestone = getMilestoneWhisper(totalScore);
+		if (milestone && milestone.threshold > prevMilestoneRef.current) {
+			prevMilestoneRef.current = milestone.threshold;
+			setActiveWhisper(milestone.text);
+			if (whisperTimerRef.current) window.clearTimeout(whisperTimerRef.current);
+			whisperTimerRef.current = window.setTimeout(() => {
+				setActiveWhisper(null);
+			}, 4800);
+		}
+	}, [totalScore]);
+
+	// Physical Scorch countdown timer
+	useEffect(() => {
+		if (phase !== 'input' || isFinished || slowBarMode) return;
 
 		let lastTick = performance.now();
 		const id = window.setInterval(() => {
@@ -337,13 +412,31 @@ export function CremalionGame({
 				const next = prev - delta;
 				return next <= 0 ? 0 : next;
 			});
-		}, 100);
+		}, 80);
 
 		return () => window.clearInterval(id);
-	}, [phase, isFinished, zenMode, roundIndex]);
+	}, [phase, isFinished, slowBarMode, roundIndex, difficulty]);
 
+	// Final 6s scorch crack ticks
 	useEffect(() => {
-		if (timeLeftMs === 0 && phase === 'input' && !isFinished && !zenMode && currentPrompt) {
+		if (phase !== 'input' || isFinished || slowBarMode) {
+			lastScorchSecondRef.current = null;
+			return;
+		}
+		if (timeLeftMs > 0 && timeLeftMs <= 6000) {
+			const sec = Math.ceil(timeLeftMs / 1000);
+			if (lastScorchSecondRef.current !== sec) {
+				lastScorchSecondRef.current = sec;
+				soundEngine.playScorchTick(sec);
+			}
+		} else {
+			lastScorchSecondRef.current = null;
+		}
+	}, [timeLeftMs, phase, isFinished, slowBarMode]);
+
+	// Timeout -> Green Bean (0 pts)
+	useEffect(() => {
+		if (timeLeftMs === 0 && phase === 'input' && !isFinished && !slowBarMode && currentPrompt) {
 			const timeoutOutcome: RoundOutcome = {
 				promptId: currentPrompt.id,
 				question: currentPrompt.question,
@@ -353,25 +446,30 @@ export function CremalionGame({
 				points: 0,
 				timedOut: true,
 			};
-			soundEngine.playMissBlip();
+			soundEngine.playTierSlam('Green Bean');
 			setErrorMsg(null);
 			setLastUnrecognized(null);
 			setDialPreviewTier(null);
+			setRevealingOutcome(null);
 			setActiveOutcome(timeoutOutcome);
 			setOutcomes((prev) => [...prev, timeoutOutcome]);
 			setPhase('revealed');
 		}
-	}, [timeLeftMs, phase, isFinished, zenMode, currentPrompt]);
+	}, [timeLeftMs, phase, isFinished, slowBarMode, currentPrompt]);
 
 	const handleNextPrompt = useCallback(() => {
 		soundEngine.playKeyTick();
+		clearRevealTimers();
+		setRevealingOutcome(null);
 		setActiveOutcome(null);
 		setErrorMsg(null);
 		setLastUnrecognized(null);
 		setWrongFlash(false);
+		setTierSlamActive(false);
 		setDialPreviewTier(null);
 		setInput('');
-		setTimeLeftMs(ROUND_SECONDS * 1000);
+		setTimeLeftMs(roundSeconds * 1000);
+		lastScorchSecondRef.current = null;
 		setPhase('input');
 
 		if (roundIndex + 1 >= flight.length) {
@@ -381,9 +479,9 @@ export function CremalionGame({
 			setRoundIndex((i) => i + 1);
 			window.setTimeout(() => inputRef.current?.focus(), 30);
 		}
-	}, [roundIndex, flight.length]);
+	}, [roundIndex, flight.length, roundSeconds, clearRevealTimers]);
 
-	// Keyboard UX: Enter advances from revealed state, Esc clears input in input state.
+	// Keyboard UX: Enter advances from revealed state
 	useEffect(() => {
 		if (phase === 'revealed') {
 			window.setTimeout(() => nextBtnRef.current?.focus(), 40);
@@ -400,18 +498,31 @@ export function CremalionGame({
 		return () => window.removeEventListener('keydown', onKeyDown);
 	}, [phase, handleNextPrompt]);
 
+	const revealedTier: RoastTier | null = useMemo(() => {
+		if (phase === 'revealed' && activeOutcome) {
+			return activeOutcome.entry ? activeOutcome.entry.roast_tier : 'Green Bean';
+		}
+		return null;
+	}, [phase, activeOutcome]);
+
 	const mascotMood: MascotMood = useMemo(() => {
-		if (phase === 'revealed' && activeOutcome?.entry) return 'leap';
+		if (phase === 'revealing') return 'typing';
+		if (phase === 'revealed' && revealedTier) {
+			if (revealedTier === 'Green Bean' || revealedTier === 'Coal' || revealedTier === 'French') {
+				return 'wrong';
+			}
+			return 'leap';
+		}
 		if (wrongFlash) return 'wrong';
 		if (phase === 'input' && input.trim().length > 0) return 'typing';
 		return 'idle';
-	}, [phase, activeOutcome, wrongFlash, input]);
+	}, [phase, revealedTier, wrongFlash, input]);
 
 	const mascotTier: RoastTier = useMemo(() => {
-		if (phase === 'revealed' && activeOutcome?.entry) return activeOutcome.entry.roast_tier;
+		if (phase === 'revealed' && revealedTier) return revealedTier;
 		if (isFinished) return getRoastProfileTitle(totalScore).tier;
-		return 'Full City';
-	}, [phase, activeOutcome, isFinished, totalScore]);
+		return 'Medium-Dark';
+	}, [phase, revealedTier, isFinished, totalScore]);
 
 	const toggleMute = () => {
 		const next = !muted;
@@ -432,20 +543,25 @@ export function CremalionGame({
 		});
 	};
 
-	const startModeFlight = (nextMode: GameMode) => {
+	const startFlight = (nextMode: GameMode, nextDiff: DifficultyTier) => {
 		soundEngine.playKeyTick();
+		clearRevealTimers();
 		recordedRunRef.current = null;
 		setMode(nextMode);
+		setDifficulty(nextDiff);
 		setCopiedShare(false);
 		setErrorMsg(null);
 		setLastUnrecognized(null);
 		setWrongFlash(false);
+		setTierSlamActive(false);
 		setDialPreviewTier(null);
 		setInput('');
-		setTimeLeftMs(ROUND_SECONDS * 1000);
+		setTimeLeftMs(DIFFICULTY_CONFIG[nextDiff].roundSeconds * 1000);
+		lastScorchSecondRef.current = null;
 
 		const nextFlight = buildFlight({
 			mode: nextMode,
+			difficulty: nextDiff,
 			dateKey: utcDateKey,
 			entries,
 			basePrompts,
@@ -453,7 +569,7 @@ export function CremalionGame({
 		setFlight(nextFlight);
 
 		if (nextMode === 'daily') {
-			const existingDaily = telemetry.dailyRuns[utcDateKey];
+			const existingDaily = telemetry.dailyRuns[getDailyRunKey(utcDateKey, nextDiff)];
 			if (existingDaily && existingDaily.outcomes.length === nextFlight.length) {
 				hydrateCompletedDaily(existingDaily, nextFlight);
 				return;
@@ -462,11 +578,14 @@ export function CremalionGame({
 
 		prevScoreRef.current = 0;
 		prevFloorRef.current = 1;
+		prevMilestoneRef.current = 0;
 		setDisplayScore(0);
 		setAscensionToast(null);
+		setActiveWhisper(null);
 		setRoundIndex(0);
 		setOutcomes([]);
 		setUnmatchedTerms([]);
+		setRevealingOutcome(null);
 		setActiveOutcome(null);
 		setPhase('input');
 		window.setTimeout(() => inputRef.current?.focus(), 30);
@@ -489,7 +608,7 @@ export function CremalionGame({
 		});
 
 		if (match.status === 'matched') {
-			const outcome: RoundOutcome = {
+			const pendingOutcome: RoundOutcome = {
 				promptId: currentPrompt.id,
 				question: currentPrompt.question,
 				guessText: trimmed,
@@ -497,18 +616,36 @@ export function CremalionGame({
 				targetEntry: currentPrompt.targetEntry,
 				points: match.entry.roast_points,
 			};
-			playTierSound(match.entry.roast_tier);
-			recordMatchedDiscovery(match.entry.slug);
+
+			// Instant Freeze (<1ms) + 1.4s Kinetic Roast-Curve Reveal
+			clearRevealTimers();
 			setErrorMsg(null);
 			setLastUnrecognized(null);
 			setWrongFlash(false);
 			setDialPreviewTier(null);
-			setActiveOutcome(outcome);
-			setOutcomes((prev) => [...prev, outcome]);
-			setPhase('revealed');
+			setRevealingOutcome(pendingOutcome);
+			setPhase('revealing');
+			soundEngine.playRoastScan(match.entry.roast_tier);
+
+			revealTimerRef.current = window.setTimeout(() => {
+				const tier = match.entry.roast_tier;
+				soundEngine.playTierSlam(tier);
+				recordMatchedDiscovery(match.entry.slug);
+				setRevealingOutcome(null);
+				setActiveOutcome(pendingOutcome);
+				setOutcomes((prev) => [...prev, pendingOutcome]);
+				setPhase('revealed');
+
+				if (tier === 'Nordic' || tier === 'Ultralight') {
+					setTierSlamShakeKey((k) => k + 1);
+					setTierSlamActive(true);
+					slamTimerRef.current = window.setTimeout(() => setTierSlamActive(false), 520);
+				}
+			}, REVEAL_TOTAL_MS);
 			return;
 		}
 
+		// Smart 3-Way Rejection Feedback (timer stays running!)
 		soundEngine.playMissBlip();
 		setWrongShakeKey((k) => k + 1);
 		setWrongFlash(true);
@@ -516,13 +653,15 @@ export function CremalionGame({
 		wrongTimerRef.current = window.setTimeout(() => setWrongFlash(false), 900);
 
 		if (match.status === 'already_used') {
-			setErrorMsg(`"${match.entry.title}" was already pulled in this flight — name another specimen`);
+			setErrorMsg('Already cupped in this run. Try another.');
 			setLastUnrecognized(null);
 		} else if (match.status === 'wrong_prompt') {
-			setErrorMsg(`"${match.entry.title}" fits another category — try an answer for this prompt`);
+			setErrorMsg(
+				`${match.entry.title} is in the archive, but it does not match this prompt's filter. Try again!`
+			);
 			setLastUnrecognized(null);
 		} else {
-			setErrorMsg(`"${trimmed}" is not in the verified archive yet`);
+			setErrorMsg("Not in today's archive yet. Keep typing or pitch it after the run.");
 			setLastUnrecognized({ term: trimmed, promptId: currentPrompt.id });
 			setUnmatchedTerms((prev) =>
 				prev.some((x) => x.term.toLowerCase() === trimmed.toLowerCase())
@@ -536,6 +675,7 @@ export function CremalionGame({
 
 	const handleSkipRound = () => {
 		if (!currentPrompt || phase !== 'input' || isFinished) return;
+		clearRevealTimers();
 		const outcome: RoundOutcome = {
 			promptId: currentPrompt.id,
 			question: currentPrompt.question,
@@ -545,10 +685,11 @@ export function CremalionGame({
 			points: 0,
 			skipped: true,
 		};
-		soundEngine.playMissBlip();
+		soundEngine.playTierSlam('Green Bean');
 		setErrorMsg(null);
 		setLastUnrecognized(null);
 		setDialPreviewTier(null);
+		setRevealingOutcome(null);
 		setActiveOutcome(outcome);
 		setOutcomes((prev) => [...prev, outcome]);
 		setPhase('revealed');
@@ -556,7 +697,7 @@ export function CremalionGame({
 
 	const shareSheetText = useMemo(() => {
 		const tierEmojis = outcomes.map((o) =>
-			o.entry ? ROAST_TIERS[o.entry.roast_tier].emoji : '✖️'
+			o.entry ? ROAST_TIERS[o.entry.roast_tier].emoji : ROAST_TIERS['Green Bean'].emoji
 		);
 		const playUrl =
 			typeof window !== 'undefined'
@@ -564,11 +705,12 @@ export function CremalionGame({
 				: withBase('/play/');
 		return formatShareRoastSheet({
 			mode,
+			difficulty,
 			dailyNumber,
 			totalScore,
 			tierEmojis,
-			casualMode: zenMode,
-			currentStreak: telemetry.currentStreak,
+			casualMode: slowBarMode,
+			currentStreak: currentDiffTelemetry.currentStreak,
 			discoveredCount: telemetry.discoveredSlugs.length,
 			totalSpecimens: entries.length,
 			playUrl,
@@ -576,10 +718,11 @@ export function CremalionGame({
 	}, [
 		outcomes,
 		mode,
+		difficulty,
 		dailyNumber,
 		totalScore,
-		zenMode,
-		telemetry.currentStreak,
+		slowBarMode,
+		currentDiffTelemetry.currentStreak,
 		telemetry.discoveredSlugs.length,
 		entries.length,
 	]);
@@ -594,8 +737,9 @@ export function CremalionGame({
 	};
 
 	const profile = getRoastProfileTitle(totalScore);
-	const timerPercent = Math.max(0, Math.min(100, (timeLeftMs / (ROUND_SECONDS * 1000)) * 100));
+	const timerPercent = Math.max(0, Math.min(100, (timeLeftMs / (roundSeconds * 1000)) * 100));
 	const selectedArchiveOutcome = outcomes[activeArchiveTab] || outcomes[0];
+
 	const selectedArchiveAnswers = useMemo(() => {
 		if (!selectedArchiveOutcome) return [];
 		const matchedPrompt = flight.find((f) => f.id === selectedArchiveOutcome.promptId);
@@ -607,21 +751,35 @@ export function CremalionGame({
 			.sort((a, b) => b.roast_points - a.roast_points);
 	}, [entries, flight, selectedArchiveOutcome]);
 
-	const activeDialTier =
-		phase === 'revealed' && activeOutcome?.entry ? activeOutcome.entry.roast_tier : null;
+	const missedRareGems = useMemo(() => {
+		if (!selectedArchiveOutcome) return [];
+		const pickedSlug = selectedArchiveOutcome.entry?.slug;
+		return selectedArchiveAnswers
+			.filter(
+				(e) =>
+					e.slug !== pickedSlug &&
+					(e.roast_tier === 'Ultralight' || e.roast_tier === 'Nordic')
+			)
+			.slice(0, 3);
+	}, [selectedArchiveAnswers, selectedArchiveOutcome]);
+
+	const activeDialTier: RoastTier | null =
+		phase === 'revealing' && revealingOutcome?.entry
+			? revealingOutcome.entry.roast_tier
+			: phase === 'revealed'
+			? revealedTier
+			: null;
 
 	const latestUnmatched = unmatchedTerms[unmatchedTerms.length - 1];
 	const contributeSummaryHref = latestUnmatched
-		? withBase(
-				`/contribute/?term=${encodeURIComponent(latestUnmatched.term)}&prompt=${encodeURIComponent(
-					latestUnmatched.promptId
-				)}`
-		  )
-		: withBase('/contribute/');
+		? getContributeHref(latestUnmatched.term, undefined, latestUnmatched.promptId)
+		: withBase('/contribute/?tab=specimen');
+
+	const diffCfg = DIFFICULTY_CONFIG[difficulty];
 
 	return (
 		<div className="cremalion-stage not-content">
-			<RoasteryBackdrop score={totalScore} zoneImages={zoneImages} />
+			<RoasteryBackdrop score={totalScore} whisper={activeWhisper} zoneImages={zoneImages} />
 
 			<div className="rc-foreground">
 				{/* Whisper-Minimal Corner HUD Plates: leaves upper & middle 80%+ completely open */}
@@ -632,7 +790,7 @@ export function CremalionGame({
 						</a>
 						<span className="rc-wordmark">CREMALION</span>
 						<span className="rc-mode-pill" data-testid="cremalion-mode-pill">
-							{mode === 'daily' ? `DAILY #${dailyNumber}` : 'ENDLESS'}
+							{mode === 'daily' ? `DAILY #${dailyNumber}` : 'ENDLESS'} · {diffCfg.shortLabel}
 						</span>
 					</div>
 
@@ -687,17 +845,21 @@ export function CremalionGame({
 								<CremalionMascot mood={mascotMood} tier={mascotTier} size={96} />
 							</div>
 
-							<section className="rc-console" aria-live="polite">
-								{/* Brass Ledge: 5 Physical Cupping Bowls + Mode Toggle + Timer/Zen Switch */}
+							<section
+								key={`slam-${tierSlamShakeKey}`}
+								className={`rc-console ${tierSlamActive ? 'cr-slam-shake' : ''}`}
+								aria-live="polite"
+							>
+								{/* Brass Ledge: 5 Physical Cupping Bowls + Difficulty Tabs + Mode/Timer Controls */}
 								<div className="rc-console-ledge">
 									<div className="rc-bowls-rack" aria-label="Cupping bowl round progress">
 										{flight.map((p, idx) => {
 											const done = outcomes[idx];
-											const isCurrent = idx === roundIndex && phase === 'input';
+											const isCurrent = idx === roundIndex && phase !== 'revealed';
 											const tooltip = done?.entry
 												? `${done.entry.title} (${done.entry.roast_tier}, +${done.points} pts)`
 												: done
-												? `${done.guessText} (+0 pts)`
+												? `${done.guessText} (Green Bean, +0 pts)`
 												: p.question;
 
 											return (
@@ -713,20 +875,43 @@ export function CremalionGame({
 										})}
 									</div>
 
+									<div className="rc-difficulty-tabs" role="tablist" aria-label="Difficulty selector">
+										{DIFFICULTY_ORDER.map((diffKey) => {
+											const cfg = DIFFICULTY_CONFIG[diffKey];
+											const isSelected = difficulty === diffKey;
+											const completed = dailyCompletedForDifficulty(diffKey);
+											return (
+												<button
+													key={diffKey}
+													type="button"
+													role="tab"
+													aria-selected={isSelected}
+													className={`rc-diff-btn ${isSelected ? 'rc-diff-btn--active' : ''}`}
+													onClick={() => startFlight(mode, diffKey)}
+													data-testid={`diff-${diffKey}-btn`}
+													title={`${cfg.label} (${cfg.roundSeconds}s)`}
+												>
+													{cfg.label}
+													{completed ? ' ✓' : ''}
+												</button>
+											);
+										})}
+									</div>
+
 									<div className="rc-console-controls">
 										<div className="rc-mode-switch" role="group" aria-label="Game mode selector">
 											<button
 												type="button"
 												className={`rc-mode-btn ${mode === 'daily' ? 'rc-mode-btn--active' : ''}`}
-												onClick={() => startModeFlight('daily')}
+												onClick={() => startFlight('daily', difficulty)}
 												data-testid="mode-daily-btn"
 											>
-												DAILY #{dailyNumber}{dailyCompletedToday ? ' ✓' : ''}
+												DAILY #{dailyNumber}{dailyCompletedForDifficulty(difficulty) ? ' ✓' : ''}
 											</button>
 											<button
 												type="button"
 												className={`rc-mode-btn ${mode === 'endless' ? 'rc-mode-btn--active' : ''}`}
-												onClick={() => startModeFlight('endless')}
+												onClick={() => startFlight('endless', difficulty)}
 												data-testid="mode-endless-btn"
 											>
 												ENDLESS
@@ -734,25 +919,25 @@ export function CremalionGame({
 										</div>
 
 										<span className="rc-sample-counter">
-											SAMPLE {roundIndex + 1}/{flight.length}
+											{roundIndex + 1}/{flight.length}
 										</span>
 
 										<span className="rc-discovery-mini" title="Unique specimens unlocked across runs">
-											{telemetry.discoveredSlugs.length}/{entries.length} FOUND
+											{telemetry.discoveredSlugs.length}/{entries.length}
 										</span>
 
 										<button
 											type="button"
-											className={`rc-zen-btn ${zenMode ? 'rc-zen-btn--active' : ''}`}
+											className={`rc-zen-btn ${slowBarMode ? 'rc-zen-btn--active' : ''}`}
 											onClick={() => {
 												soundEngine.playKeyTick();
-												setZenMode((z) => !z);
+												setSlowBarMode((z) => !z);
 											}}
-											aria-pressed={zenMode}
-											title="Toggle Casual (Zen, timer paused) vs Hardcore (25s timer)"
+											aria-pressed={slowBarMode}
+											title={`Toggle Slow Bar (Untimed) vs Scorch Timer (${roundSeconds}s)`}
 											data-testid="zen-mode-btn"
 										>
-											{zenMode ? 'CASUAL · ZEN' : 'HARDCORE · 25s'}
+											{slowBarMode ? 'SLOW BAR · UNTIMED' : `SCORCH · ${roundSeconds}s`}
 										</button>
 									</div>
 								</div>
@@ -762,6 +947,7 @@ export function CremalionGame({
 									<AgtronDial
 										activeTier={activeDialTier}
 										previewTier={dialPreviewTier}
+										sweeping={phase === 'revealing'}
 										onPreviewTier={setDialPreviewTier}
 									/>
 
@@ -808,13 +994,13 @@ export function CremalionGame({
 												<div className="rc-timer-track" aria-hidden="true">
 													<div
 														className={`rc-timer-fill ${
-															zenMode
+															slowBarMode
 																? 'rc-timer-fill--zen'
-																: timeLeftMs < 6000
+																: timeLeftMs <= 6000
 																? 'rc-timer-fill--urgent'
 																: ''
 														}`}
-														style={{ width: `${zenMode ? 100 : timerPercent}%` }}
+														style={{ width: `${slowBarMode ? 100 : timerPercent}%` }}
 													/>
 												</div>
 											</form>
@@ -826,8 +1012,8 @@ export function CremalionGame({
 													</span>
 												) : (
 													<span className="rc-timer-text">
-														{zenMode
-															? 'Casual Zen mode · timer paused (Esc clears)'
+														{slowBarMode
+															? 'Slow Bar mode · untimed cupping (Esc clears)'
 															: `${(timeLeftMs / 1000).toFixed(1)}s remaining · Esc clears`}
 													</span>
 												)}
@@ -843,92 +1029,123 @@ export function CremalionGame({
 											{lastUnrecognized && (
 												<div className="rc-trapdoor-inline" data-testid="play-contribute-trapdoor">
 													<a
-														href={withBase(
-															`/contribute/?term=${encodeURIComponent(
-																lastUnrecognized.term
-															)}&prompt=${encodeURIComponent(lastUnrecognized.promptId)}`
+														href={getContributeHref(
+															lastUnrecognized.term,
+															undefined,
+															lastUnrecognized.promptId
 														)}
 														target="_blank"
 														rel="noopener noreferrer"
 														className="rc-contribute-link"
 													>
-														Typed a real specialty cultivar, compound, or process we missed? Submit it with a source →
+														Pitch &ldquo;{lastUnrecognized.term}&rdquo; with a primary source →
 													</a>
 												</div>
 											)}
 										</div>
+									) : phase === 'revealing' && revealingOutcome ? (
+										<div className="rc-prompt-deck rc-revealing-deck" data-testid="kinetic-reveal-sweep">
+											<div className="rc-reveal-top">
+												<span className="rc-roast-stamp rc-roast-stamp--scanning">
+													CALIBRATING DRUM CURVE...
+												</span>
+												<span className="rc-flavor-chip">TIMER FROZEN</span>
+											</div>
+											<h2 className="rc-reveal-title">{revealingOutcome.entry?.title || revealingOutcome.guessText}</h2>
+											<p className="rc-reveal-summary">
+												Sweeping Agtron NIR spectrometer across the roast curve...
+											</p>
+										</div>
 									) : (
-										activeOutcome && (
-											<div className="rc-prompt-deck">
-												{activeOutcome.entry ? (
-													<>
-														<div className="rc-reveal-top">
-															<span
-																className={`rc-roast-stamp rc-roast-stamp--${activeOutcome.entry.roast_tier
-																	.toLowerCase()
-																	.replace(/[^a-z0-9]+/g, '-')}`}
-															>
-																{activeOutcome.entry.roast_tier}
-															</span>
-															<span className="rc-flavor-chip">
-																{FLAVOR_TAGS[activeOutcome.entry.roast_tier]}
-															</span>
-															<span className="rc-pts-badge">+{activeOutcome.points} PTS</span>
-														</div>
+										activeOutcome &&
+										revealedTier && (
+											<div className="rc-prompt-deck rc-revealed-card" data-testid="round-reveal-card">
+												<div className="rc-reveal-top">
+													<span
+														className={`rc-roast-stamp rc-roast-stamp--${ROAST_TIERS[revealedTier].slug}`}
+														data-testid="reveal-tier-stamp"
+													>
+														{revealedTier}
+													</span>
+													<span className="rc-flavor-chip">{FLAVOR_TAGS[revealedTier]}</span>
+													<span className="rc-flavor-chip">{ROAST_TIERS[revealedTier].agtron}</span>
+													<span className="rc-pts-badge">+{activeOutcome.points} PTS</span>
+												</div>
 
-														<div className="rc-reveal-row">
-															<div>
+												<div className="rc-reveal-body">
+													<div className="rc-reveal-sprite-box">
+														<PixelBean tier={revealedTier} size={56} />
+													</div>
+													<div className="rc-reveal-info">
+														{activeOutcome.entry ? (
+															<>
 																<h2 className="rc-reveal-title">
-																	<a
-																		href={withBase(activeOutcome.entry.url)}
-																		target="_blank"
-																		rel="noopener noreferrer"
-																	>
-																		{activeOutcome.entry.title} ↗
-																	</a>
+																	{activeOutcome.entry.hasWikiPage ? (
+																		<a
+																			href={getEntryWikiHref(activeOutcome.entry)}
+																			target="_blank"
+																			rel="noopener noreferrer"
+																		>
+																			{activeOutcome.entry.title} ↗
+																		</a>
+																	) : (
+																		<span>{activeOutcome.entry.title}</span>
+																	)}
 																</h2>
+																<p className="rc-reveal-quip">{TIER_QUIPS[revealedTier]}</p>
 																<p className="rc-reveal-summary">{activeOutcome.entry.summary}</p>
-															</div>
-															<button
-																ref={nextBtnRef}
-																type="button"
-																className="pixel-btn"
-																onClick={handleNextPrompt}
-															>
-																{roundIndex + 1 >= flight.length
-																	? 'OPEN CUPPING LEDGER →'
-																	: 'NEXT SAMPLE →'}
-															</button>
-														</div>
-													</>
-												) : (
-													<>
-														<div className="rc-reveal-top">
-															<span className="rc-roast-stamp rc-roast-stamp--coal">
-																{activeOutcome.timedOut ? 'TIME UP' : 'SKIPPED'}
-															</span>
-															<span className="rc-pts-badge">+0 PTS</span>
-														</div>
-														<div className="rc-reveal-row">
-															<div>
-																<h2 className="rc-reveal-title">No sample pulled</h2>
+																<div className="rc-reveal-links">
+																	{activeOutcome.entry.hasWikiPage ? (
+																		<a
+																			href={getEntryWikiHref(activeOutcome.entry)}
+																			target="_blank"
+																			rel="noopener noreferrer"
+																			className="rc-spec-pill rc-spec-pill--wiki"
+																		>
+																			Read Deep-Cited Entry →
+																		</a>
+																	) : (
+																		<a
+																			href={getContributeHref(
+																				activeOutcome.entry.title,
+																				activeOutcome.entry.category,
+																				activeOutcome.promptId
+																			)}
+																			target="_blank"
+																			rel="noopener noreferrer"
+																			className="rc-spec-pill rc-spec-pill--contrib"
+																			data-testid="reveal-play-to-build"
+																		>
+																			Undocumented Specimen · Help build the {activeOutcome.entry.title} page →
+																		</a>
+																	)}
+																</div>
+															</>
+														) : (
+															<>
+																<h2 className="rc-reveal-title">
+																	{activeOutcome.timedOut ? 'Charge Dropped Cold (Timeout)' : 'Sample Skipped'}
+																</h2>
+																<p className="rc-reveal-quip">{TIER_QUIPS['Green Bean']}</p>
 																<p className="rc-reveal-summary">
-																	Top target answers unlock on your Post-Run Cupping Ledger.
+																	Top Nordic and Ultralight targets unlock on your Post-Game Cupping Sheet.
 																</p>
-															</div>
-															<button
-																ref={nextBtnRef}
-																type="button"
-																className="pixel-btn"
-																onClick={handleNextPrompt}
-															>
-																{roundIndex + 1 >= flight.length
-																	? 'OPEN CUPPING LEDGER →'
-																	: 'NEXT SAMPLE →'}
-															</button>
-														</div>
-													</>
-												)}
+															</>
+														)}
+													</div>
+
+													<button
+														ref={nextBtnRef}
+														type="button"
+														className="pixel-btn"
+														onClick={handleNextPrompt}
+														data-testid="next-sample-btn"
+													>
+														{roundIndex + 1 >= flight.length
+															? 'OPEN CUPPING LEDGER →'
+															: 'NEXT SAMPLE →'}
+													</button>
+												</div>
 											</div>
 										)
 									)}
@@ -946,7 +1163,7 @@ export function CremalionGame({
 										{mode === 'daily'
 											? `DAILY ROAST #${dailyNumber} (${utcDateKey} UTC)`
 											: 'ENDLESS ARCHIVE PRACTICE'}{' '}
-										· {zenMode ? 'CASUAL (ZEN)' : 'HARDCORE (25s)'} · {activeZone.pillLabel.toUpperCase()}
+										· {diffCfg.label.toUpperCase()} · {slowBarMode ? 'SLOW BAR (UNTIMED)' : `SCORCH (${roundSeconds}s)`} · {activeZone.pillLabel.toUpperCase()}
 									</div>
 									<h1 className="rc-recap-rank">{profile.title}</h1>
 									<div className="rc-recap-score">
@@ -971,7 +1188,10 @@ export function CremalionGame({
 								</div>
 
 								<div className="rc-recap-side">
-									<CremalionMascot mood="leap" tier={profile.tier} size={82} />
+									<div className="rc-recap-sprites">
+										<CremalionMascot mood="leap" tier={profile.tier} size={82} />
+										<PixelBean tier={profile.tier} size={44} />
+									</div>
 									<div className="rc-recap-actions">
 										<button
 											type="button"
@@ -984,7 +1204,7 @@ export function CremalionGame({
 										<button
 											type="button"
 											className="pixel-btn pixel-btn--secondary"
-											onClick={() => startModeFlight('endless')}
+											onClick={() => startFlight('endless', difficulty)}
 											data-testid="play-endless-btn"
 										>
 											{mode === 'daily' ? 'PRACTICE ENDLESS →' : 'PULL NEW FLIGHT'}
@@ -993,86 +1213,152 @@ export function CremalionGame({
 											<button
 												type="button"
 												className="pixel-btn pixel-btn--secondary"
-												onClick={() => startModeFlight('daily')}
+												onClick={() => startFlight('daily', difficulty)}
 											>
-												{dailyCompletedToday ? `VIEW DAILY #${dailyNumber}` : `PLAY DAILY #${dailyNumber}`}
+												{dailyCompletedForDifficulty(difficulty)
+													? `VIEW DAILY #${dailyNumber}`
+													: `PLAY DAILY #${dailyNumber}`}
 											</button>
 										)}
 									</div>
 								</div>
 							</div>
 
+							{/* Difficulty Switcher on Recap so players can jump right into the other 2 daily roasts */}
+							<div className="rc-recap-diff-bar" role="group" aria-label="Switch difficulty roast">
+								<span className="rc-recap-diff-bar__label">DAILY ROAST TIERS:</span>
+								{DIFFICULTY_ORDER.map((diffKey) => {
+									const cfg = DIFFICULTY_CONFIG[diffKey];
+									const isCurrent = difficulty === diffKey;
+									const done = dailyCompletedForDifficulty(diffKey);
+									return (
+										<button
+											key={diffKey}
+											type="button"
+											className={`rc-recap-diff-btn ${isCurrent ? 'rc-recap-diff-btn--active' : ''}`}
+											onClick={() => startFlight('daily', diffKey)}
+											data-testid={`recap-diff-${diffKey}-btn`}
+										>
+											{cfg.label}
+											{done ? ' ✓' : ' →'}
+										</button>
+									);
+								})}
+							</div>
+
 							{/* Persistent Telemetry Strip */}
 							<div className="rc-telemetry-strip" aria-label="Player archive telemetry">
 								<div className="rc-telemetry-stat">
-									<span className="rc-telemetry-stat__k">DAILY STREAK</span>
+									<span className="rc-telemetry-stat__k">{diffCfg.tierName.toUpperCase()} STREAK</span>
 									<span className="rc-telemetry-stat__v" data-testid="stat-current-streak">
-										{telemetry.currentStreak}d
+										{currentDiffTelemetry.currentStreak}d
 									</span>
 								</div>
 								<div className="rc-telemetry-stat">
 									<span className="rc-telemetry-stat__k">BEST STREAK</span>
 									<span className="rc-telemetry-stat__v" data-testid="stat-best-streak">
-										{telemetry.bestStreak}d
+										{currentDiffTelemetry.bestStreak}d
 									</span>
 								</div>
 								<div className="rc-telemetry-stat">
-									<span className="rc-telemetry-stat__k">BEST SCORE</span>
+									<span className="rc-telemetry-stat__k">TIER BEST SCORE</span>
 									<span className="rc-telemetry-stat__v" data-testid="stat-best-score">
-										{telemetry.bestScore}/500
+										{currentDiffTelemetry.bestScore}/500
 									</span>
 								</div>
 								<div className="rc-telemetry-stat">
-									<span className="rc-telemetry-stat__k">ARCHIVE DISCOVERED</span>
+									<span className="rc-telemetry-stat__k">POOL DISCOVERED</span>
 									<span className="rc-telemetry-stat__v" data-testid="stat-discovered-count">
-										{telemetry.discoveredSlugs.length} / {entries.length} Specimens
+										{telemetry.discoveredSlugs.length} / {entries.length}
 									</span>
 								</div>
 							</div>
 
-							{/* 5-Round Flight Funnel: Player Match vs Highest-Scoring Target */}
+							{/* 5-Round Flight Funnel: Player Pull vs Top Target with Play-to-Build links */}
 							<div className="rc-flight-breakdown" aria-label="5-round specimen breakdown">
 								<div className="rc-flight-breakdown__head">
-									<span>FLIGHT SPECIMEN LEDGER</span>
-									<span>OPEN ANY DOSSIER IN NEW TAB ↗</span>
+									<span>FLIGHT SPECIMEN LEDGER ({diffCfg.label.toUpperCase()})</span>
+									<span>PLAY-TO-BUILD ARCHIVE LINKS ↗</span>
 								</div>
 								<div className="rc-flight-rows">
-									{outcomes.map((o, idx) => (
-										<div key={`${o.promptId}-row-${idx}`} className="rc-flight-row">
-											<div className="rc-flight-row__prompt">
-												<span className="rc-flight-row__num">R{idx + 1}</span>
-												<span>{o.question}</span>
-											</div>
-											<div className="rc-flight-row__links">
-												<div className="rc-flight-cell">
-													<span className="rc-flight-cell__label">YOUR PULL</span>
-													{o.entry ? (
-														<a
-															href={withBase(o.entry.url)}
-															target="_blank"
-															rel="noopener noreferrer"
-															className="rc-flight-link"
-														>
-															{o.entry.title} ({o.entry.roast_tier}, +{o.points}) ↗
-														</a>
-													) : (
-														<span className="rc-flight-miss">{o.guessText} (+0)</span>
-													)}
+									{outcomes.map((o, idx) => {
+										const pullTier: RoastTier = o.entry ? o.entry.roast_tier : 'Green Bean';
+										return (
+											<div key={`${o.promptId}-row-${idx}`} className="rc-flight-row">
+												<div className="rc-flight-row__prompt">
+													<span className="rc-flight-row__num">R{idx + 1}</span>
+													<span>{o.question}</span>
 												</div>
-												<div className="rc-flight-cell">
-													<span className="rc-flight-cell__label">TOP TARGET</span>
-													<a
-														href={withBase(o.targetEntry.url)}
-														target="_blank"
-														rel="noopener noreferrer"
-														className="rc-flight-link rc-flight-link--target"
-													>
-														{o.targetEntry.title} ({o.targetEntry.roast_tier}, +{o.targetEntry.roast_points}) ↗
-													</a>
+												<div className="rc-flight-row__links">
+													<div className="rc-flight-cell">
+														<span className="rc-flight-cell__label">YOUR PULL</span>
+														<div className="rc-flight-cell__main">
+															<PixelBean tier={pullTier} size={22} animate={false} />
+															{o.entry ? (
+																<div className="rc-flight-cell__text">
+																	<span className="rc-flight-entry-name">
+																		{o.entry.title} ({o.entry.roast_tier}, +{o.points})
+																	</span>
+																	{o.entry.hasWikiPage ? (
+																		<a
+																			href={getEntryWikiHref(o.entry)}
+																			target="_blank"
+																			rel="noopener noreferrer"
+																			className="rc-spec-pill rc-spec-pill--wiki rc-spec-pill--sm"
+																		>
+																			Read Deep-Cited Entry →
+																		</a>
+																	) : (
+																		<a
+																			href={getContributeHref(o.entry.title, o.entry.category, o.promptId)}
+																			target="_blank"
+																			rel="noopener noreferrer"
+																			className="rc-spec-pill rc-spec-pill--contrib rc-spec-pill--sm"
+																		>
+																			Undocumented Specimen · Help build the {o.entry.title} page →
+																		</a>
+																	)}
+																</div>
+															) : (
+																<span className="rc-flight-miss">{o.guessText} (Green Bean, +0)</span>
+															)}
+														</div>
+													</div>
+
+													<div className="rc-flight-cell">
+														<span className="rc-flight-cell__label">TOP TARGET</span>
+														<div className="rc-flight-cell__main">
+															<PixelBean tier={o.targetEntry.roast_tier} size={22} animate={false} />
+															<div className="rc-flight-cell__text">
+																<span className="rc-flight-entry-name">
+																	{o.targetEntry.title} ({o.targetEntry.roast_tier}, +{o.targetEntry.roast_points})
+																</span>
+																{o.targetEntry.hasWikiPage ? (
+																	<a
+																		href={getEntryWikiHref(o.targetEntry)}
+																		target="_blank"
+																		rel="noopener noreferrer"
+																		className="rc-spec-pill rc-spec-pill--wiki rc-spec-pill--sm"
+																	>
+																		Read Deep-Cited Entry →
+																	</a>
+																) : (
+																	<a
+																		href={getContributeHref(o.targetEntry.title, o.targetEntry.category, o.promptId)}
+																		target="_blank"
+																		rel="noopener noreferrer"
+																		className="rc-spec-pill rc-spec-pill--contrib rc-spec-pill--sm"
+																	>
+																		Undocumented Specimen · Help build the {o.targetEntry.title} page →
+																	</a>
+																)}
+															</div>
+														</div>
+													</div>
 												</div>
 											</div>
-										</div>
-									))}
+										);
+									})}
 								</div>
 							</div>
 
@@ -1085,7 +1371,7 @@ export function CremalionGame({
 										rel="noopener noreferrer"
 										className="rc-contribute-summary-link"
 									>
-										Typed a real specialty cultivar, compound, or process we missed? Submit it with a source →
+										Typed a real specialty cultivar, compound, origin, or process we missed? Submit it with a primary source →
 									</a>
 									{unmatchedTerms.length > 0 && (
 										<span style={{ fontSize: '0.72rem', color: 'var(--cr-ink-muted)' }}>
@@ -1098,11 +1384,7 @@ export function CremalionGame({
 										{unmatchedTerms.map((item) => (
 											<a
 												key={item.term}
-												href={withBase(
-													`/contribute/?term=${encodeURIComponent(
-														item.term
-													)}&prompt=${encodeURIComponent(item.promptId)}`
-												)}
+												href={getContributeHref(item.term, undefined, item.promptId)}
 												target="_blank"
 												rel="noopener noreferrer"
 												className="pixel-btn pixel-btn--secondary pixel-btn--sm"
@@ -1138,27 +1420,83 @@ export function CremalionGame({
 									<div className="rc-archive-pick">
 										Your pull:{' '}
 										{selectedArchiveOutcome.entry ? (
-											<a
-												href={withBase(selectedArchiveOutcome.entry.url)}
-												target="_blank"
-												rel="noopener noreferrer"
-											>
-												{selectedArchiveOutcome.entry.title} ({selectedArchiveOutcome.entry.roast_tier}, +
-												{selectedArchiveOutcome.points} pts) ↗
-											</a>
+											selectedArchiveOutcome.entry.hasWikiPage ? (
+												<a
+													href={getEntryWikiHref(selectedArchiveOutcome.entry)}
+													target="_blank"
+													rel="noopener noreferrer"
+												>
+													{selectedArchiveOutcome.entry.title} ({selectedArchiveOutcome.entry.roast_tier}, +
+													{selectedArchiveOutcome.points} pts) ↗
+												</a>
+											) : (
+												<a
+													href={getContributeHref(
+														selectedArchiveOutcome.entry.title,
+														selectedArchiveOutcome.entry.category,
+														selectedArchiveOutcome.promptId
+													)}
+													target="_blank"
+													rel="noopener noreferrer"
+												>
+													{selectedArchiveOutcome.entry.title} ({selectedArchiveOutcome.entry.roast_tier}, +
+													{selectedArchiveOutcome.points} pts · Build Page →)
+												</a>
+											)
 										) : (
-											<span>{selectedArchiveOutcome.guessText} (+0 pts)</span>
+											<span>{selectedArchiveOutcome.guessText} (Green Bean, +0 pts)</span>
 										)}
 									</div>
+
+									{/* Highlight 2-3 missed Nordic / Ultralight gems per round */}
+									{missedRareGems.length > 0 && (
+										<div className="rc-missed-gems" data-testid="missed-rare-gems">
+											<div className="rc-missed-gems__head">
+												MISSED NORDIC &amp; ULTRALIGHT SPECIMENS ({missedRareGems.length})
+											</div>
+											<div className="rc-missed-gems__list">
+												{missedRareGems.map((gem) => {
+													const href = gem.hasWikiPage
+														? getEntryWikiHref(gem)
+														: getContributeHref(
+																gem.title,
+																gem.category,
+																selectedArchiveOutcome.promptId
+														  );
+													return (
+														<a
+															key={gem.slug}
+															href={href}
+															target="_blank"
+															rel="noopener noreferrer"
+															className="rc-missed-gem-card"
+														>
+															<PixelBean tier={gem.roast_tier} size={24} animate={false} />
+															<div className="rc-missed-gem-card__body">
+																<strong>{gem.title}</strong>
+																<span>
+																	{gem.roast_tier} (+{gem.roast_points}) ·{' '}
+																	{gem.hasWikiPage ? 'Read Deep-Cited Entry →' : 'Help build page →'}
+																</span>
+															</div>
+														</a>
+													);
+												})}
+											</div>
+										</div>
+									)}
 
 									<div className="rc-archive-grid">
 										{selectedArchiveAnswers.map((ans) => {
 											const isPicked = selectedArchiveOutcome.entry?.slug === ans.slug;
 											const isMissedGem = !isPicked && ans.roast_tier === 'Ultralight';
+											const href = ans.hasWikiPage
+												? getEntryWikiHref(ans)
+												: getContributeHref(ans.title, ans.category, selectedArchiveOutcome.promptId);
 											return (
 												<a
 													key={ans.slug}
-													href={withBase(ans.url)}
+													href={href}
 													target="_blank"
 													rel="noopener noreferrer"
 													className={`rc-archive-row ${
@@ -1169,17 +1507,22 @@ export function CremalionGame({
 															: ''
 													}`}
 												>
-													<div>
-														<div style={{ fontWeight: 700, fontSize: '0.85rem' }}>{ans.title} ↗</div>
-														<div
-															style={{
-																fontFamily: 'var(--cr-font-mono)',
-																fontSize: '0.68rem',
-																color: 'var(--cr-ink-muted)',
-															}}
-														>
-															{ans.roast_tier}
-															{isMissedGem ? ' · ULTRALIGHT GEM' : ''}
+													<div className="rc-archive-row__left">
+														<PixelBean tier={ans.roast_tier} size={20} animate={false} />
+														<div>
+															<div style={{ fontWeight: 700, fontSize: '0.84rem' }}>
+																{ans.title} {ans.hasWikiPage ? '↗' : '+'}
+															</div>
+															<div
+																style={{
+																	fontFamily: 'var(--cr-font-mono)',
+																	fontSize: '0.66rem',
+																	color: 'var(--cr-ink-muted)',
+																}}
+															>
+																{ans.roast_tier}
+																{ans.hasWikiPage ? ' · Wiki' : ' · Build'}
+															</div>
 														</div>
 													</div>
 													<span

@@ -3,6 +3,8 @@ import type { RoastPoints, RoastTier, WikiCategory } from './coffeeMeta';
 export interface PoolEntry {
 	slug: string;
 	url: string;
+	wikiUrl?: string;
+	hasWikiPage?: boolean;
 	title: string;
 	category: WikiCategory;
 	aliases: string[];
@@ -17,6 +19,7 @@ export interface PoolEntry {
 
 export interface PromptDef {
 	id: string;
+	difficulty?: 'easy' | 'medium' | 'hard';
 	question: string;
 	hint: string;
 }
@@ -104,15 +107,32 @@ function findExactOrAliasMatch(
 	const compactQuery = compactTerm(normQuery);
 	const compactStripped = compactTerm(strippedQuery);
 
+	// Pass 1: exact normalized title matches take strict priority over umbrella aliases
 	for (const entry of candidates) {
 		for (const cand of getCandidateTerms(entry)) {
+			if (!cand.isTitle) continue;
 			if (
 				cand.norm === normQuery ||
 				cand.norm === strippedQuery ||
 				compactTerm(cand.norm) === compactQuery ||
 				(compactStripped.length >= 3 && compactTerm(cand.norm) === compactStripped)
 			) {
-				return { entry, matchType: cand.isTitle ? 'exact' : 'alias' };
+				return { entry, matchType: 'exact' };
+			}
+		}
+	}
+
+	// Pass 2: alias and slug matches
+	for (const entry of candidates) {
+		for (const cand of getCandidateTerms(entry)) {
+			if (cand.isTitle) continue;
+			if (
+				cand.norm === normQuery ||
+				cand.norm === strippedQuery ||
+				compactTerm(cand.norm) === compactQuery ||
+				(compactStripped.length >= 3 && compactTerm(cand.norm) === compactStripped)
+			) {
+				return { entry, matchType: 'alias' };
 			}
 		}
 	}

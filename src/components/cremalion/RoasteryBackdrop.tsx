@@ -56,6 +56,25 @@ export function getRoasteryZone(score: number): RoasteryZoneInfo {
 	return ROASTERY_ZONES[0];
 }
 
+export interface MilestoneWhisper {
+	threshold: number;
+	text: string;
+}
+
+export const ROASTERY_MILESTONES: MilestoneWhisper[] = [
+	{ threshold: 425, text: '425 pts · 2,200 MASL, floral clarity' },
+	{ threshold: 350, text: '350 pts · Water chemistry matters now' },
+	{ threshold: 225, text: '225 pts · Extraction dialed' },
+	{ threshold: 100, text: '100 pts · First crack audible' },
+];
+
+export function getMilestoneWhisper(score: number): MilestoneWhisper | null {
+	for (const m of ROASTERY_MILESTONES) {
+		if (score >= m.threshold) return m;
+	}
+	return null;
+}
+
 const STEAM_WISPS = [
 	{ left: '18%', bottom: '22%', delay: '0s', dur: '5.5s', size: 6 },
 	{ left: '31%', bottom: '28%', delay: '1.6s', dur: '6.2s', size: 5 },
@@ -85,14 +104,15 @@ export interface ZoneImageAsset {
 
 interface Props {
 	score: number;
+	whisper?: string | null;
 	zoneImages?: Partial<Record<1 | 2 | 3 | 4, ZoneImageAsset>>;
 }
 
 /**
  * Full-bleed pixel-art roastery stage with 0.8s zone crossfades, 14s subtle drift,
- * edge vignetting, and lightweight ambient pixel particles (zero opaque sidebars).
+ * edge vignetting, lightweight ambient pixel particles, and milestone whispers.
  */
-export function RoasteryBackdrop({ score, zoneImages }: Props) {
+export function RoasteryBackdrop({ score, whisper, zoneImages }: Props) {
 	const activeZone = getRoasteryZone(score);
 	const showDustMotes = activeZone.floor >= 3;
 	const showEmberGlow = activeZone.floor <= 2;
@@ -167,6 +187,12 @@ export function RoasteryBackdrop({ score, zoneImages }: Props) {
 							}}
 						/>
 					))}
+
+				{whisper && (
+					<div key={whisper} className="roastery-whisper" data-testid="roastery-whisper">
+						{whisper}
+					</div>
+				)}
 			</div>
 		</div>
 	);

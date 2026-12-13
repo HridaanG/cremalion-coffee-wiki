@@ -9,9 +9,10 @@ interface Props {
 }
 
 const MASCOT_TIER_COLORS: Record<RoastTier, { body: string; hi: string; sh: string; aura: string }> = {
+	'Green Bean': { body: '#99ae7e', hi: '#c7d6b1', sh: '#687d52', aura: '#c7d6b1' },
 	Coal: { body: '#2a211d', hi: '#4a3d37', sh: '#17110e', aura: '#7d736d' },
-	'French / Vienna': { body: '#63301c', hi: '#fff3e0', sh: '#3d1b0d', aura: '#d96b27' },
-	'Full City': { body: '#8f4b20', hi: '#e6985e', sh: '#5c2c0e', aura: '#d96b27' },
+	French: { body: '#63301c', hi: '#fff3e0', sh: '#3d1b0d', aura: '#d96b27' },
+	'Medium-Dark': { body: '#8f4b20', hi: '#e6985e', sh: '#5c2c0e', aura: '#d96b27' },
 	City: { body: '#bd752c', hi: '#f7c177', sh: '#854c16', aura: '#e6a82e' },
 	Nordic: { body: '#cfa15e', hi: '#f7e5bc', sh: '#996f33', aura: '#2a9d8f' },
 	Ultralight: { body: '#e8bc74', hi: '#fff7de', sh: '#bd8539', aura: '#ffd166' },
@@ -21,8 +22,8 @@ const MASCOT_TIER_COLORS: Record<RoastTier, { body: string; hi: string; sh: stri
  * Expressive transparent pixel-art Cremalion Mascot (espresso-bean / crema spirit)
  * rendered directly inside the roastery scene with reactive states.
  */
-export function CremalionMascot({ mood, tier = 'Full City', size = 112 }: Props) {
-	const pal = MASCOT_TIER_COLORS[tier] || MASCOT_TIER_COLORS['Full City'];
+export function CremalionMascot({ mood, tier = 'Medium-Dark', size = 112 }: Props) {
+	const pal = MASCOT_TIER_COLORS[tier] || MASCOT_TIER_COLORS['Medium-Dark'];
 
 	return (
 		<div

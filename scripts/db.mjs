@@ -9,9 +9,10 @@ import {
 import { generateWikiArtifacts } from '../src/lib/wikiGenerator.mjs';
 
 const ROAST_TIER_ORDER = [
+	'Green Bean',
 	'Coal',
-	'French / Vienna',
-	'Full City',
+	'French',
+	'Medium-Dark',
 	'City',
 	'Nordic',
 	'Ultralight',

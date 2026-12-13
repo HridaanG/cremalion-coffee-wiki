@@ -1,0 +1,2642 @@
+{
+  "version": 1,
+  "description": "Curated specialty coffee reference answer pool strictly for /play/ Cremalion gameplay. Never inserted as unverified wiki pages.",
+  "entries": [
+    {
+      "slug": "origins/brazil",
+      "title": "Brazil",
+      "category": "origins",
+      "aliases": ["Brasil", "Federative Republic of Brazil"],
+      "roast_tier": "Coal",
+      "roast_points": 10,
+      "prompts": ["easy-country"],
+      "summary": "World's largest Arabica and Robusta producer, led by Minas Gerais, Espirito Santo, and Sao Paulo."
+    },
+    {
+      "slug": "origins/colombia",
+      "title": "Colombia",
+      "category": "origins",
+      "aliases": ["Republic of Colombia"],
+      "roast_tier": "Coal",
+      "roast_points": 10,
+      "prompts": ["easy-country"],
+      "summary": "High-altitude Andean washed Arabica producer spanning Huila, Cauca, Tolima, Narino, and Antioquia."
+    },
+    {
+      "slug": "origins/mexico",
+      "title": "Mexico",
+      "category": "origins",
+      "aliases": ["United Mexican States"],
+      "roast_tier": "Coal",
+      "roast_points": 10,
+      "prompts": ["easy-country"],
+      "summary": "Major washed Arabica and organic coffee producer centered in Chiapas, Veracruz, and Oaxaca."
+    },
+    {
+      "slug": "origins/ethiopia",
+      "title": "Ethiopia",
+      "category": "origins",
+      "aliases": ["Federal Democratic Republic of Ethiopia"],
+      "roast_tier": "French",
+      "roast_points": 15,
+      "prompts": ["easy-country"],
+      "summary": "Botanical center of origin for Coffea arabica with diverse regional landraces across Yirgacheffe, Sidama, and Guji."
+    },
+    {
+      "slug": "origins/jamaica",
+      "title": "Jamaica",
+      "category": "origins",
+      "aliases": ["Jamaican"],
+      "roast_tier": "French",
+      "roast_points": 15,
+      "prompts": ["easy-country"],
+      "summary": "Caribbean island origin celebrated for high-elevation Blue Mountain Typica lots."
+    },
+    {
+      "slug": "origins/costa-rica",
+      "title": "Costa Rica",
+      "category": "origins",
+      "aliases": ["Costa Rican"],
+      "roast_tier": "French",
+      "roast_points": 15,
+      "prompts": ["easy-country"],
+      "summary": "Central American origin known for honey-processed micro-mills in Tarrazu, West Valley, and Central Valley."
+    },
+    {
+      "slug": "origins/el-salvador",
+      "title": "El Salvador",
+      "category": "origins",
+      "aliases": ["Salvadoran"],
+      "roast_tier": "French",
+      "roast_points": 15,
+      "prompts": ["easy-country"],
+      "summary": "Volcanic Central American origin famed for Bourbon, Pacas, and Pacamara selections."
+    },
+    {
+      "slug": "origins/nicaragua",
+      "title": "Nicaragua",
+      "category": "origins",
+      "aliases": ["Nicaraguan"],
+      "roast_tier": "French",
+      "roast_points": 15,
+      "prompts": ["easy-country"],
+      "summary": "Central American producer centered in Jinotega, Nueva Segovia, and Matagalpa."
+    },
+    {
+      "slug": "origins/guatemala",
+      "title": "Guatemala",
+      "category": "origins",
+      "aliases": ["Guatemalan"],
+      "roast_tier": "Medium-Dark",
+      "roast_points": 30,
+      "prompts": ["easy-country"],
+      "summary": "Volcanic highland origin spanning Antigua, Huehuetenango, Acatenango, and Coban."
+    },
+    {
+      "slug": "origins/kenya",
+      "title": "Kenya",
+      "category": "origins",
+      "aliases": ["Republic of Kenya"],
+      "roast_tier": "Medium-Dark",
+      "roast_points": 30,
+      "prompts": ["easy-country"],
+      "summary": "East African washed Arabica origin anchored by SL28 and SL34 around Mount Kenya."
+    },
+    {
+      "slug": "origins/vietnam",
+      "title": "Vietnam",
+      "category": "origins",
+      "aliases": ["Viet Nam"],
+      "roast_tier": "Medium-Dark",
+      "roast_points": 30,
+      "prompts": ["easy-country"],
+      "summary": "World's largest Coffea canephora producer with growing specialty Arabica farms in Lam Dong."
+    },
+    {
+      "slug": "origins/indonesia",
+      "title": "Indonesia",
+      "category": "origins",
+      "aliases": ["Indonesian"],
+      "roast_tier": "Medium-Dark",
+      "roast_points": 30,
+      "prompts": ["easy-country"],
+      "summary": "Archipelagic producer encompassing Sumatra, Java, Sulawesi, Bali, and Flores."
+    },
+    {
+      "slug": "origins/tanzania",
+      "title": "Tanzania",
+      "category": "origins",
+      "aliases": ["United Republic of Tanzania"],
+      "roast_tier": "Medium-Dark",
+      "roast_points": 30,
+      "prompts": ["easy-country"],
+      "summary": "East African producer growing Kent and Bourbon selections on Kilimanjaro and Mbeya slopes."
+    },
+    {
+      "slug": "origins/uganda",
+      "title": "Uganda",
+      "category": "origins",
+      "aliases": ["Republic of Uganda"],
+      "roast_tier": "Medium-Dark",
+      "roast_points": 30,
+      "prompts": ["easy-country"],
+      "summary": "Major African Robusta producer also cultivating washed Arabica on Mount Elgon and the Rwenzori range."
+    },
+    {
+      "slug": "origins/ivory-coast",
+      "title": "Ivory Coast",
+      "category": "origins",
+      "aliases": ["Cote d'Ivoire", "Cote dIvoire"],
+      "roast_tier": "Medium-Dark",
+      "roast_points": 30,
+      "prompts": ["easy-country"],
+      "summary": "West African Coffea canephora producing nation."
+    },
+    {
+      "slug": "origins/cameroon",
+      "title": "Cameroon",
+      "category": "origins",
+      "aliases": ["Republic of Cameroon"],
+      "roast_tier": "Medium-Dark",
+      "roast_points": 30,
+      "prompts": ["easy-country"],
+      "summary": "Central-West African origin growing highland Arabica in the Bamileke region and lowland Robusta."
+    },
+    {
+      "slug": "origins/madagascar",
+      "title": "Madagascar",
+      "category": "origins",
+      "aliases": ["Republic of Madagascar"],
+      "roast_tier": "Medium-Dark",
+      "roast_points": 30,
+      "prompts": ["easy-country"],
+      "summary": "Indian Ocean island producing Robusta, Arabica, and endemic wild Mascarocoffea species."
+    },
+    {
+      "slug": "origins/india",
+      "title": "India",
+      "category": "origins",
+      "aliases": ["Republic of India"],
+      "roast_tier": "City",
+      "roast_points": 60,
+      "prompts": ["easy-country"],
+      "summary": "Shade-grown South Asian origin centered in Karnataka, Kerala, and Tamil Nadu."
+    },
+    {
+      "slug": "origins/rwanda",
+      "title": "Rwanda",
+      "category": "origins",
+      "aliases": ["Republic of Rwanda"],
+      "roast_tier": "City",
+      "roast_points": 60,
+      "prompts": ["easy-country"],
+      "summary": "High-elevation East African origin known for washed Red Bourbon lots from Lake Kivu."
+    },
+    {
+      "slug": "origins/honduras",
+      "title": "Honduras",
+      "category": "origins",
+      "aliases": ["Republic of Honduras"],
+      "roast_tier": "City",
+      "roast_points": 60,
+      "prompts": ["easy-country"],
+      "summary": "Central America's largest coffee producer by volume, led by Copan, Marcala, and Santa Barbara."
+    },
+    {
+      "slug": "origins/peru",
+      "title": "Peru",
+      "category": "origins",
+      "aliases": ["Republic of Peru"],
+      "roast_tier": "City",
+      "roast_points": 60,
+      "prompts": ["easy-country"],
+      "summary": "Andean organic and washed Arabica producer across Cajamarca, Amazonas, and Cusco."
+    },
+    {
+      "slug": "origins/panama",
+      "title": "Panama",
+      "category": "origins",
+      "aliases": ["Republic of Panama"],
+      "roast_tier": "City",
+      "roast_points": 60,
+      "prompts": ["easy-country"],
+      "summary": "Highland Chiriqui origin anchored by Boquete and Volcan coffee estates."
+    },
+    {
+      "slug": "origins/dominican-republic",
+      "title": "Dominican Republic",
+      "category": "origins",
+      "aliases": ["DR"],
+      "roast_tier": "City",
+      "roast_points": 60,
+      "prompts": ["easy-country"],
+      "summary": "Caribbean producer cultivating Typica and Caturra across Barahona, Cibao, and Jarabacoa."
+    },
+    {
+      "slug": "origins/cuba",
+      "title": "Cuba",
+      "category": "origins",
+      "aliases": ["Republic of Cuba"],
+      "roast_tier": "City",
+      "roast_points": 60,
+      "prompts": ["easy-country"],
+      "summary": "Caribbean producer cultivating coffee in the Sierra Maestra and Escambray mountains."
+    },
+    {
+      "slug": "origins/venezuela",
+      "title": "Venezuela",
+      "category": "origins",
+      "aliases": ["Bolivarian Republic of Venezuela"],
+      "roast_tier": "City",
+      "roast_points": 60,
+      "prompts": ["easy-country"],
+      "summary": "South American Andean producer with heritage Typica and Bourbon zones in Merida and Tachira."
+    },
+    {
+      "slug": "origins/thailand",
+      "title": "Thailand",
+      "category": "origins",
+      "aliases": ["Kingdom of Thailand"],
+      "roast_tier": "City",
+      "roast_points": 60,
+      "prompts": ["easy-country"],
+      "summary": "Southeast Asian producer growing washed and experimental Arabica in Chiang Mai and Chiang Rai."
+    },
+    {
+      "slug": "origins/china",
+      "title": "China",
+      "category": "origins",
+      "aliases": ["People's Republic of China", "PRC"],
+      "roast_tier": "City",
+      "roast_points": 60,
+      "prompts": ["easy-country"],
+      "summary": "Asian producer anchored by Yunnan province's Pu'er, Baoshan, and Menglian highlands."
+    },
+    {
+      "slug": "origins/philippines",
+      "title": "Philippines",
+      "category": "origins",
+      "aliases": ["Republic of the Philippines"],
+      "roast_tier": "City",
+      "roast_points": 60,
+      "prompts": ["easy-country"],
+      "summary": "Southeast Asian archipelago cultivating Arabica, Robusta, Excelsa, and Liberica (Kapeng Barako)."
+    },
+    {
+      "slug": "origins/dr-congo",
+      "title": "Democratic Republic of the Congo",
+      "category": "origins",
+      "aliases": ["DR Congo", "DRC", "Congo-Kinshasa"],
+      "roast_tier": "City",
+      "roast_points": 60,
+      "prompts": ["easy-country"],
+      "summary": "Central African producer cultivating washed Bourbon along Lake Kivu and Ituri."
+    },
+    {
+      "slug": "origins/angola",
+      "title": "Angola",
+      "category": "origins",
+      "aliases": ["Republic of Angola"],
+      "roast_tier": "City",
+      "roast_points": 60,
+      "prompts": ["easy-country"],
+      "summary": "Southern African producer with historical Coffea canephora and highland Arabica estates."
+    },
+    {
+      "slug": "origins/togo",
+      "title": "Togo",
+      "category": "origins",
+      "aliases": ["Togolese Republic"],
+      "roast_tier": "City",
+      "roast_points": 60,
+      "prompts": ["easy-country"],
+      "summary": "West African producer exporting Robusta from the Plateaux region."
+    },
+    {
+      "slug": "origins/guinea",
+      "title": "Guinea",
+      "category": "origins",
+      "aliases": ["Republic of Guinea"],
+      "roast_tier": "City",
+      "roast_points": 60,
+      "prompts": ["easy-country"],
+      "summary": "West African nation producing Robusta across the Forest Region."
+    },
+    {
+      "slug": "origins/burundi",
+      "title": "Burundi",
+      "category": "origins",
+      "aliases": ["Republic of Burundi"],
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "prompts": ["easy-country"],
+      "summary": "High-altitude East African origin famed for washed Red Bourbon from Kayanza and Ngozi."
+    },
+    {
+      "slug": "origins/papua-new-guinea",
+      "title": "Papua New Guinea",
+      "category": "origins",
+      "aliases": ["PNG"],
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "prompts": ["easy-country"],
+      "summary": "Oceania highland origin cultivating Typica, Arusha, and Bourbon across Wahgi Valley and Goroka."
+    },
+    {
+      "slug": "origins/ecuador",
+      "title": "Ecuador",
+      "category": "origins",
+      "aliases": ["Republic of Ecuador"],
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "prompts": ["easy-country"],
+      "summary": "Equatorial Andean origin producing Sidra, Typica Mejorado, and Geisha in Pichincha and Loja."
+    },
+    {
+      "slug": "origins/malawi",
+      "title": "Malawi",
+      "category": "origins",
+      "aliases": ["Republic of Malawi"],
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "prompts": ["easy-country"],
+      "summary": "Southeastern African origin cultivating washed Arabica in the Misuku Hills and Nyika Plateau."
+    },
+    {
+      "slug": "origins/myanmar",
+      "title": "Myanmar",
+      "category": "origins",
+      "aliases": ["Burma"],
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "prompts": ["easy-country"],
+      "summary": "Southeast Asian highland origin producing specialty natural and washed lots in Shan State."
+    },
+    {
+      "slug": "origins/zimbabwe",
+      "title": "Zimbabwe",
+      "category": "origins",
+      "aliases": ["Republic of Zimbabwe"],
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "prompts": ["easy-country"],
+      "summary": "Southern African producer growing washed Arabica in the Eastern Highlands around Chipinge."
+    },
+    {
+      "slug": "origins/zambia",
+      "title": "Zambia",
+      "category": "origins",
+      "aliases": ["Republic of Zambia"],
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "prompts": ["easy-country"],
+      "summary": "Southern African producer growing Catimor and SL28 in Northern Province."
+    },
+    {
+      "slug": "origins/haiti",
+      "title": "Haiti",
+      "category": "origins",
+      "aliases": ["Republic of Haiti"],
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "prompts": ["easy-country"],
+      "summary": "Caribbean producer growing shade-grown Typica across Baptiste and Thiotte."
+    },
+    {
+      "slug": "origins/puerto-rico",
+      "title": "Puerto Rico",
+      "category": "origins",
+      "aliases": ["Puerto Rican"],
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "prompts": ["easy-country"],
+      "summary": "Caribbean coffee origin centered in the central cordillera around Yauco and Adjuntas."
+    },
+    {
+      "slug": "origins/nepal",
+      "title": "Nepal",
+      "category": "origins",
+      "aliases": ["Federal Democratic Republic of Nepal"],
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "prompts": ["easy-country"],
+      "summary": "Himalayan foothill origin cultivating small-holder washed Arabica in Gulmi, Palpa, and Nuwakot."
+    },
+    {
+      "slug": "origins/taiwan",
+      "title": "Taiwan",
+      "category": "origins",
+      "aliases": ["Chinese Taipei"],
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "prompts": ["easy-country"],
+      "summary": "High-mountain East Asian origin producing specialty Geisha and SL34 in Alishan and Yunlin."
+    },
+    {
+      "slug": "origins/nigeria",
+      "title": "Nigeria",
+      "category": "origins",
+      "aliases": ["Federal Republic of Nigeria"],
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "prompts": ["easy-country"],
+      "summary": "West African producer cultivating lowland Robusta and highland Arabica on the Mambilla Plateau."
+    },
+    {
+      "slug": "origins/ghana",
+      "title": "Ghana",
+      "category": "origins",
+      "aliases": ["Republic of Ghana"],
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "prompts": ["easy-country"],
+      "summary": "West African ICO producing member cultivating Coffea canephora."
+    },
+    {
+      "slug": "origins/sierra-leone",
+      "title": "Sierra Leone",
+      "category": "origins",
+      "aliases": ["Republic of Sierra Leone"],
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "prompts": ["easy-country"],
+      "summary": "West African nation producing Robusta and native Coffea stenophylla."
+    },
+    {
+      "slug": "origins/liberia",
+      "title": "Liberia",
+      "category": "origins",
+      "aliases": ["Republic of Liberia"],
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "prompts": ["easy-country"],
+      "summary": "West African namesake origin of Coffea liberica and Robusta cultivation."
+    },
+    {
+      "slug": "origins/central-african-republic",
+      "title": "Central African Republic",
+      "category": "origins",
+      "aliases": ["CAR"],
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "prompts": ["easy-country"],
+      "summary": "Central African ICO producing member growing Robusta and Nana strains."
+    },
+    {
+      "slug": "origins/gabon",
+      "title": "Gabon",
+      "category": "origins",
+      "aliases": ["Gabonese Republic"],
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "prompts": ["easy-country"],
+      "summary": "Central African ICO member with coastal and interior Robusta production."
+    },
+    {
+      "slug": "origins/republic-of-the-congo",
+      "title": "Republic of the Congo",
+      "category": "origins",
+      "aliases": ["Congo-Brazzaville"],
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "prompts": ["easy-country"],
+      "summary": "Central African coffee-producing nation along the Congo River basin."
+    },
+    {
+      "slug": "origins/yemen",
+      "title": "Yemen",
+      "category": "origins",
+      "aliases": ["Republic of Yemen", "Mocha Yemen"],
+      "roast_tier": "Ultralight",
+      "roast_points": 100,
+      "prompts": ["easy-country"],
+      "summary": "Historic Arabian Peninsula terraced dry-process origin spanning Haraz, Bani Matar, and Hayma."
+    },
+    {
+      "slug": "origins/timor-leste",
+      "title": "Timor-Leste",
+      "category": "origins",
+      "aliases": ["East Timor"],
+      "roast_tier": "Ultralight",
+      "roast_points": 100,
+      "prompts": ["easy-country"],
+      "summary": "Maritime Southeast Asian origin where the natural Timor Hybrid (Hibrido de Timor) arose."
+    },
+    {
+      "slug": "origins/saint-helena",
+      "title": "Saint Helena",
+      "category": "origins",
+      "aliases": ["St. Helena", "St Helena"],
+      "roast_tier": "Ultralight",
+      "roast_points": 100,
+      "prompts": ["easy-country"],
+      "summary": "Remote South Atlantic island cultivating isolated Green-Tipped Bourbon introduced in 1733."
+    },
+    {
+      "slug": "origins/bolivia",
+      "title": "Bolivia",
+      "category": "origins",
+      "aliases": ["Plurinational State of Bolivia"],
+      "roast_tier": "Ultralight",
+      "roast_points": 100,
+      "prompts": ["easy-country"],
+      "summary": "High-Andean Yungas and Caranavi origin producing small-lot washed Java, Caturra, and Geisha."
+    },
+    {
+      "slug": "origins/laos",
+      "title": "Laos",
+      "category": "origins",
+      "aliases": ["Lao PDR"],
+      "roast_tier": "Ultralight",
+      "roast_points": 100,
+      "prompts": ["easy-country"],
+      "summary": "Southeast Asian volcanic Bolaven Plateau origin cultivating Typica, Catimor, and Robusta."
+    },
+    {
+      "slug": "origins/cape-verde",
+      "title": "Cape Verde",
+      "category": "origins",
+      "aliases": ["Cabo Verde"],
+      "roast_tier": "Ultralight",
+      "roast_points": 100,
+      "prompts": ["easy-country"],
+      "summary": "Atlantic volcanic island origin producing small-lot Arabica on Fogo Island."
+    },
+    {
+      "slug": "origins/equatorial-guinea",
+      "title": "Equatorial Guinea",
+      "category": "origins",
+      "aliases": ["Bioko"],
+      "roast_tier": "Ultralight",
+      "roast_points": 100,
+      "prompts": ["easy-country"],
+      "summary": "Central African island and mainland producer with historic Bioko coffee cultivation."
+    },
+    {
+      "slug": "origins/sao-tome-and-principe",
+      "title": "Sao Tome and Principe",
+      "category": "origins",
+      "aliases": ["Sao Tome"],
+      "roast_tier": "Ultralight",
+      "roast_points": 100,
+      "prompts": ["easy-country"],
+      "summary": "Gulf of Guinea volcanic archipelago producing small-scale shade-grown Arabica and Robusta."
+    },
+    {
+      "slug": "origins/suriname",
+      "title": "Suriname",
+      "category": "origins",
+      "aliases": ["Dutch Guiana"],
+      "roast_tier": "Ultralight",
+      "roast_points": 100,
+      "prompts": ["easy-country"],
+      "summary": "Northern South American origin historically central to early Coffea arabica propagation."
+    },
+    {
+      "slug": "origins/belize",
+      "title": "Belize",
+      "category": "origins",
+      "aliases": ["Belizean"],
+      "roast_tier": "Ultralight",
+      "roast_points": 100,
+      "prompts": ["easy-country"],
+      "summary": "Central American producer cultivating small-volume Arabica in the Cayo district."
+    },
+    {
+      "slug": "origins/paraguay",
+      "title": "Paraguay",
+      "category": "origins",
+      "aliases": ["Paraguayan"],
+      "roast_tier": "Ultralight",
+      "roast_points": 100,
+      "prompts": ["easy-country"],
+      "summary": "South American producer with limited Arabica cultivation in Amambay and Canindeyu."
+    },
+    {
+      "slug": "origins/trinidad-and-tobago",
+      "title": "Trinidad and Tobago",
+      "category": "origins",
+      "aliases": ["Trinidad"],
+      "roast_tier": "Ultralight",
+      "roast_points": 100,
+      "prompts": ["easy-country"],
+      "summary": "Southern Caribbean island producer growing lowland Robusta and heritage Arabica."
+    },
+    {
+      "slug": "origins/sri-lanka",
+      "title": "Sri Lanka",
+      "category": "origins",
+      "aliases": ["Ceylon"],
+      "roast_tier": "Ultralight",
+      "roast_points": 100,
+      "prompts": ["easy-country"],
+      "summary": "Indian Ocean island origin with revived highland Arabica micro-lots in Kandy and Nuwara Eliya."
+    },
+
+    {
+      "slug": "brewing/drip-coffee",
+      "title": "Drip Coffee",
+      "category": "brewing",
+      "aliases": ["Drip", "Auto Drip", "Filter Coffee", "Batch Brew", "Mr Coffee"],
+      "roast_tier": "Coal",
+      "roast_points": 10,
+      "prompts": ["easy-brewing", "easy-cafe-drink"],
+      "summary": "Automated gravity percolation brewer passing heated water through a paper or mesh filter basket."
+    },
+    {
+      "slug": "brewing/latte",
+      "title": "Latte",
+      "category": "brewing",
+      "aliases": ["Caffe Latte", "Cafe Latte", "Iced Latte"],
+      "roast_tier": "Coal",
+      "roast_points": 10,
+      "prompts": ["easy-brewing", "easy-cafe-drink"],
+      "summary": "Espresso beverage built with steamed milk and a thin microfoam cap."
+    },
+    {
+      "slug": "brewing/cappuccino",
+      "title": "Cappuccino",
+      "category": "brewing",
+      "aliases": ["Capp", "Cap"],
+      "roast_tier": "Coal",
+      "roast_points": 10,
+      "prompts": ["easy-brewing", "easy-cafe-drink"],
+      "summary": "Traditional Italian espresso drink balancing equal parts espresso, steamed milk, and thick foam."
+    },
+    {
+      "slug": "brewing/americano",
+      "title": "Americano",
+      "category": "brewing",
+      "aliases": ["Caffe Americano", "Long Black"],
+      "roast_tier": "Coal",
+      "roast_points": 10,
+      "prompts": ["easy-brewing", "easy-cafe-drink"],
+      "summary": "Espresso diluted with hot water to approximate filter coffee strength."
+    },
+    {
+      "slug": "brewing/iced-coffee",
+      "title": "Iced Coffee",
+      "category": "brewing",
+      "aliases": ["Japanese Iced Coffee", "Flash Brew"],
+      "roast_tier": "Coal",
+      "roast_points": 10,
+      "prompts": ["easy-brewing", "easy-cafe-drink"],
+      "summary": "Chilled brewed coffee served over ice, either cooled after brewing or flash-brewed directly onto ice."
+    },
+    {
+      "slug": "brewing/chemex",
+      "title": "Chemex",
+      "category": "brewing",
+      "aliases": ["Chemex Carafe", "Bonded Paper Pour-Over"],
+      "roast_tier": "French",
+      "roast_points": 15,
+      "prompts": ["easy-brewing", "medium-manual-brewer"],
+      "summary": "Hourglass borosilicate carafe using thick bonded paper filters that remove most oils and cafestol."
+    },
+    {
+      "slug": "brewing/cold-brew",
+      "title": "Cold Brew",
+      "category": "brewing",
+      "aliases": ["Cold Steep", "Toddy", "Nitro Cold Brew"],
+      "roast_tier": "French",
+      "roast_points": 15,
+      "prompts": ["easy-brewing", "easy-cafe-drink"],
+      "summary": "Long ambient or refrigerated full immersion extraction lasting 12 to 24 hours."
+    },
+    {
+      "slug": "brewing/pour-over",
+      "title": "Pour Over",
+      "category": "brewing",
+      "aliases": ["Pour-Over", "Pourover", "Hand Pour"],
+      "roast_tier": "French",
+      "roast_points": 15,
+      "prompts": ["easy-brewing", "medium-manual-brewer"],
+      "summary": "Manual gravity percolation where hot water is poured in pulses over a coffee bed."
+    },
+    {
+      "slug": "brewing/mocha",
+      "title": "Mocha",
+      "category": "brewing",
+      "aliases": ["Caffe Mocha", "Mochaccino"],
+      "roast_tier": "French",
+      "roast_points": 15,
+      "prompts": ["easy-cafe-drink"],
+      "summary": "Espresso combined with chocolate syrup or cocoa and steamed milk."
+    },
+    {
+      "slug": "brewing/macchiato",
+      "title": "Macchiato",
+      "category": "brewing",
+      "aliases": ["Espresso Macchiato", "Caramel Macchiato"],
+      "roast_tier": "French",
+      "roast_points": 15,
+      "prompts": ["easy-cafe-drink"],
+      "summary": "Espresso shot marked with a small spoonful of steamed milk foam."
+    },
+    {
+      "slug": "brewing/aeropress",
+      "title": "AeroPress",
+      "category": "brewing",
+      "aliases": ["Aeropress", "Aero Press", "Inverted AeroPress"],
+      "roast_tier": "Medium-Dark",
+      "roast_points": 30,
+      "prompts": ["easy-brewing", "medium-manual-brewer"],
+      "summary": "Cylindrical immersion-and-pneumatic-plunge brewer invented by Alan Adler in 2005."
+    },
+    {
+      "slug": "brewing/moka-pot",
+      "title": "Moka Pot",
+      "category": "brewing",
+      "aliases": ["Bialetti", "Stovetop Espresso", "Macchinetta"],
+      "roast_tier": "Medium-Dark",
+      "roast_points": 30,
+      "prompts": ["easy-brewing", "medium-manual-brewer"],
+      "summary": "Three-chamber Italian stovetop brewer driving boiling water upward via steam pressure (~1.5 bar)."
+    },
+    {
+      "slug": "brewing/cortado",
+      "title": "Cortado",
+      "category": "brewing",
+      "aliases": ["Gibraltar"],
+      "roast_tier": "Medium-Dark",
+      "roast_points": 30,
+      "prompts": ["easy-cafe-drink"],
+      "summary": "Spanish espresso drink cut with an equal volume of warm, lightly textured milk."
+    },
+    {
+      "slug": "brewing/flat-white",
+      "title": "Flat White",
+      "category": "brewing",
+      "aliases": ["Flatwhite"],
+      "roast_tier": "Medium-Dark",
+      "roast_points": 30,
+      "prompts": ["easy-cafe-drink"],
+      "summary": "Double espresso topped with thin, velvety microfoam poured to integrate evenly."
+    },
+    {
+      "slug": "brewing/ristretto",
+      "title": "Ristretto",
+      "category": "brewing",
+      "aliases": ["Restricted Shot"],
+      "roast_tier": "Medium-Dark",
+      "roast_points": 30,
+      "prompts": ["easy-brewing", "easy-cafe-drink"],
+      "summary": "Short-ratio espresso extraction (typically 1:1 to 1:1.5) concentrating early soluble fractions."
+    },
+    {
+      "slug": "brewing/lungo",
+      "title": "Lungo",
+      "category": "brewing",
+      "aliases": ["Caffe Lungo"],
+      "roast_tier": "Medium-Dark",
+      "roast_points": 30,
+      "prompts": ["easy-brewing", "easy-cafe-drink"],
+      "summary": "Extended-ratio espresso extraction (typically 1:3 to 1:4) yielding a larger, lighter-bodied shot."
+    },
+    {
+      "slug": "brewing/affogato",
+      "title": "Affogato",
+      "category": "brewing",
+      "aliases": ["Affogato al Caffe"],
+      "roast_tier": "Medium-Dark",
+      "roast_points": 30,
+      "prompts": ["easy-cafe-drink"],
+      "summary": "Hot espresso poured directly over cold vanilla gelato or ice cream."
+    },
+    {
+      "slug": "brewing/cafe-au-lait",
+      "title": "Cafe au Lait",
+      "category": "brewing",
+      "aliases": ["Coffee with Milk"],
+      "roast_tier": "Medium-Dark",
+      "roast_points": 30,
+      "prompts": ["easy-cafe-drink"],
+      "summary": "French breakfast drink combining brewed filter coffee and scalded milk in equal parts."
+    },
+    {
+      "slug": "brewing/kalita-wave",
+      "title": "Kalita Wave",
+      "category": "brewing",
+      "aliases": ["Kalita", "Wave 185", "Wave 155"],
+      "roast_tier": "City",
+      "roast_points": 60,
+      "prompts": ["easy-brewing", "medium-manual-brewer"],
+      "summary": "Flat-bottom Japanese pour-over dripper with three drainage holes and fluted paper wave filters."
+    },
+    {
+      "slug": "brewing/siphon",
+      "title": "Siphon",
+      "category": "brewing",
+      "aliases": ["Syphon", "Siphon Brewer", "Hario Technica"],
+      "roast_tier": "City",
+      "roast_points": 60,
+      "prompts": ["easy-brewing", "medium-manual-brewer"],
+      "summary": "Two-globe vapor-pressure immersion brewer using vacuum drawdown through a cloth or paper filter."
+    },
+    {
+      "slug": "brewing/clever-dripper",
+      "title": "Clever Dripper",
+      "category": "brewing",
+      "aliases": ["Clever", "Abid Clever"],
+      "roast_tier": "City",
+      "roast_points": 60,
+      "prompts": ["easy-brewing", "medium-manual-brewer"],
+      "summary": "Valved steep-and-release brewer combining full immersion with paper filtration."
+    },
+    {
+      "slug": "brewing/phin",
+      "title": "Phin",
+      "category": "brewing",
+      "aliases": ["Vietnamese Phin", "Ca Phe Phin", "Vietnamese Iced Coffee"],
+      "roast_tier": "City",
+      "roast_points": 60,
+      "prompts": ["easy-brewing", "medium-manual-brewer", "easy-cafe-drink"],
+      "summary": "Traditional Vietnamese perforated metal gravity dripper producing concentrated Robusta coffee."
+    },
+    {
+      "slug": "brewing/ibrik",
+      "title": "Ibrik",
+      "category": "brewing",
+      "aliases": ["Cezve", "Turkish Coffee", "Briki"],
+      "roast_tier": "City",
+      "roast_points": 60,
+      "prompts": ["easy-brewing", "medium-manual-brewer", "easy-cafe-drink"],
+      "summary": "Long-handled pot brewing unfiltered flour-fine coffee to a foam crest over direct heat."
+    },
+    {
+      "slug": "brewing/piccolo",
+      "title": "Piccolo",
+      "category": "brewing",
+      "aliases": ["Piccolo Latte"],
+      "roast_tier": "City",
+      "roast_points": 60,
+      "prompts": ["easy-cafe-drink"],
+      "summary": "Ristretto shot served in a small 90 mL glass topped with steamed milk."
+    },
+    {
+      "slug": "brewing/espresso-tonic",
+      "title": "Espresso Tonic",
+      "category": "brewing",
+      "aliases": ["Tonic Espresso", "Cafe Tonic"],
+      "roast_tier": "City",
+      "roast_points": 60,
+      "prompts": ["easy-cafe-drink"],
+      "summary": "Chilled tonic water over ice topped with a freshly pulled espresso shot."
+    },
+    {
+      "slug": "brewing/kyoto-drip",
+      "title": "Kyoto Drip",
+      "category": "brewing",
+      "aliases": ["Slow Drip", "Dutch Coffee", "Ice Drip"],
+      "roast_tier": "City",
+      "roast_points": 60,
+      "prompts": ["easy-brewing", "medium-manual-brewer"],
+      "summary": "Gravity tower percolating cold water drop-by-drop through a ground bed over 6 to 12 hours."
+    },
+    {
+      "slug": "brewing/breve",
+      "title": "Breve",
+      "category": "brewing",
+      "aliases": ["Cafe Breve"],
+      "roast_tier": "City",
+      "roast_points": 60,
+      "prompts": ["easy-cafe-drink"],
+      "summary": "Espresso beverage steamed with half-and-half instead of whole milk."
+    },
+    {
+      "slug": "brewing/red-eye",
+      "title": "Red Eye",
+      "category": "brewing",
+      "aliases": ["Black Eye", "Shot in the Dark"],
+      "roast_tier": "City",
+      "roast_points": 60,
+      "prompts": ["easy-cafe-drink"],
+      "summary": "Brewed drip coffee fortified with one or two shots of espresso."
+    },
+    {
+      "slug": "brewing/tricolate",
+      "title": "Tricolate",
+      "category": "brewing",
+      "aliases": ["Tricolate Brewer", "Zero-Bypass Brewer"],
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "prompts": ["easy-brewing", "medium-manual-brewer"],
+      "summary": "Cylindrical zero-bypass dripper with a shower dispersion screen targeting high extraction yields."
+    },
+    {
+      "slug": "brewing/orea",
+      "title": "Orea",
+      "category": "brewing",
+      "aliases": ["Orea V3", "Orea V4", "Orea Brewer"],
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "prompts": ["easy-brewing", "medium-manual-brewer"],
+      "summary": "Low-thermal-mass flat-bottom brewer designed for fast drawdown and high clarity."
+    },
+    {
+      "slug": "brewing/hario-switch",
+      "title": "Hario Switch",
+      "category": "brewing",
+      "aliases": ["Switch", "Immersion Dripper Switch"],
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "prompts": ["easy-brewing", "medium-manual-brewer"],
+      "summary": "Glass V60 cone fitted with a steel-ball valve enabling hybrid immersion and percolation recipes."
+    },
+    {
+      "slug": "brewing/origami-dripper",
+      "title": "Origami Dripper",
+      "category": "brewing",
+      "aliases": ["Origami", "Origami Brewer"],
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "prompts": ["easy-brewing", "medium-manual-brewer"],
+      "summary": "Twenty-ribbed porcelain dripper compatible with both conical and flat-bottom wave filters."
+    },
+    {
+      "slug": "brewing/lever-espresso",
+      "title": "Lever Espresso",
+      "category": "brewing",
+      "aliases": ["Spring Lever", "Direct Lever", "Flair", "La Pavoni"],
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "prompts": ["easy-brewing"],
+      "summary": "Manual or spring-loaded piston espresso extraction producing a naturally declining pressure curve."
+    },
+    {
+      "slug": "brewing/april-brewer",
+      "title": "April Brewer",
+      "category": "brewing",
+      "aliases": ["April Dripper", "April Pour Over"],
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "prompts": ["easy-brewing", "medium-manual-brewer"],
+      "summary": "Scandinavian flat-bottom dripper engineered with raised air channels for even flow."
+    },
+    {
+      "slug": "brewing/shakerato",
+      "title": "Shakerato",
+      "category": "brewing",
+      "aliases": ["Caffe Shakerato"],
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "prompts": ["easy-cafe-drink"],
+      "summary": "Italian iced espresso shaken vigorously with ice and simple syrup until frothy."
+    },
+    {
+      "slug": "brewing/mazagran",
+      "title": "Mazagran",
+      "category": "brewing",
+      "aliases": ["Coffee Lemonade"],
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "prompts": ["easy-cafe-drink"],
+      "summary": "Chilled coffee drink served over ice with lemon juice, originating in Algeria and Portugal."
+    },
+    {
+      "slug": "brewing/magic",
+      "title": "Magic",
+      "category": "brewing",
+      "aliases": ["Melbourne Magic"],
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "prompts": ["easy-cafe-drink"],
+      "summary": "Double ristretto served in a 150 mL tulip cup topped with steamed milk."
+    },
+    {
+      "slug": "brewing/cafe-bombon",
+      "title": "Cafe Bombon",
+      "category": "brewing",
+      "aliases": ["Bombon", "Cortadito"],
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "prompts": ["easy-cafe-drink"],
+      "summary": "Valencian layered drink pairing hot espresso over sweetened condensed milk."
+    },
+    {
+      "slug": "brewing/freddo-espresso",
+      "title": "Freddo Espresso",
+      "category": "brewing",
+      "aliases": ["Greek Freddo"],
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "prompts": ["easy-cafe-drink"],
+      "summary": "Greek double espresso flash-whipped with ice to form chilled crema foam over ice cubes."
+    },
+    {
+      "slug": "brewing/con-panna",
+      "title": "Espresso Con Panna",
+      "category": "brewing",
+      "aliases": ["Con Panna"],
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "prompts": ["easy-cafe-drink"],
+      "summary": "Single or double espresso crowned with softly whipped cream."
+    },
+    {
+      "slug": "brewing/nel-drip",
+      "title": "Nel Drip",
+      "category": "brewing",
+      "aliases": ["Flannel Drip", "Konel", "Cloth Filter Pour-Over"],
+      "roast_tier": "Ultralight",
+      "roast_points": 100,
+      "prompts": ["easy-brewing", "medium-manual-brewer"],
+      "summary": "Japanese flannel cloth-filter pour-over yielding syrupy body without paper-filtered dryness."
+    },
+    {
+      "slug": "brewing/jebena",
+      "title": "Jebena",
+      "category": "brewing",
+      "aliases": ["Ethiopian Jebena", "Buna Pot"],
+      "roast_tier": "Ultralight",
+      "roast_points": 100,
+      "prompts": ["easy-brewing", "medium-manual-brewer"],
+      "summary": "Traditional spherical earthenware pot used in Ethiopian and Eritrean coffee ceremonies."
+    },
+    {
+      "slug": "brewing/vacuum-pot",
+      "title": "Vacuum Pot",
+      "category": "brewing",
+      "aliases": ["Napier Vacuum", "Balance Siphon"],
+      "roast_tier": "Ultralight",
+      "roast_points": 100,
+      "prompts": ["easy-brewing", "medium-manual-brewer"],
+      "summary": "Counterbalanced dual-chamber siphon brewer invented in the 1840s using automatic flame cutoffs."
+    },
+    {
+      "slug": "brewing/soup-shot",
+      "title": "Soup Shot",
+      "category": "brewing",
+      "aliases": ["Oxo Soup", "Low-Pressure Soup Shot"],
+      "roast_tier": "Ultralight",
+      "roast_points": 100,
+      "prompts": ["easy-brewing"],
+      "summary": "Ultra-low-pressure (1 to 3 bar) coarse-grind 1:3 espresso shot highlighting light-roast aromatics."
+    },
+    {
+      "slug": "brewing/nextlevel-pulsar",
+      "title": "NextLevel Pulsar",
+      "category": "brewing",
+      "aliases": ["Pulsar", "Pulsar Brewer"],
+      "roast_tier": "Ultralight",
+      "roast_points": 100,
+      "prompts": ["easy-brewing", "medium-manual-brewer"],
+      "summary": "Valved zero-bypass flat-bed brewer pairing a dispersion cap with steep-and-release control."
+    },
+    {
+      "slug": "brewing/neapolitan-flip-pot",
+      "title": "Neapolitan Flip Pot",
+      "category": "brewing",
+      "aliases": ["Cuccumella", "Napoletana"],
+      "roast_tier": "Ultralight",
+      "roast_points": 100,
+      "prompts": ["easy-brewing", "medium-manual-brewer"],
+      "summary": "Reversible nineteenth-century Italian gravity drip pot flipped upside down once water boils."
+    },
+    {
+      "slug": "brewing/chorreador",
+      "title": "Chorreador",
+      "category": "brewing",
+      "aliases": ["Costa Rican Chorreador"],
+      "roast_tier": "Ultralight",
+      "roast_points": 100,
+      "prompts": ["easy-brewing", "medium-manual-brewer"],
+      "summary": "Traditional Costa Rican wooden stand suspending a reusable cotton cloth bolsita filter."
+    },
+
+    {
+      "slug": "processing/decaf",
+      "title": "Decaffeination",
+      "category": "processing",
+      "aliases": ["Decaf", "Decaffeinated"],
+      "roast_tier": "Coal",
+      "roast_points": 10,
+      "prompts": ["easy-processing"],
+      "summary": "Green-bean extraction removing at least 97% of caffeine prior to roasting."
+    },
+    {
+      "slug": "processing/sun-dried",
+      "title": "Sun-Dried",
+      "category": "processing",
+      "aliases": ["Patio Dried"],
+      "roast_tier": "Coal",
+      "roast_points": 10,
+      "prompts": ["easy-processing"],
+      "summary": "Open-air dehydration of harvested coffee cherries or parchment on concrete patios or raised beds."
+    },
+    {
+      "slug": "processing/semi-washed",
+      "title": "Semi-Washed",
+      "category": "processing",
+      "aliases": ["Semi Washed", "Mechanical Demucilage"],
+      "roast_tier": "French",
+      "roast_points": 15,
+      "prompts": ["easy-processing"],
+      "summary": "Depulped coffee where mucilage is removed mechanically without prolonged tank fermentation."
+    },
+    {
+      "slug": "processing/wet-mill",
+      "title": "Wet Process",
+      "category": "processing",
+      "aliases": ["Wet-Mill", "Full Washed"],
+      "roast_tier": "French",
+      "roast_points": 15,
+      "prompts": ["easy-processing"],
+      "summary": "Depulping and fermentation protocol separating skin and mucilage prior to parchment drying."
+    },
+    {
+      "slug": "processing/pulped-natural",
+      "title": "Pulped Natural",
+      "category": "processing",
+      "aliases": ["Descascado", "Cereja Descascada"],
+      "roast_tier": "Medium-Dark",
+      "roast_points": 30,
+      "prompts": ["easy-processing"],
+      "summary": "Brazilian depulping process drying parchment with full mucilage intact."
+    },
+    {
+      "slug": "processing/yellow-honey",
+      "title": "Yellow Honey",
+      "category": "processing",
+      "aliases": ["Miel Amarillo"],
+      "roast_tier": "Medium-Dark",
+      "roast_points": 30,
+      "prompts": ["easy-processing"],
+      "summary": "Honey process retaining roughly 25 to 50% mucilage and dried quickly in direct sun."
+    },
+    {
+      "slug": "processing/red-honey",
+      "title": "Red Honey",
+      "category": "processing",
+      "aliases": ["Miel Rojo"],
+      "roast_tier": "Medium-Dark",
+      "roast_points": 30,
+      "prompts": ["easy-processing"],
+      "summary": "Honey process retaining 50 to 75% mucilage with moderate shade-slowed drying."
+    },
+    {
+      "slug": "processing/swiss-water-decaf",
+      "title": "Swiss Water Decaf",
+      "category": "processing",
+      "aliases": ["Swiss Water Process", "SWP"],
+      "roast_tier": "Medium-Dark",
+      "roast_points": 30,
+      "prompts": ["easy-processing"],
+      "summary": "Solvent-free decaffeination using Green Coffee Extract osmosis and activated carbon filtration."
+    },
+    {
+      "slug": "processing/sugarcane-ea-decaf",
+      "title": "Sugarcane EA Decaf",
+      "category": "processing",
+      "aliases": ["Ethyl Acetate Decaf", "EA Decaf", "Mountain Water"],
+      "roast_tier": "Medium-Dark",
+      "roast_points": 30,
+      "prompts": ["easy-processing"],
+      "summary": "Colombian decaffeination employing naturally fermented sugarcane ethyl acetate."
+    },
+    {
+      "slug": "processing/double-washed",
+      "title": "Double Washed",
+      "category": "processing",
+      "aliases": ["Kenyan Washed", "Two-Stage Washed"],
+      "roast_tier": "Medium-Dark",
+      "roast_points": 30,
+      "prompts": ["easy-processing"],
+      "summary": "East African two-stage fermentation followed by clean water soaking prior to raised-bed drying."
+    },
+    {
+      "slug": "processing/black-honey",
+      "title": "Black Honey",
+      "category": "processing",
+      "aliases": ["Miel Negro"],
+      "roast_tier": "City",
+      "roast_points": 60,
+      "prompts": ["easy-processing", "medium-fermentation"],
+      "summary": "Maximum mucilage retention dried slowly under shade cloth for 18 to 30 days."
+    },
+    {
+      "slug": "processing/white-honey",
+      "title": "White Honey",
+      "category": "processing",
+      "aliases": ["Miel Blanco"],
+      "roast_tier": "City",
+      "roast_points": 60,
+      "prompts": ["easy-processing"],
+      "summary": "Lightly mucilage-coated honey lot cleaned mechanically for high clarity."
+    },
+    {
+      "slug": "processing/wet-hulled",
+      "title": "Wet-Hulled",
+      "category": "processing",
+      "aliases": ["Giling Basah", "Sumatran Wet-Hulled"],
+      "roast_tier": "City",
+      "roast_points": 60,
+      "prompts": ["easy-processing", "medium-fermentation"],
+      "summary": "Indonesian hulling of parchment at 25 to 35% moisture, yielding blue-green seed and low-acid body."
+    },
+    {
+      "slug": "processing/carbonic-maceration",
+      "title": "Carbonic Maceration",
+      "category": "processing",
+      "aliases": ["CM Process", "Carbonic"],
+      "roast_tier": "City",
+      "roast_points": 60,
+      "prompts": ["easy-processing", "medium-fermentation"],
+      "summary": "Whole cherries sealed under pressurized carbon dioxide to trigger intracellular enzymatic fermentation."
+    },
+    {
+      "slug": "processing/extended-fermentation",
+      "title": "Extended Fermentation",
+      "category": "processing",
+      "aliases": ["72-Hour Fermentation", "Long Ferment"],
+      "roast_tier": "City",
+      "roast_points": 60,
+      "prompts": ["easy-processing", "medium-fermentation"],
+      "summary": "Prolonged 48 to 120 hour controlled fermentation increasing ester and organic acid synthesis."
+    },
+    {
+      "slug": "processing/co2-decaf",
+      "title": "CO2 Decaf",
+      "category": "processing",
+      "aliases": ["Supercritical CO2", "Carbon Dioxide Decaf"],
+      "roast_tier": "City",
+      "roast_points": 60,
+      "prompts": ["easy-processing"],
+      "summary": "High-pressure supercritical carbon dioxide extraction selectively binding caffeine."
+    },
+    {
+      "slug": "processing/winey-natural",
+      "title": "Winey Natural",
+      "category": "processing",
+      "aliases": ["Wine Process"],
+      "roast_tier": "City",
+      "roast_points": 60,
+      "prompts": ["easy-processing", "medium-fermentation"],
+      "summary": "Slow-dried whole-cherry fermentation producing heightened vinous and berry aromatics."
+    },
+    {
+      "slug": "processing/thermal-shock",
+      "title": "Thermal Shock",
+      "category": "processing",
+      "aliases": ["Hot-Cold Shock", "Thermal Shock Washed"],
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "prompts": ["easy-processing", "medium-fermentation"],
+      "summary": "Alternating warm and cold water baths after fermentation to lock volatile aroma compounds."
+    },
+    {
+      "slug": "processing/lactic-fermentation",
+      "title": "Lactic Fermentation",
+      "category": "processing",
+      "aliases": ["Lactic Process", "Lactobacillus"],
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "prompts": ["easy-processing", "medium-fermentation"],
+      "summary": "Sealed anaerobic fermentation steering Lactobacillus metabolism to elevate creamy lactic acid."
+    },
+    {
+      "slug": "processing/yeast-inoculated",
+      "title": "Yeast Inoculated",
+      "category": "processing",
+      "aliases": ["Inoculated Fermentation", "Saccharomyces"],
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "prompts": ["easy-processing", "medium-fermentation"],
+      "summary": "Controlled tank fermentation seeded with selected wine or champagne yeast strains."
+    },
+    {
+      "slug": "processing/monsoon-malabar",
+      "title": "Monsoon Malabar",
+      "category": "processing",
+      "aliases": ["Monsooned", "Monsooning"],
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "prompts": ["easy-processing"],
+      "summary": "Indian coastal exposure of dry-processed green beans to humid monsoon winds for 12 to 16 weeks."
+    },
+    {
+      "slug": "processing/raisin-honey",
+      "title": "Raisin Honey",
+      "category": "processing",
+      "aliases": ["Pasas", "Raisin Process"],
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "prompts": ["easy-processing", "medium-fermentation"],
+      "summary": "Partial sun-dehydration of whole cherries to raisin stage before depulping and slow drying."
+    },
+    {
+      "slug": "processing/oxygenated-fermentation",
+      "title": "Oxygenated Fermentation",
+      "category": "processing",
+      "aliases": ["Aerobic Fermentation"],
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "prompts": ["easy-processing", "medium-fermentation"],
+      "summary": "Agitation-assisted open aerobic tank fermentation accelerating clean sugar breakdown."
+    },
+    {
+      "slug": "processing/koji-fermentation",
+      "title": "Koji Fermentation",
+      "category": "processing",
+      "aliases": ["Aspergillus oryzae", "Koji Coffee"],
+      "roast_tier": "Ultralight",
+      "roast_points": 100,
+      "prompts": ["easy-processing", "medium-fermentation"],
+      "summary": "Solid-state inoculation of green or parchment coffee with Aspergillus oryzae enzymes."
+    },
+    {
+      "slug": "processing/mosto-fermentation",
+      "title": "Mosto Fermentation",
+      "category": "processing",
+      "aliases": ["Mosto", "Recycled Mucilage"],
+      "roast_tier": "Ultralight",
+      "roast_points": 100,
+      "prompts": ["easy-processing", "medium-fermentation"],
+      "summary": "Fermentation bathed in collected nutrient-rich cherry leachate (mosto) from prior lots."
+    },
+    {
+      "slug": "processing/acetic-fermentation",
+      "title": "Acetic Fermentation",
+      "category": "processing",
+      "aliases": ["Acetic Process"],
+      "roast_tier": "Ultralight",
+      "roast_points": 100,
+      "prompts": ["easy-processing", "medium-fermentation"],
+      "summary": "Aerobic Acetobacter-driven fermentation tuned to boost sharp stone-fruit brightness."
+    },
+    {
+      "slug": "processing/hydro-honey",
+      "title": "Hydro-Honey",
+      "category": "processing",
+      "aliases": ["Hydro Honey"],
+      "roast_tier": "Ultralight",
+      "roast_points": 100,
+      "prompts": ["easy-processing", "medium-fermentation"],
+      "summary": "Two-stage protocol combining submerged mucilage fermentation with intact-mucilage slow drying."
+    },
+    {
+      "slug": "processing/cryo-maceration",
+      "title": "Cryo-Maceration",
+      "category": "processing",
+      "aliases": ["Cryogenic Maceration"],
+      "roast_tier": "Ultralight",
+      "roast_points": 100,
+      "prompts": ["easy-processing", "medium-fermentation"],
+      "summary": "Sub-zero cherry freezing to rupture cell walls prior to chilled anaerobic fermentation."
+    },
+    {
+      "slug": "processing/co-fermentation",
+      "title": "Co-Fermentation",
+      "category": "processing",
+      "aliases": ["Fruit Co-Ferment", "Co-Fermented"],
+      "roast_tier": "Ultralight",
+      "roast_points": 100,
+      "prompts": ["easy-processing", "medium-fermentation"],
+      "summary": "Tank fermentation incorporating external fruit, floral, or spice substrates alongside coffee cherries."
+    },
+
+    {
+      "slug": "notes/chocolate",
+      "title": "Chocolate",
+      "category": "notes",
+      "aliases": ["Milk Chocolate", "Chocolaty"],
+      "roast_tier": "Coal",
+      "roast_points": 10,
+      "prompts": ["easy-tasting-note"],
+      "summary": "Sweet, creamy cocoa-butter sensory note anchored by pyrazines and Strecker aldehydes."
+    },
+    {
+      "slug": "notes/caramel",
+      "title": "Caramel",
+      "category": "notes",
+      "aliases": ["Caramelized", "Toffee", "Butterscotch"],
+      "roast_tier": "Coal",
+      "roast_points": 10,
+      "prompts": ["easy-tasting-note"],
+      "summary": "Sweet browned-sugar aroma generated by sucrose caramelization and furanone formation."
+    },
+    {
+      "slug": "notes/nutty",
+      "title": "Nutty",
+      "category": "notes",
+      "aliases": ["Nuts", "Peanut", "Walnut"],
+      "roast_tier": "Coal",
+      "roast_points": 10,
+      "prompts": ["easy-tasting-note"],
+      "summary": "Roasted-nut aromatic class common across medium-roasted Brazilian and Central American coffees."
+    },
+    {
+      "slug": "notes/roasted",
+      "title": "Roasted",
+      "category": "notes",
+      "aliases": ["Roasty", "Smoky", "Ashy"],
+      "roast_tier": "Coal",
+      "roast_points": 10,
+      "prompts": ["easy-tasting-note"],
+      "summary": "Dry thermal-degradation note driven by phenols and guaiacol beyond second crack."
+    },
+    {
+      "slug": "notes/sweet",
+      "title": "Sweet",
+      "category": "notes",
+      "aliases": ["Sweetness", "Sugary"],
+      "roast_tier": "Coal",
+      "roast_points": 10,
+      "prompts": ["easy-tasting-note"],
+      "summary": "Core sensory attribute reflecting perceived sugar fullness and balanced acidity."
+    },
+    {
+      "slug": "notes/bitter",
+      "title": "Bitter",
+      "category": "notes",
+      "aliases": ["Bitterness"],
+      "roast_tier": "Coal",
+      "roast_points": 10,
+      "prompts": ["easy-tasting-note"],
+      "summary": "Basic taste perception driven by caffeine, chlorogenic acid lactones, and phenylindanes."
+    },
+    {
+      "slug": "notes/blueberry",
+      "title": "Blueberry",
+      "category": "notes",
+      "aliases": ["Blueberries"],
+      "roast_tier": "French",
+      "roast_points": 15,
+      "prompts": ["easy-tasting-note"],
+      "summary": "Signature berry aroma prominent in natural-processed Ethiopian landrace coffees."
+    },
+    {
+      "slug": "notes/dark-chocolate",
+      "title": "Dark Chocolate",
+      "category": "notes",
+      "aliases": ["Bittersweet Chocolate", "Bakers Chocolate"],
+      "roast_tier": "French",
+      "roast_points": 15,
+      "prompts": ["easy-tasting-note"],
+      "summary": "Bittersweet cocoa-solid note typical of developed medium and medium-dark roasts."
+    },
+    {
+      "slug": "notes/vanilla",
+      "title": "Vanilla",
+      "category": "notes",
+      "aliases": ["Vanillin", "Vanilla Bean"],
+      "roast_tier": "French",
+      "roast_points": 15,
+      "prompts": ["easy-tasting-note"],
+      "summary": "Sweet phenolic aldehyde note driven by vanillin formed from ferulic acid degradation."
+    },
+    {
+      "slug": "notes/hazelnut",
+      "title": "Hazelnut",
+      "category": "notes",
+      "aliases": ["Roasted Hazelnut"],
+      "roast_tier": "French",
+      "roast_points": 15,
+      "prompts": ["easy-tasting-note"],
+      "summary": "Sweet roasted filbert note linked to filbertone and alkylpyrazines."
+    },
+    {
+      "slug": "notes/honey",
+      "title": "Honey",
+      "category": "notes",
+      "aliases": ["Wildflower Honey"],
+      "roast_tier": "French",
+      "roast_points": 15,
+      "prompts": ["easy-tasting-note"],
+      "summary": "Sweet viscous floral-sugar descriptor associated with phenylacetic esters."
+    },
+    {
+      "slug": "notes/citrus",
+      "title": "Citrus",
+      "category": "notes",
+      "aliases": ["Citrusy"],
+      "roast_tier": "French",
+      "roast_points": 15,
+      "prompts": ["easy-tasting-note"],
+      "summary": "Broad SCA sensory family encompassing lemon, orange, lime, and grapefruit aromatics."
+    },
+    {
+      "slug": "notes/cocoa",
+      "title": "Cocoa",
+      "category": "notes",
+      "aliases": ["Cacao", "Cocoa Powder", "Cocoa Nib"],
+      "roast_tier": "Medium-Dark",
+      "roast_points": 30,
+      "prompts": ["easy-tasting-note"],
+      "summary": "Dry unsweetened cacao aromatic distinct from milk chocolate."
+    },
+    {
+      "slug": "notes/almond",
+      "title": "Almond",
+      "category": "notes",
+      "aliases": ["Toasted Almond", "Marzipan"],
+      "roast_tier": "Medium-Dark",
+      "roast_points": 30,
+      "prompts": ["easy-tasting-note"],
+      "summary": "Crisp sweet-nutty aromatic linked to benzaldehyde and roasted pyrazines."
+    },
+    {
+      "slug": "notes/brown-sugar",
+      "title": "Brown Sugar",
+      "category": "notes",
+      "aliases": ["Panela", "Muscovado", "Demerara"],
+      "roast_tier": "Medium-Dark",
+      "roast_points": 30,
+      "prompts": ["easy-tasting-note"],
+      "summary": "Unrefined cane-sugar sweetness featuring subtle molasses depth."
+    },
+    {
+      "slug": "notes/molasses",
+      "title": "Molasses",
+      "category": "notes",
+      "aliases": ["Treacle", "Blackstrap"],
+      "roast_tier": "Medium-Dark",
+      "roast_points": 30,
+      "prompts": ["easy-tasting-note"],
+      "summary": "Dense, dark caramelized cane-syrup sweetness."
+    },
+    {
+      "slug": "notes/cherry",
+      "title": "Cherry",
+      "category": "notes",
+      "aliases": ["Black Cherry", "Sweet Cherry", "Tart Cherry"],
+      "roast_tier": "Medium-Dark",
+      "roast_points": 30,
+      "prompts": ["easy-tasting-note"],
+      "summary": "Bright red-stone-fruit descriptor common in washed Bourbon and Kenyan coffees."
+    },
+    {
+      "slug": "notes/strawberry",
+      "title": "Strawberry",
+      "category": "notes",
+      "aliases": ["Wild Strawberry"],
+      "roast_tier": "Medium-Dark",
+      "roast_points": 30,
+      "prompts": ["easy-tasting-note"],
+      "summary": "Fruity furaneol-driven berry note characteristic of natural and anaerobic lots."
+    },
+    {
+      "slug": "notes/lemon",
+      "title": "Lemon",
+      "category": "notes",
+      "aliases": ["Meyer Lemon", "Lemon Zest"],
+      "roast_tier": "Medium-Dark",
+      "roast_points": 30,
+      "prompts": ["easy-tasting-note"],
+      "summary": "Zesty citric-acid brightness paired with limonene and citral volatiles."
+    },
+    {
+      "slug": "notes/orange",
+      "title": "Orange",
+      "category": "notes",
+      "aliases": ["Sweet Orange", "Blood Orange", "Mandarin", "Tangerine"],
+      "roast_tier": "Medium-Dark",
+      "roast_points": 30,
+      "prompts": ["easy-tasting-note"],
+      "summary": "Sweet, juicy citrus descriptor balanced by malic and citric acids."
+    },
+    {
+      "slug": "notes/peach",
+      "title": "Peach",
+      "category": "notes",
+      "aliases": ["White Peach", "Ripe Peach"],
+      "roast_tier": "Medium-Dark",
+      "roast_points": 30,
+      "prompts": ["easy-tasting-note"],
+      "summary": "Velvety stone-fruit aromatic mediated by gamma-decalactone and linalool."
+    },
+    {
+      "slug": "notes/apple",
+      "title": "Apple",
+      "category": "notes",
+      "aliases": ["Green Apple", "Red Apple", "Crisp Apple"],
+      "roast_tier": "Medium-Dark",
+      "roast_points": 30,
+      "prompts": ["easy-tasting-note"],
+      "summary": "Orchard-fruit crispness linked closely to malic acid and ethyl hexanoate."
+    },
+    {
+      "slug": "notes/jasmine",
+      "title": "Jasmine",
+      "category": "notes",
+      "aliases": ["Jasmine Blossom", "White Floral"],
+      "roast_tier": "City",
+      "roast_points": 60,
+      "prompts": ["easy-tasting-note"],
+      "summary": "Intense white-blossom floral note prominent in Geisha and washed Yirgacheffe."
+    },
+    {
+      "slug": "notes/black-tea",
+      "title": "Black Tea",
+      "category": "notes",
+      "aliases": ["Darjeeling", "Oolong", "Assam"],
+      "roast_tier": "City",
+      "roast_points": 60,
+      "prompts": ["easy-tasting-note"],
+      "summary": "Delicate tannic-floral finish common in high-elevation Ethiopian washed coffees."
+    },
+    {
+      "slug": "notes/stone-fruit",
+      "title": "Stone Fruit",
+      "category": "notes",
+      "aliases": ["Nectarine", "Plum"],
+      "roast_tier": "City",
+      "roast_points": 60,
+      "prompts": ["easy-tasting-note"],
+      "summary": "Juicy drupe-fruit family covering peach, nectarine, apricot, and plum."
+    },
+    {
+      "slug": "notes/apricot",
+      "title": "Apricot",
+      "category": "notes",
+      "aliases": ["Dried Apricot"],
+      "roast_tier": "City",
+      "roast_points": 60,
+      "prompts": ["easy-tasting-note"],
+      "summary": "Jammy golden stone-fruit note common in honey-processed Central American lots."
+    },
+    {
+      "slug": "notes/raspberry",
+      "title": "Raspberry",
+      "category": "notes",
+      "aliases": ["Red Raspberry"],
+      "roast_tier": "City",
+      "roast_points": 60,
+      "prompts": ["easy-tasting-note"],
+      "summary": "Tart red-berry brightness linked to beta-ionone and raspberry ketone."
+    },
+    {
+      "slug": "notes/blackberry",
+      "title": "Blackberry",
+      "category": "notes",
+      "aliases": ["Bramble"],
+      "roast_tier": "City",
+      "roast_points": 60,
+      "prompts": ["easy-tasting-note"],
+      "summary": "Deep, dark berry juiciness characteristic of Kenyan SL28 and SL34 lots."
+    },
+    {
+      "slug": "notes/grapefruit",
+      "title": "Grapefruit",
+      "category": "notes",
+      "aliases": ["Ruby Grapefruit", "Pink Grapefruit", "Pomelo"],
+      "roast_tier": "City",
+      "roast_points": 60,
+      "prompts": ["easy-tasting-note"],
+      "summary": "Bittersweet, sparkling citrus acidity driven by nootkatone and trace thiols."
+    },
+    {
+      "slug": "notes/lime",
+      "title": "Lime",
+      "category": "notes",
+      "aliases": ["Key Lime", "Kaffir Lime", "Lime Blossom"],
+      "roast_tier": "City",
+      "roast_points": 60,
+      "prompts": ["easy-tasting-note"],
+      "summary": "Sharp green citrus note distinct from sweet lemon or orange."
+    },
+    {
+      "slug": "notes/mango",
+      "title": "Mango",
+      "category": "notes",
+      "aliases": ["Ripe Mango"],
+      "roast_tier": "City",
+      "roast_points": 60,
+      "prompts": ["easy-tasting-note"],
+      "summary": "Lush tropical fruit aromatic emerging in anaerobic and natural-process lots."
+    },
+    {
+      "slug": "notes/raisin",
+      "title": "Raisin",
+      "category": "notes",
+      "aliases": ["Golden Raisin", "Currant"],
+      "roast_tier": "City",
+      "roast_points": 60,
+      "prompts": ["easy-tasting-note"],
+      "summary": "Concentrated dried-fruit sweetness recognized on the SCA Sensory Lexicon."
+    },
+    {
+      "slug": "notes/hibiscus",
+      "title": "Hibiscus",
+      "category": "notes",
+      "aliases": ["Flor de Jamaica"],
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "prompts": ["easy-tasting-note"],
+      "summary": "Tart floral-cranberry infusion note common in high-acid East African coffees."
+    },
+    {
+      "slug": "notes/cedar",
+      "title": "Cedar",
+      "category": "notes",
+      "aliases": ["Cedarwood", "Sandalwood"],
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "prompts": ["easy-tasting-note"],
+      "summary": "Dry aromatic wood character associated with wet-hulled Indonesian and aged lots."
+    },
+    {
+      "slug": "notes/tobacco",
+      "title": "Tobacco",
+      "category": "notes",
+      "aliases": ["Pipe Tobacco", "Sweet Tobacco"],
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "prompts": ["easy-tasting-note"],
+      "summary": "Warm cured-leaf aromatic associated with wet-hulled Sumatran and darker espresso roasts."
+    },
+    {
+      "slug": "notes/winey",
+      "title": "Winey",
+      "category": "notes",
+      "aliases": ["Red Wine", "Vinous"],
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "prompts": ["easy-tasting-note"],
+      "summary": "Fermented grape and ester-driven character typical of natural and macerated coffees."
+    },
+    {
+      "slug": "notes/juicy",
+      "title": "Juicy",
+      "category": "notes",
+      "aliases": ["Juicy Acidity"],
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "prompts": ["easy-tasting-note"],
+      "summary": "Tactile salivating acidity descriptor expressing vibrant organic fruit balance."
+    },
+    {
+      "slug": "notes/syrupy",
+      "title": "Syrupy",
+      "category": "notes",
+      "aliases": ["Syrupy Body", "Viscous"],
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "prompts": ["easy-tasting-note"],
+      "summary": "Mouthfeel descriptor denoting dense dissolved solids and emulsified lipid weight."
+    },
+    {
+      "slug": "notes/passionfruit",
+      "title": "Passionfruit",
+      "category": "notes",
+      "aliases": ["Maracuya", "Passion Fruit"],
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "prompts": ["easy-tasting-note"],
+      "summary": "Tangy tropical aromatic driven by volatile sulfur thiols and esters."
+    },
+    {
+      "slug": "notes/pineapple",
+      "title": "Pineapple",
+      "category": "notes",
+      "aliases": ["Candied Pineapple"],
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "prompts": ["easy-tasting-note"],
+      "summary": "Bright tropical ester note produced by ethyl butyrate and ethyl hexanoate."
+    },
+    {
+      "slug": "notes/rose",
+      "title": "Rose",
+      "category": "notes",
+      "aliases": ["Rosewater", "Rose Petal", "Rosehip"],
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "prompts": ["easy-tasting-note"],
+      "summary": "Fragrant floral terpene note anchored by geraniol and phenylethyl alcohol."
+    },
+    {
+      "slug": "notes/clove",
+      "title": "Clove",
+      "category": "notes",
+      "aliases": ["Whole Clove"],
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "prompts": ["easy-tasting-note"],
+      "summary": "Warm sweet-spice phenolic descriptor related to eugenol and 4-vinylguaiacol."
+    },
+    {
+      "slug": "notes/cinnamon",
+      "title": "Cinnamon",
+      "category": "notes",
+      "aliases": ["Ceylon Cinnamon"],
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "prompts": ["easy-tasting-note"],
+      "summary": "Sweet baking-spice aromatic common in carbonic maceration and thermal-shock lots."
+    },
+    {
+      "slug": "notes/tamarind",
+      "title": "Tamarind",
+      "category": "notes",
+      "aliases": ["Tamarind Paste"],
+      "roast_tier": "Ultralight",
+      "roast_points": 100,
+      "prompts": ["easy-tasting-note"],
+      "summary": "Sweet-and-sour tropical pod acidity encountered in complex African and Yemeni lots."
+    },
+    {
+      "slug": "notes/cardamom",
+      "title": "Cardamom",
+      "category": "notes",
+      "aliases": ["Green Cardamom"],
+      "roast_tier": "Ultralight",
+      "roast_points": 100,
+      "prompts": ["easy-tasting-note"],
+      "summary": "Camphoraceous citrus-spice aromatic driven by 1,8-cineole and alpha-terpinyl acetate."
+    },
+    {
+      "slug": "notes/lavender",
+      "title": "Lavender",
+      "category": "notes",
+      "aliases": ["Culinary Lavender"],
+      "roast_tier": "Ultralight",
+      "roast_points": 100,
+      "prompts": ["easy-tasting-note"],
+      "summary": "Herbaceous floral note associated with linalool and linalyl acetate."
+    },
+    {
+      "slug": "notes/lemongrass",
+      "title": "Lemongrass",
+      "category": "notes",
+      "aliases": ["Citronella"],
+      "roast_tier": "Ultralight",
+      "roast_points": 100,
+      "prompts": ["easy-tasting-note"],
+      "summary": "Fresh herbaceous citrus-stalk note driven by citral isomers."
+    },
+    {
+      "slug": "notes/papaya",
+      "title": "Papaya",
+      "category": "notes",
+      "aliases": ["Tropical Papaya"],
+      "roast_tier": "Ultralight",
+      "roast_points": 100,
+      "prompts": ["easy-tasting-note"],
+      "summary": "Soft musky tropical-fruit descriptor observed in lactic and natural fermentations."
+    },
+    {
+      "slug": "notes/dried-fig",
+      "title": "Dried Fig",
+      "category": "notes",
+      "aliases": ["Fig", "Black Mission Fig"],
+      "roast_tier": "Ultralight",
+      "roast_points": 100,
+      "prompts": ["easy-tasting-note"],
+      "summary": "Rich jammy dried-fruit sweetness typical of traditional Yemeni dry-process lots."
+    },
+    {
+      "slug": "notes/blackcurrant",
+      "title": "Blackcurrant",
+      "category": "notes",
+      "aliases": ["Cassis", "Ribena"],
+      "roast_tier": "Ultralight",
+      "roast_points": 100,
+      "prompts": ["easy-tasting-note"],
+      "summary": "Savory-sweet dark berry note linked to trace 3-mercapto-3-methylbutyl formate in Kenyan lots."
+    },
+    {
+      "slug": "notes/orange-blossom",
+      "title": "Orange Blossom",
+      "category": "notes",
+      "aliases": ["Neroli", "Citrus Blossom"],
+      "roast_tier": "Ultralight",
+      "roast_points": 100,
+      "prompts": ["easy-tasting-note"],
+      "summary": "High-clarity citrus-floral note characteristic of lightly roasted washed Geisha."
+    },
+    {
+      "slug": "notes/guava",
+      "title": "Guava",
+      "category": "notes",
+      "aliases": ["Pink Guava"],
+      "roast_tier": "Ultralight",
+      "roast_points": 100,
+      "prompts": ["easy-tasting-note"],
+      "summary": "Vibrant tropical pink-fruit aromatic emerging in anaerobic and pink-bourbon lots."
+    },
+    {
+      "slug": "notes/lychee",
+      "title": "Lychee",
+      "category": "notes",
+      "aliases": ["Litchi"],
+      "roast_tier": "Ultralight",
+      "roast_points": 100,
+      "prompts": ["easy-tasting-note"],
+      "summary": "Sweet rose-citrus tropical note produced by geraniol and cis-rose oxide."
+    },
+    {
+      "slug": "notes/black-pepper",
+      "title": "Black Pepper",
+      "category": "notes",
+      "aliases": ["Cracked Pepper", "Peppercorn"],
+      "roast_tier": "Ultralight",
+      "roast_points": 100,
+      "prompts": ["easy-tasting-note"],
+      "summary": "Pungent sesquiterpene spice note driven by rotundone and beta-caryophyllene."
+    },
+
+    {
+      "slug": "origins/kona",
+      "title": "Kona",
+      "category": "origins",
+      "aliases": ["Kailua-Kona", "Hawaii Kona"],
+      "roast_tier": "Coal",
+      "roast_points": 10,
+      "prompts": ["medium-region"],
+      "summary": "Volcanic slope coffee belt on Hawaii's Big Island cultivating Kona Typica."
+    },
+    {
+      "slug": "origins/blue-mountain",
+      "title": "Blue Mountain",
+      "category": "origins",
+      "aliases": ["Jamaica Blue Mountain", "JBM"],
+      "roast_tier": "Coal",
+      "roast_points": 10,
+      "prompts": ["medium-region"],
+      "summary": "Appellation-protected misty eastern range in Jamaica producing mild Typica."
+    },
+    {
+      "slug": "origins/yirgacheffe",
+      "title": "Yirgacheffe",
+      "category": "origins",
+      "aliases": ["Yirgachefe", "Gedeo"],
+      "roast_tier": "French",
+      "roast_points": 15,
+      "prompts": ["medium-region"],
+      "summary": "Southern Ethiopian Gedeo Zone subregion famed for jasmine and bergamot washed landraces."
+    },
+    {
+      "slug": "origins/antigua",
+      "title": "Antigua",
+      "category": "origins",
+      "aliases": ["Antigua Guatemala"],
+      "roast_tier": "French",
+      "roast_points": 15,
+      "prompts": ["medium-region"],
+      "summary": "Pumice-rich volcanic valley in Guatemala framed by Volcan de Agua, Fuego, and Acatenango."
+    },
+    {
+      "slug": "origins/tarrazu",
+      "title": "Tarrazu",
+      "category": "origins",
+      "aliases": ["Los Santos", "San Marcos de Tarrazu"],
+      "roast_tier": "French",
+      "roast_points": 15,
+      "prompts": ["medium-region"],
+      "summary": "Premier high-altitude Costa Rican growing district south of San Jose."
+    },
+    {
+      "slug": "origins/huila",
+      "title": "Huila",
+      "category": "origins",
+      "aliases": ["San Agustin", "Pitalito"],
+      "roast_tier": "Medium-Dark",
+      "roast_points": 30,
+      "prompts": ["medium-region"],
+      "summary": "Southern Colombian Andean department leading national specialty Pink Bourbon and Caturra output."
+    },
+    {
+      "slug": "origins/sidama",
+      "title": "Sidama",
+      "category": "origins",
+      "aliases": ["Sidamo"],
+      "roast_tier": "Medium-Dark",
+      "roast_points": 30,
+      "prompts": ["medium-region"],
+      "summary": "Expansive high-elevation Ethiopian region spanning Bensa, Bona Zuria, and Dale."
+    },
+    {
+      "slug": "origins/nyeri",
+      "title": "Nyeri",
+      "category": "origins",
+      "aliases": ["Nyeri Kenya"],
+      "roast_tier": "Medium-Dark",
+      "roast_points": 30,
+      "prompts": ["medium-region"],
+      "summary": "Central Kenyan volcanic highland district known for phosphoric SL28 and SL34 factory lots."
+    },
+    {
+      "slug": "origins/huehuetenango",
+      "title": "Huehuetenango",
+      "category": "origins",
+      "aliases": ["Huehue"],
+      "roast_tier": "Medium-Dark",
+      "roast_points": 30,
+      "prompts": ["medium-region"],
+      "summary": "Highest non-volcanic limestone growing region in western Guatemala reaching 2,000 MASL."
+    },
+    {
+      "slug": "origins/sul-de-minas",
+      "title": "Sul de Minas",
+      "category": "origins",
+      "aliases": ["Minas Gerais", "Carmo de Minas"],
+      "roast_tier": "Medium-Dark",
+      "roast_points": 30,
+      "prompts": ["medium-region"],
+      "summary": "Rolling Brazilian highland heartland anchoring pulped-natural and natural Yellow Bourbon."
+    },
+    {
+      "slug": "origins/boquete",
+      "title": "Boquete",
+      "category": "origins",
+      "aliases": ["Chiriqui", "Volcan Baru"],
+      "roast_tier": "City",
+      "roast_points": 60,
+      "prompts": ["medium-region"],
+      "summary": "Cloud-forest valley on the eastern flank of Panama's Volcan Baru."
+    },
+    {
+      "slug": "origins/guji",
+      "title": "Guji",
+      "category": "origins",
+      "aliases": ["Hambela", "Uraga", "Shakiso"],
+      "roast_tier": "City",
+      "roast_points": 60,
+      "prompts": ["medium-region"],
+      "summary": "Southern Oromia Ethiopian zone reaching 2,300 MASL with dense tropical natural and washed lots."
+    },
+    {
+      "slug": "origins/kirinyaga",
+      "title": "Kirinyaga",
+      "category": "origins",
+      "aliases": ["Kirinyaga Kenya"],
+      "roast_tier": "City",
+      "roast_points": 60,
+      "prompts": ["medium-region"],
+      "summary": "Southern Mount Kenya slope district celebrated for blackcurrant and bright citrus SL28."
+    },
+    {
+      "slug": "origins/cauca",
+      "title": "Cauca",
+      "category": "origins",
+      "aliases": ["Popayan", "Inza"],
+      "roast_tier": "City",
+      "roast_points": 60,
+      "prompts": ["medium-region"],
+      "summary": "High-plateau Colombian origin protected by the Massif massif, yielding sweet caramel and citrus."
+    },
+    {
+      "slug": "origins/tolima",
+      "title": "Tolima",
+      "category": "origins",
+      "aliases": ["Planadas"],
+      "roast_tier": "City",
+      "roast_points": 60,
+      "prompts": ["medium-region"],
+      "summary": "Central Colombian cordillera department producing smallholder washed Caturra and Castillo."
+    },
+    {
+      "slug": "origins/narino",
+      "title": "Narino",
+      "category": "origins",
+      "aliases": ["Buesaco", "La Union Narino"],
+      "roast_tier": "City",
+      "roast_points": 60,
+      "prompts": ["medium-region"],
+      "summary": "Equatorial southern Colombian slopes up to 2,200 MASL warmed by daytime canyon updrafts."
+    },
+    {
+      "slug": "origins/cerrado-mineiro",
+      "title": "Cerrado Mineiro",
+      "category": "origins",
+      "aliases": ["Cerrado"],
+      "roast_tier": "City",
+      "roast_points": 60,
+      "prompts": ["medium-region"],
+      "summary": "First Brazilian coffee Denomination of Origin with dry harvest seasons ideal for naturals."
+    },
+    {
+      "slug": "origins/chikmagalur",
+      "title": "Chikmagalur",
+      "category": "origins",
+      "aliases": ["Baba Budangiri", "Chikkamagaluru"],
+      "roast_tier": "City",
+      "roast_points": 60,
+      "prompts": ["medium-region"],
+      "summary": "Birthplace of Indian coffee cultivation in Karnataka's Western Ghats under silver-oak shade."
+    },
+    {
+      "slug": "origins/coorg",
+      "title": "Coorg",
+      "category": "origins",
+      "aliases": ["Kodagu"],
+      "roast_tier": "City",
+      "roast_points": 60,
+      "prompts": ["medium-region"],
+      "summary": "Biodiverse Karnataka mountain district intercropping SLN 795 and Robusta with cardamom and pepper."
+    },
+    {
+      "slug": "origins/gayo-aceh",
+      "title": "Gayo Aceh",
+      "category": "origins",
+      "aliases": ["Aceh Gayo", "Takengon", "Sumatra Gayo"],
+      "roast_tier": "City",
+      "roast_points": 60,
+      "prompts": ["medium-region"],
+      "summary": "Northern Sumatran volcanic highland around Lake Laut Tawar producing wet-hulled and washed lots."
+    },
+    {
+      "slug": "origins/gedeb",
+      "title": "Gedeb",
+      "category": "origins",
+      "aliases": ["Worka", "Halo Beriti", "Banko Gotiti"],
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "prompts": ["medium-region"],
+      "summary": "Highest-elevation woreda in Yirgacheffe (up to 2,250 MASL) prized for floral clarity."
+    },
+    {
+      "slug": "origins/acatenango",
+      "title": "Acatenango",
+      "category": "origins",
+      "aliases": ["Acatenango Valley"],
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "prompts": ["medium-region"],
+      "summary": "Coarse volcanic sandy-soil valley in Guatemala cooled by Pacific trade winds."
+    },
+    {
+      "slug": "origins/muranga",
+      "title": "Murang'a",
+      "category": "origins",
+      "aliases": ["Muranga"],
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "prompts": ["medium-region"],
+      "summary": "Aberdare Range Kenyan county producing intensely aromatic red-berry SL28 lots."
+    },
+    {
+      "slug": "origins/jinotega",
+      "title": "Jinotega",
+      "category": "origins",
+      "aliases": ["Nueva Segovia"],
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "prompts": ["medium-region"],
+      "summary": "Cool northern Nicaraguan mountain zone supplying most of the nation's specialty Arabica."
+    },
+    {
+      "slug": "origins/santa-barbara",
+      "title": "Santa Barbara",
+      "category": "origins",
+      "aliases": ["Santa Barbara Honduras", "El Cielito"],
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "prompts": ["medium-region"],
+      "summary": "Northwestern Honduran mountain district bordering Lake Yojoa, famed for Pacas and Parainema."
+    },
+    {
+      "slug": "origins/mogiana",
+      "title": "Mogiana",
+      "category": "origins",
+      "aliases": ["Alta Mogiana"],
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "prompts": ["medium-region"],
+      "summary": "Sao Paulo and Minas border plateau noted for balanced nutty-sweet Brazilian Arabica."
+    },
+    {
+      "slug": "origins/kintamani",
+      "title": "Kintamani",
+      "category": "origins",
+      "aliases": ["Bali Kintamani"],
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "prompts": ["medium-region"],
+      "summary": "Volcanic highland plateau around Mount Batur in Bali managed under Subak Abian cooperatives."
+    },
+    {
+      "slug": "origins/cau-dat",
+      "title": "Cau Dat",
+      "category": "origins",
+      "aliases": ["Da Lat", "Lam Dong"],
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "prompts": ["medium-region"],
+      "summary": "Southern Vietnamese Central Highlands plateau at 1,500 MASL cultivating specialty Arabica."
+    },
+    {
+      "slug": "origins/yunnan",
+      "title": "Yunnan",
+      "category": "origins",
+      "aliases": ["Pu'er", "Baoshan", "Menglian"],
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "prompts": ["medium-region"],
+      "summary": "Southwestern Chinese province generating over 95% of China's Arabica harvest."
+    },
+    {
+      "slug": "origins/haraz",
+      "title": "Haraz",
+      "category": "origins",
+      "aliases": ["Harazi", "Jebel Haraz"],
+      "roast_tier": "Ultralight",
+      "roast_points": 100,
+      "prompts": ["medium-region"],
+      "summary": "Steep terraced mountain district west of Sanaa producing Yemenia and Jaadi dry-process lots."
+    },
+    {
+      "slug": "origins/hayma",
+      "title": "Hayma",
+      "category": "origins",
+      "aliases": ["Al Hayma"],
+      "roast_tier": "Ultralight",
+      "roast_points": 100,
+      "prompts": ["medium-region"],
+      "summary": "High-altitude Yemeni terrace region bordering Haraz at 2,000 to 2,400 MASL."
+    },
+    {
+      "slug": "origins/chirripo",
+      "title": "Chirripo",
+      "category": "origins",
+      "aliases": ["Cerro Chirripo", "Perez Zeledon"],
+      "roast_tier": "Ultralight",
+      "roast_points": 100,
+      "prompts": ["medium-region"],
+      "summary": "Southern Costa Rican mountain zone below Cerro Chirripo producing micro-mill honey and anaerobic lots."
+    },
+    {
+      "slug": "origins/kayanza",
+      "title": "Kayanza",
+      "category": "origins",
+      "aliases": ["Ngozi"],
+      "roast_tier": "Ultralight",
+      "roast_points": 100,
+      "prompts": ["medium-region"],
+      "summary": "Northern Burundian highland province bordering Rwanda's Nyungwe forest at 1,800 to 2,100 MASL."
+    },
+    {
+      "slug": "origins/goroka",
+      "title": "Goroka",
+      "category": "origins",
+      "aliases": ["Eastern Highlands PNG", "Wahgi Valley"],
+      "roast_tier": "Ultralight",
+      "roast_points": 100,
+      "prompts": ["medium-region"],
+      "summary": "Papua New Guinea Eastern Highlands valley growing Blue Mountain Typica and Arusha."
+    },
+    {
+      "slug": "origins/loja",
+      "title": "Loja",
+      "category": "origins",
+      "aliases": ["Saraguro", "Vilcabamba"],
+      "roast_tier": "Ultralight",
+      "roast_points": 100,
+      "prompts": ["medium-region"],
+      "summary": "Southern Ecuadorian Andean province producing washed Typica, Bourbon, and Sidra."
+    },
+    {
+      "slug": "origins/pichincha",
+      "title": "Pichincha",
+      "category": "origins",
+      "aliases": ["Nanegalito", "Mindo"],
+      "roast_tier": "Ultralight",
+      "roast_points": 100,
+      "prompts": ["medium-region"],
+      "summary": "Cloud-forest Andean province north of Quito famed for Typica Mejorado and Sidra."
+    },
+    {
+      "slug": "origins/caranavi",
+      "title": "Caranavi",
+      "category": "origins",
+      "aliases": ["Yungas"],
+      "roast_tier": "Ultralight",
+      "roast_points": 100,
+      "prompts": ["medium-region"],
+      "summary": "Primary Bolivian specialty coffee capital nestled in the steep Andean Yungas foothills."
+    },
+    {
+      "slug": "origins/tarqui",
+      "title": "Tarqui",
+      "category": "origins",
+      "aliases": ["Garzon", "Acevedo"],
+      "roast_tier": "Ultralight",
+      "roast_points": 100,
+      "prompts": ["medium-region"],
+      "summary": "Central Huila municipal terroir in Colombia producing sweet Pink Bourbon and Caturra."
+    },
+
+    {
+      "slug": "varietals/robusta",
+      "title": "Robusta",
+      "category": "varietals",
+      "aliases": ["Coffea canephora", "Canephora", "Conilon"],
+      "roast_tier": "Coal",
+      "roast_points": 10,
+      "prompts": ["medium-varietal"],
+      "summary": "Diploid Coffea canephora species accounting for ~40% of global production with 2x the caffeine of Arabica."
+    },
+    {
+      "slug": "varietals/catimor",
+      "title": "Catimor",
+      "category": "varietals",
+      "aliases": ["T5175"],
+      "roast_tier": "Medium-Dark",
+      "roast_points": 30,
+      "prompts": ["medium-varietal"],
+      "summary": "Leaf-rust-resistant cross between Caturra and Hibrido de Timor developed in Portugal in 1959."
+    },
+    {
+      "slug": "varietals/castillo",
+      "title": "Castillo",
+      "category": "varietals",
+      "aliases": ["Cenicafe Castillo", "Variedad Castillo"],
+      "roast_tier": "Medium-Dark",
+      "roast_points": 30,
+      "prompts": ["medium-varietal"],
+      "summary": "Colombian rust-resistant multiline cultivar released by Cenicafe in 2005."
+    },
+    {
+      "slug": "varietals/liberica",
+      "title": "Liberica",
+      "category": "varietals",
+      "aliases": ["Coffea liberica", "Kapeng Barako", "Barako"],
+      "roast_tier": "Medium-Dark",
+      "roast_points": 30,
+      "prompts": ["medium-varietal"],
+      "summary": "West African large-tree Coffea species yielding almond-shaped asymmetric seeds."
+    },
+    {
+      "slug": "varietals/variedad-colombia",
+      "title": "Variedad Colombia",
+      "category": "varietals",
+      "aliases": ["Colombia Cultivar"],
+      "roast_tier": "Medium-Dark",
+      "roast_points": 30,
+      "prompts": ["medium-varietal"],
+      "summary": "Cenicafe composite cultivar bred from Caturra x Timor Hybrid in 1982."
+    },
+    {
+      "slug": "varietals/pink-bourbon",
+      "title": "Pink Bourbon",
+      "category": "varietals",
+      "aliases": ["Bourbon Rosado"],
+      "roast_tier": "City",
+      "roast_points": 60,
+      "prompts": ["medium-varietal"],
+      "summary": "Colombian pink-fruited landrace-descended cultivar noted for grapefruit and floral clarity."
+    },
+    {
+      "slug": "varietals/sarchimor",
+      "title": "Sarchimor",
+      "category": "varietals",
+      "aliases": ["T5296"],
+      "roast_tier": "City",
+      "roast_points": 60,
+      "prompts": ["medium-varietal"],
+      "summary": "Hybrid group crossing Villa Sarchi and Timor Hybrid 832/2, parent to Marsellesa and Obata."
+    },
+    {
+      "slug": "varietals/excelsa",
+      "title": "Excelsa",
+      "category": "varietals",
+      "aliases": ["Coffea excelsa", "Coffea liberica var. dewevrei", "Dewevrei"],
+      "roast_tier": "City",
+      "roast_points": 60,
+      "prompts": ["medium-varietal"],
+      "summary": "Botanical variety of Coffea liberica valued for tart dried-fruit complexity in Southeast Asia."
+    },
+    {
+      "slug": "varietals/maracaturra",
+      "title": "Maracaturra",
+      "category": "varietals",
+      "aliases": ["Maracatu"],
+      "roast_tier": "City",
+      "roast_points": 60,
+      "prompts": ["medium-varietal"],
+      "summary": "Large-seeded natural hybrid of Maragogipe and Caturra cultivated across Nicaragua and Brazil."
+    },
+    {
+      "slug": "varietals/wush-wush",
+      "title": "Wush Wush",
+      "category": "varietals",
+      "aliases": ["Ethiopian Wush Wush"],
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "prompts": ["medium-varietal"],
+      "summary": "Heirloom Ethiopian cultivar originating in the Kaffa zone and cultivated in high-elevation Colombia."
+    },
+    {
+      "slug": "varietals/sidra",
+      "title": "Sidra",
+      "category": "varietals",
+      "aliases": ["Bourbon Sidra"],
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "prompts": ["medium-varietal"],
+      "summary": "Ecuadorian Pichincha selection exhibiting genetic affinity to Ethiopian landrace and Bourbon."
+    },
+    {
+      "slug": "varietals/chiroso",
+      "title": "Chiroso",
+      "category": "varietals",
+      "aliases": ["Urrao Chiroso"],
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "prompts": ["medium-varietal"],
+      "summary": "Elongated-cherry heirloom selection from Urrao, Antioquia with Ethiopian genetic markers."
+    },
+    {
+      "slug": "varietals/laurina",
+      "title": "Laurina",
+      "category": "varietals",
+      "aliases": ["Bourbon Pointu", "Leroy"],
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "prompts": ["medium-varietal"],
+      "summary": "Low-caffeine (~0.6% dry weight) natural Bourbon mutation discovered on Reunion Island."
+    },
+    {
+      "slug": "varietals/arusha",
+      "title": "Arusha",
+      "category": "varietals",
+      "aliases": ["Arusha Cultivar"],
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "prompts": ["medium-varietal"],
+      "summary": "Typica-Bourbon cultivar grown on Mount Meru in Tanzania and across Papua New Guinea."
+    },
+    {
+      "slug": "varietals/tabi",
+      "title": "Tabi",
+      "category": "varietals",
+      "aliases": ["Variedad Tabi"],
+      "roast_tier": "Ultralight",
+      "roast_points": 100,
+      "prompts": ["medium-varietal"],
+      "summary": "Colombian tall rust-resistant cultivar bred from Typica, Bourbon, and Timor Hybrid."
+    },
+    {
+      "slug": "varietals/sudan-rume",
+      "title": "Sudan Rume",
+      "category": "varietals",
+      "aliases": ["Rume Sudan"],
+      "roast_tier": "Ultralight",
+      "roast_points": 100,
+      "prompts": ["medium-varietal"],
+      "summary": "Semi-wild Arabica accession collected in South Sudan's Boma Plateau in 1941."
+    },
+    {
+      "slug": "varietals/mokka",
+      "title": "Mokka",
+      "category": "varietals",
+      "aliases": ["Mocha Cultivar", "Mocca"],
+      "roast_tier": "Ultralight",
+      "roast_points": 100,
+      "prompts": ["medium-varietal"],
+      "summary": "Small-stature, tiny-seeded Yemeni-lineage Arabica cultivar noted for dense sweetness."
+    },
+    {
+      "slug": "varietals/racemosa",
+      "title": "Racemosa",
+      "category": "varietals",
+      "aliases": ["Coffea racemosa"],
+      "roast_tier": "Ultralight",
+      "roast_points": 100,
+      "prompts": ["medium-varietal"],
+      "summary": "Wild low-caffeine Mozambique Coffea species maturing cherries in roughly eight weeks."
+    },
+    {
+      "slug": "varietals/charrieriana",
+      "title": "Charrieriana",
+      "category": "varietals",
+      "aliases": ["Coffea charrieriana"],
+      "roast_tier": "Ultralight",
+      "roast_points": 100,
+      "prompts": ["medium-varietal"],
+      "summary": "Cameroonian wild diploid Coffea species naturally lacking caffeine synthesis."
+    },
+    {
+      "slug": "varietals/typica-mejorado",
+      "title": "Typica Mejorado",
+      "category": "varietals",
+      "aliases": ["Mejorado"],
+      "roast_tier": "Ultralight",
+      "roast_points": 100,
+      "prompts": ["medium-varietal"],
+      "summary": "Ecuadorian selection related to Ethiopian landrace lines, prized for jasmine and white-peach aromatics."
+    },
+
+    {
+      "slug": "science/sucrose",
+      "title": "Sucrose",
+      "category": "science",
+      "aliases": ["Saccharose"],
+      "roast_tier": "Medium-Dark",
+      "roast_points": 30,
+      "prompts": ["medium-compound"],
+      "summary": "Primary disaccharide in green Arabica (6 to 9% dry weight) fueling Maillard and caramelization reactions."
+    },
+    {
+      "slug": "science/fructose",
+      "title": "Fructose",
+      "category": "science",
+      "aliases": ["Fruit Sugar"],
+      "roast_tier": "Medium-Dark",
+      "roast_points": 30,
+      "prompts": ["medium-compound"],
+      "summary": "Reducing monosaccharide present in green coffee mucilage and roasted sugar fragments."
+    },
+    {
+      "slug": "science/cafestol",
+      "title": "Cafestol",
+      "category": "science",
+      "aliases": ["Cafestol Diterpene"],
+      "roast_tier": "City",
+      "roast_points": 60,
+      "prompts": ["medium-compound"],
+      "summary": "Pentacyclic diterpene lipid present in unfiltered espresso and French Press oils."
+    },
+    {
+      "slug": "science/kahweol",
+      "title": "Kahweol",
+      "category": "science",
+      "aliases": ["Kahweol Diterpene"],
+      "roast_tier": "City",
+      "roast_points": 60,
+      "prompts": ["medium-compound"],
+      "summary": "Unsaturated Arabica-enriched coffee oil diterpene retained by metal-mesh and cloth filters."
+    },
+    {
+      "slug": "science/formic-acid",
+      "title": "Formic Acid",
+      "category": "science",
+      "aliases": ["Methanoic Acid"],
+      "roast_tier": "City",
+      "roast_points": 60,
+      "prompts": ["medium-compound"],
+      "summary": "Short-chain carboxylic acid generated from carbohydrate pyrolysis during roasting."
+    },
+    {
+      "slug": "science/4-vinylguaiacol",
+      "title": "4-Vinylguaiacol",
+      "category": "science",
+      "aliases": ["4-VG", "2-Methoxy-4-vinylphenol"],
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "prompts": ["medium-compound"],
+      "summary": "Spicy clove-like methoxyphenol formed via thermal decarboxylation of ferulic acid."
+    },
+    {
+      "slug": "science/sotolon",
+      "title": "Sotolon",
+      "category": "science",
+      "aliases": ["Sotolone"],
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "prompts": ["medium-compound"],
+      "summary": "Potent furanone lactone imparting maple, fenugreek, and brown-sugar aroma at sub-ppb levels."
+    },
+    {
+      "slug": "science/niacin",
+      "title": "Niacin",
+      "category": "science",
+      "aliases": ["Vitamin B3", "Nicotinic Acid"],
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "prompts": ["medium-compound"],
+      "summary": "Water-soluble vitamin produced by thermal demethylation of trigonelline during roasting."
+    },
+    {
+      "slug": "science/beta-damascenone",
+      "title": "Beta-Damascenone",
+      "category": "science",
+      "aliases": ["Damascenone", "beta-Damascenone"],
+      "roast_tier": "Ultralight",
+      "roast_points": 100,
+      "prompts": ["medium-compound"],
+      "summary": "Ultra-low-threshold C13 norisoprenoid ketone contributing honeyed tea and stewed-apple aromatics."
+    },
+    {
+      "slug": "science/3-mmbf",
+      "title": "3-Mercapto-3-methylbutyl Formate",
+      "category": "science",
+      "aliases": ["3-MMBF", "Cassis Thiol"],
+      "roast_tier": "Ultralight",
+      "roast_points": 100,
+      "prompts": ["medium-compound"],
+      "summary": "Picogram-threshold volatile thiol driving blackcurrant and roasty-catty top notes."
+    },
+    {
+      "slug": "science/methional",
+      "title": "Methional",
+      "category": "science",
+      "aliases": ["3-(Methylthio)propionaldehyde"],
+      "roast_tier": "Ultralight",
+      "roast_points": 100,
+      "prompts": ["medium-compound"],
+      "summary": "Strecker aldehyde derived from methionine contributing savory complexity to brewed coffee."
+    },
+    {
+      "slug": "science/maltol",
+      "title": "Maltol",
+      "category": "science",
+      "aliases": ["3-Hydroxy-2-methyl-4-pyrone"],
+      "roast_tier": "Ultralight",
+      "roast_points": 100,
+      "prompts": ["medium-compound"],
+      "summary": "Caramelized sugar pyrone amplifying sweet cotton-candy and baked-bread perception."
+    }
+  ]
+}

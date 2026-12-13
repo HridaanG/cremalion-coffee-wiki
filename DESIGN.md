@@ -30,7 +30,7 @@ Every page should look and feel like an inked botanical & roastery archive print
 - **Editorial Serif (`Newsreader`, fallback `Fraunces`, Georgia):** Article `<h1>` titles, encyclopedia broadsheet mastheads, pull-quotes, and Roaster's Margin Note callouts.
 - **Technical Monospace (`JetBrains Mono`):** Specimen stamp tables, catalog index codes (`[VAR-01]`, `[BRW-04]`), Agtron spectrometer numbers, water chemistry ppm metrics, and score odometers.
 - **Body Sans (`Plus Jakarta Sans`):** Clean UI controls and sustained technical prose reading (`16px` / `1.7` line-height).
-- **16-Bit Pixel Display (`Pixelify Sans`):** Strictly reserved for the `CREMALION` game wordmark and roast-tier rubber stamps (`COAL`, `FRENCH / VIENNA`, `FULL CITY`, `CITY`, `NORDIC`, `ULTRALIGHT`). Never use it for paragraphs or micro-labels.
+- **16-Bit Pixel Display (`Pixelify Sans`):** Strictly reserved for the `CREMALION` game wordmark and roast-tier rubber stamps (`GREEN BEAN`, `COAL`, `FRENCH`, `MEDIUM-DARK`, `CITY`, `NORDIC`, `ULTRALIGHT`). Never use it for paragraphs or micro-labels.
 
 ## 4. Explicitly Banned Visual Patterns ("Zero AI Slop")
 - **ZERO** frosted-glass cards (`backdrop-filter: blur`), translucent SaaS overlays, or glossy highlights.

@@ -87,35 +87,43 @@ class SoundEngine {
 		this.playTone(760, 0.022, 'square', 0, 0.025, 520);
 	}
 
-	/** 1.6s ascending Roast & Scan sequence matching tier climax */
+	/** ~1.1s ascending Roast & Scan sequence matching Agtron sweep */
 	public playRoastScan(targetTier: RoastTier): void {
 		const tierSteps: RoastTier[] = [
+			'Green Bean',
 			'Coal',
-			'French / Vienna',
-			'Full City',
+			'French',
+			'Medium-Dark',
 			'City',
 			'Nordic',
 			'Ultralight',
 		];
-		const targetIdx = Math.max(0, tierSteps.indexOf(targetTier));
-		const scanNotes = [220, 277.18, 329.63, 440, 554.37, 659.25];
+		const targetIdx = Math.max(1, tierSteps.indexOf(targetTier));
+		const scanNotes = [196, 233.08, 277.18, 349.23, 440, 554.37, 659.25];
+		const stepDelay = Math.min(0.18, 0.95 / Math.max(1, targetIdx));
 
-		for (let i = 0; i <= targetIdx; i++) {
-			this.playTone(scanNotes[i], 0.12, 'square', i * 0.21, 0.045);
+		for (let i = 1; i <= targetIdx; i++) {
+			this.playTone(scanNotes[i], 0.11, 'square', (i - 1) * stepDelay, 0.04);
 		}
-		// Mechanical drum clicks during roast scan
-		for (let tick = 0; tick < 6; tick++) {
-			this.playTone(160 + tick * 25, 0.035, 'triangle', tick * 0.22 + 0.08, 0.03);
+		// Subtle mechanical drum ticks during the 1.1s sweep
+		for (let tick = 0; tick < 5; tick++) {
+			this.playTone(170 + tick * 28, 0.03, 'triangle', tick * 0.21 + 0.04, 0.025);
 		}
 	}
 
-	/** Descending low buzz for Coal (10) & French/Vienna (15) traps */
+	/** Soft first-crack drum tick during final 6 seconds of scorch timer */
+	public playScorchTick(secondsLeft: number): void {
+		const urgencyFreq = 460 + Math.max(0, 6 - secondsLeft) * 55;
+		this.playTone(urgencyFreq, 0.035, 'triangle', 0, 0.032, urgencyFreq * 0.78);
+	}
+
+	/** Descending low buzz for Green Bean (0), Coal (10) & French (15) traps */
 	public playTrapBuzz(): void {
 		this.playTone(210, 0.14, 'sawtooth', 0, 0.075, 130);
 		this.playTone(145, 0.22, 'sawtooth', 0.11, 0.075, 92);
 	}
 
-	/** Warm dual-tone chime for Full City (30) & City (60) hits */
+	/** Warm dual-tone chime for Medium-Dark (30) & City (60) hits */
 	public playGoodChime(): void {
 		this.playTone(523.25, 0.09, 'square', 0, 0.055);
 		this.playTone(659.25, 0.16, 'triangle', 0.08, 0.08);
@@ -133,6 +141,19 @@ class SoundEngine {
 				0.06
 			);
 		});
+	}
+
+	/** Final slam sound when the 1.4s kinetic reveal lands */
+	public playTierSlam(tier: RoastTier): void {
+		if (tier === 'Green Bean') {
+			this.playMissBlip();
+		} else if (tier === 'Coal' || tier === 'French') {
+			this.playTrapBuzz();
+		} else if (tier === 'Nordic' || tier === 'Ultralight') {
+			this.playRareArpeggio();
+		} else {
+			this.playGoodChime();
+		}
 	}
 
 	/** Gentle muted error blip for unrecognized entries */

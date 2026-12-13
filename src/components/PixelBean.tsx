@@ -1,22 +1,22 @@
-import type { RoastTier } from '../lib/coffeeMeta';
-import { BEAN_GRID, BEAN_PALETTES, BEAN_PARTICLES, gridToRects } from '../data/pixelSprites';
+import { ROAST_TIERS, type RoastTier, type RoastTierSlug } from '../lib/coffeeMeta';
+import { getBeanSprite } from '../data/pixelSprites';
 
 interface Props {
-	tier?: RoastTier;
+	tier?: RoastTier | RoastTierSlug | string;
 	size?: number;
 	className?: string;
 	animate?: boolean;
 }
 
 export function PixelBean({
-	tier = 'Full City',
+	tier = 'Medium-Dark',
 	size = 48,
 	className = '',
 	animate = true,
 }: Props) {
-	const rects = gridToRects(BEAN_GRID, BEAN_PALETTES[tier] || BEAN_PALETTES['Full City']);
-	const particles = BEAN_PARTICLES[tier] || [];
-	const tierSlug = tier.toLowerCase().replace(/[^a-z0-9]+/g, '-');
+	const sprite = getBeanSprite(tier);
+	const tierMeta = ROAST_TIERS[sprite.tier];
+	const tierSlug = tierMeta.slug;
 
 	return (
 		<svg
@@ -26,16 +26,16 @@ export function PixelBean({
 			height={size}
 			shapeRendering="crispEdges"
 			className={`pixel-svg pixel-bean pixel-bean--${tierSlug} ${animate ? 'pixel-bean--animated' : ''} ${className}`.trim()}
-			aria-label={`${tier} roast coffee bean pixel sprite`}
+			aria-label={`${sprite.tier} coffee bean pixel sprite`}
 			role="img"
 		>
 			<g className="pixel-bean__body">
-				{rects.map((r, i) => (
+				{sprite.rects.map((r, i) => (
 					<rect key={`b-${i}`} x={r.x} y={r.y} width={1} height={1} fill={r.fill} />
 				))}
 			</g>
 			<g className="pixel-bean__particles">
-				{particles.map((p, i) => (
+				{sprite.particles.map((p, i) => (
 					<rect key={`p-${i}`} x={p.x} y={p.y} width={1} height={1} fill={p.fill} />
 				))}
 			</g>

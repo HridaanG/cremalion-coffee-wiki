@@ -1,0 +1,80 @@
+{
+  "headings": [
+    "## Origin & Context",
+    "## Mechanism & Composition",
+    "## Sensory & Practical Parameters",
+    "## Limitations & Edge Cases"
+  ],
+  "categories": {
+    "varietals": {
+      "spec_keys": [
+        "Species",
+        "Genetic Lineage",
+        "Stature",
+        "Optimal Altitude (MASL)",
+        "Leaf Rust Resistance",
+        "Bean Screen Size"
+      ]
+    },
+    "processing": {
+      "spec_keys": [
+        "Process Family",
+        "Fermentation Environment",
+        "Duration (Hours)",
+        "Target pH / Temp",
+        "Drying Target",
+        "Primary Metabolic Driver"
+      ]
+    },
+    "brewing": {
+      "spec_keys": [
+        "Extraction Mechanism",
+        "Brew Ratio",
+        "Water Temp (°C)",
+        "Grind Target (µm)",
+        "Contact Time",
+        "Target EY% / TDS"
+      ]
+    },
+    "science": {
+      "spec_keys": [
+        "Scientific Discipline",
+        "Formula / Symbol",
+        "Standard Unit",
+        "Optimal Brew Range",
+        "Extraction Role",
+        "Measurement Instrument"
+      ]
+    },
+    "origins": {
+      "spec_keys": [
+        "Country & Region",
+        "Elevation (MASL)",
+        "Harvest Window",
+        "Dominant Soil Type",
+        "Primary Cultivars",
+        "Dominant Processing"
+      ]
+    },
+    "roasters": {
+      "spec_keys": [
+        "Headquarters",
+        "Founded",
+        "Roast Philosophy",
+        "Primary Roasting System",
+        "Sourcing Model",
+        "Flagship Offerings"
+      ]
+    },
+    "notes": {
+      "spec_keys": [
+        "SCA Wheel Category",
+        "Primary Volatile Compound",
+        "Odor Threshold",
+        "Roast / Process Trigger",
+        "Key Varietal Carriers",
+        "Defect Confounder"
+      ]
+    }
+  }
+}

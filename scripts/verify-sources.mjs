@@ -1,5 +1,6 @@
 import { execSync } from 'node:child_process';
 import fs from 'node:fs';
+import path from 'node:path';
 import {
 	loadAllWikiEntries,
 	readProseOrFallback,
@@ -159,8 +160,81 @@ function checkCitationsIntegrity(entry, rawBody) {
 	return errors;
 }
 
+function loadDomainSchemas(projectRoot) {
+	const schemaPath = path.join(projectRoot, 'src', 'data', 'domain-schemas.json');
+	if (!fs.existsSync(schemaPath)) {
+		console.error('[verify-sources] FAIL: src/data/domain-schemas.json not found.');
+		process.exit(1);
+	}
+	return JSON.parse(fs.readFileSync(schemaPath, 'utf8'));
+}
+
+function checkDomainSchemaCompliance(entry, rawProse, domainSchemas) {
+	const errors = [];
+	const catSchema = domainSchemas?.categories?.[entry.category];
+	if (!catSchema || !Array.isArray(catSchema.spec_keys)) {
+		errors.push(`category "${entry.category}" is missing from src/data/domain-schemas.json`);
+		return errors;
+	}
+
+	const allowedKeys = new Set(catSchema.spec_keys);
+	for (const key of Object.keys(entry.specs || {})) {
+		if (!allowedKeys.has(key)) {
+			errors.push(
+				`spec_key "${key}" is outside "${entry.category}" whitelist in domain-schemas.json`
+			);
+		}
+	}
+
+	const requiredHeadings = Array.isArray(domainSchemas?.headings) ? domainSchemas.headings : [];
+	const proseWithoutCode = stripCode(stripYamlFrontmatter(rawProse));
+	const foundH2 = [];
+	for (const match of proseWithoutCode.matchAll(/^##(?!#)\s+(.+?)\s*$/gm)) {
+		foundH2.push(`## ${match[1].trim()}`);
+	}
+
+	const missing = requiredHeadings.filter((h) => !foundH2.includes(h));
+	for (const h of missing) {
+		errors.push(`prose is missing mandatory universal heading "${h}"`);
+	}
+
+	const extra = foundH2.filter((h) => !requiredHeadings.includes(h));
+	for (const h of extra) {
+		errors.push(`prose contains non-universal H2 heading "${h}" (use ### for subheadings)`);
+	}
+
+	if (missing.length === 0) {
+		const counts = new Map();
+		for (const h of foundH2) {
+			if (requiredHeadings.includes(h)) {
+				counts.set(h, (counts.get(h) || 0) + 1);
+			}
+		}
+		for (const [h, count] of counts.entries()) {
+			if (count > 1) {
+				errors.push(`prose contains duplicate universal heading "${h}"`);
+			}
+		}
+
+		const universalFound = foundH2.filter((h) => requiredHeadings.includes(h));
+		const expectedOrder = requiredHeadings.join(' -> ');
+		const actualOrder = universalFound.join(' -> ');
+		if (
+			universalFound.length === requiredHeadings.length &&
+			actualOrder !== expectedOrder
+		) {
+			errors.push(
+				`prose universal headings are out of order (expected "${expectedOrder}", got "${actualOrder}")`
+			);
+		}
+	}
+
+	return errors;
+}
+
 function main() {
 	const projectRoot = process.cwd();
+	const domainSchemas = loadDomainSchemas(projectRoot);
 	const { dbExists, entries } = loadAllWikiEntries(projectRoot);
 	if (!dbExists) {
 		console.error('[verify-sources] FAIL: src/data/wiki.db not found.');
@@ -242,6 +316,11 @@ function main() {
 
 		const citationErrors = checkCitationsIntegrity(entry, rawProse);
 		for (const err of citationErrors) {
+			failures.push(`${entry.slug}: ${err}`);
+		}
+
+		const schemaErrors = checkDomainSchemaCompliance(entry, rawProse, domainSchemas);
+		for (const err of schemaErrors) {
 			failures.push(`${entry.slug}: ${err}`);
 		}
 

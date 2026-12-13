@@ -1,5 +1,6 @@
 ---
 import PixelSprite from './PixelSprite.astro';
+import domainSchemas from '../data/domain-schemas.json';
 import { CATEGORY_META, type WikiCategory } from '../lib/coffeeMeta';
 import { withBase } from '../lib/url';
 
@@ -28,7 +29,19 @@ const {
 } = Astro.props;
 
 const catMeta = category ? CATEGORY_META[category] : undefined;
-const specEntries = Object.entries(specs);
+const schemaSpecKeys: string[] =
+	category && category in domainSchemas.categories
+		? domainSchemas.categories[category].spec_keys
+		: [];
+
+const specEntries: Array<[string, string]> = schemaSpecKeys.flatMap((key) => {
+	const raw = specs?.[key];
+	if (raw === undefined || raw === null) return [];
+	const trimmed = String(raw).trim();
+	if (!trimmed) return [];
+	const displayVal = trimmed.toUpperCase() === 'N/A' ? '—' : trimmed;
+	return [[key, displayVal]];
+});
 ---
 
 {sponsored && (

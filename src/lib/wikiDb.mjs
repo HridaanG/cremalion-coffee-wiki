@@ -51,6 +51,8 @@ export function ensureSchema(db) {
 			slug TEXT PRIMARY KEY,
 			title TEXT NOT NULL,
 			description TEXT DEFAULT '',
+			subtitle TEXT,
+			primary_metric TEXT,
 			category TEXT NOT NULL CHECK (
 				category IN ('varietals', 'processing', 'brewing', 'science', 'origins', 'roasters', 'notes')
 			),
@@ -116,6 +118,8 @@ export function ensureSchema(db) {
 
 	const cols = new Set(db.prepare('PRAGMA table_info(entries)').all().map((c) => String(c.name)));
 	const migrations = [
+		['subtitle', 'TEXT'],
+		['primary_metric', 'TEXT'],
 		['verified', 'INTEGER NOT NULL DEFAULT 0'],
 		['primary_source_title', "TEXT NOT NULL DEFAULT ''"],
 		['primary_source_url', "TEXT NOT NULL DEFAULT ''"],
@@ -234,9 +238,16 @@ export function loadAllWikiEntriesFromDb(
 ) {
 	const entryOrder = sortForSnapshot ? 'slug ASC' : 'category ASC, slug ASC';
 	const whereClause = onlyVerified ? 'WHERE verified = 1' : '';
+	const entryCols = new Set(
+		db.prepare('PRAGMA table_info(entries)').all().map((c) => String(c.name))
+	);
+	const subtitleCol = entryCols.has('subtitle') ? 'subtitle' : 'NULL AS subtitle';
+	const primaryMetricCol = entryCols.has('primary_metric')
+		? 'primary_metric'
+		: 'NULL AS primary_metric';
 	const entriesRows = db
 		.prepare(
-			`SELECT slug, title, description, category, roast_tier, roast_points, sponsored, shop_url, updated_at,
+			`SELECT slug, title, description, ${subtitleCol}, ${primaryMetricCol}, category, roast_tier, roast_points, sponsored, shop_url, updated_at,
 			        verified, primary_source_title, primary_source_url, source_excerpt, reviewed_by, is_keystone
 			 FROM entries
 			 ${whereClause}
@@ -318,6 +329,8 @@ export function loadAllWikiEntriesFromDb(
 		slug: String(row.slug),
 		title: String(row.title),
 		description: row.description ? String(row.description) : '',
+		subtitle: row.subtitle ? String(row.subtitle) : undefined,
+		primary_metric: row.primary_metric ? String(row.primary_metric) : undefined,
 		category: String(row.category),
 		roast_tier: String(row.roast_tier),
 		roast_points: Number(row.roast_points),
@@ -356,6 +369,8 @@ export function exportDbSnapshot(db, projectRoot = process.cwd()) {
 		slug: entry.slug,
 		title: entry.title,
 		description: entry.description,
+		subtitle: entry.subtitle ?? null,
+		primary_metric: entry.primary_metric ?? null,
 		category: entry.category,
 		roast_tier: entry.roast_tier,
 		roast_points: entry.roast_points,

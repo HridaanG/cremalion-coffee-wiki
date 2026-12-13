@@ -25,6 +25,8 @@ interface SqliteWikiRow {
 	slug: string;
 	title: string;
 	description: string;
+	subtitle?: string;
+	primary_metric?: string;
 	category: string;
 	roast_tier: string;
 	roast_points: number;
@@ -206,6 +208,8 @@ function sqliteDocsLoader(): Loader {
 							const publicData: Record<string, unknown> = {
 								title: entry.title,
 								description: entry.description || undefined,
+								subtitle: entry.subtitle || undefined,
+								primary_metric: entry.primary_metric || undefined,
 								category: entry.category,
 								tags: entry.tags,
 								aliases: entry.aliases,
@@ -345,6 +349,8 @@ export const collections = {
 				specs: z.record(z.string(), z.string()).optional(),
 				sponsored: z.boolean().default(false),
 				shop_url: z.string().optional(),
+				subtitle: z.string().optional(),
+				primary_metric: z.string().optional(),
 				primary_source_title: z.string().optional(),
 				primary_source_url: z.string().optional(),
 				source_excerpt: z.string().optional(),

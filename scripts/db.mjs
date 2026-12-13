@@ -26,11 +26,13 @@ Usage:
   npm run db -- tag add "<tag>" --where "<sql_where>"
   npm run db -- tag remove "<tag>" --where "<sql_where>"
   npm run db -- find [--where "<sql_where>"]
+  npm run db -- scaffold <category> <slug> "<Title>"
   npm run db -- stats
 
 Examples:
   npm run db -- stats
   npm run db -- find --where "category = 'origins'"
+  npm run db -- scaffold varietals pacamara "Pacamara"
   npm run db -- tag add "featured-origin" --where "category = 'origins'"
   npm run db -- tag remove "featured-origin" --where "category = 'origins'"
   npm run db -- sql "SELECT slug, title, category FROM entries WHERE roast_tier = 'Ultralight'"
@@ -331,6 +333,111 @@ function handleStats(db, projectRoot) {
 	}
 }
 
+function loadDomainSchemas(projectRoot) {
+	const schemaPath = path.join(projectRoot, 'src', 'data', 'domain-schemas.json');
+	if (!fs.existsSync(schemaPath)) {
+		console.error('[db] Missing src/data/domain-schemas.json.');
+		process.exit(1);
+	}
+	return JSON.parse(fs.readFileSync(schemaPath, 'utf8'));
+}
+
+function handleScaffold(db, projectRoot, args) {
+	const category = (args[0] || '').trim().toLowerCase();
+	const rawSlug = (args[1] || '').trim().toLowerCase().replace(/^\/+|\/+$/g, '');
+	const title = args.slice(2).join(' ').trim();
+
+	if (!category || !rawSlug || !title) {
+		console.error('[db] Usage: npm run db -- scaffold <category> <slug> "<Title>"');
+		process.exit(1);
+	}
+
+	if (!WIKI_CATEGORIES.includes(category)) {
+		console.error(
+			`[db] Invalid category "${category}". Expected one of: ${WIKI_CATEGORIES.join(', ')}`
+		);
+		process.exit(1);
+	}
+
+	const domainSchemas = loadDomainSchemas(projectRoot);
+	const catSchema = domainSchemas?.categories?.[category];
+	const specKeys = Array.isArray(catSchema?.spec_keys) ? catSchema.spec_keys : [];
+	const headings = Array.isArray(domainSchemas?.headings) ? domainSchemas.headings : [];
+	if (specKeys.length === 0 || headings.length === 0) {
+		console.error(`[db] Missing schema definition for "${category}" in src/data/domain-schemas.json.`);
+		process.exit(1);
+	}
+
+	let bareSlug = rawSlug;
+	if (rawSlug.startsWith(`${category}/`)) {
+		bareSlug = rawSlug.slice(category.length + 1);
+	} else if (rawSlug.includes('/')) {
+		console.error(
+			`[db] Slug "${rawSlug}" must be a bare slug (e.g., "pacamara") or prefixed with "${category}/".`
+		);
+		process.exit(1);
+	}
+
+	if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(bareSlug)) {
+		console.error(
+			`[db] Invalid slug "${bareSlug}". Use lowercase kebab-case alphanumeric characters.`
+		);
+		process.exit(1);
+	}
+
+	const dbSlug = `${category}/${bareSlug}`;
+	const existing = db.prepare('SELECT slug FROM entries WHERE slug = ?').get(dbSlug);
+	if (existing) {
+		console.error(`[db] Entry "${dbSlug}" already exists in src/data/wiki.db.`);
+		process.exit(1);
+	}
+
+	const proseDir = getProseDir(projectRoot);
+	const prosePath = path.join(proseDir, category, `${bareSlug}.md`);
+	if (fs.existsSync(prosePath)) {
+		console.error(`[db] Prose file already exists: src/content/prose/${category}/${bareSlug}.md`);
+		process.exit(1);
+	}
+
+	db.exec('BEGIN IMMEDIATE;');
+	try {
+		db.prepare(
+			`INSERT INTO entries (
+				slug, title, description, subtitle, primary_metric, category,
+				roast_tier, roast_points, sponsored, shop_url,
+				verified, primary_source_title, primary_source_url, source_excerpt,
+				reviewed_by, is_keystone
+			) VALUES (?, ?, '', NULL, NULL, ?, 'City', 60, 0, NULL, 0, '', '', '', 'pending', 0)`
+		).run(dbSlug, title, category);
+
+		const insertSpec = db.prepare(
+			'INSERT INTO specs (slug, spec_key, spec_value) VALUES (?, ?, ?)'
+		);
+		for (const key of specKeys) {
+			insertSpec.run(dbSlug, key, 'N/A');
+		}
+		db.exec('COMMIT;');
+	} catch (error) {
+		db.exec('ROLLBACK;');
+		throw error;
+	}
+
+	fs.mkdirSync(path.dirname(prosePath), { recursive: true });
+	const starterLines = [
+		`**${title}** is a pending entry in the ${category} catalog awaiting primary-source extraction.`,
+		'',
+	];
+	for (const heading of headings) {
+		starterLines.push(heading, '', 'Pending primary-source documentation.', '');
+	}
+	starterLines.push(`> **Roaster's Margin Note:** Pending primary-source verification before publication.`);
+	fs.writeFileSync(prosePath, `${starterLines.join('\n')}\n`, 'utf8');
+
+	console.log(`[db] Scaffolded verified=0 entry "${dbSlug}" ("${title}") with ${specKeys.length} spec keys.`);
+	console.log(`[db] Created starter prose file: src/content/prose/${category}/${bareSlug}.md`);
+	syncSnapshotAndArtifacts(db, projectRoot);
+}
+
 function main() {
 	const rawArgs = process.argv.slice(2).filter((arg, idx) => !(idx === 0 && arg === '--'));
 	const command = rawArgs[0];
@@ -359,6 +466,9 @@ function main() {
 				break;
 			case 'find':
 				handleFind(db, rawArgs.slice(1));
+				break;
+			case 'scaffold':
+				handleScaffold(db, projectRoot, rawArgs.slice(1));
 				break;
 			case 'stats':
 				handleStats(db, projectRoot);

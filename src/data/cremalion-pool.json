@@ -46,9 +46,11 @@
       ],
       "specs": {
         "Species": "Coffea arabica L.",
-        "Ploidy": "Allotetraploid (amphidiploid)",
-        "Progenitors": "Coffea canephora x Coffea eugenioides",
-        "Major Groups": "Bourbon-Typica and Ethiopian lineages"
+        "Genetic Lineage": "Allotetraploid (Coffea canephora x Coffea eugenioides)",
+        "Stature": "N/A",
+        "Optimal Altitude (MASL)": "N/A",
+        "Leaf Rust Resistance": "N/A",
+        "Bean Screen Size": "N/A"
       },
       "sponsored": false,
       "summary": "Allotetraploid species formed by natural hybridization of Coffea canephora and Coffea eugenioides."
@@ -69,8 +71,12 @@
         "brewing-science"
       ],
       "specs": {
-        "Mechanism": "Pressurized percolation through fine compacted bed",
-        "Water Fraction": "Approximately 90% water by mass (vs. 98% to 99% in drip)"
+        "Extraction Mechanism": "Pressurized percolation through fine compacted bed",
+        "Brew Ratio": "N/A",
+        "Water Temp (°C)": "N/A",
+        "Grind Target (µm)": "N/A",
+        "Contact Time": "N/A",
+        "Target EY% / TDS": "N/A"
       },
       "sponsored": false,
       "summary": "Pressurized brewing forcing hot water through a finely milled, compacted cylindrical coffee puck."
@@ -93,8 +99,12 @@
         "classic-varietal-brewer"
       ],
       "specs": {
-        "Mechanism": "Static full immersion separated by woven steel mesh plunger",
-        "Filtration": "Retains coffee diterpene lipids and suspended fines"
+        "Extraction Mechanism": "Static full immersion with stainless-steel wire mesh plunger",
+        "Brew Ratio": "N/A",
+        "Water Temp (°C)": "93 °C +/- 3 °C (SCA Golden Cup)",
+        "Grind Target (µm)": "N/A",
+        "Contact Time": "N/A",
+        "Target EY% / TDS": "18% to 22% EY"
       },
       "sponsored": false,
       "summary": "Full-immersion metal-mesh plunger brewer transmitting emulsified coffee oils and diterpenes cleanly into the cup."
@@ -116,8 +126,12 @@
         "processing"
       ],
       "specs": {
-        "Method": "Whole cherry dehydration on raised tables or patios",
-        "Outcome": "Fruity pulp contact throughout moisture reduction"
+        "Process Family": "Dry Process (Natural)",
+        "Fermentation Environment": "Intact whole cherry on raised tables or patios",
+        "Duration (Hours)": "N/A",
+        "Target pH / Temp": "N/A",
+        "Drying Target": "N/A",
+        "Primary Metabolic Driver": "Epiphytic yeasts and whole-cherry pulp sugars"
       },
       "sponsored": false,
       "summary": "Dry post-harvest method curing whole coffee cherries intact with fruit skin and pulp ahead of mechanical hulling."
@@ -140,8 +154,12 @@
         "processing"
       ],
       "specs": {
-        "Method": "Depulping + enzymatic mucilage removal + clean washing",
-        "Outcome": "Low fruit-pulp fermentation overlay; clear cultivar expression"
+        "Process Family": "Wet Process (Washed)",
+        "Fermentation Environment": "Wet fermentation tank followed by clean water wash",
+        "Duration (Hours)": "N/A",
+        "Target pH / Temp": "N/A",
+        "Drying Target": "N/A",
+        "Primary Metabolic Driver": "Native yeasts and pectinolytic bacteria"
       },
       "sponsored": false,
       "summary": "Wet post-harvest method depulping ripe cherries and fermenting away mucilage prior to clean parchment drying."
@@ -165,12 +183,12 @@
         "classic-varietal-brewer"
       ],
       "specs": {
-        "Genetic Group": "Ethiopian landrace lineage",
+        "Species": "Coffea arabica",
+        "Genetic Lineage": "Ethiopian landrace lineage (Panama propagation)",
         "Stature": "Tall",
-        "Leaf Tip": "Green or Bronze",
-        "Bean Size": "Elongated / Average",
-        "Yield Potential": "Very Low",
-        "Disease Notes": "Susceptible to major diseases"
+        "Optimal Altitude (MASL)": "N/A",
+        "Leaf Rust Resistance": "Susceptible to major diseases",
+        "Bean Screen Size": "Elongated / Average (WCR scale)"
       },
       "sponsored": false,
       "summary": "Ethiopian landrace cultivar propagated in Panama noted for jasmine, bergamot, and tea-like cup quality at high altitudes."
@@ -193,12 +211,12 @@
         "classic-varietal-brewer"
       ],
       "specs": {
-        "Genetic Group": "Bourbon-Typica group (Bourbon related)",
+        "Species": "Coffea arabica",
+        "Genetic Lineage": "Bourbon-Typica group (Bourbon related)",
         "Stature": "Tall",
-        "Leaf Tip": "Green",
-        "Bean Size": "Average",
-        "Yield Potential": "Medium",
-        "Disease Notes": "Susceptible to coffee leaf rust and CBD"
+        "Optimal Altitude (MASL)": "N/A",
+        "Leaf Rust Resistance": "Susceptible (also susceptible to CBD)",
+        "Bean Screen Size": "Average (WCR scale)"
       },
       "sponsored": false,
       "summary": "Foundational tall Coffea arabica cultivar carried from Yemen to Reunion Island, yielding high cup quality at altitude."
@@ -221,12 +239,12 @@
         "classic-varietal-brewer"
       ],
       "specs": {
-        "Genetic Group": "Bourbon-Typica group (Bourbon mutation)",
+        "Species": "Coffea arabica",
+        "Genetic Lineage": "Bourbon-Typica group (single-gene Bourbon mutation)",
         "Stature": "Dwarf / Compact",
-        "Leaf Tip": "Green",
-        "Bean Size": "Average (WCR reference baseline)",
-        "Yield Potential": "Medium",
-        "Disease Notes": "Very high susceptibility to coffee leaf rust"
+        "Optimal Altitude (MASL)": "N/A",
+        "Leaf Rust Resistance": "Very high susceptibility",
+        "Bean Screen Size": "Average (WCR reference baseline)"
       },
       "sponsored": false,
       "summary": "Compact single-gene natural mutation of Bourbon discovered in Minas Gerais, Brazil between 1915 and 1918."
@@ -249,9 +267,12 @@
         "brewing-science"
       ],
       "specs": {
-        "Target EY": "18% to 22% dissolved coffee mass",
-        "Target TDS": "1.15% to 1.35% (1.25% center target)",
-        "Water Temp": "93 C +/- 3 C (200 F +/- 5 F)"
+        "Scientific Discipline": "Extraction Physics & Food Chemistry",
+        "Formula / Symbol": "EY%",
+        "Standard Unit": "% mass (dissolved dry coffee / dose mass)",
+        "Optimal Brew Range": "18% to 22% EY (1.15% to 1.35% TDS)",
+        "Extraction Role": "Separates under-extracted sourness from over-extracted bitterness",
+        "Measurement Instrument": "N/A"
       },
       "sponsored": false,
       "summary": "Mass percentage of dry roasted coffee dissolved into finished brew liquid, benchmarked by SCA Golden Cup standards."
@@ -275,9 +296,12 @@
         "classic-varietal-brewer"
       ],
       "specs": {
-        "Cone Angle": "60 degrees",
-        "Drain Geometry": "Spiral ribs + single large central hole",
-        "Materials": "Plastic (low thermal mass), Ceramic, Glass, Metal"
+        "Extraction Mechanism": "Gravity percolation (60-degree cone, spiral ribs, paper filter)",
+        "Brew Ratio": "N/A",
+        "Water Temp (°C)": "93 °C +/- 3 °C (SCA Golden Cup)",
+        "Grind Target (µm)": "N/A",
+        "Contact Time": "N/A",
+        "Target EY% / TDS": "18% to 22% EY"
       },
       "sponsored": false,
       "summary": "Conical pour-over dripper engineered with a 60-degree cone angle, spiral internal ribs, and a single large orifice."
@@ -301,8 +325,12 @@
         "processing"
       ],
       "specs": {
-        "Method": "Depulped parchment dried with intact mucilage (no tank wash)",
-        "Outcome": "Intermediate body and sweetness between washed and natural lots"
+        "Process Family": "Semi-Dry / Pulped Natural (Honey)",
+        "Fermentation Environment": "Open-air drying beds with retained mucilage (no tank wash)",
+        "Duration (Hours)": "N/A",
+        "Target pH / Temp": "N/A",
+        "Drying Target": "N/A",
+        "Primary Metabolic Driver": "Adherent mucilage pectin and simple sugars during drying"
       },
       "sponsored": false,
       "summary": "Post-harvest method removing outer cherry skin while leaving retained fruit mucilage bonded to drying parchment."
@@ -326,12 +354,12 @@
         "classic-varietal-brewer"
       ],
       "specs": {
-        "Genetic Group": "Bourbon-Typica group (Typica related)",
+        "Species": "Coffea arabica",
+        "Genetic Lineage": "Bourbon-Typica group (Typica related)",
         "Stature": "Tall",
-        "Leaf Tip": "Bronze",
-        "Bean Size": "Large",
-        "Yield Potential": "Low",
-        "Disease Notes": "Very high susceptibility to coffee leaf rust"
+        "Optimal Altitude (MASL)": "N/A",
+        "Leaf Rust Resistance": "Very high susceptibility",
+        "Bean Screen Size": "Large (WCR scale)"
       },
       "sponsored": false,
       "summary": "Foundational tall Coffea arabica cultivar with bronze leaf tips, large beans, and clean Central American cup quality."
@@ -354,8 +382,12 @@
         "rare-cultivar-ferment"
       ],
       "specs": {
-        "Vessel": "Airtight stainless container fitted with one-way CO2 check valve",
-        "Microbiology": "Hypoxic yeast and lactic acid bacterial mucilage metabolism"
+        "Process Family": "Controlled Anaerobic Fermentation",
+        "Fermentation Environment": "Airtight stainless container with one-way CO2 valve",
+        "Duration (Hours)": "N/A",
+        "Target pH / Temp": "N/A",
+        "Drying Target": "N/A",
+        "Primary Metabolic Driver": "Indigenous yeasts and lactic acid bacteria"
       },
       "sponsored": false,
       "summary": "Oxygen-excluded sealed-vessel fermentation steering native yeasts and lactic bacteria on cherry or parchment sugars."
@@ -379,12 +411,12 @@
         "classic-varietal-brewer"
       ],
       "specs": {
-        "Genetic Group": "Bourbon-Typica group (Kenyan SL selection)",
+        "Species": "Coffea arabica",
+        "Genetic Lineage": "Bourbon-Typica group (Kenyan SL selection)",
         "Stature": "Tall",
-        "Leaf Tip": "Mainly green (occasionally bronze)",
-        "Bean Size": "Large",
-        "Yield Potential": "Low",
-        "Disease Notes": "Susceptible to leaf rust and CBD"
+        "Optimal Altitude (MASL)": "N/A",
+        "Leaf Rust Resistance": "Susceptible (also susceptible to CBD)",
+        "Bean Screen Size": "Large (WCR scale)"
       },
       "sponsored": false,
       "summary": "Drought-tolerant Kenyan Bourbon-group selection created in the 1930s at Scott Agricultural Laboratories."
@@ -408,9 +440,12 @@
         "brewing-science"
       ],
       "specs": {
-        "SCA Hardness": "75 to 125 mg/L CaCO3 target (50 to 175 acceptable)",
-        "SCA Alkalinity": "~40 mg/L CaCO3 target (20 to 50 acceptable)",
-        "Key Ions": "Mg2+, Ca2+ cations and HCO3- bicarbonate buffer"
+        "Scientific Discipline": "Aqueous Solution Chemistry",
+        "Formula / Symbol": "HCO3- (bicarbonate) / CaCO3 equivalent",
+        "Standard Unit": "mg/L CaCO3 (ppm)",
+        "Optimal Brew Range": "~40 mg/L CaCO3 (20 to 50 acceptable)",
+        "Extraction Role": "Buffers organic acids; balances divalent cation extraction",
+        "Measurement Instrument": "N/A"
       },
       "sponsored": false,
       "summary": "Bicarbonate buffering and divalent cation chemistry governing cup pH neutralization and flavor extraction balance."
@@ -433,8 +468,12 @@
         "brewing-science"
       ],
       "specs": {
-        "Physics Principle": "Coarser grind + reduced pressure avoids fines clogging inversion",
-        "Outcome": "Higher extraction uniformity and reduced shot-to-shot variance"
+        "Extraction Mechanism": "Low-pressure (~6 bar) coarse-grind pressurized percolation",
+        "Brew Ratio": "N/A",
+        "Water Temp (°C)": "N/A",
+        "Grind Target (µm)": "N/A",
+        "Contact Time": "N/A",
+        "Target EY% / TDS": "N/A"
       },
       "sponsored": false,
       "summary": "Low-pressure coarse-grind espresso profile resolving hydraulic puck clogging and channeling identified in Matter (2020)."
@@ -457,9 +496,11 @@
       ],
       "specs": {
         "Species": "Coffea eugenioides S. Moore",
-        "Ploidy": "Diploid (2n = 2x = 22)",
-        "Native Range": "East and Central Africa",
-        "Role": "Diploid progenitor parent of Coffea arabica"
+        "Genetic Lineage": "Wild diploid progenitor of C. arabica (2n = 2x = 22)",
+        "Stature": "N/A",
+        "Optimal Altitude (MASL)": "N/A",
+        "Leaf Rust Resistance": "N/A",
+        "Bean Screen Size": "Small (smaller than tetraploid Arabica)"
       },
       "sponsored": false,
       "summary": "Wild East African diploid species that hybridized naturally with Coffea canephora to create Coffea arabica."
@@ -482,9 +523,11 @@
       ],
       "specs": {
         "Species": "Coffea stenophylla G. Don",
-        "Native Range": "Upper West Africa (Sierra Leone, Guinea, Ivory Coast)",
-        "Climate Adaptation": "Tolerates mean annual temperature ~6 C warmer than Arabica",
-        "Cup Evaluation": "Sensory quality analogous to Coffea arabica in blind panels"
+        "Genetic Lineage": "Wild West African diploid Coffea species",
+        "Stature": "N/A",
+        "Optimal Altitude (MASL)": "N/A",
+        "Leaf Rust Resistance": "N/A",
+        "Bean Screen Size": "N/A"
       },
       "sponsored": false,
       "summary": "Heat-tolerant wild West African coffee species delivering blind sensory quality comparable to specialty Arabica."

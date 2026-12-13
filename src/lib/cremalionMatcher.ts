@@ -28,6 +28,7 @@ export interface CremalionPoolData {
 
 export type MatchResult =
 	| { status: 'matched'; entry: PoolEntry; matchType: 'exact' | 'alias' | 'fuzzy' }
+	| { status: 'already_used'; entry: PoolEntry }
 	| { status: 'wrong_prompt'; entry: PoolEntry }
 	| { status: 'unverified'; query: string };
 
@@ -172,18 +173,31 @@ function findFuzzyMatch(
 export function matchGuessForPrompt(
 	rawQuery: string,
 	promptId: string,
-	allEntries: PoolEntry[]
+	allEntries: PoolEntry[],
+	options?: {
+		eligibleSlugs?: Set<string>;
+		usedSlugs?: Set<string>;
+	}
 ): MatchResult {
-	const promptEntries = allEntries.filter((e) => e.prompts.includes(promptId));
+	const promptEntries = options?.eligibleSlugs
+		? allEntries.filter((e) => options.eligibleSlugs!.has(e.slug))
+		: allEntries.filter((e) => e.prompts.includes(promptId));
+
+	const checkUsed = (hit: { entry: PoolEntry; matchType: 'exact' | 'alias' | 'fuzzy' }): MatchResult => {
+		if (options?.usedSlugs?.has(hit.entry.slug)) {
+			return { status: 'already_used', entry: hit.entry };
+		}
+		return { status: 'matched', entry: hit.entry, matchType: hit.matchType };
+	};
 
 	const exactInPrompt = findExactOrAliasMatch(rawQuery, promptEntries);
 	if (exactInPrompt) {
-		return { status: 'matched', entry: exactInPrompt.entry, matchType: exactInPrompt.matchType };
+		return checkUsed(exactInPrompt);
 	}
 
 	const fuzzyInPrompt = findFuzzyMatch(rawQuery, promptEntries);
 	if (fuzzyInPrompt) {
-		return { status: 'matched', entry: fuzzyInPrompt.entry, matchType: 'fuzzy' };
+		return checkUsed(fuzzyInPrompt);
 	}
 
 	const exactElsewhere = findExactOrAliasMatch(rawQuery, allEntries);

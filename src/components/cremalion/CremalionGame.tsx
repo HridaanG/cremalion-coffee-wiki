@@ -1,10 +1,23 @@
-import React, { useEffect, useMemo, useRef, useState } from 'react';
+import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import rawPool from '../../data/cremalion-pool.json';
 import {
 	getRoastProfileTitle,
 	ROAST_TIERS,
 	type RoastTier,
 } from '../../lib/coffeeMeta';
+import {
+	buildFlight,
+	computeStreaks,
+	formatShareRoastSheet,
+	getDailyNumber,
+	getUtcDateKey,
+	loadTelemetry,
+	saveTelemetry,
+	type CremalionTelemetry,
+	type FlightPrompt,
+	type GameMode,
+	type StoredDailyRun,
+} from '../../lib/cremalionDaily';
 import {
 	matchGuessForPrompt,
 	type CremalionPoolData,
@@ -26,6 +39,7 @@ interface RoundOutcome {
 	question: string;
 	guessText: string;
 	entry: PoolEntry | null;
+	targetEntry: PoolEntry;
 	points: number;
 	timedOut?: boolean;
 	skipped?: boolean;
@@ -59,20 +73,73 @@ function playTierSound(tier: RoastTier): void {
 	}
 }
 
+async function copyTextSafe(text: string): Promise<boolean> {
+	try {
+		if (navigator.clipboard?.writeText) {
+			await navigator.clipboard.writeText(text);
+			return true;
+		}
+	} catch {
+		// Fall through to execCommand fallback
+	}
+	try {
+		const el = document.createElement('textarea');
+		el.value = text;
+		el.setAttribute('readonly', '');
+		el.style.position = 'fixed';
+		el.style.opacity = '0';
+		document.body.appendChild(el);
+		el.select();
+		const ok = document.execCommand('copy');
+		document.body.removeChild(el);
+		return ok;
+	} catch {
+		return false;
+	}
+}
+
 export function CremalionGame() {
-	const prompts = pool.prompts;
 	const entries = pool.entries;
+	const basePrompts = pool.prompts;
+
+	const entriesBySlug = useMemo(
+		() => new Map<string, PoolEntry>(entries.map((e) => [e.slug, e])),
+		[entries]
+	);
+
+	const [utcDateKey] = useState(() => getUtcDateKey());
+	const dailyNumber = useMemo(() => getDailyNumber(utcDateKey), [utcDateKey]);
+
+	const [mode, setMode] = useState<GameMode>('daily');
+	const [flight, setFlight] = useState<FlightPrompt[]>(() =>
+		buildFlight({
+			mode: 'daily',
+			dateKey: getUtcDateKey(),
+			entries,
+			basePrompts,
+		})
+	);
 
 	const [roundIndex, setRoundIndex] = useState(0);
 	const [input, setInput] = useState('');
 	const [muted, setMuted] = useState(false);
-	const [zenMode, setZenMode] = useState(false);
+	const [zenMode, setZenMode] = useState(false); // false = Hardcore (25s), true = Casual (Zen)
 	const [timeLeftMs, setTimeLeftMs] = useState(ROUND_SECONDS * 1000);
 	const [outcomes, setOutcomes] = useState<RoundOutcome[]>([]);
 	const [unmatchedTerms, setUnmatchedTerms] = useState<{ term: string; promptId: string }[]>([]);
+	const [lastUnrecognized, setLastUnrecognized] = useState<{ term: string; promptId: string } | null>(null);
 	const [phase, setPhase] = useState<'input' | 'revealed'>('input');
 	const [activeOutcome, setActiveOutcome] = useState<RoundOutcome | null>(null);
 	const [dialPreviewTier, setDialPreviewTier] = useState<RoastTier | null>(null);
+
+	const [telemetry, setTelemetry] = useState<CremalionTelemetry>(() => ({
+		completedDailyDates: [],
+		currentStreak: 0,
+		bestStreak: 0,
+		bestScore: 0,
+		discoveredSlugs: [],
+		dailyRuns: {},
+	}));
 
 	const [displayScore, setDisplayScore] = useState(0);
 	const [wrongShakeKey, setWrongShakeKey] = useState(0);
@@ -82,26 +149,69 @@ export function CremalionGame() {
 
 	const [activeArchiveTab, setActiveArchiveTab] = useState(0);
 	const [copiedShare, setCopiedShare] = useState(false);
-	const [submitModalOpen, setSubmitModalOpen] = useState(false);
-	const [submitDraft, setSubmitDraft] = useState('');
-	const [copiedDraft, setCopiedDraft] = useState(false);
 
 	const inputRef = useRef<HTMLInputElement>(null);
+	const nextBtnRef = useRef<HTMLButtonElement>(null);
 	const prevScoreRef = useRef(0);
 	const prevFloorRef = useRef(1);
 	const wrongTimerRef = useRef<number | null>(null);
 	const toastTimerRef = useRef<number | null>(null);
+	const recordedRunRef = useRef<string | null>(null);
 
+	const hydrateCompletedDaily = useCallback(
+		(storedRun: StoredDailyRun, dailyFlight: FlightPrompt[]) => {
+			const restoredOutcomes: RoundOutcome[] = storedRun.outcomes.map((so, idx) => {
+				const fallbackTarget = dailyFlight[idx]?.targetEntry || entries[0];
+				return {
+					promptId: so.promptId,
+					question: so.question,
+					guessText: so.guessText,
+					entry: so.entrySlug ? entriesBySlug.get(so.entrySlug) || null : null,
+					targetEntry: (so.targetSlug && entriesBySlug.get(so.targetSlug)) || fallbackTarget,
+					points: so.points,
+					timedOut: so.timedOut,
+					skipped: so.skipped,
+				};
+			});
+			prevScoreRef.current = storedRun.totalScore;
+			setDisplayScore(storedRun.totalScore);
+			setZenMode(storedRun.casualMode);
+			setOutcomes(restoredOutcomes);
+			setRoundIndex(0);
+			setActiveOutcome(null);
+			setPhase('input');
+			setActiveArchiveTab(0);
+			recordedRunRef.current = `daily-${storedRun.dateKey}`;
+		},
+		[entries, entriesBySlug]
+	);
+
+	// Hydrate persisted mute state, daily telemetry, and any completed daily run on mount.
 	useEffect(() => {
 		setMuted(soundEngine.isMuted());
+		const loaded = loadTelemetry(utcDateKey);
+		setTelemetry(loaded);
+		const existingDaily = loaded.dailyRuns[utcDateKey];
+		if (existingDaily && existingDaily.outcomes.length === 5) {
+			const dailyFlight = buildFlight({
+				mode: 'daily',
+				dateKey: utcDateKey,
+				entries,
+				basePrompts,
+			});
+			setFlight(dailyFlight);
+			hydrateCompletedDaily(existingDaily, dailyFlight);
+		}
+
 		return () => {
 			if (wrongTimerRef.current) window.clearTimeout(wrongTimerRef.current);
 			if (toastTimerRef.current) window.clearTimeout(toastTimerRef.current);
 		};
-	}, []);
+	}, [utcDateKey, entries, basePrompts, hydrateCompletedDaily]);
 
-	const isFinished = outcomes.length === prompts.length && phase === 'input';
-	const currentPrompt = prompts[roundIndex];
+	const isFinished = outcomes.length === flight.length && phase === 'input';
+	const currentPrompt = flight[roundIndex];
+	const dailyCompletedToday = Boolean(telemetry.dailyRuns[utcDateKey]);
 
 	const totalScore = useMemo(
 		() => outcomes.reduce((sum, item) => sum + item.points, 0),
@@ -109,6 +219,66 @@ export function CremalionGame() {
 	);
 
 	const activeZone = useMemo(() => getRoasteryZone(totalScore), [totalScore]);
+
+	// Persist completed run telemetry (Daily streak/run lock vs Endless best score only).
+	useEffect(() => {
+		if (!isFinished || outcomes.length !== flight.length) return;
+		const runSignature =
+			mode === 'daily'
+				? `daily-${utcDateKey}`
+				: `endless-${outcomes.map((o) => `${o.promptId}:${o.entry?.slug || 'x'}`).join('|')}`;
+		if (recordedRunRef.current === runSignature) return;
+		recordedRunRef.current = runSignature;
+
+		setTelemetry((prev) => {
+			const newlyMatchedSlugs = outcomes
+				.map((o) => o.entry?.slug)
+				.filter((s): s is string => Boolean(s));
+			const discoveredSlugs = Array.from(
+				new Set([...prev.discoveredSlugs, ...newlyMatchedSlugs])
+			);
+			const bestScore = Math.max(prev.bestScore, totalScore);
+
+			let completedDailyDates = prev.completedDailyDates;
+			let dailyRuns = prev.dailyRuns;
+
+			if (mode === 'daily') {
+				completedDailyDates = Array.from(new Set([...prev.completedDailyDates, utcDateKey])).sort();
+				dailyRuns = {
+					...prev.dailyRuns,
+					[utcDateKey]: {
+						dateKey: utcDateKey,
+						dailyNumber,
+						totalScore,
+						casualMode: zenMode,
+						completedAt: new Date().toISOString(),
+						outcomes: outcomes.map((o) => ({
+							promptId: o.promptId,
+							question: o.question,
+							guessText: o.guessText,
+							entrySlug: o.entry?.slug || null,
+							targetSlug: o.targetEntry.slug,
+							points: o.points,
+							timedOut: o.timedOut,
+							skipped: o.skipped,
+						})),
+					},
+				};
+			}
+
+			const streaks = computeStreaks(completedDailyDates, utcDateKey);
+			const next: CremalionTelemetry = {
+				completedDailyDates,
+				currentStreak: streaks.currentStreak,
+				bestStreak: Math.max(prev.bestStreak, streaks.bestStreak),
+				bestScore,
+				discoveredSlugs,
+				dailyRuns,
+			};
+			saveTelemetry(next);
+			return next;
+		});
+	}, [isFinished, outcomes, flight.length, mode, utcDateKey, dailyNumber, totalScore, zenMode]);
 
 	useEffect(() => {
 		const start = prevScoreRef.current;
@@ -170,17 +340,56 @@ export function CremalionGame() {
 				question: currentPrompt.question,
 				guessText: '(Time Expired)',
 				entry: null,
+				targetEntry: currentPrompt.targetEntry,
 				points: 0,
 				timedOut: true,
 			};
 			soundEngine.playMissBlip();
 			setErrorMsg(null);
+			setLastUnrecognized(null);
 			setDialPreviewTier(null);
 			setActiveOutcome(timeoutOutcome);
 			setOutcomes((prev) => [...prev, timeoutOutcome]);
 			setPhase('revealed');
 		}
 	}, [timeLeftMs, phase, isFinished, zenMode, currentPrompt]);
+
+	const handleNextPrompt = useCallback(() => {
+		soundEngine.playKeyTick();
+		setActiveOutcome(null);
+		setErrorMsg(null);
+		setLastUnrecognized(null);
+		setWrongFlash(false);
+		setDialPreviewTier(null);
+		setInput('');
+		setTimeLeftMs(ROUND_SECONDS * 1000);
+		setPhase('input');
+
+		if (roundIndex + 1 >= flight.length) {
+			soundEngine.playVictoryFanfare();
+			setActiveArchiveTab(0);
+		} else {
+			setRoundIndex((i) => i + 1);
+			window.setTimeout(() => inputRef.current?.focus(), 30);
+		}
+	}, [roundIndex, flight.length]);
+
+	// Keyboard UX: Enter advances from revealed state, Esc clears input in input state.
+	useEffect(() => {
+		if (phase === 'revealed') {
+			window.setTimeout(() => nextBtnRef.current?.focus(), 40);
+		}
+		const onKeyDown = (event: KeyboardEvent) => {
+			if (phase === 'revealed' && event.key === 'Enter') {
+				const activeTag = document.activeElement?.tagName.toLowerCase();
+				if (activeTag === 'a' || activeTag === 'button') return;
+				event.preventDefault();
+				handleNextPrompt();
+			}
+		};
+		window.addEventListener('keydown', onKeyDown);
+		return () => window.removeEventListener('keydown', onKeyDown);
+	}, [phase, handleNextPrompt]);
 
 	const mascotMood: MascotMood = useMemo(() => {
 		if (phase === 'revealed' && activeOutcome?.entry) return 'leap';
@@ -202,26 +411,56 @@ export function CremalionGame() {
 		if (!next) soundEngine.playKeyTick();
 	};
 
-	const openSubmitModal = (term: string, promptId: string) => {
-		const yaml = `---
-title: "${term}"
-description: "Suggested specialty coffee compendium entry."
-category: "varietals"
-roast_tier: "Nordic"
-roast_points: 85
-aliases: ["${term}"]
-prompts: ["${promptId}"]
-specs:
-  Origin: "TBD"
-  Profile: "TBD"
----
+	const recordMatchedDiscovery = (slug: string) => {
+		setTelemetry((prev) => {
+			if (prev.discoveredSlugs.includes(slug)) return prev;
+			const next: CremalionTelemetry = {
+				...prev,
+				discoveredSlugs: [...prev.discoveredSlugs, slug],
+			};
+			saveTelemetry(next);
+			return next;
+		});
+	};
 
-## Field Notes
-Nominated by a Cremalion player after Weekly Run #01.
-`;
-		setSubmitDraft(yaml);
-		setCopiedDraft(false);
-		setSubmitModalOpen(true);
+	const startModeFlight = (nextMode: GameMode) => {
+		soundEngine.playKeyTick();
+		recordedRunRef.current = null;
+		setMode(nextMode);
+		setCopiedShare(false);
+		setErrorMsg(null);
+		setLastUnrecognized(null);
+		setWrongFlash(false);
+		setDialPreviewTier(null);
+		setInput('');
+		setTimeLeftMs(ROUND_SECONDS * 1000);
+
+		const nextFlight = buildFlight({
+			mode: nextMode,
+			dateKey: utcDateKey,
+			entries,
+			basePrompts,
+		});
+		setFlight(nextFlight);
+
+		if (nextMode === 'daily') {
+			const existingDaily = telemetry.dailyRuns[utcDateKey];
+			if (existingDaily && existingDaily.outcomes.length === nextFlight.length) {
+				hydrateCompletedDaily(existingDaily, nextFlight);
+				return;
+			}
+		}
+
+		prevScoreRef.current = 0;
+		prevFloorRef.current = 1;
+		setDisplayScore(0);
+		setAscensionToast(null);
+		setRoundIndex(0);
+		setOutcomes([]);
+		setUnmatchedTerms([]);
+		setActiveOutcome(null);
+		setPhase('input');
+		window.setTimeout(() => inputRef.current?.focus(), 30);
 	};
 
 	const handleFormSubmit = (e: React.SyntheticEvent<HTMLFormElement>) => {
@@ -231,7 +470,14 @@ Nominated by a Cremalion player after Weekly Run #01.
 		const trimmed = input.trim();
 		if (!trimmed) return;
 
-		const match = matchGuessForPrompt(trimmed, currentPrompt.id, entries);
+		const eligibleSlugs = new Set(currentPrompt.eligibleSlugs);
+		const usedSlugs = new Set(
+			outcomes.map((o) => o.entry?.slug).filter((s): s is string => Boolean(s))
+		);
+		const match = matchGuessForPrompt(trimmed, currentPrompt.id, entries, {
+			eligibleSlugs,
+			usedSlugs,
+		});
 
 		if (match.status === 'matched') {
 			const outcome: RoundOutcome = {
@@ -239,10 +485,13 @@ Nominated by a Cremalion player after Weekly Run #01.
 				question: currentPrompt.question,
 				guessText: trimmed,
 				entry: match.entry,
+				targetEntry: currentPrompt.targetEntry,
 				points: match.entry.roast_points,
 			};
 			playTierSound(match.entry.roast_tier);
+			recordMatchedDiscovery(match.entry.slug);
 			setErrorMsg(null);
+			setLastUnrecognized(null);
 			setWrongFlash(false);
 			setDialPreviewTier(null);
 			setActiveOutcome(outcome);
@@ -257,12 +506,15 @@ Nominated by a Cremalion player after Weekly Run #01.
 		if (wrongTimerRef.current) window.clearTimeout(wrongTimerRef.current);
 		wrongTimerRef.current = window.setTimeout(() => setWrongFlash(false), 900);
 
-		setErrorMsg(
-			match.status === 'wrong_prompt'
-				? 'Fits another category — try an answer for this prompt'
-				: 'Not in archive — try another term or submit it after the run'
-		);
-		if (match.status === 'unverified') {
+		if (match.status === 'already_used') {
+			setErrorMsg(`"${match.entry.title}" was already pulled in this flight — name another specimen`);
+			setLastUnrecognized(null);
+		} else if (match.status === 'wrong_prompt') {
+			setErrorMsg(`"${match.entry.title}" fits another category — try an answer for this prompt`);
+			setLastUnrecognized(null);
+		} else {
+			setErrorMsg(`"${trimmed}" is not in the verified archive yet`);
+			setLastUnrecognized({ term: trimmed, promptId: currentPrompt.id });
 			setUnmatchedTerms((prev) =>
 				prev.some((x) => x.term.toLowerCase() === trimmed.toLowerCase())
 					? prev
@@ -280,72 +532,55 @@ Nominated by a Cremalion player after Weekly Run #01.
 			question: currentPrompt.question,
 			guessText: '(Skipped)',
 			entry: null,
+			targetEntry: currentPrompt.targetEntry,
 			points: 0,
 			skipped: true,
 		};
 		soundEngine.playMissBlip();
 		setErrorMsg(null);
+		setLastUnrecognized(null);
 		setDialPreviewTier(null);
 		setActiveOutcome(outcome);
 		setOutcomes((prev) => [...prev, outcome]);
 		setPhase('revealed');
 	};
 
-	const handleNextPrompt = () => {
+	const shareSheetText = useMemo(() => {
+		const tierEmojis = outcomes.map((o) =>
+			o.entry ? ROAST_TIERS[o.entry.roast_tier].emoji : '✖️'
+		);
+		const playUrl =
+			typeof window !== 'undefined'
+				? `${window.location.origin}${withBase('/play/')}`
+				: withBase('/play/');
+		return formatShareRoastSheet({
+			mode,
+			dailyNumber,
+			totalScore,
+			tierEmojis,
+			casualMode: zenMode,
+			currentStreak: telemetry.currentStreak,
+			discoveredCount: telemetry.discoveredSlugs.length,
+			totalSpecimens: entries.length,
+			playUrl,
+		});
+	}, [
+		outcomes,
+		mode,
+		dailyNumber,
+		totalScore,
+		zenMode,
+		telemetry.currentStreak,
+		telemetry.discoveredSlugs.length,
+		entries.length,
+	]);
+
+	const copyShareSheet = async () => {
 		soundEngine.playKeyTick();
-		setActiveOutcome(null);
-		setErrorMsg(null);
-		setWrongFlash(false);
-		setDialPreviewTier(null);
-		setInput('');
-		setTimeLeftMs(ROUND_SECONDS * 1000);
-		setPhase('input');
-
-		if (roundIndex + 1 >= prompts.length) {
-			soundEngine.playVictoryFanfare();
-			setActiveArchiveTab(0);
-		} else {
-			setRoundIndex((i) => i + 1);
-			window.setTimeout(() => inputRef.current?.focus(), 30);
-		}
-	};
-
-	const handleRestart = () => {
-		soundEngine.playKeyTick();
-		prevScoreRef.current = 0;
-		prevFloorRef.current = 1;
-		setDisplayScore(0);
-		setAscensionToast(null);
-		setDialPreviewTier(null);
-		setRoundIndex(0);
-		setInput('');
-		setTimeLeftMs(ROUND_SECONDS * 1000);
-		setOutcomes([]);
-		setUnmatchedTerms([]);
-		setActiveOutcome(null);
-		setErrorMsg(null);
-		setWrongFlash(false);
-		setCopiedShare(false);
-		setPhase('input');
-		window.setTimeout(() => inputRef.current?.focus(), 30);
-	};
-
-	const shareGridString = useMemo(() => {
-		const emojis = outcomes
-			.map((o) => (o.entry ? ROAST_TIERS[o.entry.roast_tier].emoji : '✖️'))
-			.join(' ');
-		return `CREMALION #01 — ${totalScore}/500 | ${emojis} | ${activeZone.pillLabel}`;
-	}, [outcomes, totalScore, activeZone.pillLabel]);
-
-	const copyShareGrid = async () => {
-		soundEngine.playKeyTick();
-		const text = `${shareGridString}\n${window.location.href}`;
-		try {
-			await navigator.clipboard.writeText(text);
+		const ok = await copyTextSafe(shareSheetText);
+		if (ok) {
 			setCopiedShare(true);
-			window.setTimeout(() => setCopiedShare(false), 2200);
-		} catch {
-			// Ignore if clipboard blocked
+			window.setTimeout(() => setCopiedShare(false), 2400);
 		}
 	};
 
@@ -354,13 +589,26 @@ Nominated by a Cremalion player after Weekly Run #01.
 	const selectedArchiveOutcome = outcomes[activeArchiveTab] || outcomes[0];
 	const selectedArchiveAnswers = useMemo(() => {
 		if (!selectedArchiveOutcome) return [];
+		const matchedPrompt = flight.find((f) => f.id === selectedArchiveOutcome.promptId);
+		const eligibleSet = matchedPrompt ? new Set(matchedPrompt.eligibleSlugs) : null;
 		return entries
-			.filter((e) => e.prompts.includes(selectedArchiveOutcome.promptId))
+			.filter((e) =>
+				eligibleSet ? eligibleSet.has(e.slug) : e.prompts.includes(selectedArchiveOutcome.promptId)
+			)
 			.sort((a, b) => b.roast_points - a.roast_points);
-	}, [entries, selectedArchiveOutcome]);
+	}, [entries, flight, selectedArchiveOutcome]);
 
 	const activeDialTier =
 		phase === 'revealed' && activeOutcome?.entry ? activeOutcome.entry.roast_tier : null;
+
+	const latestUnmatched = unmatchedTerms[unmatchedTerms.length - 1];
+	const contributeSummaryHref = latestUnmatched
+		? withBase(
+				`/contribute/?term=${encodeURIComponent(latestUnmatched.term)}&prompt=${encodeURIComponent(
+					latestUnmatched.promptId
+				)}`
+		  )
+		: withBase('/contribute/');
 
 	return (
 		<div className="cremalion-stage not-content">
@@ -374,6 +622,9 @@ Nominated by a Cremalion player after Weekly Run #01.
 							← ARCHIVE
 						</a>
 						<span className="rc-wordmark">CREMALION</span>
+						<span className="rc-mode-pill" data-testid="cremalion-mode-pill">
+							{mode === 'daily' ? `DAILY #${dailyNumber}` : 'ENDLESS'}
+						</span>
 					</div>
 
 					<div className="rc-telemetry-group">
@@ -393,6 +644,7 @@ Nominated by a Cremalion player after Weekly Run #01.
 							aria-pressed={muted}
 							aria-label={muted ? 'Unmute 8-bit audio' : 'Mute 8-bit audio'}
 							title={muted ? 'Unmute audio' : 'Mute audio'}
+							data-testid="cremalion-mute-btn"
 						>
 							{muted ? (
 								<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="square">
@@ -422,16 +674,15 @@ Nominated by a Cremalion player after Weekly Run #01.
 					/* Open Upper/Middle Artwork Stage + Lower-Third Tactile Cupping Console */
 					<main className="rc-open-stage">
 						<div className="rc-console-dock">
-							{/* Mascot standing cleanly in the roastery scene on the console's brass ledge */}
 							<div className="rc-mascot-perch">
 								<CremalionMascot mood={mascotMood} tier={mascotTier} size={96} />
 							</div>
 
 							<section className="rc-console" aria-live="polite">
-								{/* Brass Ledge: 5 Physical Cupping Bowls + Round Counter & Zen Switch */}
+								{/* Brass Ledge: 5 Physical Cupping Bowls + Mode Toggle + Timer/Zen Switch */}
 								<div className="rc-console-ledge">
 									<div className="rc-bowls-rack" aria-label="Cupping bowl round progress">
-										{prompts.map((p, idx) => {
+										{flight.map((p, idx) => {
 											const done = outcomes[idx];
 											const isCurrent = idx === roundIndex && phase === 'input';
 											const tooltip = done?.entry
@@ -442,7 +693,7 @@ Nominated by a Cremalion player after Weekly Run #01.
 
 											return (
 												<CuppingBowlPip
-													key={p.id}
+													key={`${p.id}-${idx}`}
 													roundNumber={idx + 1}
 													isCurrent={isCurrent}
 													tier={done?.entry ? done.entry.roast_tier : null}
@@ -454,7 +705,33 @@ Nominated by a Cremalion player after Weekly Run #01.
 									</div>
 
 									<div className="rc-console-controls">
-										<span>SAMPLE {roundIndex + 1} OF {prompts.length}</span>
+										<div className="rc-mode-switch" role="group" aria-label="Game mode selector">
+											<button
+												type="button"
+												className={`rc-mode-btn ${mode === 'daily' ? 'rc-mode-btn--active' : ''}`}
+												onClick={() => startModeFlight('daily')}
+												data-testid="mode-daily-btn"
+											>
+												DAILY #{dailyNumber}{dailyCompletedToday ? ' ✓' : ''}
+											</button>
+											<button
+												type="button"
+												className={`rc-mode-btn ${mode === 'endless' ? 'rc-mode-btn--active' : ''}`}
+												onClick={() => startModeFlight('endless')}
+												data-testid="mode-endless-btn"
+											>
+												ENDLESS
+											</button>
+										</div>
+
+										<span className="rc-sample-counter">
+											SAMPLE {roundIndex + 1}/{flight.length}
+										</span>
+
+										<span className="rc-discovery-mini" title="Unique specimens unlocked across runs">
+											{telemetry.discoveredSlugs.length}/{entries.length} FOUND
+										</span>
+
 										<button
 											type="button"
 											className={`rc-zen-btn ${zenMode ? 'rc-zen-btn--active' : ''}`}
@@ -463,8 +740,10 @@ Nominated by a Cremalion player after Weekly Run #01.
 												setZenMode((z) => !z);
 											}}
 											aria-pressed={zenMode}
+											title="Toggle Casual (Zen, timer paused) vs Hardcore (25s timer)"
+											data-testid="zen-mode-btn"
 										>
-											{zenMode ? 'ZEN: ON' : 'ZEN MODE'}
+											{zenMode ? 'CASUAL · ZEN' : 'HARDCORE · 25s'}
 										</button>
 									</div>
 								</div>
@@ -500,6 +779,14 @@ Nominated by a Cremalion player after Weekly Run #01.
 															setInput(e.target.value);
 															if (errorMsg) setErrorMsg(null);
 														}}
+														onKeyDown={(e) => {
+															if (e.key === 'Escape') {
+																e.preventDefault();
+																setInput('');
+																setErrorMsg(null);
+																setLastUnrecognized(null);
+															}
+														}}
 													/>
 													<button
 														type="submit"
@@ -531,8 +818,8 @@ Nominated by a Cremalion player after Weekly Run #01.
 												) : (
 													<span className="rc-timer-text">
 														{zenMode
-															? 'Timer paused (Zen calibration)'
-															: `${(timeLeftMs / 1000).toFixed(1)}s remaining`}
+															? 'Casual Zen mode · timer paused (Esc clears)'
+															: `${(timeLeftMs / 1000).toFixed(1)}s remaining · Esc clears`}
 													</span>
 												)}
 												<button
@@ -543,6 +830,23 @@ Nominated by a Cremalion player after Weekly Run #01.
 													SKIP SAMPLE
 												</button>
 											</div>
+
+											{lastUnrecognized && (
+												<div className="rc-trapdoor-inline" data-testid="play-contribute-trapdoor">
+													<a
+														href={withBase(
+															`/contribute/?term=${encodeURIComponent(
+																lastUnrecognized.term
+															)}&prompt=${encodeURIComponent(lastUnrecognized.promptId)}`
+														)}
+														target="_blank"
+														rel="noopener noreferrer"
+														className="rc-contribute-link"
+													>
+														Typed a real specialty cultivar, compound, or process we missed? Submit it with a source →
+													</a>
+												</div>
+											)}
 										</div>
 									) : (
 										activeOutcome && (
@@ -566,18 +870,23 @@ Nominated by a Cremalion player after Weekly Run #01.
 														<div className="rc-reveal-row">
 															<div>
 																<h2 className="rc-reveal-title">
-																	<a href={withBase(activeOutcome.entry.url)}>
+																	<a
+																		href={withBase(activeOutcome.entry.url)}
+																		target="_blank"
+																		rel="noopener noreferrer"
+																	>
 																		{activeOutcome.entry.title} ↗
 																	</a>
 																</h2>
 																<p className="rc-reveal-summary">{activeOutcome.entry.summary}</p>
 															</div>
 															<button
+																ref={nextBtnRef}
 																type="button"
 																className="pixel-btn"
 																onClick={handleNextPrompt}
 															>
-																{roundIndex + 1 >= prompts.length
+																{roundIndex + 1 >= flight.length
 																	? 'OPEN CUPPING LEDGER →'
 																	: 'NEXT SAMPLE →'}
 															</button>
@@ -595,16 +904,16 @@ Nominated by a Cremalion player after Weekly Run #01.
 															<div>
 																<h2 className="rc-reveal-title">No sample pulled</h2>
 																<p className="rc-reveal-summary">
-																	Indexed compendium entries for this prompt unlock on your
-																	Post-Run Cupping Ledger.
+																	Top target answers unlock on your Post-Run Cupping Ledger.
 																</p>
 															</div>
 															<button
+																ref={nextBtnRef}
 																type="button"
 																className="pixel-btn"
 																onClick={handleNextPrompt}
 															>
-																{roundIndex + 1 >= prompts.length
+																{roundIndex + 1 >= flight.length
 																	? 'OPEN CUPPING LEDGER →'
 																	: 'NEXT SAMPLE →'}
 															</button>
@@ -625,7 +934,10 @@ Nominated by a Cremalion player after Weekly Run #01.
 							<div className="rc-recap-head">
 								<div>
 									<div className="rc-recap-eyebrow">
-										FINAL CUPPING LEDGER · {activeZone.pillLabel.toUpperCase()}
+										{mode === 'daily'
+											? `DAILY ROAST #${dailyNumber} (${utcDateKey} UTC)`
+											: 'ENDLESS ARCHIVE PRACTICE'}{' '}
+										· {zenMode ? 'CASUAL (ZEN)' : 'HARDCORE (25s)'} · {activeZone.pillLabel.toUpperCase()}
 									</div>
 									<h1 className="rc-recap-rank">{profile.title}</h1>
 									<div className="rc-recap-score">
@@ -635,7 +947,7 @@ Nominated by a Cremalion player after Weekly Run #01.
 
 									<div className="rc-recap-bowls" aria-label="5-round cupping summary">
 										{outcomes.map((o, idx) => (
-											<span key={o.promptId} className="rc-recap-bowl-chip">
+											<span key={`${o.promptId}-${idx}`} className="rc-recap-bowl-chip">
 												<CuppingBowlPip
 													roundNumber={idx + 1}
 													isCurrent={false}
@@ -652,38 +964,151 @@ Nominated by a Cremalion player after Weekly Run #01.
 								<div className="rc-recap-side">
 									<CremalionMascot mood="leap" tier={profile.tier} size={82} />
 									<div className="rc-recap-actions">
-										<button type="button" className="pixel-btn pixel-btn--teal" onClick={copyShareGrid}>
-											{copiedShare ? 'COPIED SCORE GRID' : 'COPY SCORE GRID'}
+										<button
+											type="button"
+											className="pixel-btn pixel-btn--teal"
+											onClick={copyShareSheet}
+											data-testid="copy-roast-sheet-btn"
+										>
+											{copiedShare ? 'COPIED ROAST SHEET ✓' : 'COPY ROAST SHEET'}
 										</button>
-										<button type="button" className="pixel-btn pixel-btn--secondary" onClick={handleRestart}>
-											PULL NEW FLIGHT
+										<button
+											type="button"
+											className="pixel-btn pixel-btn--secondary"
+											onClick={() => startModeFlight('endless')}
+											data-testid="play-endless-btn"
+										>
+											{mode === 'daily' ? 'PRACTICE ENDLESS →' : 'PULL NEW FLIGHT'}
 										</button>
+										{mode === 'endless' && (
+											<button
+												type="button"
+												className="pixel-btn pixel-btn--secondary"
+												onClick={() => startModeFlight('daily')}
+											>
+												{dailyCompletedToday ? `VIEW DAILY #${dailyNumber}` : `PLAY DAILY #${dailyNumber}`}
+											</button>
+										)}
 									</div>
 								</div>
 							</div>
 
-							{unmatchedTerms.length > 0 && (
-								<div className="rc-unmatched-strip">
-									<span>Unindexed specimens from your run:</span>
+							{/* Persistent Telemetry Strip */}
+							<div className="rc-telemetry-strip" aria-label="Player archive telemetry">
+								<div className="rc-telemetry-stat">
+									<span className="rc-telemetry-stat__k">DAILY STREAK</span>
+									<span className="rc-telemetry-stat__v" data-testid="stat-current-streak">
+										{telemetry.currentStreak}d
+									</span>
+								</div>
+								<div className="rc-telemetry-stat">
+									<span className="rc-telemetry-stat__k">BEST STREAK</span>
+									<span className="rc-telemetry-stat__v" data-testid="stat-best-streak">
+										{telemetry.bestStreak}d
+									</span>
+								</div>
+								<div className="rc-telemetry-stat">
+									<span className="rc-telemetry-stat__k">BEST SCORE</span>
+									<span className="rc-telemetry-stat__v" data-testid="stat-best-score">
+										{telemetry.bestScore}/500
+									</span>
+								</div>
+								<div className="rc-telemetry-stat">
+									<span className="rc-telemetry-stat__k">ARCHIVE DISCOVERED</span>
+									<span className="rc-telemetry-stat__v" data-testid="stat-discovered-count">
+										{telemetry.discoveredSlugs.length} / {entries.length} Specimens
+									</span>
+								</div>
+							</div>
+
+							{/* 5-Round Flight Funnel: Player Match vs Highest-Scoring Target */}
+							<div className="rc-flight-breakdown" aria-label="5-round specimen breakdown">
+								<div className="rc-flight-breakdown__head">
+									<span>FLIGHT SPECIMEN LEDGER</span>
+									<span>OPEN ANY DOSSIER IN NEW TAB ↗</span>
+								</div>
+								<div className="rc-flight-rows">
+									{outcomes.map((o, idx) => (
+										<div key={`${o.promptId}-row-${idx}`} className="rc-flight-row">
+											<div className="rc-flight-row__prompt">
+												<span className="rc-flight-row__num">R{idx + 1}</span>
+												<span>{o.question}</span>
+											</div>
+											<div className="rc-flight-row__links">
+												<div className="rc-flight-cell">
+													<span className="rc-flight-cell__label">YOUR PULL</span>
+													{o.entry ? (
+														<a
+															href={withBase(o.entry.url)}
+															target="_blank"
+															rel="noopener noreferrer"
+															className="rc-flight-link"
+														>
+															{o.entry.title} ({o.entry.roast_tier}, +{o.points}) ↗
+														</a>
+													) : (
+														<span className="rc-flight-miss">{o.guessText} (+0)</span>
+													)}
+												</div>
+												<div className="rc-flight-cell">
+													<span className="rc-flight-cell__label">TOP TARGET</span>
+													<a
+														href={withBase(o.targetEntry.url)}
+														target="_blank"
+														rel="noopener noreferrer"
+														className="rc-flight-link rc-flight-link--target"
+													>
+														{o.targetEntry.title} ({o.targetEntry.roast_tier}, +{o.targetEntry.roast_points}) ↗
+													</a>
+												</div>
+											</div>
+										</div>
+									))}
+								</div>
+							</div>
+
+							{/* Play-to-Contribute Trapdoor on Summary Card */}
+							<div className="rc-unmatched-strip" data-testid="summary-contribute-trapdoor">
+								<div style={{ display: 'flex', flexDirection: 'column', gap: '0.25rem' }}>
+									<a
+										href={contributeSummaryHref}
+										target="_blank"
+										rel="noopener noreferrer"
+										className="rc-contribute-summary-link"
+									>
+										Typed a real specialty cultivar, compound, or process we missed? Submit it with a source →
+									</a>
+									{unmatchedTerms.length > 0 && (
+										<span style={{ fontSize: '0.72rem', color: 'var(--cr-ink-muted)' }}>
+											Unrecognized guesses from this flight:
+										</span>
+									)}
+								</div>
+								{unmatchedTerms.length > 0 && (
 									<div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.4rem' }}>
 										{unmatchedTerms.map((item) => (
-											<button
+											<a
 												key={item.term}
-												type="button"
+												href={withBase(
+													`/contribute/?term=${encodeURIComponent(
+														item.term
+													)}&prompt=${encodeURIComponent(item.promptId)}`
+												)}
+												target="_blank"
+												rel="noopener noreferrer"
 												className="pixel-btn pixel-btn--secondary pixel-btn--sm"
-												onClick={() => openSubmitModal(item.term, item.promptId)}
 											>
-												PROPOSE &ldquo;{item.term}&rdquo;
-											</button>
+												SUBMIT &ldquo;{item.term}&rdquo; →
+											</a>
 										))}
 									</div>
-								</div>
-							)}
+								)}
+							</div>
 
 							<div className="rc-archive-tabs" role="tablist" aria-label="Answer Archive by Round">
 								{outcomes.map((o, idx) => (
 									<button
-										key={o.promptId}
+										key={`${o.promptId}-tab-${idx}`}
 										type="button"
 										role="tab"
 										aria-selected={idx === activeArchiveTab}
@@ -704,7 +1129,11 @@ Nominated by a Cremalion player after Weekly Run #01.
 									<div className="rc-archive-pick">
 										Your pull:{' '}
 										{selectedArchiveOutcome.entry ? (
-											<a href={withBase(selectedArchiveOutcome.entry.url)}>
+											<a
+												href={withBase(selectedArchiveOutcome.entry.url)}
+												target="_blank"
+												rel="noopener noreferrer"
+											>
 												{selectedArchiveOutcome.entry.title} ({selectedArchiveOutcome.entry.roast_tier}, +
 												{selectedArchiveOutcome.points} pts) ↗
 											</a>
@@ -721,6 +1150,8 @@ Nominated by a Cremalion player after Weekly Run #01.
 												<a
 													key={ans.slug}
 													href={withBase(ans.url)}
+													target="_blank"
+													rel="noopener noreferrer"
 													className={`rc-archive-row ${
 														isPicked
 															? 'rc-archive-row--picked'
@@ -730,7 +1161,7 @@ Nominated by a Cremalion player after Weekly Run #01.
 													}`}
 												>
 													<div>
-														<div style={{ fontWeight: 700, fontSize: '0.85rem' }}>{ans.title}</div>
+														<div style={{ fontWeight: 700, fontSize: '0.85rem' }}>{ans.title} ↗</div>
 														<div
 															style={{
 																fontFamily: 'var(--cr-font-mono)',
@@ -739,7 +1170,7 @@ Nominated by a Cremalion player after Weekly Run #01.
 															}}
 														>
 															{ans.roast_tier}
-															{isMissedGem ? ' · MISSED GEM' : ''}
+															{isMissedGem ? ' · ULTRALIGHT GEM' : ''}
 														</div>
 													</div>
 													<span
@@ -762,78 +1193,6 @@ Nominated by a Cremalion player after Weekly Run #01.
 					</main>
 				)}
 			</div>
-
-			{submitModalOpen && (
-				<div
-					role="dialog"
-					aria-modal="true"
-					aria-label="Submit specimen to Specialty Coffee Compendium"
-					style={{
-						position: 'fixed',
-						inset: 0,
-						zIndex: 1000,
-						background: 'rgba(24, 16, 12, 0.72)',
-						display: 'flex',
-						alignItems: 'center',
-						justifyContent: 'center',
-						padding: '1rem',
-					}}
-					onClick={(e) => {
-						if (e.target === e.currentTarget) setSubmitModalOpen(false);
-					}}
-				>
-					<div className="pixel-dialog" style={{ display: 'block', position: 'static', margin: 0 }}>
-						<div className="pixel-dialog__head">
-							<strong style={{ fontFamily: 'var(--cr-font-mono)', fontSize: '0.78rem' }}>
-								PROPOSE SPECIMEN TO ARCHIVE
-							</strong>
-							<button
-								type="button"
-								className="pixel-btn pixel-btn--secondary pixel-btn--sm"
-								onClick={() => setSubmitModalOpen(false)}
-							>
-								CLOSE
-							</button>
-						</div>
-						<div className="pixel-dialog__body">
-							<p style={{ margin: 0, fontSize: '0.86rem' }}>
-								Copy or dispatch this formatted field dossier draft:
-							</p>
-							<textarea
-								className="pixel-textarea"
-								rows={10}
-								value={submitDraft}
-								onChange={(e) => setSubmitDraft(e.target.value)}
-							/>
-							<div style={{ display: 'flex', justifyContent: 'flex-end', gap: '0.5rem' }}>
-								<button
-									type="button"
-									className="pixel-btn pixel-btn--secondary"
-									onClick={async () => {
-										try {
-											await navigator.clipboard.writeText(submitDraft);
-											setCopiedDraft(true);
-											window.setTimeout(() => setCopiedDraft(false), 1800);
-										} catch {
-											// ignore
-										}
-									}}
-								>
-									{copiedDraft ? 'COPIED SLIP' : 'COPY DRAFT'}
-								</button>
-								<a
-									href={`mailto:compendium@cremalion.coffee?subject=${encodeURIComponent(
-										'[Cremalion Archive Submission]'
-									)}&body=${encodeURIComponent(submitDraft)}`}
-									className="pixel-btn"
-								>
-									EMAIL DRAFT →
-								</a>
-							</div>
-						</div>
-					</div>
-				</div>
-			)}
 		</div>
 	);
 }

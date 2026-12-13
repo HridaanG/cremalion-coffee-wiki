@@ -3,7 +3,7 @@
 1. **No Generation From Memory:** Never author new wiki entries, chemical constants, botanical genetics, or bibliographic citations from model memory. Only extract structured facts from primary source text explicitly provided by the user or retrieved verbatim from verified primary institutions (World Coffee Research, SCA, NCBI PubMed/PubChem, peer-reviewed journals).
 2. **No Bulk Expansion:** Never add more than `5` new wiki entries in a single run, and default all newly inserted records in `src/data/wiki.db` to `verified = 0` (`reviewed_by = 'pending'`) until their `primary_source_title`, `primary_source_url`, and verbatim `source_excerpt` pass `node scripts/verify-sources.mjs`.
 3. **Game-First Priority:** Keep `/play` (Cremalion) fast, bug-free, and central to the experience; a lean, `100%` source-verified archive beats a large unverified encyclopedia.
-4. **Commit Locally After Verification (No Agent Push):** Only commit locally to `main` after `npm run build` (which chains `node scripts/verify-sources.mjs && astro build`) exits with code `0`. Do NOT execute `git push` inside agent terminals; the user runs `git -4 push origin main` manually.
+4. **Commit & Push After Verification:** After `npm run build` (which chains `node scripts/verify-sources.mjs && astro build && node scripts/audit-dist.mjs`) exits with code `0`, commit changes and push immediately using `git -4 -c http.version=HTTP/1.1 push -v origin main` (forcing IPv4 and HTTP/1.1 so Windows never stalls).
 
 ## Design & Editorial Guardrails
 

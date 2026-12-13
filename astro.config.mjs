@@ -6,16 +6,11 @@ import sitemap from '@astrojs/sitemap';
 import { satteri } from '@astrojs/markdown-satteri';
 import { generateWikiArtifacts } from './src/lib/wikiGenerator.mjs';
 
-const isCloudflarePages = Boolean(process.env.CF_PAGES);
-const githubRepo = process.env.GITHUB_REPOSITORY;
-let site = process.env.CF_PAGES_URL || 'http://localhost:4321';
-let base = '/';
-
-if (!isCloudflarePages && githubRepo && githubRepo.includes('/')) {
-	const [owner, repo] = githubRepo.split('/');
-	site = `https://${owner}.github.io`;
-	base = repo.endsWith('.github.io') ? '/' : `/${repo}`;
-}
+const isCloudflare = Boolean(process.env.CLOUDFLARE_WORKERS || process.env.CF_PAGES);
+const site = isCloudflare
+	? process.env.CF_PAGES_URL || 'https://cremalion-coffee-wiki.pages.dev'
+	: 'https://hridaang.github.io';
+const base = isCloudflare ? '/' : '/cremalion-coffee-wiki';
 
 const normalizedBase = base === '/' ? '' : base.replace(/\/$/, '');
 

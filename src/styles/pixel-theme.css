@@ -2311,3 +2311,177 @@ ol.wiki-references li p {
 	line-height: 1.5;
 	color: var(--cr-ink-muted);
 }
+
+/* Experiential Field Logs (Brew & Roast Behavior) */
+.field-logs-box {
+	margin-top: 2.1rem;
+	background: var(--cr-surface);
+	border: 1px solid var(--cr-rule-strong);
+	border-left: 3px solid var(--cr-brass);
+	border-radius: 2px;
+	padding: 1rem 1.15rem;
+}
+
+.field-logs-box__head {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: flex-start;
+	justify-content: space-between;
+	gap: 0.75rem;
+	border-bottom: 1px solid var(--cr-rule);
+	padding-bottom: 0.7rem;
+	margin-bottom: 0.85rem;
+}
+
+.field-logs-box__title-group {
+	display: flex;
+	flex-direction: column;
+	gap: 0.25rem;
+	flex: 1;
+	min-width: 220px;
+}
+
+.field-logs-box__title {
+	font-family: var(--cr-font-serif) !important;
+	font-size: 1.15rem !important;
+	font-weight: 600 !important;
+	margin: 0 !important;
+	color: var(--cr-ink);
+}
+
+.field-logs-box__subtitle {
+	margin: 0;
+	font-family: var(--cr-font-mono);
+	font-size: 0.72rem;
+	line-height: 1.45;
+	color: var(--cr-ink-muted);
+}
+
+.field-logs-list {
+	display: grid;
+	gap: 0.75rem;
+}
+
+.field-log-card {
+	background: var(--cr-canvas);
+	border: 1px solid var(--cr-rule-strong);
+	border-radius: 2px;
+	padding: 0.8rem 0.95rem;
+	display: flex;
+	flex-direction: column;
+	gap: 0.65rem;
+}
+
+.field-log-card__pills {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.4rem;
+}
+
+.field-log-pill {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.35rem;
+	padding: 0.16rem 0.48rem;
+	background: var(--cr-surface);
+	border: 1px solid var(--cr-rule-strong);
+	border-radius: 2px;
+	font-family: var(--cr-font-mono);
+	font-size: 0.7rem;
+	color: var(--cr-ink);
+}
+
+.field-log-pill__k {
+	font-weight: 700;
+	color: var(--cr-ink-muted);
+	letter-spacing: 0.04em;
+}
+
+.field-log-card__diag {
+	display: flex;
+	flex-direction: column;
+	gap: 0.35rem;
+}
+
+.field-log-card__diag-label {
+	font-family: var(--cr-font-mono);
+	font-size: 0.67rem;
+	font-weight: 700;
+	letter-spacing: 0.05em;
+	color: var(--cr-accent-dark);
+}
+
+.field-log-card__obs,
+.field-log-card__adj {
+	margin: 0;
+	font-size: 0.92rem;
+	line-height: 1.55;
+	color: var(--cr-ink);
+}
+
+.field-log-card__adj {
+	display: flex;
+	align-items: flex-start;
+	gap: 0.4rem;
+	padding: 0.45rem 0.65rem;
+	background: var(--cr-surface);
+	border-left: 2px solid var(--cr-teal);
+	font-weight: 500;
+}
+
+.field-log-card__arrow {
+	font-family: var(--cr-font-mono);
+	font-weight: 700;
+	color: var(--cr-teal);
+	flex-shrink: 0;
+}
+
+.field-log-card__foot {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 0.5rem;
+	padding-top: 0.5rem;
+	border-top: 1px solid var(--cr-rule);
+	font-family: var(--cr-font-mono);
+	font-size: 0.7rem;
+}
+
+.field-log-credit {
+	color: var(--cr-ink-muted);
+	font-weight: 600;
+}
+
+.field-log-verified {
+	padding: 0.12rem 0.42rem;
+	background: var(--cr-teal-soft);
+	color: var(--cr-teal);
+	border: 1px solid rgba(31, 122, 110, 0.4);
+	border-radius: 2px;
+	font-weight: 700;
+}
+
+.field-logs-empty {
+	margin: 0;
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 0.5rem;
+	font-size: 0.88rem;
+	color: var(--cr-ink-muted);
+}
+
+.field-logs-empty__link {
+	font-family: var(--cr-font-mono);
+	font-size: 0.75rem;
+	font-weight: 700;
+	color: var(--cr-accent-dark);
+	text-decoration: underline;
+	text-underline-offset: 3px;
+}
+
+.field-logs-empty__link:hover {
+	color: var(--cr-teal);
+}

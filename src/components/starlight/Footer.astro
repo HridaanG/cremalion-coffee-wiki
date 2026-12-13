@@ -3,6 +3,7 @@ import EditLink from '@astrojs/starlight/components/EditLink.astro';
 import LastUpdated from '@astrojs/starlight/components/LastUpdated.astro';
 import Pagination from '@astrojs/starlight/components/Pagination.astro';
 import BacklinksFooter from '../BacklinksFooter.astro';
+import FieldLogs from '../FieldLogs.astro';
 
 const { entry, id } = Astro.locals.starlightRoute;
 const normalizedId = (id || entry.id || '').replace(/\/index$/, '');
@@ -12,6 +13,7 @@ const isCategoryHub = Boolean(Astro.params.category);
 
 {!isPlayPage && !isCategoryHub && (
 	<footer class="sl-flex">
+		<FieldLogs />
 		<BacklinksFooter />
 		<div class="meta sl-flex">
 			<EditLink />

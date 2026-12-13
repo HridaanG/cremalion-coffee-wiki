@@ -27,6 +27,7 @@ Usage:
   npm run db -- tag remove "<tag>" --where "<sql_where>"
   npm run db -- find [--where "<sql_where>"]
   npm run db -- scaffold <category> <slug> "<Title>"
+  npm run db -- add-log --slug <slug> --handle "<handle>" --role "<role>" --brewer "<brewer>" --burr "<burr>" --water "<water>" --obs "<observation>" --adj "<adjustment>"
   npm run db -- stats
 
 Examples:
@@ -273,6 +274,7 @@ function handleStats(db, projectRoot) {
 	const totalSpecs = db.prepare('SELECT COUNT(*) AS count FROM specs').get().count;
 	const totalPrompts = db.prepare('SELECT COUNT(*) AS count FROM game_prompts').get().count;
 	const totalCitations = db.prepare('SELECT COUNT(*) AS count FROM citations').get().count;
+	const totalFieldLogs = db.prepare('SELECT COUNT(*) AS count FROM field_logs').get().count;
 
 	const proseDir = getProseDir(projectRoot);
 	const allSlugs = db.prepare('SELECT slug FROM entries').all();
@@ -287,6 +289,7 @@ function handleStats(db, projectRoot) {
 	console.log(`Total Entries      : ${totalEntries} (${verifiedEntries} verified, ${keystoneEntries} keystone, ${quarantinedEntries} quarantined)`);
 	console.log(`Prose Coverage     : ${prosePresent} with Markdown prose, ${totalEntries - prosePresent} DB Spec Sheet fallback`);
 	console.log(`Citations          : ${totalCitations}`);
+	console.log(`Field Logs         : ${totalFieldLogs}`);
 	console.log(`Aliases            : ${totalAliases}`);
 	console.log(`Specs              : ${totalSpecs}`);
 	console.log(`Game Prompts Links : ${totalPrompts}`);
@@ -438,6 +441,58 @@ function handleScaffold(db, projectRoot, args) {
 	syncSnapshotAndArtifacts(db, projectRoot);
 }
 
+function handleAddLog(db, projectRoot, args) {
+	const rawSlug = (parseFlag(args, '--slug') || '').trim().toLowerCase().replace(/^\/+|\/+$/g, '');
+	const rawHandle = (parseFlag(args, '--handle') || '').trim().replace(/^@+/, '');
+	const role = (parseFlag(args, '--role') || '').trim() || null;
+	const brewer = (parseFlag(args, '--brewer') || '').trim() || null;
+	const burrType = (parseFlag(args, '--burr') || '').trim() || null;
+	const waterProfile = (parseFlag(args, '--water') || '').trim() || null;
+	const observation = (parseFlag(args, '--obs') || '').trim();
+	const adjustment = (parseFlag(args, '--adj') || '').trim();
+	const verifiedRaw = parseFlag(args, '--verified');
+	const verifiedCount = verifiedRaw !== null ? Math.max(1, Number.parseInt(verifiedRaw, 10) || 1) : 1;
+
+	if (!rawSlug || !rawHandle || !observation || !adjustment) {
+		console.error(
+			'[db] Usage: npm run db -- add-log --slug <slug> --handle "<handle>" [--role "<role>"] [--brewer "<brewer>"] [--burr "<burr>"] [--water "<water>"] --obs "<observation>" --adj "<adjustment>"'
+		);
+		process.exit(1);
+	}
+
+	const entry = db.prepare('SELECT slug, title FROM entries WHERE slug = ?').get(rawSlug);
+	if (!entry) {
+		console.error(`[db] Entry slug "${rawSlug}" does not exist in src/data/wiki.db.`);
+		process.exit(1);
+	}
+
+	const createdAt = new Date().toISOString();
+	const res = db
+		.prepare(
+			`INSERT INTO field_logs (
+				slug, contributor_handle, contributor_role, brewer, burr_type, water_profile,
+				observation, adjustment, verified_count, created_at
+			) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`
+		)
+		.run(
+			entry.slug,
+			rawHandle,
+			role,
+			brewer,
+			burrType,
+			waterProfile,
+			observation,
+			adjustment,
+			verifiedCount,
+			createdAt
+		);
+
+	console.log(
+		`[db] Added field log #${res.lastInsertRowid} for "${entry.slug}" (${entry.title}) by @${rawHandle}.`
+	);
+	syncSnapshotAndArtifacts(db, projectRoot);
+}
+
 function main() {
 	const rawArgs = process.argv.slice(2).filter((arg, idx) => !(idx === 0 && arg === '--'));
 	const command = rawArgs[0];
@@ -469,6 +524,9 @@ function main() {
 				break;
 			case 'scaffold':
 				handleScaffold(db, projectRoot, rawArgs.slice(1));
+				break;
+			case 'add-log':
+				handleAddLog(db, projectRoot, rawArgs.slice(1));
 				break;
 			case 'stats':
 				handleStats(db, projectRoot);

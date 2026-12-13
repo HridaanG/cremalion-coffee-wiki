@@ -109,11 +109,26 @@ export function ensureSchema(db) {
 			FOREIGN KEY (slug) REFERENCES entries(slug) ON DELETE CASCADE
 		);
 
+		CREATE TABLE IF NOT EXISTS field_logs (
+			id INTEGER PRIMARY KEY AUTOINCREMENT,
+			slug TEXT NOT NULL REFERENCES entries(slug) ON DELETE CASCADE,
+			contributor_handle TEXT NOT NULL,
+			contributor_role TEXT,
+			brewer TEXT,
+			burr_type TEXT,
+			water_profile TEXT,
+			observation TEXT NOT NULL,
+			adjustment TEXT NOT NULL,
+			verified_count INTEGER DEFAULT 1,
+			created_at TEXT NOT NULL
+		);
+
 		CREATE INDEX IF NOT EXISTS idx_entries_category ON entries(category);
 		CREATE INDEX IF NOT EXISTS idx_entries_roast_tier ON entries(roast_tier);
 		CREATE INDEX IF NOT EXISTS idx_entry_tags_tag ON entry_tags(tag);
 		CREATE INDEX IF NOT EXISTS idx_game_prompts_prompt ON game_prompts(prompt);
 		CREATE INDEX IF NOT EXISTS idx_citations_slug ON citations(slug);
+		CREATE INDEX IF NOT EXISTS idx_field_logs_slug ON field_logs(slug);
 	`);
 
 	const cols = new Set(db.prepare('PRAGMA table_info(entries)').all().map((c) => String(c.name)));
@@ -364,6 +379,72 @@ export function loadAllWikiEntries(projectRoot = process.cwd(), options = {}) {
 	}
 }
 
+export function loadAllFieldLogsFromDb(db) {
+	const hasTable = db
+		.prepare("SELECT 1 AS ok FROM sqlite_master WHERE type = 'table' AND name = 'field_logs'")
+		.get();
+	if (!hasTable) {
+		return [];
+	}
+	return db
+		.prepare(
+			`SELECT id, slug, contributor_handle, contributor_role, brewer, burr_type, water_profile,
+			        observation, adjustment, verified_count, created_at
+			 FROM field_logs
+			 ORDER BY slug ASC, id ASC`
+		)
+		.all()
+		.map((row) => ({
+			id: Number(row.id),
+			slug: String(row.slug),
+			contributor_handle: String(row.contributor_handle),
+			contributor_role: row.contributor_role ? String(row.contributor_role) : null,
+			brewer: row.brewer ? String(row.brewer) : null,
+			burr_type: row.burr_type ? String(row.burr_type) : null,
+			water_profile: row.water_profile ? String(row.water_profile) : null,
+			observation: String(row.observation),
+			adjustment: String(row.adjustment),
+			verified_count: Number(row.verified_count ?? 1),
+			created_at: String(row.created_at),
+		}));
+}
+
+export function getFieldLogsForSlug(slug, projectRoot = process.cwd()) {
+	if (!slug) return [];
+	const db = openWikiDb(projectRoot, { initialize: false, readonly: true });
+	if (!db) return [];
+	try {
+		const hasTable = db
+			.prepare("SELECT 1 AS ok FROM sqlite_master WHERE type = 'table' AND name = 'field_logs'")
+			.get();
+		if (!hasTable) return [];
+		return db
+			.prepare(
+				`SELECT id, slug, contributor_handle, contributor_role, brewer, burr_type, water_profile,
+				        observation, adjustment, verified_count, created_at
+				 FROM field_logs
+				 WHERE slug = ?
+				 ORDER BY verified_count DESC, created_at DESC, id DESC`
+			)
+			.all(slug)
+			.map((row) => ({
+				id: Number(row.id),
+				slug: String(row.slug),
+				contributor_handle: String(row.contributor_handle),
+				contributor_role: row.contributor_role ? String(row.contributor_role) : null,
+				brewer: row.brewer ? String(row.brewer) : null,
+				burr_type: row.burr_type ? String(row.burr_type) : null,
+				water_profile: row.water_profile ? String(row.water_profile) : null,
+				observation: String(row.observation),
+				adjustment: String(row.adjustment),
+				verified_count: Number(row.verified_count ?? 1),
+				created_at: String(row.created_at),
+			}));
+	} finally {
+		db.close();
+	}
+}
+
 export function exportDbSnapshot(db, projectRoot = process.cwd()) {
 	const entries = loadAllWikiEntriesFromDb(db, { sortForSnapshot: true }).map((entry) => ({
 		slug: entry.slug,
@@ -390,10 +471,14 @@ export function exportDbSnapshot(db, projectRoot = process.cwd()) {
 		citations: entry.citations,
 	}));
 
+	const fieldLogs = loadAllFieldLogsFromDb(db);
+
 	const snapshot = {
 		version: 1,
 		entryCount: entries.length,
+		fieldLogCount: fieldLogs.length,
 		entries,
+		field_logs: fieldLogs,
 	};
 
 	const snapshotPath = getSnapshotPath(projectRoot);

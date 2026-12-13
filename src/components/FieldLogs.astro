@@ -1,0 +1,129 @@
+---
+import { getFieldLogsForSlug } from '../lib/wikiDb.mjs';
+import { withBase } from '../lib/url';
+
+interface FieldLogRow {
+	id: number;
+	slug: string;
+	contributor_handle: string;
+	contributor_role: string | null;
+	brewer: string | null;
+	burr_type: string | null;
+	water_profile: string | null;
+	observation: string;
+	adjustment: string;
+	verified_count: number;
+	created_at: string;
+}
+
+const HUB_SLUGS = new Set([
+	'varietals',
+	'processing',
+	'brewing',
+	'science',
+	'origins',
+	'roasters',
+	'notes',
+]);
+
+const { entry, id } = Astro.locals.starlightRoute;
+const normalizedSlug = (id || entry.id || 'index').replace(/\/index$/, '') || 'index';
+const isWikiDoc =
+	normalizedSlug !== 'index' &&
+	normalizedSlug !== 'play' &&
+	normalizedSlug !== 'contribute' &&
+	!normalizedSlug.endsWith('/404') &&
+	normalizedSlug !== '404' &&
+	!Astro.params.category &&
+	!HUB_SLUGS.has(normalizedSlug);
+
+const logs: FieldLogRow[] = isWikiDoc ? getFieldLogsForSlug(normalizedSlug) : [];
+const contributeHref = withBase(
+	`/contribute/?slug=${encodeURIComponent(normalizedSlug)}&tab=log`
+);
+---
+
+{isWikiDoc && (
+	<section
+		class={`field-logs-box ${logs.length === 0 ? 'field-logs-box--empty' : ''}`}
+		aria-label="Experiential Field Logs"
+	>
+		<div class="field-logs-box__head">
+			<div class="field-logs-box__title-group">
+				<h2 class="field-logs-box__title">
+					Experiential Field Logs (Brew &amp; Roast Behavior)
+				</h2>
+				<p class="field-logs-box__subtitle">
+					Practitioner equipment notes and dial-in observations, kept separate from institutional laboratory specifications.
+				</p>
+			</div>
+			<a href={contributeHref} class="pixel-btn pixel-btn--secondary pixel-btn--sm">
+				+ LOG FIELD NOTE
+			</a>
+		</div>
+
+		{logs.length > 0 ? (
+			<div class="field-logs-list">
+				{logs.map((log) => {
+					const hasPills = Boolean(log.brewer || log.burr_type || log.water_profile);
+					const brewerCountLabel =
+						log.verified_count === 1 ? '1 brewer' : `${log.verified_count} brewers`;
+					return (
+						<article class="field-log-card">
+							{hasPills && (
+								<div class="field-log-card__pills" aria-label="Equipment Setup">
+									{log.brewer && (
+										<span class="field-log-pill">
+											<span class="field-log-pill__k">BREWER</span>
+											<span>{log.brewer}</span>
+										</span>
+									)}
+									{log.burr_type && (
+										<span class="field-log-pill">
+											<span class="field-log-pill__k">BURR</span>
+											<span>{log.burr_type}</span>
+										</span>
+									)}
+									{log.water_profile && (
+										<span class="field-log-pill">
+											<span class="field-log-pill__k">WATER</span>
+											<span>{log.water_profile}</span>
+										</span>
+									)}
+								</div>
+							)}
+
+							<div class="field-log-card__diag">
+								<div class="field-log-card__diag-label">
+									OBSERVATION → PRACTICAL ADJUSTMENT
+								</div>
+								<p class="field-log-card__obs">{log.observation}</p>
+								<p class="field-log-card__adj">
+									<span class="field-log-card__arrow" aria-hidden="true">→</span>
+									<span>{log.adjustment}</span>
+								</p>
+							</div>
+
+							<div class="field-log-card__foot">
+								<span class="field-log-credit">
+									Contributed by @{log.contributor_handle}
+									{log.contributor_role ? ` · ${log.contributor_role}` : ''}
+								</span>
+								<span class="field-log-verified">
+									Verified by {brewerCountLabel}
+								</span>
+							</div>
+						</article>
+					);
+				})}
+			</div>
+		) : (
+			<p class="field-logs-empty">
+				<span>No practitioner field logs recorded for this specimen yet.</span>
+				<a href={contributeHref} class="field-logs-empty__link">
+					Add the first field log →
+				</a>
+			</p>
+		)}
+	</section>
+)}

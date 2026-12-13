@@ -1,0 +1,1120 @@
+---
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import { SITE_CONFIG } from '../../lib/siteConfig';
+import { withBase } from '../../lib/url';
+
+interface WantedSpecimen {
+	title: string;
+	domain: 'varietals' | 'processing' | 'brewing' | 'science' | 'origins' | 'notes' | 'roasters';
+	domainLabel: string;
+	sourceHint: string;
+	bountyCode: string;
+}
+
+const WANTED_SPECIMENS: WantedSpecimen[] = [
+	{
+		bountyCode: 'PRO-B01',
+		title: 'Washed Process',
+		domain: 'processing',
+		domainLabel: 'Processing',
+		sourceHint: 'WCR / Cenicafé wet-mill mucilage fermentation & demucilaging protocol',
+	},
+	{
+		bountyCode: 'PRO-B02',
+		title: 'Anaerobic Fermentation',
+		domain: 'processing',
+		domainLabel: 'Processing',
+		sourceHint: 'Peer-reviewed sealed-tank headspace CO2 & lactic acid bacteria study',
+	},
+	{
+		bountyCode: 'PRO-B03',
+		title: 'Thermal Shock',
+		domain: 'processing',
+		domainLabel: 'Processing',
+		sourceHint: 'Hot/cold water immersion cycling kinetics & volatile retention paper',
+	},
+	{
+		bountyCode: 'BRW-B04',
+		title: 'V60 Percolation',
+		domain: 'brewing',
+		domainLabel: 'Brewing',
+		sourceHint: 'Gagné / SCA percolation Darcy flow & bypass rate reference',
+	},
+	{
+		bountyCode: 'BRW-B05',
+		title: 'Turbo Shot',
+		domain: 'brewing',
+		domainLabel: 'Brewing',
+		sourceHint: 'Hendon et al. (Matter 2020) 6-bar coarse-grind espresso extraction',
+	},
+	{
+		bountyCode: 'ORG-B06',
+		title: 'Yirgacheffe',
+		domain: 'origins',
+		domainLabel: 'Origins',
+		sourceHint: 'ECX / Ethiopian Coffee & Tea Authority elevation & landrace profile',
+	},
+	{
+		bountyCode: 'ORG-B07',
+		title: 'Nyeri',
+		domain: 'origins',
+		domainLabel: 'Origins',
+		sourceHint: 'Coffee Research Institute (Kenya) Kikuyu red loam & SL28/SL34 dossier',
+	},
+	{
+		bountyCode: 'ORG-B08',
+		title: 'Huila',
+		domain: 'origins',
+		domainLabel: 'Origins',
+		sourceHint: 'FNC / Cenicafé Colombian Andean microclimate & harvest window data',
+	},
+	{
+		bountyCode: 'ORG-B09',
+		title: 'Tarrazú',
+		domain: 'origins',
+		domainLabel: 'Origins',
+		sourceHint: 'ICAFE Costa Rica volcanic soil & Caturra/Catuaí altitude bands',
+	},
+	{
+		bountyCode: 'NOT-B10',
+		title: 'Bergamot',
+		domain: 'notes',
+		domainLabel: 'Tasting Notes',
+		sourceHint: 'SCA Sensory Lexicon / linalool & linalyl acetate odor threshold data',
+	},
+	{
+		bountyCode: 'NOT-B11',
+		title: 'Phosphoric Brightness',
+		domain: 'notes',
+		domainLabel: 'Tasting Notes',
+		sourceHint: 'Inorganic phosphate acidity perception & Kenyan cultivar sensory study',
+	},
+	{
+		bountyCode: 'NOT-B12',
+		title: 'Blackcurrant & Cassis',
+		domain: 'notes',
+		domainLabel: 'Tasting Notes',
+		sourceHint: '3-mercapto-3-methylbutyl formate / thiol sensory threshold reference',
+	},
+	{
+		bountyCode: 'SCI-B13',
+		title: 'Langelier Saturation Index',
+		domain: 'science',
+		domainLabel: 'Science',
+		sourceHint: 'Hendon & Colonna-Dashwood / ASTM boiler scale & alkalinity equilibrium',
+	},
+	{
+		bountyCode: 'SCI-B14',
+		title: 'Chlorogenic Acid Lactones',
+		domain: 'science',
+		domainLabel: 'Science',
+		sourceHint: 'PubChem / JAFC thermal isomerization & bitterness threshold data',
+	},
+	{
+		bountyCode: 'VAR-B15',
+		title: 'Pink Bourbon',
+		domain: 'varietals',
+		domainLabel: 'Varietals',
+		sourceHint: 'WCR / Cenicafé microsatellite genotyping & Landrace parentage',
+	},
+];
+
+const FOUNDING_CONTRIBUTORS = [
+	{
+		handle: '@cremalion-editors',
+		role: 'Archive Maintainers',
+		scope: '55 primary-source verified specimens, PubChem 2D structures, and citation ledger',
+	},
+	{
+		handle: '@barista-field-desk',
+		role: 'Practitioner Reviewers',
+		scope: 'Equipment calibration logs, burr geometry notes, and water-profile diagnostics',
+	},
+];
+---
+
+<StarlightPage
+	frontmatter={{
+		title: 'Contribute to the Compendium',
+		description: 'Submit practitioner brew/roast field logs or nominate verified coffee specimens without requiring a login.',
+		tableOfContents: false,
+		prev: false,
+		next: false,
+	}}
+	hasSidebar={false}
+>
+	<div
+		class="contrib-wrap not-content"
+		data-github-repo={SITE_CONFIG.githubRepo}
+		data-contact-email={SITE_CONFIG.contactEmail}
+		data-form-endpoint={SITE_CONFIG.formEndpoint}
+	>
+		<header class="contrib-head">
+			<div class="contrib-head__bar">
+				<span>ARCHIVE REQUISITION // LOG-10</span>
+				<span>ZERO-LOGIN INTAKE FUNNEL</span>
+			</div>
+			<div class="contrib-head__body">
+				<p class="contrib-head__lead">
+					Contribute in two distinct layers: <strong>Experiential Field Logs</strong> capture
+					real-world barista and roaster equipment diagnostics, while <strong>Formal Specimens</strong>{' '}
+					require a deep institutional source URL (World Coffee Research, NCBI PubChem, SCA, PubMed/DOI)
+					and a verbatim excerpt.
+				</p>
+				<div id="contrib-prefill-banner" class="contrib-prefill-banner" hidden>
+					<span id="contrib-prefill-text"></span>
+				</div>
+				<div class="contrib-head__actions">
+					<a href={withBase('/play/')} class="pixel-btn pixel-btn--teal pixel-btn--sm">
+						← BACK TO CREMALION
+					</a>
+					<a href={withBase('/')} class="pixel-btn pixel-btn--secondary pixel-btn--sm">
+						BROWSE COMPENDIUM
+					</a>
+					<a href="#wanted-bounty-board" class="pixel-btn pixel-btn--secondary pixel-btn--sm">
+						WANTED SPECIMENS (15) ↓
+					</a>
+				</div>
+			</div>
+		</header>
+
+		<div class="contrib-tabs" role="tablist" aria-label="Contribution Type">
+			<button
+				type="button"
+				id="tab-btn-log"
+				class="contrib-tab is-active"
+				role="tab"
+				aria-selected="true"
+				aria-controls="panel-log"
+				data-tab="log"
+			>
+				TAB 1 // EXPERIENTIAL FIELD LOG
+			</button>
+			<button
+				type="button"
+				id="tab-btn-specimen"
+				class="contrib-tab"
+				role="tab"
+				aria-selected="false"
+				aria-controls="panel-specimen"
+				data-tab="specimen"
+			>
+				TAB 2 // FORMAL SPECIMEN OR CORRECTION
+			</button>
+		</div>
+
+		<!-- TAB 1: EXPERIENTIAL FIELD LOG -->
+		<section id="panel-log" class="contrib-card" role="tabpanel" aria-labelledby="tab-btn-log">
+			<div class="contrib-panel-intro">
+				<strong>Practitioner Brew &amp; Roast Log</strong>
+				<span>No institutional citation required. Record your equipment setup, what you observed, and the practical adjustment that resolved it.</span>
+			</div>
+
+			<form id="log-form" class="contrib-form-inner">
+				<div class="contrib-grid">
+					<div class="contrib-field">
+						<label for="log-slug">SPECIMEN SLUG OR NAME *</label>
+						<input
+							id="log-slug"
+							type="text"
+							required
+							placeholder="e.g., varietals/bourbon or Pink Bourbon"
+						/>
+					</div>
+
+					<div class="contrib-field">
+						<label for="log-handle">CONTRIBUTOR HANDLE *</label>
+						<input
+							id="log-handle"
+							type="text"
+							required
+							placeholder="e.g., @dial_in_lab"
+						/>
+					</div>
+
+					<div class="contrib-field">
+						<label for="log-role">PRACTITIONER ROLE</label>
+						<select id="log-role">
+							<option value="Home Barista">Home Barista</option>
+							<option value="Head Roaster">Head Roaster</option>
+							<option value="Q-Grader">Q-Grader</option>
+							<option value="Cafe Barista">Cafe Barista</option>
+							<option value="Green Buyer">Green Buyer</option>
+							<option value="Sensory Analyst">Sensory Analyst</option>
+						</select>
+					</div>
+
+					<div class="contrib-field">
+						<label for="log-brewer">BREWER / ROASTER HARDWARE</label>
+						<input
+							id="log-brewer"
+							type="text"
+							placeholder="e.g., Hario V60 02, Orea V3, 9-Bar Espresso, AeroPress"
+						/>
+					</div>
+
+					<div class="contrib-field">
+						<label for="log-burr">BURR GEOMETRY</label>
+						<input
+							id="log-burr"
+							type="text"
+							placeholder="e.g., 64mm Flat Unimodal, 48mm Conical"
+						/>
+					</div>
+
+					<div class="contrib-field">
+						<label for="log-water">WATER PROFILE</label>
+						<input
+							id="log-water"
+							type="text"
+							placeholder="e.g., 45 ppm GH / 15 ppm KH"
+						/>
+					</div>
+
+					<div class="contrib-field contrib-field--full">
+						<label for="log-obs">OBSERVATION *</label>
+						<textarea
+							id="log-obs"
+							rows={3}
+							required
+							placeholder="Describe the sensory or drawdown behavior observed (e.g., astringent finish after 2:55 drawdown with dense high-elevation washed lot)..."
+						></textarea>
+					</div>
+
+					<div class="contrib-field contrib-field--full">
+						<label for="log-adj">PRACTICAL ADJUSTMENT *</label>
+						<textarea
+							id="log-adj"
+							rows={2}
+							required
+							placeholder="State the concrete change that improved the cup (e.g., coarsened 80 microns, dropped water temp from 96C to 92C, reduced pours to 2 pulses)..."
+						></textarea>
+					</div>
+				</div>
+
+				<div class="contrib-output-head">
+					<span>STRUCTURED FIELD LOG PAYLOAD</span>
+					<span id="log-status" class="contrib-status">READY</span>
+				</div>
+				<textarea id="log-preview" class="pixel-textarea" rows={10} readonly></textarea>
+
+				<div class="contrib-actions">
+					<button type="button" id="log-copy-btn" class="pixel-btn pixel-btn--secondary">
+						COPY STRUCTURED SUBMISSION
+					</button>
+					{SITE_CONFIG.formEndpoint ? (
+						<button type="button" id="log-direct-btn" class="pixel-btn pixel-btn--teal">
+							SUBMIT WITHOUT LOGIN →
+						</button>
+					) : (
+						<a id="log-mailto-link" href={`mailto:${SITE_CONFIG.contactEmail}`} class="pixel-btn pixel-btn--secondary">
+							DISPATCH EMAIL DRAFT →
+						</a>
+					)}
+					<a
+						id="log-gh-link"
+						href={`https://github.com/${SITE_CONFIG.githubRepo}/issues/new`}
+						target="_blank"
+						rel="noopener noreferrer"
+						class="pixel-btn"
+					>
+						OPEN GITHUB ISSUE ↗
+					</a>
+				</div>
+			</form>
+		</section>
+
+		<!-- TAB 2: FORMAL SPECIMEN OR CORRECTION -->
+		<section
+			id="panel-specimen"
+			class="contrib-card"
+			role="tabpanel"
+			aria-labelledby="tab-btn-specimen"
+			hidden
+		>
+			<div class="contrib-panel-intro">
+				<strong>Formal Specimen / Archive Correction</strong>
+				<span>Every formal entry must cite a specific non-root institutional subpage, PDF, or DOI URL alongside a verbatim excerpt.</span>
+			</div>
+
+			<form id="spec-form" class="contrib-form-inner">
+				<div class="contrib-grid">
+					<div class="contrib-field">
+						<label for="spec-domain">CATALOG DOMAIN *</label>
+						<select id="spec-domain">
+							<option value="varietals">Varietals &amp; Species</option>
+							<option value="processing">Post-Harvest Processing</option>
+							<option value="brewing">Manual Brewing &amp; Hardware</option>
+							<option value="science">Water &amp; Extraction Science</option>
+							<option value="origins">Coffee Origins &amp; Terroir</option>
+							<option value="notes">Tasting Notes &amp; Sensory</option>
+							<option value="roasters">Featured Roasters</option>
+						</select>
+					</div>
+
+					<div class="contrib-field">
+						<label for="spec-title">SUBJECT NAME *</label>
+						<input
+							id="spec-title"
+							type="text"
+							required
+							placeholder="e.g., Sidra, Turbo Shot, Langelier Saturation Index"
+						/>
+					</div>
+
+					<div class="contrib-field contrib-field--full">
+						<label for="spec-aliases">KNOWN ALIASES / SYNONYMS (COMMA-SEPARATED)</label>
+						<input
+							id="spec-aliases"
+							type="text"
+							placeholder="e.g., Bourbon Sidra, Bourbon Pointu"
+						/>
+					</div>
+
+					<div class="contrib-field contrib-field--full">
+						<label for="spec-url">DEEP PRIMARY SOURCE URL (SPECIFIC SUBPAGE / DOI, NEVER ROOT HOMEPAGE) *</label>
+						<input
+							id="spec-url"
+							type="url"
+							required
+							placeholder="https://varieties.worldcoffeeresearch.org/varieties/... or https://doi.org/10...."
+						/>
+						<span id="spec-url-hint" class="contrib-url-hint">
+							Must begin with <code>https://</code> and point to a specific subpage, article, or DOI (root domains like <code>https://worldcoffeeresearch.org/</code> are rejected).
+						</span>
+					</div>
+
+					<div class="contrib-field contrib-field--full">
+						<label for="spec-excerpt">VERBATIM SOURCE EXCERPT (&gt;= 30 CHARS, ZERO EM DASHES) *</label>
+						<textarea
+							id="spec-excerpt"
+							rows={3}
+							required
+							placeholder="Paste the exact factual sentence from the primary source..."
+						></textarea>
+					</div>
+
+					<div class="contrib-field contrib-field--full">
+						<label for="spec-notes">EMPIRICAL PARAMETERS OR CORRECTION DETAILS (OPTIONAL)</label>
+						<textarea
+							id="spec-notes"
+							rows={3}
+							placeholder="Optional altitude (MASL), molecular formula/weight, fermentation hours, or extraction metrics..."
+						></textarea>
+					</div>
+				</div>
+
+				<div class="contrib-output-head">
+					<span>GENERATED SPECIMEN DOSSIER SLIP</span>
+					<span id="spec-status" class="contrib-status">READY</span>
+				</div>
+				<textarea id="spec-preview" class="pixel-textarea" rows={11} readonly></textarea>
+
+				<div class="contrib-actions">
+					<button type="button" id="spec-copy-btn" class="pixel-btn pixel-btn--secondary">
+						COPY STRUCTURED SUBMISSION
+					</button>
+					{SITE_CONFIG.formEndpoint ? (
+						<button type="button" id="spec-direct-btn" class="pixel-btn pixel-btn--teal">
+							SUBMIT WITHOUT LOGIN →
+						</button>
+					) : (
+						<a id="spec-mailto-link" href={`mailto:${SITE_CONFIG.contactEmail}`} class="pixel-btn pixel-btn--secondary">
+							DISPATCH EMAIL DRAFT →
+						</a>
+					)}
+					<a
+						id="spec-gh-link"
+						href={`https://github.com/${SITE_CONFIG.githubRepo}/issues/new`}
+						target="_blank"
+						rel="noopener noreferrer"
+						class="pixel-btn"
+					>
+						OPEN GITHUB ISSUE ↗
+					</a>
+				</div>
+			</form>
+		</section>
+
+		<!-- WANTED SPECIMENS BOUNTY BOARD -->
+		<section id="wanted-bounty-board" class="bounty-board" aria-label="Wanted Specimens Bounty Board">
+			<div class="bounty-board__head">
+				<div>
+					<h2 class="bounty-board__title">WANTED SPECIMENS // BOUNTY BOARD [15]</h2>
+					<p class="bounty-board__sub">
+						High-priority entries across underfilled archive domains awaiting primary-source verification. Click <strong>Claim &amp; Submit</strong> to pre-fill Tab 2.
+					</p>
+				</div>
+			</div>
+
+			<div class="bounty-grid">
+				{WANTED_SPECIMENS.map((item) => (
+					<article class="bounty-card">
+						<div class="bounty-card__top">
+							<span class="bounty-card__code">[{item.bountyCode}]</span>
+							<span class="bounty-card__domain">{item.domainLabel}</span>
+						</div>
+						<h3 class="bounty-card__title">{item.title}</h3>
+						<p class="bounty-card__hint">{item.sourceHint}</p>
+						<button
+							type="button"
+							class="pixel-btn pixel-btn--secondary pixel-btn--sm bounty-claim-btn"
+							data-claim-title={item.title}
+							data-claim-domain={item.domain}
+						>
+							CLAIM &amp; SUBMIT →
+						</button>
+					</article>
+				))}
+			</div>
+		</section>
+
+		<!-- FOUNDING CONTRIBUTORS LEDGER -->
+		<section class="founding-ledger" aria-label="Founding Contributors Ledger">
+			<div class="founding-ledger__head">
+				<h2 class="founding-ledger__title">FOUNDING CONTRIBUTORS LEDGER</h2>
+				<span class="founding-ledger__tag">ATTRIBUTION INDEX</span>
+			</div>
+			<p class="founding-ledger__intro">
+				Practitioners and researchers whose field logs or primary-source specimens pass editorial verification are credited on each specimen page and indexed below.
+			</p>
+			<div class="founding-ledger__rows">
+				{FOUNDING_CONTRIBUTORS.map((c) => (
+					<div class="founding-ledger__row">
+						<div class="founding-ledger__who">
+							<span class="founding-ledger__handle">{c.handle}</span>
+							<span class="founding-ledger__role">{c.role}</span>
+						</div>
+						<span class="founding-ledger__scope">{c.scope}</span>
+					</div>
+				))}
+			</div>
+		</section>
+	</div>
+</StarlightPage>
+
+<script>
+	const wrapEl = document.querySelector<HTMLElement>('.contrib-wrap');
+	const githubRepo = wrapEl?.dataset.githubRepo || 'HridaanG/cremalion-coffee-wiki';
+	const contactEmail = wrapEl?.dataset.contactEmail || 'compendium@cremalion.coffee';
+	const formEndpoint = (wrapEl?.dataset.formEndpoint || '').trim();
+
+	const params = new URLSearchParams(window.location.search);
+	const slugParam = (params.get('slug') || '').trim();
+	const termParam = (params.get('term') || '').trim();
+	const promptParam = (params.get('prompt') || '').trim();
+	const tabParam = (params.get('tab') || '').trim().toLowerCase();
+
+	const tabBtnLog = document.getElementById('tab-btn-log') as HTMLButtonElement | null;
+	const tabBtnSpec = document.getElementById('tab-btn-specimen') as HTMLButtonElement | null;
+	const panelLog = document.getElementById('panel-log') as HTMLElement | null;
+	const panelSpec = document.getElementById('panel-specimen') as HTMLElement | null;
+	const prefillBanner = document.getElementById('contrib-prefill-banner');
+	const prefillText = document.getElementById('contrib-prefill-text');
+
+	function switchTab(target: 'log' | 'specimen') {
+		const isLog = target === 'log';
+		tabBtnLog?.classList.toggle('is-active', isLog);
+		tabBtnSpec?.classList.toggle('is-active', !isLog);
+		tabBtnLog?.setAttribute('aria-selected', String(isLog));
+		tabBtnSpec?.setAttribute('aria-selected', String(!isLog));
+		if (panelLog) panelLog.hidden = !isLog;
+		if (panelSpec) panelSpec.hidden = isLog;
+	}
+
+	tabBtnLog?.addEventListener('click', () => switchTab('log'));
+	tabBtnSpec?.addEventListener('click', () => switchTab('specimen'));
+
+	// Tab 1 elements
+	const logSlugEl = document.getElementById('log-slug') as HTMLInputElement | null;
+	const logHandleEl = document.getElementById('log-handle') as HTMLInputElement | null;
+	const logRoleEl = document.getElementById('log-role') as HTMLSelectElement | null;
+	const logBrewerEl = document.getElementById('log-brewer') as HTMLInputElement | null;
+	const logBurrEl = document.getElementById('log-burr') as HTMLInputElement | null;
+	const logWaterEl = document.getElementById('log-water') as HTMLInputElement | null;
+	const logObsEl = document.getElementById('log-obs') as HTMLTextAreaElement | null;
+	const logAdjEl = document.getElementById('log-adj') as HTMLTextAreaElement | null;
+	const logPreviewEl = document.getElementById('log-preview') as HTMLTextAreaElement | null;
+	const logCopyBtn = document.getElementById('log-copy-btn') as HTMLButtonElement | null;
+	const logMailtoLink = document.getElementById('log-mailto-link') as HTMLAnchorElement | null;
+	const logDirectBtn = document.getElementById('log-direct-btn') as HTMLButtonElement | null;
+	const logGhLink = document.getElementById('log-gh-link') as HTMLAnchorElement | null;
+	const logStatusEl = document.getElementById('log-status');
+
+	// Tab 2 elements
+	const specDomainEl = document.getElementById('spec-domain') as HTMLSelectElement | null;
+	const specTitleEl = document.getElementById('spec-title') as HTMLInputElement | null;
+	const specAliasesEl = document.getElementById('spec-aliases') as HTMLInputElement | null;
+	const specUrlEl = document.getElementById('spec-url') as HTMLInputElement | null;
+	const specUrlHintEl = document.getElementById('spec-url-hint');
+	const specExcerptEl = document.getElementById('spec-excerpt') as HTMLTextAreaElement | null;
+	const specNotesEl = document.getElementById('spec-notes') as HTMLTextAreaElement | null;
+	const specPreviewEl = document.getElementById('spec-preview') as HTMLTextAreaElement | null;
+	const specCopyBtn = document.getElementById('spec-copy-btn') as HTMLButtonElement | null;
+	const specMailtoLink = document.getElementById('spec-mailto-link') as HTMLAnchorElement | null;
+	const specDirectBtn = document.getElementById('spec-direct-btn') as HTMLButtonElement | null;
+	const specGhLink = document.getElementById('spec-gh-link') as HTMLAnchorElement | null;
+	const specStatusEl = document.getElementById('spec-status');
+
+	// Apply query-parameter pre-fills
+	if (slugParam && logSlugEl) {
+		logSlugEl.value = slugParam;
+	}
+	if (termParam && specTitleEl) {
+		specTitleEl.value = termParam;
+	}
+	if (promptParam && specDomainEl) {
+		if (promptParam.includes('processing')) specDomainEl.value = 'processing';
+		else if (
+			promptParam.includes('science') ||
+			promptParam.includes('acid') ||
+			promptParam.includes('aroma')
+		) {
+			specDomainEl.value = 'science';
+		} else if (promptParam.includes('brew')) {
+			specDomainEl.value = 'brewing';
+		} else {
+			specDomainEl.value = 'varietals';
+		}
+	}
+
+	if (tabParam === 'specimen' || tabParam === 'spec' || (!tabParam && termParam && !slugParam)) {
+		switchTab('specimen');
+	} else {
+		switchTab('log');
+	}
+
+	if (prefillBanner && prefillText) {
+		if (slugParam && termParam) {
+			prefillText.textContent = `Pre-filled specimen "${slugParam}" and term "${termParam}" from link parameters.`;
+			prefillBanner.hidden = false;
+		} else if (slugParam) {
+			prefillText.textContent = `Pre-filled specimen "${slugParam}" for an Experiential Field Log.`;
+			prefillBanner.hidden = false;
+		} else if (termParam) {
+			prefillText.textContent = `Pre-filled from Cremalion play session: "${termParam}"`;
+			prefillBanner.hidden = false;
+		}
+	}
+
+	function validateDeepUrl(raw: string): { ok: boolean; reason?: string } {
+		const trimmed = raw.trim();
+		if (!trimmed) return { ok: false };
+		if (!trimmed.startsWith('https://')) {
+			return { ok: false, reason: 'URL must start with https://' };
+		}
+		try {
+			const parsed = new URL(trimmed);
+			if (parsed.pathname === '/' || parsed.pathname === '') {
+				return {
+					ok: false,
+					reason: 'Root homepages are rejected. Use a specific subpage, PDF, or DOI URL.',
+				};
+			}
+			return { ok: true };
+		} catch {
+			return { ok: false, reason: 'Enter a valid HTTPS URL.' };
+		}
+	}
+
+	function buildLogPayload() {
+		const slug = logSlugEl?.value.trim() || 'varietals/bourbon';
+		const handle = (logHandleEl?.value.trim() || '@barista').replace(/^@+/, '');
+		const role = logRoleEl?.value || 'Home Barista';
+		const brewer = logBrewerEl?.value.trim() || 'Unspecified';
+		const burr = logBurrEl?.value.trim() || 'Unspecified';
+		const water = logWaterEl?.value.trim() || 'Unspecified';
+		const obs = logObsEl?.value.trim() || 'Pending observation.';
+		const adj = logAdjEl?.value.trim() || 'Pending adjustment.';
+
+		const body = [
+			'### Experiential Field Log Submission',
+			'',
+			`- **Specimen:** \`${slug}\``,
+			`- **Contributor:** \`@${handle}\` (${role})`,
+			`- **Brewer:** ${brewer}`,
+			`- **Burr Geometry:** ${burr}`,
+			`- **Water Profile:** ${water}`,
+			'',
+			'#### Observation',
+			obs,
+			'',
+			'#### Practical Adjustment',
+			adj,
+			'',
+			'#### Maintainer CLI Command',
+			'```bash',
+			`npm run db -- add-log --slug "${slug}" --handle "${handle}" --role "${role}" --brewer "${brewer}" --burr "${burr}" --water "${water}" --obs "${obs.replace(/"/g, '\\"')}" --adj "${adj.replace(/"/g, '\\"')}"`,
+			'```',
+		].join('\n');
+
+		if (logPreviewEl) logPreviewEl.value = body;
+
+		const issueTitle = `[Field Log] ${slug} by @${handle}`;
+		if (logGhLink) {
+			logGhLink.href = `https://github.com/${githubRepo}/issues/new?title=${encodeURIComponent(
+				issueTitle
+			)}&body=${encodeURIComponent(body)}&labels=field-log`;
+		}
+		if (logMailtoLink) {
+			logMailtoLink.href = `mailto:${contactEmail}?subject=${encodeURIComponent(
+				issueTitle
+			)}&body=${encodeURIComponent(body)}`;
+		}
+	}
+
+	function buildSpecPayload() {
+		const domain = specDomainEl?.value || 'varietals';
+		const title = specTitleEl?.value.trim() || 'Untitled Specimen';
+		const aliases = (specAliasesEl?.value || '')
+			.split(',')
+			.map((s) => s.trim())
+			.filter(Boolean);
+		const url = specUrlEl?.value.trim() || '';
+		const excerpt = specExcerptEl?.value.trim() || 'Pending verbatim excerpt.';
+		const notes = specNotesEl?.value.trim() || 'Pending empirical parameters.';
+
+		const urlCheck = validateDeepUrl(url);
+		if (specUrlEl && specUrlHintEl) {
+			if (url && !urlCheck.ok && urlCheck.reason) {
+				specUrlEl.setCustomValidity(urlCheck.reason);
+				specUrlHintEl.textContent = urlCheck.reason;
+				specUrlHintEl.classList.add('is-error');
+			} else {
+				specUrlEl.setCustomValidity('');
+				specUrlHintEl.innerHTML =
+					'Must begin with <code>https://</code> and point to a specific subpage, article, or DOI (root domains like <code>https://worldcoffeeresearch.org/</code> are rejected).';
+				specUrlHintEl.classList.remove('is-error');
+			}
+		}
+
+		const slip = [
+			'---',
+			`title: "${title}"`,
+			`category: "${domain}"`,
+			`aliases: [${aliases.map((a) => `"${a}"`).join(', ')}]`,
+			`source_prompt: "${promptParam || 'manual'}"`,
+			`primary_source_url: "${url || 'https://...'}"`,
+			`verbatim_excerpt: "${excerpt.replace(/"/g, '\\"')}"`,
+			'---',
+			'',
+			'## Empirical Parameters & Field Notes',
+			notes,
+		].join('\n');
+
+		if (specPreviewEl) specPreviewEl.value = slip;
+
+		const issueTitle = `[Specimen] ${title} (${domain})`;
+		if (specGhLink) {
+			specGhLink.href = `https://github.com/${githubRepo}/issues/new?title=${encodeURIComponent(
+				issueTitle
+			)}&body=${encodeURIComponent(slip)}&labels=specimen-submission`;
+		}
+		if (specMailtoLink) {
+			specMailtoLink.href = `mailto:${contactEmail}?subject=${encodeURIComponent(
+				issueTitle
+			)}&body=${encodeURIComponent(slip)}`;
+		}
+	}
+
+	[logSlugEl, logHandleEl, logRoleEl, logBrewerEl, logBurrEl, logWaterEl, logObsEl, logAdjEl].forEach(
+		(el) => {
+			el?.addEventListener('input', buildLogPayload);
+			el?.addEventListener('change', buildLogPayload);
+		}
+	);
+	[specDomainEl, specTitleEl, specAliasesEl, specUrlEl, specExcerptEl, specNotesEl].forEach((el) => {
+		el?.addEventListener('input', buildSpecPayload);
+		el?.addEventListener('change', buildSpecPayload);
+	});
+	buildLogPayload();
+	buildSpecPayload();
+
+	async function copyTextarea(
+		textarea: HTMLTextAreaElement | null,
+		btn: HTMLButtonElement | null,
+		status: HTMLElement | null
+	) {
+		if (!textarea) return;
+		try {
+			await navigator.clipboard.writeText(textarea.value);
+			if (status) status.textContent = 'COPIED TO CLIPBOARD';
+			if (btn) btn.textContent = 'COPIED SUBMISSION';
+			window.setTimeout(() => {
+				if (status) status.textContent = 'READY';
+				if (btn) btn.textContent = 'COPY STRUCTURED SUBMISSION';
+			}, 2000);
+		} catch {
+			textarea.select();
+		}
+	}
+
+	logCopyBtn?.addEventListener('click', () => copyTextarea(logPreviewEl, logCopyBtn, logStatusEl));
+	specCopyBtn?.addEventListener('click', () => copyTextarea(specPreviewEl, specCopyBtn, specStatusEl));
+
+	async function submitDirect(
+		endpoint: string,
+		kind: 'field_log' | 'specimen',
+		payloadText: string,
+		status: HTMLElement | null
+	) {
+		if (!endpoint) return;
+		if (status) status.textContent = 'TRANSMITTING...';
+		try {
+			const res = await fetch(endpoint, {
+				method: 'POST',
+				headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+				body: JSON.stringify({ kind, submission: payloadText }),
+			});
+			if (!res.ok) throw new Error(`HTTP ${res.status}`);
+			if (status) status.textContent = 'SUBMITTED WITHOUT LOGIN';
+		} catch {
+			if (status) status.textContent = 'POST FAILED — USE COPY OR EMAIL';
+		}
+	}
+
+	if (formEndpoint) {
+		logDirectBtn?.addEventListener('click', () => {
+			if (logPreviewEl) void submitDirect(formEndpoint, 'field_log', logPreviewEl.value, logStatusEl);
+		});
+		specDirectBtn?.addEventListener('click', () => {
+			if (specUrlEl && !specUrlEl.reportValidity()) return;
+			if (specPreviewEl) void submitDirect(formEndpoint, 'specimen', specPreviewEl.value, specStatusEl);
+		});
+	}
+
+	// Bounty board 1-click claim
+	document.querySelectorAll<HTMLButtonElement>('.bounty-claim-btn').forEach((btn) => {
+		btn.addEventListener('click', () => {
+			const claimTitle = btn.dataset.claimTitle || '';
+			const claimDomain = btn.dataset.claimDomain || 'varietals';
+			switchTab('specimen');
+			if (specTitleEl) specTitleEl.value = claimTitle;
+			if (specDomainEl) specDomainEl.value = claimDomain;
+			if (prefillBanner && prefillText) {
+				prefillText.textContent = `Claimed Wanted Specimen: "${claimTitle}" (${claimDomain})`;
+				prefillBanner.hidden = false;
+			}
+			buildSpecPayload();
+			panelSpec?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+			window.setTimeout(() => specUrlEl?.focus(), 250);
+		});
+	});
+</script>
+
+<style>
+	.contrib-wrap {
+		max-width: 860px;
+		margin: 0 auto;
+		display: flex;
+		flex-direction: column;
+		gap: 1.15rem;
+	}
+	.contrib-head,
+	.contrib-card,
+	.bounty-board,
+	.founding-ledger {
+		background: var(--cr-surface);
+		border: 1px solid var(--cr-rule-strong);
+		border-radius: 2px;
+	}
+	.contrib-head__bar,
+	.founding-ledger__head {
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		flex-wrap: wrap;
+		gap: 0.5rem;
+		padding: 0.48rem 0.95rem;
+		background: var(--cr-parchment);
+		border-bottom: 1px solid var(--cr-rule-strong);
+		font-family: var(--cr-font-mono);
+		font-size: 0.7rem;
+		font-weight: 700;
+		letter-spacing: 0.05em;
+		color: var(--cr-ink-muted);
+	}
+	.contrib-head__body {
+		padding: 1rem;
+		display: flex;
+		flex-direction: column;
+		gap: 0.75rem;
+	}
+	.contrib-head__lead {
+		margin: 0;
+		font-size: 0.94rem;
+		line-height: 1.6;
+		color: var(--cr-ink);
+	}
+	.contrib-prefill-banner {
+		padding: 0.45rem 0.7rem;
+		background: var(--cr-teal-soft);
+		border: 1px solid var(--cr-teal);
+		color: #134d45;
+		font-family: var(--cr-font-mono);
+		font-size: 0.78rem;
+		font-weight: 600;
+	}
+	.contrib-head__actions {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.5rem;
+	}
+
+	/* Tabs */
+	.contrib-tabs {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.45rem;
+	}
+	.contrib-tab {
+		flex: 1;
+		min-width: 240px;
+		padding: 0.65rem 0.9rem;
+		background: var(--cr-parchment);
+		border: 1px solid var(--cr-rule-strong);
+		border-radius: 2px;
+		font-family: var(--cr-font-mono);
+		font-size: 0.74rem;
+		font-weight: 700;
+		letter-spacing: 0.04em;
+		color: var(--cr-ink-muted);
+		cursor: pointer;
+		text-align: left;
+	}
+	.contrib-tab.is-active {
+		background: var(--cr-ink);
+		border-color: var(--cr-ink);
+		color: var(--cr-surface);
+	}
+
+	.contrib-card {
+		padding: 1rem;
+		display: flex;
+		flex-direction: column;
+		gap: 0.9rem;
+	}
+	.contrib-card[hidden] {
+		display: none;
+	}
+	.contrib-panel-intro {
+		display: flex;
+		flex-direction: column;
+		gap: 0.2rem;
+		padding-bottom: 0.65rem;
+		border-bottom: 1px solid var(--cr-rule);
+	}
+	.contrib-panel-intro strong {
+		font-family: var(--cr-font-serif);
+		font-size: 1.12rem;
+		color: var(--cr-ink);
+	}
+	.contrib-panel-intro span {
+		font-size: 0.85rem;
+		color: var(--cr-ink-muted);
+	}
+	.contrib-form-inner {
+		display: flex;
+		flex-direction: column;
+		gap: 0.85rem;
+	}
+	.contrib-grid {
+		display: grid;
+		grid-template-columns: 1fr;
+		gap: 0.75rem;
+	}
+	@media (min-width: 44rem) {
+		.contrib-grid {
+			grid-template-columns: repeat(2, minmax(0, 1fr));
+		}
+		.contrib-field--full {
+			grid-column: 1 / -1;
+		}
+	}
+	.contrib-field {
+		display: flex;
+		flex-direction: column;
+		gap: 0.28rem;
+	}
+	.contrib-field label {
+		font-family: var(--cr-font-mono);
+		font-size: 0.68rem;
+		font-weight: 700;
+		letter-spacing: 0.04em;
+		color: var(--cr-ink-muted);
+	}
+	.contrib-field input,
+	.contrib-field select,
+	.contrib-field textarea {
+		width: 100%;
+		padding: 0.48rem 0.65rem;
+		background: var(--cr-canvas);
+		border: 1px solid var(--cr-rule-strong);
+		border-radius: 2px;
+		font-family: var(--cr-font-body);
+		font-size: 0.9rem;
+		color: var(--cr-ink);
+	}
+	.contrib-field input:focus,
+	.contrib-field select:focus,
+	.contrib-field textarea:focus {
+		outline: none;
+		border-color: var(--cr-accent);
+		background: #fffdf7;
+	}
+	.contrib-url-hint {
+		font-family: var(--cr-font-mono);
+		font-size: 0.68rem;
+		color: var(--cr-ink-muted);
+	}
+	.contrib-url-hint.is-error {
+		color: var(--cr-accent-dark);
+		font-weight: 700;
+	}
+	.contrib-output-head {
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		font-family: var(--cr-font-mono);
+		font-size: 0.7rem;
+		font-weight: 700;
+		color: var(--cr-ink-muted);
+		border-top: 1px solid var(--cr-rule);
+		padding-top: 0.75rem;
+	}
+	.contrib-status {
+		color: var(--cr-teal);
+	}
+	.contrib-actions {
+		display: flex;
+		flex-wrap: wrap;
+		justify-content: flex-end;
+		gap: 0.55rem;
+	}
+
+	/* Bounty Board */
+	.bounty-board {
+		padding: 1rem;
+		display: flex;
+		flex-direction: column;
+		gap: 0.9rem;
+	}
+	.bounty-board__head {
+		border-bottom: 1px solid var(--cr-rule);
+		padding-bottom: 0.65rem;
+	}
+	.bounty-board__title {
+		margin: 0 !important;
+		font-family: var(--cr-font-mono) !important;
+		font-size: 0.86rem !important;
+		font-weight: 700 !important;
+		letter-spacing: 0.05em;
+		color: var(--cr-ink);
+	}
+	.bounty-board__sub {
+		margin: 0.3rem 0 0;
+		font-size: 0.86rem;
+		color: var(--cr-ink-muted);
+	}
+	.bounty-grid {
+		display: grid;
+		grid-template-columns: repeat(auto-fill, minmax(235px, 1fr));
+		gap: 0.65rem;
+	}
+	.bounty-card {
+		background: var(--cr-canvas);
+		border: 1px solid var(--cr-rule-strong);
+		border-radius: 2px;
+		padding: 0.75rem;
+		display: flex;
+		flex-direction: column;
+		gap: 0.45rem;
+	}
+	.bounty-card__top {
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		font-family: var(--cr-font-mono);
+		font-size: 0.68rem;
+	}
+	.bounty-card__code {
+		font-weight: 700;
+		color: var(--cr-accent-dark);
+	}
+	.bounty-card__domain {
+		padding: 0.08rem 0.36rem;
+		background: var(--cr-parchment);
+		border: 1px solid var(--cr-rule);
+		color: var(--cr-ink-muted);
+	}
+	.bounty-card__title {
+		margin: 0 !important;
+		font-family: var(--cr-font-serif) !important;
+		font-size: 1.04rem !important;
+		font-weight: 600 !important;
+		color: var(--cr-ink);
+	}
+	.bounty-card__hint {
+		margin: 0;
+		font-size: 0.8rem;
+		line-height: 1.45;
+		color: var(--cr-ink-muted);
+		flex: 1;
+	}
+
+	/* Founding Contributors Ledger */
+	.founding-ledger__title {
+		margin: 0 !important;
+		font-family: var(--cr-font-mono) !important;
+		font-size: 0.74rem !important;
+		font-weight: 700 !important;
+		color: var(--cr-ink);
+	}
+	.founding-ledger__tag {
+		color: var(--cr-teal);
+	}
+	.founding-ledger__intro {
+		margin: 0;
+		padding: 0.8rem 0.95rem 0.4rem;
+		font-size: 0.86rem;
+		color: var(--cr-ink-muted);
+	}
+	.founding-ledger__rows {
+		padding: 0.5rem 0.95rem 0.95rem;
+		display: grid;
+		gap: 0.5rem;
+	}
+	.founding-ledger__row {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		justify-content: space-between;
+		gap: 0.5rem;
+		padding: 0.55rem 0.7rem;
+		background: var(--cr-canvas);
+		border: 1px solid var(--cr-rule);
+	}
+	.founding-ledger__who {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.5rem;
+	}
+	.founding-ledger__handle {
+		font-family: var(--cr-font-mono);
+		font-size: 0.76rem;
+		font-weight: 700;
+		color: var(--cr-ink);
+	}
+	.founding-ledger__role {
+		font-family: var(--cr-font-mono);
+		font-size: 0.68rem;
+		padding: 0.08rem 0.35rem;
+		background: var(--cr-parchment);
+		border: 1px solid var(--cr-rule);
+		color: var(--cr-ink-muted);
+	}
+	.founding-ledger__scope {
+		font-size: 0.82rem;
+		color: var(--cr-ink-muted);
+	}
+</style>

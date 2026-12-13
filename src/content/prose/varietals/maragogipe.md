@@ -1,16 +1,19 @@
-Discovered around 1870 near Maragogipe in Bahia, Brazil, **Maragogipe** (colloquially termed *"Elephant Bean"*) is a single-gene somatic gigantism mutation (`Mg` allele) of tall [Typica](/varietals/typica/) that expands leaf blade area, branch internodes, fruit mass, and seed geometry by `30%` to `40%` above baseline *C. arabica*.[^1] Mature beans consistently pass above sieve screen `19` (`>7.5 mm`). Low per-tree cherry yields restricted cultivation primarily to niche highland lots in Chiapas (Mexico), Huehuetenango (Guatemala), and Matagalpa (Nicaragua), alongside breeding programs that produced [Pacamara](/varietals/pacamara/).[^2]
+**Maragogipe** is a cultivated [Arabica](/varietals/arabica/) (*Coffea arabica*) variety cataloged by World Coffee Research: good to very good cup quality in Central America, but highly susceptible to rust. Very low yielding, large leaves and large internodes.[^1]
 
-## Large-Seed Heat Transfer and Thermal Gradients
+## Origin & Context
 
-High endosperm volume coupled with lower green bulk density creates pronounced surface-to-core conductive lag inside rotating roasting drums. Excessive charge heat scorches outer cell ridges prior to core water evaporation near [First Crack](/science/first-crack/), leaving centers raw and grainy.[^3] Reduced initial charge temperature (`~185 °C`) and gentle convective heat transfer preserve soft chamomile, mild roasted-almond [Caramel & Panela](/notes/caramel-panela/), and crisp pear clarity in clean [Washed](/processing/washed/) parchment lots.
+A natural mutation of [Typica](/varietals/typica/), discovered near the Brazilian city of Maragogipe in 1870. The mutation causes the beans, internode spacing and leaves to be especially large and is due to a single dominant gene. Maragogipe is one of the parents of the variety [Pacamara](/varietals/pacamara/), and a related variety called Maracaturra (for more on Maracaturra, see Pacamara history).[^2] World Coffee Research classifies its genetic group as `Bourbon-Typica group (Typica related)`, with documented lineage `A natural mutation of Typica` (no formal institutional breeder is recorded in the WCR entry).[^1]
 
-## Restricting Percolation Bypass on Screen-19 Grist
+## Mechanism & Composition
 
-Large brittle endosperm fragments fracture into blocky boulders generating comparatively low sub-`100 µm` fines mass, causing rapid percolation drainage (`<2:00`) and thin, under-extracted cups when ground overly coarse. Stepping `1` to `2` grinder clicks finer than average Central American crops and tightening brew ratio to `16 g : 248 g` (`1:15.5`) at `94 °C` in a fluted [Origami Dripper](/brewing/origami-dripper/) or bonded [Chemex](/brewing/chemex/) increases solvent residence time cleanly; closed-valve [Clever Dripper](/brewing/clever-dripper/) full immersion (`3:00`) builds even body reliably.[^4]
+According to World Coffee Research morphological descriptors, Maragogipe exhibits `Tall` tree stature, `Bronze` new leaf tip coloration, `Very Large` bean size, and `Low` yield potential.[^1] Agronomic benchmarks recorded in the catalog list first fruit production in `Year 4`, `Low` nutrition demand, `Average` fruit ripening timing, `Very High` cherry-to-green-bean outturn, and a recommended planting density of `3000-4000 plants/ha (using single-stem pruning)`.[^1]
 
-> **Roaster's Margin Note:** Maragogipe expands up to `85%` in physical volume across crack; reduce green batch fill to `65%` to `70%` of rated drum capacity so enlarged seeds tumble freely without lodging against faceplate heat.
+## Sensory & Practical Parameters
 
-[^1]: Carvalho, A. (1988), "Principles and practice of coffee plant breeding for productivity and quality factors: *Coffea arabica*", *Coffee Agronomy*, Vol. 4, Elsevier.
-[^2]: World Coffee Research (2023), *Arabica Coffee Varieties Catalog: Typica and Maragogipe Lineage*.
-[^3]: Illy, A. & Viani, R. (2005), *Espresso Coffee: The Science of Quality*, Bean Size Geometry and Heat Conduction Physics.
-[^4]: Gagné, J. (2020), *The Physics of Filter Coffee*, Particle Fracture Modes and Bed Permeability.
+World Coffee Research rates Maragogipe's quality potential at high altitude as `Very Good`, with optimal cultivation altitude classified as `High (>1600m at 0-5° lat; >1300m at 5-15°)`.[^1] Specific cupping flavor descriptors, green moisture percentages, sieve screen numbers, roast curves, and brewing recipes are not documented in the WCR botanical catalog record for Maragogipe.[^1]
+
+## Limitations & Edge Cases
+
+Disease and pest ratings published by World Coffee Research list coffee leaf rust (*Hemileia vastatrix*) reaction as `Low resistance/susceptible`, nematode (*Meloidogyne* spp. / *Pratylenchus* spp.) status as `Susceptible`, and Coffee Berry Disease (*Colletotrichum kahawae*) reaction as `Susceptible`.[^1] Due to the low productivity of Maragogipe, [Pacamara](/varietals/pacamara/) is considered a better option. Maragogipe beans are especially large, and the plant also has unusually large spacing between internodes and leaf size.[^2]
+
+> **Roaster's Margin Note:** WCR records Maragogipe bean size as `Very Large`, high-altitude quality potential as `Very Good`, and optimal altitude as `High`; evaluate physical green density and screen distribution prior to profiling because roast and brew parameters are not specified by WCR.

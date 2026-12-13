@@ -400,3 +400,136 @@ export function exportDbSnapshot(db, projectRoot = process.cwd()) {
 	const changed = writeJsonIfChanged(snapshotPath, snapshot);
 	return { snapshotPath, changed, entryCount: entries.length };
 }
+
+/**
+ * Atomically upserts one wiki entry and replaces its relational tags, aliases, specs, prompts, and citations.
+ */
+export function upsertWikiEntry(db, payload) {
+	const {
+		slug,
+		title,
+		description = '',
+		subtitle = null,
+		primary_metric = null,
+		category,
+		roast_tier = 'City',
+		roast_points = 60,
+		sponsored = false,
+		shop_url = null,
+		updated_at = new Date().toISOString(),
+		verified = 0,
+		primary_source_title = '',
+		primary_source_url = '',
+		source_excerpt = '',
+		reviewed_by = 'pending',
+		is_keystone = 0,
+		tags = [],
+		aliases = [],
+		specs = {},
+		prompts = [],
+		citations = [],
+	} = payload;
+
+	if (!slug || !title || !category) {
+		throw new Error(`upsertWikiEntry requires slug, title, and category (got slug=${slug})`);
+	}
+
+	db.exec('BEGIN IMMEDIATE;');
+	try {
+		db.prepare(`
+			INSERT INTO entries (
+				slug, title, description, subtitle, primary_metric, category,
+				roast_tier, roast_points, sponsored, shop_url, updated_at,
+				verified, primary_source_title, primary_source_url, source_excerpt,
+				reviewed_by, is_keystone
+			) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+			ON CONFLICT(slug) DO UPDATE SET
+				title = excluded.title,
+				description = excluded.description,
+				subtitle = excluded.subtitle,
+				primary_metric = excluded.primary_metric,
+				category = excluded.category,
+				roast_tier = excluded.roast_tier,
+				roast_points = excluded.roast_points,
+				sponsored = excluded.sponsored,
+				shop_url = excluded.shop_url,
+				updated_at = excluded.updated_at,
+				verified = excluded.verified,
+				primary_source_title = excluded.primary_source_title,
+				primary_source_url = excluded.primary_source_url,
+				source_excerpt = excluded.source_excerpt,
+				reviewed_by = excluded.reviewed_by,
+				is_keystone = excluded.is_keystone
+		`).run(
+			slug,
+			title,
+			description,
+			subtitle,
+			primary_metric,
+			category,
+			roast_tier,
+			Number(roast_points),
+			sponsored ? 1 : 0,
+			shop_url,
+			updated_at,
+			verified ? 1 : 0,
+			primary_source_title,
+			primary_source_url,
+			source_excerpt,
+			reviewed_by,
+			is_keystone ? 1 : 0
+		);
+
+		db.prepare('DELETE FROM entry_tags WHERE slug = ?').run(slug);
+		const insertTag = db.prepare('INSERT OR IGNORE INTO entry_tags (slug, tag) VALUES (?, ?)');
+		for (const tag of new Set(tags.map((t) => String(t).trim()).filter(Boolean))) {
+			insertTag.run(slug, tag);
+		}
+
+		db.prepare('DELETE FROM aliases WHERE slug = ?').run(slug);
+		const insertAlias = db.prepare('INSERT OR IGNORE INTO aliases (slug, alias) VALUES (?, ?)');
+		for (const alias of new Set(aliases.map((a) => String(a).trim()).filter(Boolean))) {
+			insertAlias.run(slug, alias);
+		}
+
+		db.prepare('DELETE FROM specs WHERE slug = ?').run(slug);
+		const insertSpec = db.prepare('INSERT OR IGNORE INTO specs (slug, spec_key, spec_value) VALUES (?, ?, ?)');
+		for (const [k, v] of Object.entries(specs || {})) {
+			const val = String(v ?? '').trim();
+			if (k && val) {
+				insertSpec.run(slug, String(k), val);
+			}
+		}
+
+		db.prepare('DELETE FROM game_prompts WHERE slug = ?').run(slug);
+		const insertPrompt = db.prepare('INSERT OR IGNORE INTO game_prompts (slug, prompt) VALUES (?, ?)');
+		for (const p of new Set(prompts.map((x) => String(x).trim()).filter(Boolean))) {
+			insertPrompt.run(slug, p);
+		}
+
+		db.prepare('DELETE FROM citations WHERE slug = ?').run(slug);
+		const insertCitation = db.prepare(`
+			INSERT INTO citations (slug, ref_num, source_title, deep_url, locator, verbatim_quote)
+			VALUES (?, ?, ?, ?, ?, ?)
+		`);
+		for (const c of citations) {
+			insertCitation.run(
+				slug,
+				Number(c.ref_num),
+				String(c.source_title),
+				String(c.deep_url),
+				String(c.locator || ''),
+				String(c.verbatim_quote)
+			);
+		}
+
+		db.exec('COMMIT;');
+	} catch (error) {
+		try {
+			db.exec('ROLLBACK;');
+		} catch {
+			// Ignore rollback error if transaction was not active or already rolled back.
+		}
+		throw error;
+	}
+}

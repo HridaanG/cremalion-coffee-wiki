@@ -5,6 +5,7 @@ import { CATEGORY_META, type WikiCategory } from '../lib/coffeeMeta';
 import { withBase } from '../lib/url';
 
 interface Props {
+	slug?: string;
 	title: string;
 	category?: WikiCategory;
 	catalogCode?: string;
@@ -17,6 +18,7 @@ interface Props {
 }
 
 const {
+	slug,
 	title,
 	category,
 	catalogCode,
@@ -27,6 +29,15 @@ const {
 	shop_url,
 	description,
 } = Astro.props;
+
+const moleculeModules = import.meta.glob<{ default: { src: string } }>(
+	'../assets/molecules/*.png',
+	{ eager: true }
+);
+const bareScienceSlug = slug?.startsWith('science/') ? slug.slice('science/'.length) : '';
+const moleculeAsset = bareScienceSlug
+	? moleculeModules[`../assets/molecules/${bareScienceSlug}.png`]?.default
+	: undefined;
 
 const catMeta = category ? CATEGORY_META[category] : undefined;
 const schemaSpecKeys: string[] =
@@ -85,17 +96,25 @@ const specEntries: Array<[string, string]> = schemaSpecKeys.flatMap((key) => {
 		<div class="specimen-dossier__split">
 			{catMeta && (
 				<div class="specimen-dossier__plate-col">
-					<div class="specimen-dossier__plate-frame">
+					<div
+						class="specimen-dossier__plate-frame"
+						style={moleculeAsset ? 'background: #ffffff;' : undefined}
+					>
 						<img
-							src={withBase(catMeta.bannerImage)}
-							alt=""
-							aria-hidden="true"
+							src={moleculeAsset ? moleculeAsset.src : withBase(catMeta.bannerImage)}
+							alt={moleculeAsset ? `${title} 2D skeletal chemical structure` : ''}
+							aria-hidden={moleculeAsset ? undefined : 'true'}
 							class="specimen-dossier__plate-img"
+							style={
+								moleculeAsset
+									? 'object-fit: contain; padding: 0.55rem; image-rendering: auto; mix-blend-mode: multiply;'
+									: undefined
+							}
 							loading="eager"
 							decoding="async"
 						/>
 						<span class="specimen-dossier__plate-tag">
-							{catMeta.shortLabel} // {catMeta.sceneLabel}
+							{moleculeAsset ? '2D STRUCTURE // PUBCHEM' : `${catMeta.shortLabel} // ${catMeta.sceneLabel}`}
 						</span>
 					</div>
 					<div class="specimen-dossier__identity">

@@ -2,6 +2,8 @@
 dist/
 # generated types
 .astro/
+# raw ingestion cache
+.cache/
 
 # dependencies
 node_modules/

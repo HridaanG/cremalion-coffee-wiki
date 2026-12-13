@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "entryCount": 78,
+  "entryCount": 108,
   "entries": [
     {
       "slug": "brewing/aeropress",
@@ -2171,6 +2171,129 @@
       "citations": []
     },
     {
+      "slug": "science/2-furfurylthiol",
+      "title": "2-Furfurylthiol",
+      "description": "2-Furfurylthiol (C₅H₆OS, 114.17 g/mol, PubChem CID 7363): Sulfur-containing furan thiol possessing potent roasted coffee aroma on dilution.",
+      "subtitle": "C₅H₆OS · CID 7363",
+      "primary_metric": "MW 114.17 g/mol | CID 7363",
+      "category": "science",
+      "roast_tier": "Ultralight",
+      "roast_points": 100,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-13T16:22:49.954Z",
+      "verified": 1,
+      "primary_source_title": "NCBI PubChem Compound Summary for CID 7363 (2-Furfurylthiol)",
+      "primary_source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/7363",
+      "source_excerpt": "2-Furanmethanethiol is a heteroarene.",
+      "reviewed_by": "pubchem-etl",
+      "is_keystone": 0,
+      "tags": [
+        "pubchem-verified",
+        "roast-chemistry",
+        "thiols",
+        "volatile-aroma"
+      ],
+      "aliases": [
+        "2-FURANMETHANETHIOL",
+        "2-Furanmethanethiol",
+        "2-Furfurylmercaptan",
+        "2-Furfurylthiol",
+        "2-Furylmethanethiol",
+        "2-Furylmethyl mercaptan",
+        "CID 7363",
+        "Furfuryl mercaptan",
+        "furan-2-ylmethanethiol"
+      ],
+      "specs": {
+        "Extraction Role": "Sulfur-containing furan thiol possessing potent roasted coffee aroma on dilution",
+        "Formula / Symbol": "C₅H₆OS (114.17 g/mol · furan-2-ylmethanethiol)",
+        "Measurement Instrument": "HS-SPME-GC-MS / GC-O",
+        "Optimal Brew Range": "Not specified in PubChem (compound-specific)",
+        "Scientific Discipline": "Volatile Furan Thiol Chemistry (PubChem CID 7363)",
+        "Standard Unit": "g/mol · ng/L - µg/L"
+      },
+      "prompts": [
+        "brewing-science"
+      ],
+      "citations": [
+        {
+          "ref_num": 1,
+          "source_title": "NCBI PubChem Compound Summary: CID 7363 (2-Furfurylthiol)",
+          "deep_url": "https://pubchem.ncbi.nlm.nih.gov/compound/7363#section=Names-and-Identifiers",
+          "locator": "CID 7363 · ChEBI & Computed Descriptors",
+          "verbatim_quote": "2-Furanmethanethiol is a heteroarene."
+        },
+        {
+          "ref_num": 2,
+          "source_title": "NCBI PubChem Experimental Properties: CID 7363 (Physical Description)",
+          "deep_url": "https://pubchem.ncbi.nlm.nih.gov/compound/7363#section=Experimental-Properties",
+          "locator": "CID 7363 · Physical Description",
+          "verbatim_quote": "Colourless oily liquid; extremely powerful and diffusive odour which on dilution becomes agreeable, coffee-like, caramellic-burnt, sweet"
+        }
+      ]
+    },
+    {
+      "slug": "science/acetic-acid",
+      "title": "Acetic Acid",
+      "description": "Acetic Acid (C₂H₄O₂, 60.05 g/mol, PubChem CID 176): Volatile monocarboxylic acid produced during fermentation and sugar degradation.",
+      "subtitle": "C₂H₄O₂ · CID 176",
+      "primary_metric": "MW 60.05 g/mol | CID 176",
+      "category": "science",
+      "roast_tier": "Full City",
+      "roast_points": 30,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-13T16:22:28.878Z",
+      "verified": 1,
+      "primary_source_title": "NCBI PubChem Compound Summary for CID 176 (Acetic Acid)",
+      "primary_source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/176",
+      "source_excerpt": "Acetic acid is a simple monocarboxylic acid containing two carbons. It has a role as a protic solvent, a food acidity regulator, an antimicrobial food preservative and a Daphnia magna metabolite. It is a conjugate acid of an acetate.",
+      "reviewed_by": "pubchem-etl",
+      "is_keystone": 0,
+      "tags": [
+        "fermentation",
+        "organic-acids",
+        "pubchem-verified"
+      ],
+      "aliases": [
+        "Acetic Acid",
+        "CID 176",
+        "Ethylic acid",
+        "Glacial acetic acid",
+        "Vinegar acid",
+        "acetic acid",
+        "ethanoic acid"
+      ],
+      "specs": {
+        "Extraction Role": "Volatile monocarboxylic acid produced during fermentation and sugar degradation",
+        "Formula / Symbol": "C₂H₄O₂ (60.05 g/mol · acetic acid)",
+        "Measurement Instrument": "GC-MS / HPLC / Titration",
+        "Optimal Brew Range": "Not specified in PubChem (compound-specific)",
+        "Scientific Discipline": "Volatile Carboxylic Acid Chemistry (PubChem CID 176)",
+        "Standard Unit": "g/mol · mg/L (ppm)"
+      },
+      "prompts": [
+        "brewing-science"
+      ],
+      "citations": [
+        {
+          "ref_num": 1,
+          "source_title": "NCBI PubChem Compound Summary: CID 176 (Acetic Acid)",
+          "deep_url": "https://pubchem.ncbi.nlm.nih.gov/compound/176#section=Names-and-Identifiers",
+          "locator": "CID 176 · ChEBI & Computed Descriptors",
+          "verbatim_quote": "Acetic acid is a simple monocarboxylic acid containing two carbons. It has a role as a protic solvent, a food acidity regulator, an antimicrobial food preservative and a Daphnia magna metabolite. It is a conjugate acid of an acetate."
+        },
+        {
+          "ref_num": 2,
+          "source_title": "NCBI PubChem Experimental Properties: CID 176 (Physical Description)",
+          "deep_url": "https://pubchem.ncbi.nlm.nih.gov/compound/176#section=Experimental-Properties",
+          "locator": "CID 176 · Physical Description",
+          "verbatim_quote": "Acetic acid, glacial appears as a clear colorless liquid with a strong odor of vinegar. Flash point 104 °F. Density 8.8 lb / gal. Corrosive to metals and tissue. Used to make other chemicals, as a food additive, and in petroleum production."
+        }
+      ]
+    },
+    {
       "slug": "science/agtron-scale",
       "title": "Agtron Scale",
       "description": "Near-infrared spectrophotometric scale (0–100+) measuring objective roast color for whole beans and ground coffee.",
@@ -2257,6 +2380,67 @@
       "citations": []
     },
     {
+      "slug": "science/caffeine",
+      "title": "Caffeine",
+      "description": "Caffeine (C₈H₁₀N₄O₂, 194.19 g/mol, PubChem CID 2519): Purine alkaloid contributing bitter taste perception and CNS stimulation.",
+      "subtitle": "C₈H₁₀N₄O₂ · CID 2519",
+      "primary_metric": "MW 194.19 g/mol | CID 2519",
+      "category": "science",
+      "roast_tier": "Coal",
+      "roast_points": 10,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-13T16:21:59.656Z",
+      "verified": 1,
+      "primary_source_title": "NCBI PubChem Compound Summary for CID 2519 (Caffeine)",
+      "primary_source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/2519",
+      "source_excerpt": "Caffeine is a trimethylxanthine in which the three methyl groups are located at positions 1, 3, and 7. A purine alkaloid that occurs naturally in tea and coffee. It has a role as a geroprotector, a mutagen, a central nervous system stimulant, a psychotropic drug, a diuretic, a xenobiotic, an EC 3.1.4.* (phosphoric diester hydrolase) inhibitor, an EC 2.7.11.1 (non-specific serine/threonine protein kinase) inhibitor, an adenosine A2A receptor antagonist, an adjuvant, a food additive, a ryanodine receptor agonist, an adenosine receptor antagonist, a mouse metabolite, a plant metabolite, a fungal metabolite, an environmental contaminant and a human blood serum metabolite. It is a purine alkaloid and a trimethylxanthine.",
+      "reviewed_by": "pubchem-etl",
+      "is_keystone": 1,
+      "tags": [
+        "alkaloid",
+        "extraction-physics",
+        "pubchem-verified"
+      ],
+      "aliases": [
+        "1,3,7-Trimethylxanthine",
+        "1,3,7-trimethylpurine-2,6-dione",
+        "CID 2519",
+        "Caffeine",
+        "Guaranine",
+        "Methyltheobromine",
+        "Theine",
+        "caffeine"
+      ],
+      "specs": {
+        "Extraction Role": "Purine alkaloid contributing bitter taste perception and CNS stimulation",
+        "Formula / Symbol": "C₈H₁₀N₄O₂ (194.19 g/mol · 1,3,7-trimethylpurine-2,6-dione)",
+        "Measurement Instrument": "HPLC-UV / LC-MS",
+        "Optimal Brew Range": "Not specified in PubChem (compound-specific)",
+        "Scientific Discipline": "Alkaloid & Purine Chemistry (PubChem CID 2519)",
+        "Standard Unit": "g/mol · mg/L (ppm)"
+      },
+      "prompts": [
+        "brewing-science"
+      ],
+      "citations": [
+        {
+          "ref_num": 1,
+          "source_title": "NCBI PubChem Compound Summary: CID 2519 (Caffeine)",
+          "deep_url": "https://pubchem.ncbi.nlm.nih.gov/compound/2519#section=Names-and-Identifiers",
+          "locator": "CID 2519 · ChEBI & Computed Descriptors",
+          "verbatim_quote": "Caffeine is a trimethylxanthine in which the three methyl groups are located at positions 1, 3, and 7. A purine alkaloid that occurs naturally in tea and coffee. It has a role as a geroprotector, a mutagen, a central nervous system stimulant, a psychotropic drug, a diuretic, a xenobiotic, an EC 3.1.4.* (phosphoric diester hydrolase) inhibitor, an EC 2.7.11.1 (non-specific serine/threonine protein kinase) inhibitor, an adenosine A2A receptor antagonist, an adjuvant, a food additive, a ryanodine receptor agonist, an adenosine receptor antagonist, a mouse metabolite, a plant metabolite, a fungal metabolite, an environmental contaminant and a human blood serum metabolite. It is a purine alkaloid and a trimethylxanthine."
+        },
+        {
+          "ref_num": 2,
+          "source_title": "NCBI PubChem Experimental Properties: CID 2519 (Physical Description)",
+          "deep_url": "https://pubchem.ncbi.nlm.nih.gov/compound/2519#section=Experimental-Properties",
+          "locator": "CID 2519 · Physical Description",
+          "verbatim_quote": "Caffeine appears as odorless white powder or white glistening needles, usually melted together. Bitter taste. Solutions in water are neutral to litmus. Odorless. (NTP, 1992)"
+        }
+      ]
+    },
+    {
       "slug": "science/channeling",
       "title": "Channeling",
       "description": "Uneven hydraulic flow paths through a coffee bed or espresso puck causing simultaneous sour under-extraction and bitter astringency.",
@@ -2297,6 +2481,183 @@
         "brewing-science"
       ],
       "citations": []
+    },
+    {
+      "slug": "science/chlorogenic-acid",
+      "title": "Chlorogenic Acid",
+      "description": "Chlorogenic Acid (C₁₆H₁₈O₉, 354.31 g/mol, PubChem CID 1794427): Cinnamate ester of caffeic and quinic acids contributing phenolic bitterness and astringency.",
+      "subtitle": "C₁₆H₁₈O₉ · CID 1794427",
+      "primary_metric": "MW 354.31 g/mol | CID 1794427",
+      "category": "science",
+      "roast_tier": "City",
+      "roast_points": 60,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-13T16:22:07.404Z",
+      "verified": 1,
+      "primary_source_title": "NCBI PubChem Compound Summary for CID 1794427 (Chlorogenic Acid)",
+      "primary_source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/1794427",
+      "source_excerpt": "Chlorogenic acid is a cinnamate ester obtained by formal condensation of the carboxy group of trans-caffeic acid with the 3-hydroxy group of quinic acid. It is an intermediate metabolite in the biosynthesis of lignin. It has a role as a plant metabolite and a food component. It is a tannin and a cinnamate ester. It is functionally related to a trans-caffeic acid and a (-)-quinic acid. It is a conjugate acid of a chlorogenate.",
+      "reviewed_by": "pubchem-etl",
+      "is_keystone": 1,
+      "tags": [
+        "phenolic-acids",
+        "pubchem-verified",
+        "roast-chemistry"
+      ],
+      "aliases": [
+        "(1S,3R,4R,5R)-3-[(E)-3-(3,4-dihydroxyphenyl)prop-2-enoyl]oxy-1,4,5-trihydroxycyclohexane-1-carboxylic acid",
+        "3-(3,4-Dihydroxycinnamoyl)quinic acid",
+        "3-Caffeoylquinic acid",
+        "CHLOROGENIC ACID",
+        "CID 1794427",
+        "Caffeoyl quinic acid",
+        "Chlorogenic Acid",
+        "Heriguard"
+      ],
+      "specs": {
+        "Extraction Role": "Cinnamate ester of caffeic and quinic acids contributing phenolic bitterness and astringency",
+        "Formula / Symbol": "C₁₆H₁₈O₉ (354.31 g/mol · (1S,3R,4R,5R)-3-[(E)-3-(3,4-dihydroxyphenyl)prop-2-enoyl]oxy-1,4,5-trihydroxycyclohexane-1-carboxylic acid)",
+        "Measurement Instrument": "HPLC-DAD / LC-MS",
+        "Optimal Brew Range": "Not specified in PubChem (compound-specific)",
+        "Scientific Discipline": "Phenolic Ester Chemistry (PubChem CID 1794427)",
+        "Standard Unit": "g/mol · mg/L (ppm)"
+      },
+      "prompts": [
+        "brewing-science"
+      ],
+      "citations": [
+        {
+          "ref_num": 1,
+          "source_title": "NCBI PubChem Compound Summary: CID 1794427 (Chlorogenic Acid)",
+          "deep_url": "https://pubchem.ncbi.nlm.nih.gov/compound/1794427#section=Names-and-Identifiers",
+          "locator": "CID 1794427 · ChEBI & Computed Descriptors",
+          "verbatim_quote": "Chlorogenic acid is a cinnamate ester obtained by formal condensation of the carboxy group of trans-caffeic acid with the 3-hydroxy group of quinic acid. It is an intermediate metabolite in the biosynthesis of lignin. It has a role as a plant metabolite and a food component. It is a tannin and a cinnamate ester. It is functionally related to a trans-caffeic acid and a (-)-quinic acid. It is a conjugate acid of a chlorogenate."
+        }
+      ]
+    },
+    {
+      "slug": "science/citric-acid",
+      "title": "Citric Acid",
+      "description": "Citric Acid (C₆H₈O₇, 192.12 g/mol, PubChem CID 311): Triprotic carboxylic acid driving bright citrus acidity and proton-buffer equilibrium.",
+      "subtitle": "C₆H₈O₇ · CID 311",
+      "primary_metric": "MW 192.12 g/mol | CID 311",
+      "category": "science",
+      "roast_tier": "French / Vienna",
+      "roast_points": 15,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-13T16:22:16.847Z",
+      "verified": 1,
+      "primary_source_title": "NCBI PubChem Compound Summary for CID 311 (Citric Acid)",
+      "primary_source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/311",
+      "source_excerpt": "Citric acid is a tricarboxylic acid that is propane-1,2,3-tricarboxylic acid bearing a hydroxy substituent at position 2. It is an important metabolite in the pathway of all aerobic organisms. It has a role as a calcium chelator, an antimicrobial agent, a chelator, a food acidity regulator and a fundamental metabolite. It is a conjugate acid of a citrate anion and a citrate(1-).",
+      "reviewed_by": "pubchem-etl",
+      "is_keystone": 1,
+      "tags": [
+        "organic-acids",
+        "pubchem-verified",
+        "water-chemistry"
+      ],
+      "aliases": [
+        "2-hydroxypropane-1,2,3-tricarboxylic acid",
+        "Aciletten",
+        "Anhydrous citric acid",
+        "CID 311",
+        "Citric Acid",
+        "Citric acid, anhydrous",
+        "citric acid"
+      ],
+      "specs": {
+        "Extraction Role": "Triprotic carboxylic acid driving bright citrus acidity and proton-buffer equilibrium",
+        "Formula / Symbol": "C₆H₈O₇ (192.12 g/mol · 2-hydroxypropane-1,2,3-tricarboxylic acid)",
+        "Measurement Instrument": "Ion Chromatography / HPLC / pH Meter",
+        "Optimal Brew Range": "Not specified in PubChem (compound-specific)",
+        "Scientific Discipline": "Organic Tricarboxylic Acid Chemistry (PubChem CID 311)",
+        "Standard Unit": "g/mol · mg/L (ppm)"
+      },
+      "prompts": [
+        "brewing-science"
+      ],
+      "citations": [
+        {
+          "ref_num": 1,
+          "source_title": "NCBI PubChem Compound Summary: CID 311 (Citric Acid)",
+          "deep_url": "https://pubchem.ncbi.nlm.nih.gov/compound/311#section=Names-and-Identifiers",
+          "locator": "CID 311 · ChEBI & Computed Descriptors",
+          "verbatim_quote": "Citric acid is a tricarboxylic acid that is propane-1,2,3-tricarboxylic acid bearing a hydroxy substituent at position 2. It is an important metabolite in the pathway of all aerobic organisms. It has a role as a calcium chelator, an antimicrobial agent, a chelator, a food acidity regulator and a fundamental metabolite. It is a conjugate acid of a citrate anion and a citrate(1-)."
+        },
+        {
+          "ref_num": 2,
+          "source_title": "NCBI PubChem Experimental Properties: CID 311 (Physical Description)",
+          "deep_url": "https://pubchem.ncbi.nlm.nih.gov/compound/311#section=Experimental-Properties",
+          "locator": "CID 311 · Physical Description",
+          "verbatim_quote": "Citric acid appears as colorless, odorless crystals with an acid taste. Denser than water. (USCG, 1999)"
+        }
+      ]
+    },
+    {
+      "slug": "science/diacetyl",
+      "title": "Diacetyl",
+      "description": "Diacetyl (C₄H₆O₂, 86.09 g/mol, PubChem CID 650): Low-molecular vicinal diketone imparting buttery aroma notes.",
+      "subtitle": "C₄H₆O₂ · CID 650",
+      "primary_metric": "MW 86.09 g/mol | CID 650",
+      "category": "science",
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-13T16:22:59.134Z",
+      "verified": 1,
+      "primary_source_title": "NCBI PubChem Compound Summary for CID 650 (Diacetyl)",
+      "primary_source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/650",
+      "source_excerpt": "Butane-2,3-dione is an alpha-diketone that is butane substituted by oxo groups at positions 2 and 3. It is a metabolite produced during the malolactic fermentation. It has a role as a Saccharomyces cerevisiae metabolite and an Escherichia coli metabolite.",
+      "reviewed_by": "pubchem-etl",
+      "is_keystone": 0,
+      "tags": [
+        "diketones",
+        "pubchem-verified",
+        "roast-chemistry",
+        "volatile-aroma"
+      ],
+      "aliases": [
+        "2,3-butanedione",
+        "Butane-2,3-dione",
+        "Butanedione",
+        "CID 650",
+        "Diacetyl",
+        "biacetyl",
+        "butane-2,3-dione",
+        "diacetyl",
+        "dimethylglyoxal"
+      ],
+      "specs": {
+        "Extraction Role": "Low-molecular vicinal diketone imparting buttery aroma notes",
+        "Formula / Symbol": "C₄H₆O₂ (86.09 g/mol · butane-2,3-dione)",
+        "Measurement Instrument": "GC-MS / Headspace GC-ECD",
+        "Optimal Brew Range": "Not specified in PubChem (compound-specific)",
+        "Scientific Discipline": "Volatile Vicinal Diketone Chemistry (PubChem CID 650)",
+        "Standard Unit": "g/mol · µg/L (ppb)"
+      },
+      "prompts": [
+        "brewing-science"
+      ],
+      "citations": [
+        {
+          "ref_num": 1,
+          "source_title": "NCBI PubChem Compound Summary: CID 650 (Diacetyl)",
+          "deep_url": "https://pubchem.ncbi.nlm.nih.gov/compound/650#section=Names-and-Identifiers",
+          "locator": "CID 650 · ChEBI & Computed Descriptors",
+          "verbatim_quote": "Butane-2,3-dione is an alpha-diketone that is butane substituted by oxo groups at positions 2 and 3. It is a metabolite produced during the malolactic fermentation. It has a role as a Saccharomyces cerevisiae metabolite and an Escherichia coli metabolite."
+        },
+        {
+          "ref_num": 2,
+          "source_title": "NCBI PubChem Experimental Properties: CID 650 (Physical Description)",
+          "deep_url": "https://pubchem.ncbi.nlm.nih.gov/compound/650#section=Experimental-Properties",
+          "locator": "CID 650 · Physical Description",
+          "verbatim_quote": "Diacetyl appears as a clear colorless liquid with a strong chlorine-like odor. Flash point 80 °F. Less dense than water. Vapors heavier than air."
+        }
+      ]
     },
     {
       "slug": "science/extraction-yield",
@@ -2450,6 +2811,67 @@
       "citations": []
     },
     {
+      "slug": "science/furaneol",
+      "title": "Furaneol",
+      "description": "Furaneol (C₆H₈O₃, 128.13 g/mol, PubChem CID 19309): Cyclic enol-ketone furanone responsible for sweet caramel-like and cooked-fruit aroma.",
+      "subtitle": "C₆H₈O₃ · CID 19309",
+      "primary_metric": "MW 128.13 g/mol | CID 19309",
+      "category": "science",
+      "roast_tier": "Ultralight",
+      "roast_points": 100,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-13T16:22:54.384Z",
+      "verified": 1,
+      "primary_source_title": "NCBI PubChem Compound Summary for CID 19309 (Furaneol)",
+      "primary_source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/19309",
+      "source_excerpt": "4-hydroxy-2,5-dimethylfuran-3-one is a member of the class of furans that is 2,5-dimethylfuran carrying additional oxo and hydroxy groups at positions 3 and 4 respectively. It has been found particularly in strawberries and other such fruits. It has a role as a flavouring agent, a fragrance and a plant metabolite. It is a member of furans, an enol and a cyclic ketone. It is a conjugate acid of a 4-hydroxy-2,5-dimethylfuran-3-olate.",
+      "reviewed_by": "pubchem-etl",
+      "is_keystone": 0,
+      "tags": [
+        "furanones",
+        "pubchem-verified",
+        "roast-chemistry",
+        "volatile-aroma"
+      ],
+      "aliases": [
+        "2,5-Dimethyl-4-hydroxy-3(2H)-furanone",
+        "4-Hydroxy-2,5-dimethyl-3(2H)-furanone",
+        "4-hydroxy-2,5-dimethylfuran-3(2H)-one",
+        "4-hydroxy-2,5-dimethylfuran-3-one",
+        "Alletone",
+        "CID 19309",
+        "Furaneol"
+      ],
+      "specs": {
+        "Extraction Role": "Cyclic enol-ketone furanone responsible for sweet caramel-like and cooked-fruit aroma",
+        "Formula / Symbol": "C₆H₈O₃ (128.13 g/mol · 4-hydroxy-2,5-dimethylfuran-3-one)",
+        "Measurement Instrument": "GC-MS / GC-O",
+        "Optimal Brew Range": "Not specified in PubChem (compound-specific)",
+        "Scientific Discipline": "Volatile Furanone Chemistry (PubChem CID 19309)",
+        "Standard Unit": "g/mol · µg/L (ppb)"
+      },
+      "prompts": [
+        "brewing-science"
+      ],
+      "citations": [
+        {
+          "ref_num": 1,
+          "source_title": "NCBI PubChem Compound Summary: CID 19309 (Furaneol)",
+          "deep_url": "https://pubchem.ncbi.nlm.nih.gov/compound/19309#section=Names-and-Identifiers",
+          "locator": "CID 19309 · ChEBI & Computed Descriptors",
+          "verbatim_quote": "4-hydroxy-2,5-dimethylfuran-3-one is a member of the class of furans that is 2,5-dimethylfuran carrying additional oxo and hydroxy groups at positions 3 and 4 respectively. It has been found particularly in strawberries and other such fruits. It has a role as a flavouring agent, a fragrance and a plant metabolite. It is a member of furans, an enol and a cyclic ketone. It is a conjugate acid of a 4-hydroxy-2,5-dimethylfuran-3-olate."
+        },
+        {
+          "ref_num": 2,
+          "source_title": "NCBI PubChem Experimental Properties: CID 19309 (Physical Description)",
+          "deep_url": "https://pubchem.ncbi.nlm.nih.gov/compound/19309#section=Experimental-Properties",
+          "locator": "CID 19309 · Physical Description",
+          "verbatim_quote": "Colourless to white solid; Fruity caramel or burnt pineapple aroma"
+        }
+      ]
+    },
+    {
       "slug": "science/general-hardness",
       "title": "General Hardness",
       "description": "Total dissolved calcium and magnesium ions (GH) in brew water that selectively bind and extract coffee flavor compounds.",
@@ -2491,6 +2913,249 @@
       "citations": []
     },
     {
+      "slug": "science/geraniol",
+      "title": "Geraniol",
+      "description": "Geraniol (C₁₀H₁₈O, 154.25 g/mol, PubChem CID 637566): Acyclic monoterpenoid alcohol contributing sweet floral and rose-citrus top notes.",
+      "subtitle": "C₁₀H₁₈O · CID 637566",
+      "primary_metric": "MW 154.25 g/mol | CID 637566",
+      "category": "science",
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-13T16:22:40.783Z",
+      "verified": 1,
+      "primary_source_title": "NCBI PubChem Compound Summary for CID 637566 (Geraniol)",
+      "primary_source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/637566",
+      "source_excerpt": "Geraniol is a monoterpenoid consisting of two prenyl units linked head-to-tail and functionalised with a hydroxy group at its tail end. It has a role as a volatile oil component, a fragrance, an allergen and a plant metabolite. It is a primary alcohol, a 3,7-dimethylocta-2,6-dien-1-ol and a monoterpenoid.",
+      "reviewed_by": "pubchem-etl",
+      "is_keystone": 0,
+      "tags": [
+        "pubchem-verified",
+        "terpenes",
+        "volatile-aroma"
+      ],
+      "aliases": [
+        "(2E)-3,7-dimethylocta-2,6-dien-1-ol",
+        "(E)-Geraniol",
+        "CID 637566",
+        "GERANIOL",
+        "Geraniol",
+        "Geranyl alcohol",
+        "Lemonol",
+        "trans-Geraniol"
+      ],
+      "specs": {
+        "Extraction Role": "Acyclic monoterpenoid alcohol contributing sweet floral and rose-citrus top notes",
+        "Formula / Symbol": "C₁₀H₁₈O (154.25 g/mol · (2E)-3,7-dimethylocta-2,6-dien-1-ol)",
+        "Measurement Instrument": "HS-SPME-GC-MS / GC-O",
+        "Optimal Brew Range": "Not specified in PubChem (compound-specific)",
+        "Scientific Discipline": "Volatile Monoterpene Chemistry (PubChem CID 637566)",
+        "Standard Unit": "g/mol · µg/L (ppb)"
+      },
+      "prompts": [
+        "brewing-science"
+      ],
+      "citations": [
+        {
+          "ref_num": 1,
+          "source_title": "NCBI PubChem Compound Summary: CID 637566 (Geraniol)",
+          "deep_url": "https://pubchem.ncbi.nlm.nih.gov/compound/637566#section=Names-and-Identifiers",
+          "locator": "CID 637566 · ChEBI & Computed Descriptors",
+          "verbatim_quote": "Geraniol is a monoterpenoid consisting of two prenyl units linked head-to-tail and functionalised with a hydroxy group at its tail end. It has a role as a volatile oil component, a fragrance, an allergen and a plant metabolite. It is a primary alcohol, a 3,7-dimethylocta-2,6-dien-1-ol and a monoterpenoid."
+        },
+        {
+          "ref_num": 2,
+          "source_title": "NCBI PubChem Experimental Properties: CID 637566 (Physical Description)",
+          "deep_url": "https://pubchem.ncbi.nlm.nih.gov/compound/637566#section=Experimental-Properties",
+          "locator": "CID 637566 · Physical Description",
+          "verbatim_quote": "Geraniol is a colorless to pale yellow oily liquid with a sweet rose odor. (NTP, 1992)"
+        }
+      ]
+    },
+    {
+      "slug": "science/guaiacol",
+      "title": "Guaiacol",
+      "description": "Guaiacol (C₇H₈O₂, 124.14 g/mol, PubChem CID 460): Aromatic methoxyphenol imparting smoky, woody, and spicy phenolic volatility.",
+      "subtitle": "C₇H₈O₂ · CID 460",
+      "primary_metric": "MW 124.14 g/mol | CID 460",
+      "category": "science",
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-13T16:22:45.617Z",
+      "verified": 1,
+      "primary_source_title": "NCBI PubChem Compound Summary for CID 460 (Guaiacol)",
+      "primary_source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/460",
+      "source_excerpt": "Guaiacol is a monomethoxybenzene that consists of phenol with a methoxy substituent at the ortho position. It has a role as a disinfectant, a plant metabolite, an expectorant and an EC 1.1.1.25 (shikimate dehydrogenase) inhibitor. It is functionally related to a catechol.",
+      "reviewed_by": "pubchem-etl",
+      "is_keystone": 0,
+      "tags": [
+        "phenols",
+        "pubchem-verified",
+        "roast-chemistry",
+        "volatile-aroma"
+      ],
+      "aliases": [
+        "2-Hydroxyanisole",
+        "2-Methoxyphenol",
+        "2-methoxyphenol",
+        "CID 460",
+        "Guaiacol",
+        "guaiacol",
+        "o-Guaiacol",
+        "o-Methoxyphenol"
+      ],
+      "specs": {
+        "Extraction Role": "Aromatic methoxyphenol imparting smoky, woody, and spicy phenolic volatility",
+        "Formula / Symbol": "C₇H₈O₂ (124.14 g/mol · 2-methoxyphenol)",
+        "Measurement Instrument": "GC-MS / GC-O",
+        "Optimal Brew Range": "Not specified in PubChem (compound-specific)",
+        "Scientific Discipline": "Volatile Methoxyphenol Chemistry (PubChem CID 460)",
+        "Standard Unit": "g/mol · µg/L (ppb)"
+      },
+      "prompts": [
+        "brewing-science"
+      ],
+      "citations": [
+        {
+          "ref_num": 1,
+          "source_title": "NCBI PubChem Compound Summary: CID 460 (Guaiacol)",
+          "deep_url": "https://pubchem.ncbi.nlm.nih.gov/compound/460#section=Names-and-Identifiers",
+          "locator": "CID 460 · ChEBI & Computed Descriptors",
+          "verbatim_quote": "Guaiacol is a monomethoxybenzene that consists of phenol with a methoxy substituent at the ortho position. It has a role as a disinfectant, a plant metabolite, an expectorant and an EC 1.1.1.25 (shikimate dehydrogenase) inhibitor. It is functionally related to a catechol."
+        },
+        {
+          "ref_num": 2,
+          "source_title": "NCBI PubChem Experimental Properties: CID 460 (Physical Description)",
+          "deep_url": "https://pubchem.ncbi.nlm.nih.gov/compound/460#section=Experimental-Properties",
+          "locator": "CID 460 · Physical Description",
+          "verbatim_quote": "White or slightly yellow solid or colorless to yellowish liquid; Darkened by light and air; solidifies at 28 deg C (may remain liquid at lower temperatures); [Merck Index] Solid or liquid; mp = 32 deg C; [HSDB] Low melting solid; mp = 28-29 deg C; [MSDSon"
+        }
+      ]
+    },
+    {
+      "slug": "science/lactic-acid",
+      "title": "Lactic Acid",
+      "description": "Lactic Acid (C₃H₆O₃, 90.08 g/mol, PubChem CID 612): Non-volatile alpha-hydroxy acid generated in controlled microbial mucilage fermentation.",
+      "subtitle": "C₃H₆O₃ · CID 612",
+      "primary_metric": "MW 90.08 g/mol | CID 612",
+      "category": "science",
+      "roast_tier": "Full City",
+      "roast_points": 30,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-13T16:22:32.645Z",
+      "verified": 1,
+      "primary_source_title": "NCBI PubChem Compound Summary for CID 612 (Lactic Acid)",
+      "primary_source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/612",
+      "source_excerpt": "2-hydroxypropanoic acid is a 2-hydroxy monocarboxylic acid that is propanoic acid in which one of the alpha-hydrogens is replaced by a hydroxy group. It has a role as a Daphnia magna metabolite and an algal metabolite. It is functionally related to a propionic acid. It is a conjugate acid of a lactate.",
+      "reviewed_by": "pubchem-etl",
+      "is_keystone": 0,
+      "tags": [
+        "fermentation",
+        "organic-acids",
+        "pubchem-verified"
+      ],
+      "aliases": [
+        "2-hydroxypropanoic acid",
+        "2-hydroxypropionic acid",
+        "CID 612",
+        "DL-Lactic acid",
+        "Lactic Acid",
+        "Milk acid",
+        "lactic acid"
+      ],
+      "specs": {
+        "Extraction Role": "Non-volatile alpha-hydroxy acid generated in controlled microbial mucilage fermentation",
+        "Formula / Symbol": "C₃H₆O₃ (90.08 g/mol · 2-hydroxypropanoic acid)",
+        "Measurement Instrument": "HPLC / Enzymatic Assay / Ion Chromatography",
+        "Optimal Brew Range": "Not specified in PubChem (compound-specific)",
+        "Scientific Discipline": "Hydroxy Carboxylic Acid Chemistry (PubChem CID 612)",
+        "Standard Unit": "g/mol · mg/L (ppm)"
+      },
+      "prompts": [
+        "brewing-science"
+      ],
+      "citations": [
+        {
+          "ref_num": 1,
+          "source_title": "NCBI PubChem Compound Summary: CID 612 (Lactic Acid)",
+          "deep_url": "https://pubchem.ncbi.nlm.nih.gov/compound/612#section=Names-and-Identifiers",
+          "locator": "CID 612 · ChEBI & Computed Descriptors",
+          "verbatim_quote": "2-hydroxypropanoic acid is a 2-hydroxy monocarboxylic acid that is propanoic acid in which one of the alpha-hydrogens is replaced by a hydroxy group. It has a role as a Daphnia magna metabolite and an algal metabolite. It is functionally related to a propionic acid. It is a conjugate acid of a lactate."
+        },
+        {
+          "ref_num": 2,
+          "source_title": "NCBI PubChem Experimental Properties: CID 612 (Physical Description)",
+          "deep_url": "https://pubchem.ncbi.nlm.nih.gov/compound/612#section=Experimental-Properties",
+          "locator": "CID 612 · Physical Description",
+          "verbatim_quote": "Lactic acid appears as a colorless to yellow odorless syrupy liquid. Corrosive to metals and tissue. Used to make cultured dairy products, as a food preservative, and to make chemicals."
+        }
+      ]
+    },
+    {
+      "slug": "science/linalool",
+      "title": "Linalool",
+      "description": "Linalool (C₁₀H₁₈O, 154.25 g/mol, PubChem CID 6549): Volatile monoterpene alcohol imparting floral and bergamot-like citrus aroma.",
+      "subtitle": "C₁₀H₁₈O · CID 6549",
+      "primary_metric": "MW 154.25 g/mol | CID 6549",
+      "category": "science",
+      "roast_tier": "City",
+      "roast_points": 60,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-13T16:22:36.027Z",
+      "verified": 1,
+      "primary_source_title": "NCBI PubChem Compound Summary for CID 6549 (Linalool)",
+      "primary_source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/6549",
+      "source_excerpt": "Linalool is a monoterpenoid that is octa-1,6-diene substituted by methyl groups at positions 3 and 7 and a hydroxy group at position 3. It has been isolated from plants like Ocimum canum. It has a role as a volatile oil component, an antimicrobial agent, a fragrance and a plant metabolite. It is a monoterpenoid and a tertiary alcohol.",
+      "reviewed_by": "pubchem-etl",
+      "is_keystone": 1,
+      "tags": [
+        "pubchem-verified",
+        "terpenes",
+        "volatile-aroma"
+      ],
+      "aliases": [
+        "3,7-Dimethylocta-1,6-dien-3-ol",
+        "3,7-dimethylocta-1,6-dien-3-ol",
+        "CID 6549",
+        "LINALYL ALCOHOL",
+        "Linalol",
+        "Linalool",
+        "beta-Linalool"
+      ],
+      "specs": {
+        "Extraction Role": "Volatile monoterpene alcohol imparting floral and bergamot-like citrus aroma",
+        "Formula / Symbol": "C₁₀H₁₈O (154.25 g/mol · 3,7-dimethylocta-1,6-dien-3-ol)",
+        "Measurement Instrument": "HS-SPME-GC-MS / GC-O",
+        "Optimal Brew Range": "Not specified in PubChem (compound-specific)",
+        "Scientific Discipline": "Volatile Monoterpene Chemistry (PubChem CID 6549)",
+        "Standard Unit": "g/mol · µg/L (ppb)"
+      },
+      "prompts": [
+        "brewing-science"
+      ],
+      "citations": [
+        {
+          "ref_num": 1,
+          "source_title": "NCBI PubChem Compound Summary: CID 6549 (Linalool)",
+          "deep_url": "https://pubchem.ncbi.nlm.nih.gov/compound/6549#section=Names-and-Identifiers",
+          "locator": "CID 6549 · ChEBI & Computed Descriptors",
+          "verbatim_quote": "Linalool is a monoterpenoid that is octa-1,6-diene substituted by methyl groups at positions 3 and 7 and a hydroxy group at position 3. It has been isolated from plants like Ocimum canum. It has a role as a volatile oil component, an antimicrobial agent, a fragrance and a plant metabolite. It is a monoterpenoid and a tertiary alcohol."
+        },
+        {
+          "ref_num": 2,
+          "source_title": "NCBI PubChem Experimental Properties: CID 6549 (Physical Description)",
+          "deep_url": "https://pubchem.ncbi.nlm.nih.gov/compound/6549#section=Experimental-Properties",
+          "locator": "CID 6549 · Physical Description",
+          "verbatim_quote": "Other Solid; CBI; Dry Powder; Liquid; Liquid"
+        }
+      ]
+    },
+    {
       "slug": "science/maillard-reaction",
       "title": "Maillard Reaction",
       "description": "Non-enzymatic browning between amino acids and reducing sugars during roasting, creating coffee's body, sweetness, and roasted aromatics.",
@@ -2530,6 +3195,182 @@
         "brewing-science"
       ],
       "citations": []
+    },
+    {
+      "slug": "science/malic-acid",
+      "title": "Malic Acid",
+      "description": "Malic Acid (C₄H₆O₅, 134.09 g/mol, PubChem CID 525): Dicarboxylic hydroxy acid associated with crisp orchard-fruit acidity.",
+      "subtitle": "C₄H₆O₅ · CID 525",
+      "primary_metric": "MW 134.09 g/mol | CID 525",
+      "category": "science",
+      "roast_tier": "Full City",
+      "roast_points": 30,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-13T16:22:21.684Z",
+      "verified": 1,
+      "primary_source_title": "NCBI PubChem Compound Summary for CID 525 (Malic Acid)",
+      "primary_source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/525",
+      "source_excerpt": "Malic acid is a 2-hydroxydicarboxylic acid that is succinic acid in which one of the hydrogens attached to a carbon is replaced by a hydroxy group. It has a role as a food acidity regulator and a fundamental metabolite. It is a 2-hydroxydicarboxylic acid and a C4-dicarboxylic acid. It is functionally related to a succinic acid. It is a conjugate acid of a malate(2-) and a malate.",
+      "reviewed_by": "pubchem-etl",
+      "is_keystone": 0,
+      "tags": [
+        "organic-acids",
+        "pubchem-verified",
+        "water-chemistry"
+      ],
+      "aliases": [
+        "2-Hydroxybutanedioic acid",
+        "2-hydroxybutanedioic acid",
+        "Butanedioic acid, hydroxy-",
+        "CID 525",
+        "Malic Acid",
+        "hydroxybutanedioic acid",
+        "hydroxysuccinic acid",
+        "malic acid"
+      ],
+      "specs": {
+        "Extraction Role": "Dicarboxylic hydroxy acid associated with crisp orchard-fruit acidity",
+        "Formula / Symbol": "C₄H₆O₅ (134.09 g/mol · 2-hydroxybutanedioic acid)",
+        "Measurement Instrument": "Ion Chromatography / HPLC",
+        "Optimal Brew Range": "Not specified in PubChem (compound-specific)",
+        "Scientific Discipline": "Organic Dicarboxylic Acid Chemistry (PubChem CID 525)",
+        "Standard Unit": "g/mol · mg/L (ppm)"
+      },
+      "prompts": [
+        "brewing-science"
+      ],
+      "citations": [
+        {
+          "ref_num": 1,
+          "source_title": "NCBI PubChem Compound Summary: CID 525 (Malic Acid)",
+          "deep_url": "https://pubchem.ncbi.nlm.nih.gov/compound/525#section=Names-and-Identifiers",
+          "locator": "CID 525 · ChEBI & Computed Descriptors",
+          "verbatim_quote": "Malic acid is a 2-hydroxydicarboxylic acid that is succinic acid in which one of the hydrogens attached to a carbon is replaced by a hydroxy group. It has a role as a food acidity regulator and a fundamental metabolite. It is a 2-hydroxydicarboxylic acid and a C4-dicarboxylic acid. It is functionally related to a succinic acid. It is a conjugate acid of a malate(2-) and a malate."
+        },
+        {
+          "ref_num": 2,
+          "source_title": "NCBI PubChem Experimental Properties: CID 525 (Physical Description)",
+          "deep_url": "https://pubchem.ncbi.nlm.nih.gov/compound/525#section=Experimental-Properties",
+          "locator": "CID 525 · Physical Description",
+          "verbatim_quote": "Other Solid; Dry Powder; Large Crystals; Liquid; Other Solid"
+        }
+      ]
+    },
+    {
+      "slug": "science/phosphoric-acid",
+      "title": "Phosphoric Acid",
+      "description": "Phosphoric Acid (H₃O₄P, 97.995 g/mol, PubChem CID 1004): Triprotic inorganic acid exhibiting low first dissociation pKa (pKa1 ~2.15).",
+      "subtitle": "H₃O₄P · CID 1004",
+      "primary_metric": "MW 97.995 g/mol | CID 1004",
+      "category": "science",
+      "roast_tier": "City",
+      "roast_points": 60,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-13T16:22:25.992Z",
+      "verified": 1,
+      "primary_source_title": "NCBI PubChem Compound Summary for CID 1004 (Phosphoric Acid)",
+      "primary_source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/1004",
+      "source_excerpt": "Phosphoric acid is a phosphorus oxoacid that consists of one oxo and three hydroxy groups joined covalently to a central phosphorus atom. It has a role as a NMR chemical shift reference compound, a fertilizer, a solvent, a human metabolite and an algal metabolite. It is a conjugate acid of a phosphate ion and a dihydrogenphosphate.",
+      "reviewed_by": "pubchem-etl",
+      "is_keystone": 0,
+      "tags": [
+        "inorganic-acids",
+        "pubchem-verified",
+        "water-chemistry"
+      ],
+      "aliases": [
+        "CID 1004",
+        "ORTHOPHOSPHORIC ACID",
+        "Phosphoric Acid",
+        "Phosphoric acid",
+        "Sonac",
+        "Wc-reiniger",
+        "o-Phosphoric acid",
+        "phosphoric acid"
+      ],
+      "specs": {
+        "Extraction Role": "Triprotic inorganic acid exhibiting low first dissociation pKa (pKa1 ~2.15)",
+        "Formula / Symbol": "H₃O₄P (97.995 g/mol · phosphoric acid)",
+        "Measurement Instrument": "Ion Chromatography / ICP-OES / pH Meter",
+        "Optimal Brew Range": "Not specified in PubChem (compound-specific)",
+        "Scientific Discipline": "Inorganic Oxoacid Chemistry (PubChem CID 1004)",
+        "Standard Unit": "g/mol · mg/L (ppm)"
+      },
+      "prompts": [
+        "brewing-science"
+      ],
+      "citations": [
+        {
+          "ref_num": 1,
+          "source_title": "NCBI PubChem Compound Summary: CID 1004 (Phosphoric Acid)",
+          "deep_url": "https://pubchem.ncbi.nlm.nih.gov/compound/1004#section=Names-and-Identifiers",
+          "locator": "CID 1004 · ChEBI & Computed Descriptors",
+          "verbatim_quote": "Phosphoric acid is a phosphorus oxoacid that consists of one oxo and three hydroxy groups joined covalently to a central phosphorus atom. It has a role as a NMR chemical shift reference compound, a fertilizer, a solvent, a human metabolite and an algal metabolite. It is a conjugate acid of a phosphate ion and a dihydrogenphosphate."
+        },
+        {
+          "ref_num": 2,
+          "source_title": "NCBI PubChem Experimental Properties: CID 1004 (Physical Description)",
+          "deep_url": "https://pubchem.ncbi.nlm.nih.gov/compound/1004#section=Experimental-Properties",
+          "locator": "CID 1004 · Physical Description",
+          "verbatim_quote": "Large Crystals; CBI; Dry Powder; Other Solid; Liquid; Dry Powder; Liquid; Liquid; Other Solid"
+        }
+      ]
+    },
+    {
+      "slug": "science/quinic-acid",
+      "title": "Quinic Acid",
+      "description": "Quinic Acid (C₇H₁₂O₆, 192.17 g/mol, PubChem CID 6508): Cyclohexanecarboxylic acid moiety released via chlorogenic acid cleavage.",
+      "subtitle": "C₇H₁₂O₆ · CID 6508",
+      "primary_metric": "MW 192.17 g/mol | CID 6508",
+      "category": "science",
+      "roast_tier": "City",
+      "roast_points": 60,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-13T16:22:11.794Z",
+      "verified": 1,
+      "primary_source_title": "NCBI PubChem Compound Summary for CID 6508 (Quinic Acid)",
+      "primary_source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/6508",
+      "source_excerpt": "(-)-quinic acid is the ()-enantiomer of quinic acid. It is a conjugate acid of a (-)-quinate. It is an enantiomer of a (+)-quinic acid.",
+      "reviewed_by": "pubchem-etl",
+      "is_keystone": 0,
+      "tags": [
+        "organic-acids",
+        "pubchem-verified",
+        "roast-chemistry"
+      ],
+      "aliases": [
+        "CHEBI:26490",
+        "CID 6508",
+        "Quinate",
+        "Quinic Acid",
+        "RefChem:871925",
+        "quinate",
+        "quinic acid",
+        "trans-(3R,5R)-1,3,4,5-tetrahydroxycyclohexane-1-carboxylic acid"
+      ],
+      "specs": {
+        "Extraction Role": "Cyclohexanecarboxylic acid moiety released via chlorogenic acid cleavage",
+        "Formula / Symbol": "C₇H₁₂O₆ (192.17 g/mol · trans-(3R,5R)-1,3,4,5-tetrahydroxycyclohexane-1-carboxylic acid)",
+        "Measurement Instrument": "HPLC / Ion Chromatography",
+        "Optimal Brew Range": "Not specified in PubChem (compound-specific)",
+        "Scientific Discipline": "Cyclic Polyol Acid Chemistry (PubChem CID 6508)",
+        "Standard Unit": "g/mol · mg/L (ppm)"
+      },
+      "prompts": [
+        "brewing-science"
+      ],
+      "citations": [
+        {
+          "ref_num": 1,
+          "source_title": "NCBI PubChem Compound Summary: CID 6508 (Quinic Acid)",
+          "deep_url": "https://pubchem.ncbi.nlm.nih.gov/compound/6508#section=Names-and-Identifiers",
+          "locator": "CID 6508 · ChEBI & Computed Descriptors",
+          "verbatim_quote": "(-)-quinic acid is the ()-enantiomer of quinic acid. It is a conjugate acid of a (-)-quinate. It is an enantiomer of a (+)-quinic acid."
+        }
+      ]
     },
     {
       "slug": "science/rotational-speed-rpm",
@@ -2615,6 +3456,66 @@
         "brewing-science"
       ],
       "citations": []
+    },
+    {
+      "slug": "science/trigonelline",
+      "title": "Trigonelline",
+      "description": "Trigonelline (C₇H₇NO₂, 137.14 g/mol, PubChem CID 5570): Pyridine alkaloid zwitterion and thermal aroma precursor.",
+      "subtitle": "C₇H₇NO₂ · CID 5570",
+      "primary_metric": "MW 137.14 g/mol | CID 5570",
+      "category": "science",
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-13T16:22:03.569Z",
+      "verified": 1,
+      "primary_source_title": "NCBI PubChem Compound Summary for CID 5570 (Trigonelline)",
+      "primary_source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/5570",
+      "source_excerpt": "N-methylnicotinate is an iminium betaine that is the conjugate base of N-methylnicotinic acid, arising from deprotonation of the carboxy group. It has a role as a plant metabolite, a food component and a human urinary metabolite. It is an alkaloid and an iminium betaine. It is functionally related to a nicotinate. It is a conjugate base of a N-methylnicotinic acid.",
+      "reviewed_by": "pubchem-etl",
+      "is_keystone": 1,
+      "tags": [
+        "alkaloid",
+        "pubchem-verified",
+        "roast-chemistry"
+      ],
+      "aliases": [
+        "1-methylpyridin-1-ium-3-carboxylate",
+        "CID 5570",
+        "Caffearine",
+        "Coffearine",
+        "Gynesine",
+        "N-Methylnicotinate",
+        "Trigonelline"
+      ],
+      "specs": {
+        "Extraction Role": "Pyridine alkaloid zwitterion and thermal aroma precursor",
+        "Formula / Symbol": "C₇H₇NO₂ (137.14 g/mol · 1-methylpyridin-1-ium-3-carboxylate)",
+        "Measurement Instrument": "HPLC / LC-MS / NMR",
+        "Optimal Brew Range": "Not specified in PubChem (compound-specific)",
+        "Scientific Discipline": "Alkaloid & Pyridine Chemistry (PubChem CID 5570)",
+        "Standard Unit": "g/mol · mg/L (ppm)"
+      },
+      "prompts": [
+        "brewing-science"
+      ],
+      "citations": [
+        {
+          "ref_num": 1,
+          "source_title": "NCBI PubChem Compound Summary: CID 5570 (Trigonelline)",
+          "deep_url": "https://pubchem.ncbi.nlm.nih.gov/compound/5570#section=Names-and-Identifiers",
+          "locator": "CID 5570 · ChEBI & Computed Descriptors",
+          "verbatim_quote": "N-methylnicotinate is an iminium betaine that is the conjugate base of N-methylnicotinic acid, arising from deprotonation of the carboxy group. It has a role as a plant metabolite, a food component and a human urinary metabolite. It is an alkaloid and an iminium betaine. It is functionally related to a nicotinate. It is a conjugate base of a N-methylnicotinic acid."
+        },
+        {
+          "ref_num": 2,
+          "source_title": "NCBI PubChem Experimental Properties: CID 5570 (Melting Point)",
+          "deep_url": "https://pubchem.ncbi.nlm.nih.gov/compound/5570#section=Experimental-Properties",
+          "locator": "CID 5570 · Melting Point",
+          "verbatim_quote": "Colorless prisms. MP: 218 °C (decomposes). Very soluble in water. Soluble in alcohol; nearly insoluble in ether, benzene, and chloroform /Trigonelline anhydrous/"
+        }
+      ]
     },
     {
       "slug": "science/water-activity",
@@ -2793,43 +3694,93 @@
       ]
     },
     {
+      "slug": "varietals/batian",
+      "title": "Batian",
+      "description": "A tall variety that combines high yields, tolerance to coffee leaf rust, resistance to coffee berry disease, and good cup quality.",
+      "subtitle": null,
+      "primary_metric": "Bean: Very Large | Rust: Intermediate resistance",
+      "category": "varietals",
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-13T16:20:42.931Z",
+      "verified": 1,
+      "primary_source_title": "World Coffee Research: Batian Arabica Variety Dossier",
+      "primary_source_url": "https://varieties.worldcoffeeresearch.org/varieties/batian",
+      "source_excerpt": "A tall variety that combines high yields, tolerance to coffee leaf rust, resistance to coffee berry disease, and good cup quality.",
+      "reviewed_by": "wcr-etl",
+      "is_keystone": 0,
+      "tags": [
+        "arabica-cultivar",
+        "hybrid-cultivar",
+        "kenya",
+        "wcr-catalog"
+      ],
+      "aliases": [
+        "Batian"
+      ],
+      "specs": {
+        "Bean Screen Size": "Very Large",
+        "Genetic Lineage": "Introgressed (Other); Composite variety containing parentage from: SL28, SL34, Rume Sudan, N39, K7, SL4 and the Timor Hybrid.",
+        "Leaf Rust Resistance": "Intermediate resistance",
+        "Optimal Altitude (MASL)": "Low (1000-1200m at 0-5° lat; 700-900m at 5-15°)",
+        "Species": "Coffea arabica",
+        "Stature": "Tall"
+      },
+      "prompts": [
+        "rare-cultivar-ferment",
+        "varietal"
+      ],
+      "citations": [
+        {
+          "ref_num": 1,
+          "source_title": "World Coffee Research, Coffee Varieties Catalog: Batian",
+          "deep_url": "https://varieties.worldcoffeeresearch.org/varieties/batian#:~:text=A%20tall%20variety%20that%20combines%20high%20yields%2C%20tolerance",
+          "locator": "Morphology, Agronomy & Summary",
+          "verbatim_quote": "A tall variety that combines high yields, tolerance to coffee leaf rust, resistance to coffee berry disease, and good cup quality."
+        },
+        {
+          "ref_num": 2,
+          "source_title": "World Coffee Research, Coffee Varieties Catalog: Batian (Background)",
+          "deep_url": "https://varieties.worldcoffeeresearch.org/varieties/batian#:~:text=A%20variety%20resistant%20to%20coffee%20leaf%20rust%20and",
+          "locator": "Background & Agronomic Notes",
+          "verbatim_quote": "A variety resistant to coffee leaf rust and coffee berry disease created at the Coffee Research Station (CRS; now the Coffee Research Institute, CRI) in Ruiru, Kenya."
+        }
+      ]
+    },
+    {
       "slug": "varietals/bourbon",
       "title": "Bourbon",
-      "description": "Foundational tall Coffea arabica cultivar carried from Yemen to Reunion Island, yielding high cup quality at altitude.",
+      "description": "One of the most culturally and genetically important C. arabica varieties in the world, known for excellent quality in the cup at the highest altitudes.",
       "subtitle": null,
-      "primary_metric": null,
+      "primary_metric": "Bean: Average | Rust: Low resistance/susceptible",
       "category": "varietals",
       "roast_tier": "Full City",
       "roast_points": 30,
       "sponsored": false,
       "shop_url": null,
-      "updated_at": "2026-12-03 08:14:23",
+      "updated_at": "2026-12-13T16:20:28.642Z",
       "verified": 1,
-      "primary_source_title": "World Coffee Research — Arabica Coffee Varieties Catalog: Bourbon",
+      "primary_source_title": "World Coffee Research: Bourbon Arabica Variety Dossier",
       "primary_source_url": "https://varieties.worldcoffeeresearch.org/varieties/bourbon",
       "source_excerpt": "One of the most culturally and genetically important C. arabica varieties in the world, known for excellent quality in the cup at the highest altitudes.",
-      "reviewed_by": "editorial-audit",
+      "reviewed_by": "wcr-etl",
       "is_keystone": 1,
       "tags": [
         "arabica-cultivar",
         "bourbon-lineage",
-        "heirloom-landrace",
-        "hybrid-cultivar",
-        "kenya",
-        "low-caffeine",
-        "typica-lineage"
+        "typica-lineage",
+        "wcr-catalog"
       ],
       "aliases": [
-        "Bourbon Pointu",
-        "Pink Bourbon",
-        "Red Bourbon",
-        "Yellow Bourbon"
+        "Bourbon"
       ],
       "specs": {
-        "Bean Screen Size": "Average (WCR scale)",
-        "Genetic Lineage": "Bourbon-Typica group (Bourbon related)",
-        "Leaf Rust Resistance": "Susceptible (also susceptible to CBD)",
-        "Optimal Altitude (MASL)": "N/A",
+        "Bean Screen Size": "Average",
+        "Genetic Lineage": "Bourbon-Typica group (Bourbon related); Bourbon-like genetic background.",
+        "Leaf Rust Resistance": "Low resistance/susceptible",
+        "Optimal Altitude (MASL)": "High (>1600m at 0-5° lat; >1300m at 5-15°)",
         "Species": "Coffea arabica",
         "Stature": "Tall"
       },
@@ -2840,24 +3791,17 @@
       "citations": [
         {
           "ref_num": 1,
-          "source_title": "World Coffee Research, Arabica Coffee Varieties Catalog: Bourbon",
-          "deep_url": "https://varieties.worldcoffeeresearch.org/varieties/bourbon#:~:text=highest%20altitudes",
-          "locator": "WCR Entry: Bourbon",
+          "source_title": "World Coffee Research, Coffee Varieties Catalog: Bourbon",
+          "deep_url": "https://varieties.worldcoffeeresearch.org/varieties/bourbon#:~:text=One%20of%20the%20most%20culturally%20and%20genetically%20important",
+          "locator": "Morphology, Agronomy & Summary",
           "verbatim_quote": "One of the most culturally and genetically important C. arabica varieties in the world, known for excellent quality in the cup at the highest altitudes."
         },
         {
           "ref_num": 2,
-          "source_title": "World Coffee Research, Arabica Coffee Varieties Catalog: Caturra",
-          "deep_url": "https://varieties.worldcoffeeresearch.org/varieties/caturra#:~:text=compact%20plant",
-          "locator": "WCR Entry: Caturra",
-          "verbatim_quote": "A compact plant with good yielding potential of standard quality in Central America. Very high susceptibility to coffee leaf rust."
-        },
-        {
-          "ref_num": 3,
-          "source_title": "Specialty Coffee Association, SCA Coffee Standards",
-          "deep_url": "https://sca.coffee/research/coffee-standards#:~:text=documented%20set%20of%20guidelines",
-          "locator": "SCA Technical Standards Framework",
-          "verbatim_quote": "A standard is a documented set of guidelines or requirements used across an industry to create consistency, quality, and shared best practices."
+          "source_title": "World Coffee Research, Coffee Varieties Catalog: Bourbon (Background)",
+          "deep_url": "https://varieties.worldcoffeeresearch.org/varieties/bourbon#:~:text=Bourbon%20is%20the%20most%20famous%20of%20the%20Bourbon-descended",
+          "locator": "Background & Agronomic Notes",
+          "verbatim_quote": "Bourbon is the most famous of the Bourbon-descended varieties."
         }
       ]
     },
@@ -2905,84 +3849,40 @@
     },
     {
       "slug": "varietals/catuai",
-      "title": "Catuai",
-      "description": "Compact Mundo Novo x Caturra hybrid bred in Campinas for high wind tolerance, roasted-hazelnut sweetness, and Central American honey processing.",
+      "title": "Catuaí",
+      "description": "A compact plant with high yielding potential of standard quality in Central America. Very high susceptibility to coffee leaf rust.",
       "subtitle": null,
-      "primary_metric": null,
+      "primary_metric": "Bean: Average | Rust: Low resistance/susceptible",
       "category": "varietals",
       "roast_tier": "Full City",
       "roast_points": 30,
       "sponsored": false,
       "shop_url": null,
-      "updated_at": "2026-12-02T19:22:56.402Z",
-      "verified": 0,
-      "primary_source_title": "Pending verification audit",
-      "primary_source_url": "",
-      "source_excerpt": "",
-      "reviewed_by": "quarantined",
-      "is_keystone": 0,
-      "tags": [
-        "arabica-cultivar",
-        "ethiopia",
-        "hybrid-cultivar"
-      ],
-      "aliases": [
-        "Catuai",
-        "Catuaí",
-        "Red Catuai",
-        "Yellow Catuai"
-      ],
-      "specs": {
-        "Altitude": "1,100–1,850 masl",
-        "Breeder": "Instituto Agronômico (IAC, Brazil, 1949)",
-        "Cup Profile": "Roasted almond, honey, tangerine, cocoa",
-        "Ideal Process": "Honey Process or Natural",
-        "Parentage": "Mundo Novo × Yellow Caturra",
-        "Wind Resistance": "High (cherries cling tightly to branches)"
-      },
-      "prompts": [
-        "classic-varietal-brewer",
-        "varietal"
-      ],
-      "citations": []
-    },
-    {
-      "slug": "varietals/caturra",
-      "title": "Caturra",
-      "description": "Compact single-gene natural mutation of Bourbon discovered in Minas Gerais, Brazil between 1915 and 1918.",
-      "subtitle": null,
-      "primary_metric": null,
-      "category": "varietals",
-      "roast_tier": "Full City",
-      "roast_points": 30,
-      "sponsored": false,
-      "shop_url": null,
-      "updated_at": "2026-12-03 08:14:23",
+      "updated_at": "2026-12-13T16:20:37.453Z",
       "verified": 1,
-      "primary_source_title": "World Coffee Research — Arabica Coffee Varieties Catalog: Caturra",
-      "primary_source_url": "https://varieties.worldcoffeeresearch.org/varieties/caturra",
-      "source_excerpt": "A compact plant with good yielding potential of standard quality in Central America. Very high susceptibility to coffee leaf rust.",
-      "reviewed_by": "editorial-audit",
+      "primary_source_title": "World Coffee Research: Catuai Arabica Variety Dossier",
+      "primary_source_url": "https://varieties.worldcoffeeresearch.org/varieties/catuai",
+      "source_excerpt": "A compact plant with high yielding potential of standard quality in Central America.",
+      "reviewed_by": "wcr-etl",
       "is_keystone": 0,
       "tags": [
         "arabica-cultivar",
         "bourbon-lineage",
         "hybrid-cultivar",
-        "typica-lineage"
+        "typica-lineage",
+        "wcr-catalog"
       ],
       "aliases": [
-        "Caturra",
-        "Caturra Rojo",
-        "Red Caturra",
-        "Yellow Caturra"
+        "Catuai",
+        "Catuaí"
       ],
       "specs": {
-        "Bean Screen Size": "Average (WCR reference baseline)",
-        "Genetic Lineage": "Bourbon-Typica group (single-gene Bourbon mutation)",
-        "Leaf Rust Resistance": "Very high susceptibility",
-        "Optimal Altitude (MASL)": "N/A",
+        "Bean Screen Size": "Average",
+        "Genetic Lineage": "Bourbon-Typica group (Typica and Bourbon related); Mundo Novo x Caturra",
+        "Leaf Rust Resistance": "Low resistance/susceptible",
+        "Optimal Altitude (MASL)": "High (>1600m at 0-5° lat; >1300m at 5-15°)",
         "Species": "Coffea arabica",
-        "Stature": "Dwarf / Compact"
+        "Stature": "Dwarf/Compact"
       },
       "prompts": [
         "classic-varietal-brewer",
@@ -2991,17 +3891,131 @@
       "citations": [
         {
           "ref_num": 1,
-          "source_title": "World Coffee Research, Arabica Coffee Varieties Catalog: Caturra",
-          "deep_url": "https://varieties.worldcoffeeresearch.org/varieties/caturra#:~:text=compact%20plant",
-          "locator": "WCR Entry: Caturra",
-          "verbatim_quote": "A compact plant with good yielding potential of standard quality in Central America. Very high susceptibility to coffee leaf rust."
+          "source_title": "World Coffee Research, Coffee Varieties Catalog: Catuai",
+          "deep_url": "https://varieties.worldcoffeeresearch.org/varieties/catuai#:~:text=A%20compact%20plant%20with%20high%20yielding%20potential%20of",
+          "locator": "Morphology, Agronomy & Summary",
+          "verbatim_quote": "A compact plant with high yielding potential of standard quality in Central America."
         },
         {
           "ref_num": 2,
-          "source_title": "Specialty Coffee Association, SCA Coffee Standards",
-          "deep_url": "https://sca.coffee/research/coffee-standards#:~:text=documented%20set%20of%20guidelines",
-          "locator": "SCA Technical Standards Framework",
-          "verbatim_quote": "A standard is a documented set of guidelines or requirements used across an industry to create consistency, quality, and shared best practices."
+          "source_title": "World Coffee Research, Coffee Varieties Catalog: Catuai (Background)",
+          "deep_url": "https://varieties.worldcoffeeresearch.org/varieties/catuai#:~:text=A%20cross%20between%20highly%20productive%20Mundo%20Novo%20and",
+          "locator": "Background & Agronomic Notes",
+          "verbatim_quote": "A cross between highly productive Mundo Novo and compact Caturra, made by the Instituto Agronomico (IAC) of Sao Paulo State in Campinas, Brazil."
+        }
+      ]
+    },
+    {
+      "slug": "varietals/caturra",
+      "title": "Caturra",
+      "description": "A compact plant with good yielding potential of standard quality in Central America. Very high susceptibility to coffee leaf rust.",
+      "subtitle": null,
+      "primary_metric": "Bean: Average | Rust: Low resistance/susceptible",
+      "category": "varietals",
+      "roast_tier": "Full City",
+      "roast_points": 30,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-13T16:20:36.332Z",
+      "verified": 1,
+      "primary_source_title": "World Coffee Research: Caturra Arabica Variety Dossier",
+      "primary_source_url": "https://varieties.worldcoffeeresearch.org/varieties/caturra",
+      "source_excerpt": "A compact plant with good yielding potential of standard quality in Central America.",
+      "reviewed_by": "wcr-etl",
+      "is_keystone": 0,
+      "tags": [
+        "arabica-cultivar",
+        "bourbon-lineage",
+        "typica-lineage",
+        "wcr-catalog"
+      ],
+      "aliases": [
+        "Caturra"
+      ],
+      "specs": {
+        "Bean Screen Size": "Average",
+        "Genetic Lineage": "Bourbon-Typica group (Bourbon related); Natural mutation of the Bourbon variety",
+        "Leaf Rust Resistance": "Low resistance/susceptible",
+        "Optimal Altitude (MASL)": "High (>1600m at 0-5° lat; >1300m at 5-15°)",
+        "Species": "Coffea arabica",
+        "Stature": "Dwarf/Compact"
+      },
+      "prompts": [
+        "classic-varietal-brewer",
+        "varietal"
+      ],
+      "citations": [
+        {
+          "ref_num": 1,
+          "source_title": "World Coffee Research, Coffee Varieties Catalog: Caturra",
+          "deep_url": "https://varieties.worldcoffeeresearch.org/varieties/caturra#:~:text=A%20compact%20plant%20with%20good%20yielding%20potential%20of",
+          "locator": "Morphology, Agronomy & Summary",
+          "verbatim_quote": "A compact plant with good yielding potential of standard quality in Central America."
+        },
+        {
+          "ref_num": 2,
+          "source_title": "World Coffee Research, Coffee Varieties Catalog: Caturra (Background)",
+          "deep_url": "https://varieties.worldcoffeeresearch.org/varieties/caturra#:~:text=Caturra%20is%20a%20natural%20mutation%20of%20the%20Bourbon",
+          "locator": "Background & Agronomic Notes",
+          "verbatim_quote": "Caturra is a natural mutation of the Bourbon variety."
+        }
+      ]
+    },
+    {
+      "slug": "varietals/centroamericano",
+      "title": "Centroamericano",
+      "description": "Very high yielding with very good quality potential if planted in healthy soil and at elevations >1300 meters, with resistance to rust. Well-adapted for agroforestry.",
+      "subtitle": "H1",
+      "primary_metric": "Bean: Large | Rust: Highly resistant",
+      "category": "varietals",
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-13T16:20:47.335Z",
+      "verified": 1,
+      "primary_source_title": "World Coffee Research: Centroamericano Arabica Variety Dossier",
+      "primary_source_url": "https://varieties.worldcoffeeresearch.org/varieties/centroamericano",
+      "source_excerpt": "Very high yielding with very good quality potential if planted in healthy soil and at elevations >1300 meters, with resistance to rust.",
+      "reviewed_by": "wcr-etl",
+      "is_keystone": 0,
+      "tags": [
+        "arabica-cultivar",
+        "hybrid-cultivar",
+        "rust-resistant",
+        "wcr-catalog"
+      ],
+      "aliases": [
+        "Centroamericano",
+        "Centroamericano H1",
+        "H1"
+      ],
+      "specs": {
+        "Bean Screen Size": "Large",
+        "Genetic Lineage": "F1 hybrid (introgressed); T5296 x Rume Sudan",
+        "Leaf Rust Resistance": "Highly resistant",
+        "Optimal Altitude (MASL)": "Low (1000-1200m at 0-5°); Medium (1200-1600m at 0-5°); High (>1600m at 0-5°)",
+        "Species": "Coffea arabica",
+        "Stature": "Dwarf/Compact"
+      },
+      "prompts": [
+        "rare-cultivar-ferment",
+        "varietal"
+      ],
+      "citations": [
+        {
+          "ref_num": 1,
+          "source_title": "World Coffee Research, Coffee Varieties Catalog: Centroamericano",
+          "deep_url": "https://varieties.worldcoffeeresearch.org/varieties/centroamericano#:~:text=Very%20high%20yielding%20with%20very%20good%20quality%20potential",
+          "locator": "Morphology, Agronomy & Summary",
+          "verbatim_quote": "Very high yielding with very good quality potential if planted in healthy soil and at elevations >1300 meters, with resistance to rust."
+        },
+        {
+          "ref_num": 2,
+          "source_title": "World Coffee Research, Coffee Varieties Catalog: Centroamericano (Background)",
+          "deep_url": "https://varieties.worldcoffeeresearch.org/varieties/centroamericano#:~:text=A%20first-generation%20F1%20hybrid%20originating%20from%20a%20cross",
+          "locator": "Background & Agronomic Notes",
+          "verbatim_quote": "A first-generation (F1) hybrid originating from a cross between rust-resistant [T5296] (/varieties/t5296) and the Ethiopian landrace variety Rume Sudan."
         }
       ]
     },
@@ -3072,73 +4086,172 @@
     {
       "slug": "varietals/geisha",
       "title": "Geisha",
-      "description": "Ethiopian landrace cultivar propagated in Panama noted for jasmine, bergamot, and tea-like cup quality at high altitudes.",
-      "subtitle": null,
-      "primary_metric": null,
+      "description": "Panamanian Geisha has exceptionally high quality at high altitudes. The term “Geisha” is often applied to other coffees that do not share the distinct genetics of Panamanian Geisha. Geisha is also cultivated widely in...",
+      "subtitle": "Gesha",
+      "primary_metric": "Bean: Average | Rust: Intermediate resistance",
       "category": "varietals",
       "roast_tier": "French / Vienna",
       "roast_points": 15,
       "sponsored": false,
       "shop_url": null,
-      "updated_at": "2026-12-03 08:14:23",
+      "updated_at": "2026-12-13T16:20:30.863Z",
       "verified": 1,
-      "primary_source_title": "World Coffee Research — Arabica Coffee Varieties Catalog: Geisha (Panama)",
+      "primary_source_title": "World Coffee Research: Geisha (Panama) Arabica Variety Dossier",
       "primary_source_url": "https://varieties.worldcoffeeresearch.org/varieties/geisha-panama",
-      "source_excerpt": "Panamanian Geisha has exceptionally high quality at high altitudes. The term Geisha is often applied to other coffees that do not share the distinct genetics of Panamanian Geisha.",
-      "reviewed_by": "editorial-audit",
+      "source_excerpt": "Panamanian Geisha has exceptionally high quality at high altitudes.",
+      "reviewed_by": "wcr-etl",
       "is_keystone": 1,
       "tags": [
+        "arabica-cultivar",
         "ethiopia",
         "heirloom-landrace",
-        "wild-species"
+        "wcr-catalog"
       ],
       "aliases": [
-        "Boquete Geisha",
-        "Esmeralda Geisha",
+        "Geisha",
+        "Geisha (Panama)",
         "Gesha",
-        "Panama Geisha"
+        "T2722"
       ],
       "specs": {
-        "Bean Screen Size": "Elongated / Average (WCR scale)",
-        "Genetic Lineage": "Ethiopian landrace lineage (Panama propagation)",
-        "Leaf Rust Resistance": "Susceptible to major diseases",
-        "Optimal Altitude (MASL)": "N/A",
+        "Bean Screen Size": "Average",
+        "Genetic Lineage": "Ethiopian landrace",
+        "Leaf Rust Resistance": "Intermediate resistance",
+        "Optimal Altitude (MASL)": "High (>1600m at 0-5° lat; >1300m at 5-15°)",
         "Species": "Coffea arabica",
         "Stature": "Tall"
       },
       "prompts": [
-        "classic-varietal-brewer",
         "rare-cultivar-ferment",
         "varietal"
       ],
       "citations": [
         {
           "ref_num": 1,
-          "source_title": "World Coffee Research, Arabica Coffee Varieties Catalog: Geisha (Panama)",
-          "deep_url": "https://varieties.worldcoffeeresearch.org/varieties/geisha-panama#:~:text=Panamanian%20Geisha",
-          "locator": "WCR Entry: Geisha (Panama)",
-          "verbatim_quote": "Panamanian Geisha has exceptionally high quality at high altitudes. The term Geisha is often applied to other coffees that do not share the distinct genetics of Panamanian Geisha."
+          "source_title": "World Coffee Research, Coffee Varieties Catalog: Geisha (Panama)",
+          "deep_url": "https://varieties.worldcoffeeresearch.org/varieties/geisha-panama#:~:text=Panamanian%20Geisha%20has%20exceptionally%20high%20quality%20at%20high",
+          "locator": "Morphology, Agronomy & Summary",
+          "verbatim_quote": "Panamanian Geisha has exceptionally high quality at high altitudes."
         },
         {
           "ref_num": 2,
-          "source_title": "World Coffee Research, Sensory Lexicon 2.0",
-          "deep_url": "https://worldcoffeeresearch.org/resources/sensory-lexicon#:~:text=Lexicon%202.0",
-          "locator": "Sensory Lexicon 2.0 Overview",
-          "verbatim_quote": "A tool for understanding and measuring coffee flavors and aromas. Lexicon 2.0 was published October 2017 and includes globally available references for 24 attributes."
+          "source_title": "World Coffee Research, Coffee Varieties Catalog: Geisha (Panama) (Background)",
+          "deep_url": "https://varieties.worldcoffeeresearch.org/varieties/geisha-panama#:~:text=This%20variety%20was%20originally%20collected%20from%20coffee%20forests",
+          "locator": "Background & Agronomic Notes",
+          "verbatim_quote": "This variety was originally collected from coffee forests in Ethiopia in the 1930s."
+        }
+      ]
+    },
+    {
+      "slug": "varietals/java",
+      "title": "Java",
+      "description": "High quality in Central America. Tolerant to major diseases, with low fertilizer requirement. Good choice for smallholder farmers.",
+      "subtitle": null,
+      "primary_metric": "Bean: Large | Rust: Low resistance/susceptible",
+      "category": "varietals",
+      "roast_tier": "City",
+      "roast_points": 60,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-13T16:20:40.754Z",
+      "verified": 1,
+      "primary_source_title": "World Coffee Research: Java Arabica Variety Dossier",
+      "primary_source_url": "https://varieties.worldcoffeeresearch.org/varieties/java",
+      "source_excerpt": "High quality in Central America.",
+      "reviewed_by": "wcr-etl",
+      "is_keystone": 0,
+      "tags": [
+        "arabica-cultivar",
+        "ethiopia",
+        "heirloom-landrace",
+        "wcr-catalog"
+      ],
+      "aliases": [
+        "Java"
+      ],
+      "specs": {
+        "Bean Screen Size": "Large",
+        "Genetic Lineage": "Ethiopian landrace",
+        "Leaf Rust Resistance": "Low resistance/susceptible",
+        "Optimal Altitude (MASL)": "High (>1600m at 0-5° lat; >1300m at 5-15°)",
+        "Species": "Coffea arabica",
+        "Stature": "Tall"
+      },
+      "prompts": [
+        "classic-varietal-brewer",
+        "varietal"
+      ],
+      "citations": [
+        {
+          "ref_num": 1,
+          "source_title": "World Coffee Research, Coffee Varieties Catalog: Java",
+          "deep_url": "https://varieties.worldcoffeeresearch.org/varieties/java#:~:text=High%20quality%20in%20Central%20America.",
+          "locator": "Morphology, Agronomy & Summary",
+          "verbatim_quote": "High quality in Central America."
         },
         {
-          "ref_num": 3,
-          "source_title": "NCBI PubChem Compound Summary for CID 6549: Linalool",
-          "deep_url": "https://pubchem.ncbi.nlm.nih.gov/compound/6549#:~:text=Linalool",
-          "locator": "PubChem CID 6549 · Compound Summary",
-          "verbatim_quote": "Linalool is a monoterpenoid that is octa-1,6-diene substituted by methyl groups at positions 3 and 7 and a hydroxy group at position 3. It has a role as a volatile oil component."
+          "ref_num": 2,
+          "source_title": "World Coffee Research, Coffee Varieties Catalog: Java (Background)",
+          "deep_url": "https://varieties.worldcoffeeresearch.org/varieties/java#:~:text=Java%20has%20a%20long%20history%20of%20cultivation.",
+          "locator": "Background & Agronomic Notes",
+          "verbatim_quote": "Java has a long history of cultivation."
+        }
+      ]
+    },
+    {
+      "slug": "varietals/k7",
+      "title": "K7",
+      "description": "Tolerant to coffee berry disease. Found primarily in Kenya and Tanzania.",
+      "subtitle": null,
+      "primary_metric": "Bean: Large | Rust: Low resistance/susceptible",
+      "category": "varietals",
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-13T16:20:53.933Z",
+      "verified": 1,
+      "primary_source_title": "World Coffee Research: K7 Arabica Variety Dossier",
+      "primary_source_url": "https://varieties.worldcoffeeresearch.org/varieties/k7",
+      "source_excerpt": "Tolerant to coffee berry disease.",
+      "reviewed_by": "wcr-etl",
+      "is_keystone": 0,
+      "tags": [
+        "arabica-cultivar",
+        "bourbon-lineage",
+        "kenya",
+        "typica-lineage",
+        "wcr-catalog"
+      ],
+      "aliases": [
+        "K7"
+      ],
+      "specs": {
+        "Bean Screen Size": "Large",
+        "Genetic Lineage": "Bourbon-Typica group (Bourbon related); Selected from French Mission. Bourbon-like genetic background.",
+        "Leaf Rust Resistance": "Low resistance/susceptible",
+        "Optimal Altitude (MASL)": "Low (1000-1200m at 0-5°); Medium (1200-1600m at 0-5°)",
+        "Species": "Coffea arabica",
+        "Stature": "Tall"
+      },
+      "prompts": [
+        "classic-varietal-brewer",
+        "varietal"
+      ],
+      "citations": [
+        {
+          "ref_num": 1,
+          "source_title": "World Coffee Research, Coffee Varieties Catalog: K7",
+          "deep_url": "https://varieties.worldcoffeeresearch.org/varieties/k7#:~:text=Tolerant%20to%20coffee%20berry%20disease.",
+          "locator": "Morphology, Agronomy & Summary",
+          "verbatim_quote": "Tolerant to coffee berry disease."
         },
         {
-          "ref_num": 4,
-          "source_title": "Specialty Coffee Association, SCA Coffee Standards",
-          "deep_url": "https://sca.coffee/research/coffee-standards#:~:text=documented%20set%20of%20guidelines",
-          "locator": "SCA Technical Standards Framework",
-          "verbatim_quote": "A standard is a documented set of guidelines or requirements used across an industry to create consistency, quality, and shared best practices."
+          "ref_num": 2,
+          "source_title": "World Coffee Research, Coffee Varieties Catalog: K7 (Background)",
+          "deep_url": "https://varieties.worldcoffeeresearch.org/varieties/k7#:~:text=K7%20was%20released%20in%20Kenya%20in%201936%20after",
+          "locator": "Background & Agronomic Notes",
+          "verbatim_quote": "K7 was released in Kenya in 1936 after five generations of selection from the original population by Scott Agricultural Laboratories (for a history of Scott Labs see SL28."
         }
       ]
     },
@@ -3187,86 +4300,508 @@
     {
       "slug": "varietals/maragogipe",
       "title": "Maragogipe",
-      "description": "Large-seeded gigantism mutation of Typica discovered in Bahia, Brazil (screen 19-20+), yielding low acidity, white-tea delicacy, and toasted cashew body.",
+      "description": "Good to very good cup quality in Central America, but highly susceptible to rust. Very low yielding, large leaves and large internodes.",
       "subtitle": null,
-      "primary_metric": null,
+      "primary_metric": "Bean: Very Large | Rust: Low resistance/susceptible",
       "category": "varietals",
       "roast_tier": "City",
       "roast_points": 60,
       "sponsored": false,
       "shop_url": null,
-      "updated_at": "2026-12-02T19:22:56.402Z",
-      "verified": 0,
-      "primary_source_title": "Pending verification audit",
-      "primary_source_url": "",
-      "source_excerpt": "",
-      "reviewed_by": "quarantined",
-      "is_keystone": 0,
-      "tags": [
-        "arabica-cultivar",
-        "hybrid-cultivar",
-        "typica-lineage"
-      ],
-      "aliases": [
-        "Elephant Bean",
-        "Marago",
-        "Maragogipe",
-        "Maragogype"
-      ],
-      "specs": {
-        "Altitude": "1,100–1,750 masl",
-        "Cup Profile": "Chamomile, mild pear, toasted cashew, honey",
-        "Famous Offspring": "Parent of Pacamara (with Pacas)",
-        "Lineage": "Natural gigantism mutation of Typica",
-        "Origin": "Maragogipe, Bahia, Brazil (1870)",
-        "Screen Size": "19–22 (largest commercial Arabica seed)"
-      },
-      "prompts": [
-        "rare-cultivar-ferment",
-        "varietal"
-      ],
-      "citations": []
-    },
-    {
-      "slug": "varietals/pacamara",
-      "title": "Pacamara",
-      "description": "El Salvadoran giant-bean hybrid of Pacas and Maragogipe delivering tropical fruit, savory herbs, and creamy body.",
-      "subtitle": null,
-      "primary_metric": null,
-      "category": "varietals",
-      "roast_tier": "French / Vienna",
-      "roast_points": 15,
-      "sponsored": false,
-      "shop_url": null,
-      "updated_at": "2026-12-02T19:22:56.402Z",
-      "verified": 0,
-      "primary_source_title": "Pending verification audit",
-      "primary_source_url": "",
-      "source_excerpt": "",
-      "reviewed_by": "quarantined",
+      "updated_at": "2026-12-13T16:20:38.525Z",
+      "verified": 1,
+      "primary_source_title": "World Coffee Research: Maragogipe Arabica Variety Dossier",
+      "primary_source_url": "https://varieties.worldcoffeeresearch.org/varieties/maragogipe",
+      "source_excerpt": "Good to very good cup quality in Central America, but highly susceptible to rust.",
+      "reviewed_by": "wcr-etl",
       "is_keystone": 0,
       "tags": [
         "arabica-cultivar",
         "bourbon-lineage",
-        "hybrid-cultivar"
+        "typica-lineage",
+        "wcr-catalog"
       ],
       "aliases": [
-        "El Salvador Pacamara",
-        "Pacamara"
+        "Maragogipe"
       ],
       "specs": {
-        "Altitude": "1,300–1,800 masl",
-        "Breeder": "ISIC (El Salvador, 1958)",
-        "Cup Profile": "Mango, papaya, green peppercorn, buttercream",
-        "Ideal Process": "Washed or Honey Process",
-        "Parentage": "Pacas × Maragogipe",
-        "Screen Size": "18–20+ (Elephant screen)"
+        "Bean Screen Size": "Very Large",
+        "Genetic Lineage": "Bourbon-Typica group (Typica related); A natural mutation of Typica",
+        "Leaf Rust Resistance": "Low resistance/susceptible",
+        "Optimal Altitude (MASL)": "High (>1600m at 0-5° lat; >1300m at 5-15°)",
+        "Species": "Coffea arabica",
+        "Stature": "Tall"
       },
       "prompts": [
         "classic-varietal-brewer",
         "varietal"
       ],
-      "citations": []
+      "citations": [
+        {
+          "ref_num": 1,
+          "source_title": "World Coffee Research, Coffee Varieties Catalog: Maragogipe",
+          "deep_url": "https://varieties.worldcoffeeresearch.org/varieties/maragogipe#:~:text=Good%20to%20very%20good%20cup%20quality%20in%20Central",
+          "locator": "Morphology, Agronomy & Summary",
+          "verbatim_quote": "Good to very good cup quality in Central America, but highly susceptible to rust."
+        },
+        {
+          "ref_num": 2,
+          "source_title": "World Coffee Research, Coffee Varieties Catalog: Maragogipe (Background)",
+          "deep_url": "https://varieties.worldcoffeeresearch.org/varieties/maragogipe#:~:text=A%20natural%20mutation%20of%20Typica%2C%20discovered%20near%20the",
+          "locator": "Background & Agronomic Notes",
+          "verbatim_quote": "A natural mutation of Typica, discovered near the Brazilian city of Maragogipe in 1870."
+        }
+      ]
+    },
+    {
+      "slug": "varietals/marsellesa",
+      "title": "Marsellesa",
+      "description": "High yielding plant adapted to medium altitudes. Notably high acidity in the cup.",
+      "subtitle": "Sarchimor",
+      "primary_metric": "Bean: Average | Rust: Intermediate resistance",
+      "category": "varietals",
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-13T16:20:44.060Z",
+      "verified": 1,
+      "primary_source_title": "World Coffee Research: Marsellesa Arabica Variety Dossier",
+      "primary_source_url": "https://varieties.worldcoffeeresearch.org/varieties/marsellesa",
+      "source_excerpt": "High yielding plant adapted to medium altitudes.",
+      "reviewed_by": "wcr-etl",
+      "is_keystone": 0,
+      "tags": [
+        "arabica-cultivar",
+        "hybrid-cultivar",
+        "wcr-catalog"
+      ],
+      "aliases": [
+        "Marsellesa"
+      ],
+      "specs": {
+        "Bean Screen Size": "Average",
+        "Genetic Lineage": "Introgressed (Sarchimor related); Timor Hybrid 832/2 x Villa Sarchi CIFC 971/10",
+        "Leaf Rust Resistance": "Intermediate resistance",
+        "Optimal Altitude (MASL)": "Low (1000-1200m at 0-5°); Medium (1200-1600m at 0-5°)",
+        "Species": "Coffea arabica",
+        "Stature": "Dwarf/Compact"
+      },
+      "prompts": [
+        "rare-cultivar-ferment",
+        "varietal"
+      ],
+      "citations": [
+        {
+          "ref_num": 1,
+          "source_title": "World Coffee Research, Coffee Varieties Catalog: Marsellesa",
+          "deep_url": "https://varieties.worldcoffeeresearch.org/varieties/marsellesa#:~:text=High%20yielding%20plant%20adapted%20to%20medium%20altitudes.",
+          "locator": "Morphology, Agronomy & Summary",
+          "verbatim_quote": "High yielding plant adapted to medium altitudes."
+        },
+        {
+          "ref_num": 2,
+          "source_title": "World Coffee Research, Coffee Varieties Catalog: Marsellesa (Background)",
+          "deep_url": "https://varieties.worldcoffeeresearch.org/varieties/marsellesa#:~:text=A%20cross%20between%20Timor%20Hybrid%20832%2F2%20and%20%5BVilla",
+          "locator": "Background & Agronomic Notes",
+          "verbatim_quote": "\"A cross between Timor Hybrid 832/2 and [Villa Sarchi] (/varieties/villa-sarchi) CIFC 971/10."
+        }
+      ]
+    },
+    {
+      "slug": "varietals/milenio",
+      "title": "Milenio",
+      "description": "Very high-yielding variety, with rust resistance and good quality at elevations above 1300 meters. Variety not uniform.",
+      "subtitle": "H10",
+      "primary_metric": "Bean: Large | Rust: Highly resistant",
+      "category": "varietals",
+      "roast_tier": "Ultralight",
+      "roast_points": 100,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-13T16:20:55.039Z",
+      "verified": 1,
+      "primary_source_title": "World Coffee Research: Milenio Arabica Variety Dossier",
+      "primary_source_url": "https://varieties.worldcoffeeresearch.org/varieties/milenio",
+      "source_excerpt": "Very high-yielding variety, with rust resistance and good quality at elevations above 1300 meters.",
+      "reviewed_by": "wcr-etl",
+      "is_keystone": 0,
+      "tags": [
+        "arabica-cultivar",
+        "hybrid-cultivar",
+        "rust-resistant",
+        "wcr-catalog"
+      ],
+      "aliases": [
+        "H10",
+        "Milenio",
+        "Milenio H10"
+      ],
+      "specs": {
+        "Bean Screen Size": "Large",
+        "Genetic Lineage": "F1 hybrid (introgressed); T5296 x Rume Sudan",
+        "Leaf Rust Resistance": "Highly resistant",
+        "Optimal Altitude (MASL)": "Medium (1200-1600m at 0-5°); High (>1600m at 0-5°)",
+        "Species": "Coffea arabica",
+        "Stature": "Dwarf/Compact"
+      },
+      "prompts": [
+        "rare-cultivar-ferment",
+        "varietal"
+      ],
+      "citations": [
+        {
+          "ref_num": 1,
+          "source_title": "World Coffee Research, Coffee Varieties Catalog: Milenio",
+          "deep_url": "https://varieties.worldcoffeeresearch.org/varieties/milenio#:~:text=Very%20high-yielding%20variety%2C%20with%20rust%20resistance%20and%20good",
+          "locator": "Morphology, Agronomy & Summary",
+          "verbatim_quote": "Very high-yielding variety, with rust resistance and good quality at elevations above 1300 meters."
+        },
+        {
+          "ref_num": 2,
+          "source_title": "World Coffee Research, Coffee Varieties Catalog: Milenio (Background)",
+          "deep_url": "https://varieties.worldcoffeeresearch.org/varieties/milenio#:~:text=A%20first-generation%20F1%20hybrid%20originating%20from%20a%20cross",
+          "locator": "Background & Agronomic Notes",
+          "verbatim_quote": "A first-generation (F1) hybrid originating from a cross between rust-resistant T5296 and Ethiopian landrace Rume Sudan."
+        }
+      ]
+    },
+    {
+      "slug": "varietals/mundo-novo",
+      "title": "Mundo Novo",
+      "description": "A vigorous and productive plant with good quality cup but susceptible to major diseases. Grown widely in South America, but rarely in Central America and the Caribbean.",
+      "subtitle": null,
+      "primary_metric": "Bean: Average | Rust: Low resistance/susceptible",
+      "category": "varietals",
+      "roast_tier": "Full City",
+      "roast_points": 30,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-13T16:20:39.636Z",
+      "verified": 1,
+      "primary_source_title": "World Coffee Research: Mundo Novo Arabica Variety Dossier",
+      "primary_source_url": "https://varieties.worldcoffeeresearch.org/varieties/mundo-novo",
+      "source_excerpt": "A vigorous and productive plant with good quality cup but susceptible to major diseases.",
+      "reviewed_by": "wcr-etl",
+      "is_keystone": 0,
+      "tags": [
+        "arabica-cultivar",
+        "bourbon-lineage",
+        "hybrid-cultivar",
+        "typica-lineage",
+        "wcr-catalog"
+      ],
+      "aliases": [
+        "Mundo Novo"
+      ],
+      "specs": {
+        "Bean Screen Size": "Average",
+        "Genetic Lineage": "Bourbon-Typica group (Typica and Bourbon related); Typica x Bourbon",
+        "Leaf Rust Resistance": "Low resistance/susceptible",
+        "Optimal Altitude (MASL)": "High (>1600m at 0-5° lat; >1300m at 5-15°)",
+        "Species": "Coffea arabica",
+        "Stature": "Tall"
+      },
+      "prompts": [
+        "classic-varietal-brewer",
+        "varietal"
+      ],
+      "citations": [
+        {
+          "ref_num": 1,
+          "source_title": "World Coffee Research, Coffee Varieties Catalog: Mundo Novo",
+          "deep_url": "https://varieties.worldcoffeeresearch.org/varieties/mundo-novo#:~:text=A%20vigorous%20and%20productive%20plant%20with%20good%20quality",
+          "locator": "Morphology, Agronomy & Summary",
+          "verbatim_quote": "A vigorous and productive plant with good quality cup but susceptible to major diseases."
+        },
+        {
+          "ref_num": 2,
+          "source_title": "World Coffee Research, Coffee Varieties Catalog: Mundo Novo (Background)",
+          "deep_url": "https://varieties.worldcoffeeresearch.org/varieties/mundo-novo#:~:text=Mundo%20Novo%20is%20the%20result%20of%20a%20natural",
+          "locator": "Background & Agronomic Notes",
+          "verbatim_quote": "Mundo Novo is the result of a natural cross between the Bourbon and Typica varieties found in Mineiros do Tiete, Sao Paulo, Brazil."
+        }
+      ]
+    },
+    {
+      "slug": "varietals/obata-red",
+      "title": "Obata (Red)",
+      "description": "A high yielding, rust-resistant Brazilian variety recently introduced to Costa Rica.",
+      "subtitle": "Sarchimor",
+      "primary_metric": "Bean: Large | Rust: Intermediate resistance",
+      "category": "varietals",
+      "roast_tier": "Ultralight",
+      "roast_points": 100,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-13T16:20:51.752Z",
+      "verified": 1,
+      "primary_source_title": "World Coffee Research: Obata (Red) Arabica Variety Dossier",
+      "primary_source_url": "https://varieties.worldcoffeeresearch.org/varieties/obata-red",
+      "source_excerpt": "A high yielding, rust-resistant Brazilian variety recently introduced to Costa Rica.",
+      "reviewed_by": "wcr-etl",
+      "is_keystone": 0,
+      "tags": [
+        "arabica-cultivar",
+        "hybrid-cultivar",
+        "wcr-catalog"
+      ],
+      "aliases": [
+        "Obata (Red)"
+      ],
+      "specs": {
+        "Bean Screen Size": "Large",
+        "Genetic Lineage": "Introgressed (Sarchimor related); Timor Hybrid 832/2 x Villa Sarchi CIFC 971/10",
+        "Leaf Rust Resistance": "Intermediate resistance",
+        "Optimal Altitude (MASL)": "Low (1000-1200m at 0-5°); Medium (1200-1600m at 0-5°)",
+        "Species": "Coffea arabica",
+        "Stature": "Dwarf/Compact"
+      },
+      "prompts": [
+        "rare-cultivar-ferment",
+        "varietal"
+      ],
+      "citations": [
+        {
+          "ref_num": 1,
+          "source_title": "World Coffee Research, Coffee Varieties Catalog: Obata (Red)",
+          "deep_url": "https://varieties.worldcoffeeresearch.org/varieties/obata-red#:~:text=A%20high%20yielding%2C%20rust-resistant%20Brazilian%20variety%20recently%20introduced",
+          "locator": "Morphology, Agronomy & Summary",
+          "verbatim_quote": "A high yielding, rust-resistant Brazilian variety recently introduced to Costa Rica."
+        },
+        {
+          "ref_num": 2,
+          "source_title": "World Coffee Research, Coffee Varieties Catalog: Obata (Red) (Background)",
+          "deep_url": "https://varieties.worldcoffeeresearch.org/varieties/obata-red#:~:text=A%20cross%20between%20Timor%20Hybrid%20832%2F2%20and%20Villa",
+          "locator": "Background & Agronomic Notes",
+          "verbatim_quote": "A cross between Timor Hybrid 832/2 and Villa Sarchi CIFC 971/10."
+        }
+      ]
+    },
+    {
+      "slug": "varietals/pacamara",
+      "title": "Pacamara",
+      "description": "Capable of producing exceptional cup quality. Very high susceptibility to coffee leaf rust. Variety not uniform; plants are not stable from one generation to the next.",
+      "subtitle": null,
+      "primary_metric": "Bean: Very Large | Rust: Low resistance/susceptible",
+      "category": "varietals",
+      "roast_tier": "City",
+      "roast_points": 60,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-13T16:20:34.121Z",
+      "verified": 1,
+      "primary_source_title": "World Coffee Research: Pacamara Arabica Variety Dossier",
+      "primary_source_url": "https://varieties.worldcoffeeresearch.org/varieties/pacamara",
+      "source_excerpt": "Capable of producing exceptional cup quality.",
+      "reviewed_by": "wcr-etl",
+      "is_keystone": 1,
+      "tags": [
+        "arabica-cultivar",
+        "bourbon-lineage",
+        "hybrid-cultivar",
+        "typica-lineage",
+        "wcr-catalog"
+      ],
+      "aliases": [
+        "Pacamara"
+      ],
+      "specs": {
+        "Bean Screen Size": "Very Large",
+        "Genetic Lineage": "Bourbon-Typica group (Typica and Bourbon related); Pacas x Maragogipe",
+        "Leaf Rust Resistance": "Low resistance/susceptible",
+        "Optimal Altitude (MASL)": "High (>1600m at 0-5° lat; >1300m at 5-15°)",
+        "Species": "Coffea arabica",
+        "Stature": "Dwarf/Compact"
+      },
+      "prompts": [
+        "classic-varietal-brewer",
+        "varietal"
+      ],
+      "citations": [
+        {
+          "ref_num": 1,
+          "source_title": "World Coffee Research, Coffee Varieties Catalog: Pacamara",
+          "deep_url": "https://varieties.worldcoffeeresearch.org/varieties/pacamara#:~:text=Capable%20of%20producing%20exceptional%20cup%20quality.",
+          "locator": "Morphology, Agronomy & Summary",
+          "verbatim_quote": "Capable of producing exceptional cup quality."
+        },
+        {
+          "ref_num": 2,
+          "source_title": "World Coffee Research, Coffee Varieties Catalog: Pacamara (Background)",
+          "deep_url": "https://varieties.worldcoffeeresearch.org/varieties/pacamara#:~:text=Originated%20from%20a%20cross%20between%20Pacas%20and%20Maragogipe.",
+          "locator": "Background & Agronomic Notes",
+          "verbatim_quote": "Originated from a cross between Pacas and Maragogipe."
+        }
+      ]
+    },
+    {
+      "slug": "varietals/pacas",
+      "title": "Pacas",
+      "description": "Standard quality in Central America. Very high susceptibility to coffee leaf rust.",
+      "subtitle": null,
+      "primary_metric": "Bean: Average | Rust: Low resistance/susceptible",
+      "category": "varietals",
+      "roast_tier": "City",
+      "roast_points": 60,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-13T16:20:35.227Z",
+      "verified": 1,
+      "primary_source_title": "World Coffee Research: Pacas Arabica Variety Dossier",
+      "primary_source_url": "https://varieties.worldcoffeeresearch.org/varieties/pacas",
+      "source_excerpt": "Standard quality in Central America.",
+      "reviewed_by": "wcr-etl",
+      "is_keystone": 0,
+      "tags": [
+        "arabica-cultivar",
+        "bourbon-lineage",
+        "typica-lineage",
+        "wcr-catalog"
+      ],
+      "aliases": [
+        "Pacas"
+      ],
+      "specs": {
+        "Bean Screen Size": "Average",
+        "Genetic Lineage": "Bourbon-Typica group (Bourbon related); A natural mutation of Bourbon.",
+        "Leaf Rust Resistance": "Low resistance/susceptible",
+        "Optimal Altitude (MASL)": "High (>1600m at 0-5° lat; >1300m at 5-15°)",
+        "Species": "Coffea arabica",
+        "Stature": "Dwarf/Compact"
+      },
+      "prompts": [
+        "classic-varietal-brewer",
+        "varietal"
+      ],
+      "citations": [
+        {
+          "ref_num": 1,
+          "source_title": "World Coffee Research, Coffee Varieties Catalog: Pacas",
+          "deep_url": "https://varieties.worldcoffeeresearch.org/varieties/pacas#:~:text=Standard%20quality%20in%20Central%20America.",
+          "locator": "Morphology, Agronomy & Summary",
+          "verbatim_quote": "Standard quality in Central America."
+        },
+        {
+          "ref_num": 2,
+          "source_title": "World Coffee Research, Coffee Varieties Catalog: Pacas (Background)",
+          "deep_url": "https://varieties.worldcoffeeresearch.org/varieties/pacas#:~:text=Pacas%20is%20a%20natural%20mutation%20of%20Bourbon%2C%20similar",
+          "locator": "Background & Agronomic Notes",
+          "verbatim_quote": "Pacas is a natural mutation of Bourbon, similar to Caturra in Brazil and Villa Sarchi in Costa Rica."
+        }
+      ]
+    },
+    {
+      "slug": "varietals/pache",
+      "title": "Pache",
+      "description": "A compact plant with medium yield and good quality, but highly susceptible to major diseases.",
+      "subtitle": null,
+      "primary_metric": "Bean: Large | Rust: Low resistance/susceptible",
+      "category": "varietals",
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-13T16:20:50.638Z",
+      "verified": 1,
+      "primary_source_title": "World Coffee Research: Pache Arabica Variety Dossier",
+      "primary_source_url": "https://varieties.worldcoffeeresearch.org/varieties/pache",
+      "source_excerpt": "A compact plant with medium yield and good quality, but highly susceptible to major diseases.",
+      "reviewed_by": "wcr-etl",
+      "is_keystone": 0,
+      "tags": [
+        "arabica-cultivar",
+        "bourbon-lineage",
+        "typica-lineage",
+        "wcr-catalog"
+      ],
+      "aliases": [
+        "Pache"
+      ],
+      "specs": {
+        "Bean Screen Size": "Large",
+        "Genetic Lineage": "Bourbon-Typica group (Typica related); A natural mutation of Typica.",
+        "Leaf Rust Resistance": "Low resistance/susceptible",
+        "Optimal Altitude (MASL)": "High (>1600m at 0-5° lat; >1300m at 5-15°)",
+        "Species": "Coffea arabica",
+        "Stature": "Dwarf/Compact"
+      },
+      "prompts": [
+        "rare-cultivar-ferment",
+        "varietal"
+      ],
+      "citations": [
+        {
+          "ref_num": 1,
+          "source_title": "World Coffee Research, Coffee Varieties Catalog: Pache",
+          "deep_url": "https://varieties.worldcoffeeresearch.org/varieties/pache#:~:text=A%20compact%20plant%20with%20medium%20yield%20and%20good",
+          "locator": "Morphology, Agronomy & Summary",
+          "verbatim_quote": "A compact plant with medium yield and good quality, but highly susceptible to major diseases."
+        },
+        {
+          "ref_num": 2,
+          "source_title": "World Coffee Research, Coffee Varieties Catalog: Pache (Background)",
+          "deep_url": "https://varieties.worldcoffeeresearch.org/varieties/pache#:~:text=A%20natural%20mutation%20of%20the%20Typica%20variety%20related",
+          "locator": "Background & Agronomic Notes",
+          "verbatim_quote": "A natural mutation of the Typica variety related to a single gene that causes the plant to grow smaller (Dwarf/Compactism), which allows it to be planted more densely and achieve higher yields."
+        }
+      ]
+    },
+    {
+      "slug": "varietals/parainema",
+      "title": "Parainema",
+      "description": "Well-adapted to medium altitudes, resistant to coffee leaf rust and some nematodes.",
+      "subtitle": "Sarchimor",
+      "primary_metric": "Bean: Large | Rust: Highly resistant",
+      "category": "varietals",
+      "roast_tier": "Ultralight",
+      "roast_points": 100,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-13T16:20:52.835Z",
+      "verified": 1,
+      "primary_source_title": "World Coffee Research: Parainema Arabica Variety Dossier",
+      "primary_source_url": "https://varieties.worldcoffeeresearch.org/varieties/parainema",
+      "source_excerpt": "Well-adapted to medium altitudes, resistant to coffee leaf rust and some nematodes.",
+      "reviewed_by": "wcr-etl",
+      "is_keystone": 0,
+      "tags": [
+        "arabica-cultivar",
+        "hybrid-cultivar",
+        "rust-resistant",
+        "wcr-catalog"
+      ],
+      "aliases": [
+        "Parainema"
+      ],
+      "specs": {
+        "Bean Screen Size": "Large",
+        "Genetic Lineage": "Introgressed (Sarchimor related); Selection of T5296",
+        "Leaf Rust Resistance": "Highly resistant",
+        "Optimal Altitude (MASL)": "Low (1000-1200m at 0-5°); Medium (1200-1600m at 0-5°)",
+        "Species": "Coffea arabica",
+        "Stature": "Dwarf/Compact"
+      },
+      "prompts": [
+        "rare-cultivar-ferment",
+        "varietal"
+      ],
+      "citations": [
+        {
+          "ref_num": 1,
+          "source_title": "World Coffee Research, Coffee Varieties Catalog: Parainema",
+          "deep_url": "https://varieties.worldcoffeeresearch.org/varieties/parainema#:~:text=Well-adapted%20to%20medium%20altitudes%2C%20resistant%20to%20coffee%20leaf",
+          "locator": "Morphology, Agronomy & Summary",
+          "verbatim_quote": "Well-adapted to medium altitudes, resistant to coffee leaf rust and some nematodes."
+        },
+        {
+          "ref_num": 2,
+          "source_title": "World Coffee Research, Coffee Varieties Catalog: Parainema (Background)",
+          "deep_url": "https://varieties.worldcoffeeresearch.org/varieties/parainema#:~:text=Pedigree%20selection%20of%20%5BT5296%5D%20%2Fvarieties%2Ft5296%2C%20made%20by%20Instituto",
+          "locator": "Background & Agronomic Notes",
+          "verbatim_quote": "Pedigree selection of [T5296] (/varieties/t5296), made by Instituto Hondureño del Café (IHCAFE); released in 2004."
+        }
+      ]
     },
     {
       "slug": "varietals/pink-bourbon",
@@ -3358,6 +4893,63 @@
       "citations": []
     },
     {
+      "slug": "varietals/ruiru-11",
+      "title": "Ruiru 11",
+      "description": "High-yielding, Dwarf/Compact hybrid tolerant to coffee leaf rust and resistant to coffee berry disease (CBD). Released in Kenya.",
+      "subtitle": null,
+      "primary_metric": "Bean: Large | Rust: Highly resistant",
+      "category": "varietals",
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-13T16:20:42.025Z",
+      "verified": 1,
+      "primary_source_title": "World Coffee Research: Ruiru 11 Arabica Variety Dossier",
+      "primary_source_url": "https://varieties.worldcoffeeresearch.org/varieties/ruiru-11",
+      "source_excerpt": "High-yielding, Dwarf/Compact hybrid tolerant to coffee leaf rust and resistant to coffee berry disease (CBD).",
+      "reviewed_by": "wcr-etl",
+      "is_keystone": 0,
+      "tags": [
+        "arabica-cultivar",
+        "hybrid-cultivar",
+        "kenya",
+        "rust-resistant",
+        "wcr-catalog"
+      ],
+      "aliases": [
+        "Ruiru 11"
+      ],
+      "specs": {
+        "Bean Screen Size": "Large",
+        "Genetic Lineage": "F1 hybrid (introgressed); Composite variety made of many varieties. Catimor (female parent) x multicross selection involving K7, SL28, N39, Rume Sudan, among others (male parent).",
+        "Leaf Rust Resistance": "Highly resistant",
+        "Optimal Altitude (MASL)": "Low (1000-1200m at 0-5°); Medium (1200-1600m at 0-5°); High (>1600m at 0-5°)",
+        "Species": "Coffea arabica",
+        "Stature": "Dwarf/Compact"
+      },
+      "prompts": [
+        "rare-cultivar-ferment",
+        "varietal"
+      ],
+      "citations": [
+        {
+          "ref_num": 1,
+          "source_title": "World Coffee Research, Coffee Varieties Catalog: Ruiru 11",
+          "deep_url": "https://varieties.worldcoffeeresearch.org/varieties/ruiru-11#:~:text=High-yielding%2C%20Dwarf%2FCompact%20hybrid%20tolerant%20to%20coffee%20leaf%20rust",
+          "locator": "Morphology, Agronomy & Summary",
+          "verbatim_quote": "High-yielding, Dwarf/Compact hybrid tolerant to coffee leaf rust and resistant to coffee berry disease (CBD)."
+        },
+        {
+          "ref_num": 2,
+          "source_title": "World Coffee Research, Coffee Varieties Catalog: Ruiru 11 (Background)",
+          "deep_url": "https://varieties.worldcoffeeresearch.org/varieties/ruiru-11#:~:text=Ruiru%2011%20is%20a%20compact%2C%20high%20yielding%20variety",
+          "locator": "Background & Agronomic Notes",
+          "verbatim_quote": "Ruiru 11 is a compact, high yielding variety developed in Kenya to allow for more intensive coffee production with fewer losses from diseases and pests."
+        }
+      ]
+    },
+    {
       "slug": "varietals/sidra",
       "title": "Sidra",
       "description": "Competition-winning Ecuadorian cultivar blending Bourbon/Typica structure with Ethiopian floral and candied-berry intensity.",
@@ -3406,165 +4998,232 @@
     {
       "slug": "varietals/sl28",
       "title": "SL28",
-      "description": "Drought-tolerant Kenyan Bourbon-group selection created in the 1930s at Scott Agricultural Laboratories.",
+      "description": "Drought tolerant and very good cup quality potential, but susceptible to major diseases. Found commonly in Kenya, Malawi, Uganda, Zimbabwe.",
       "subtitle": null,
-      "primary_metric": null,
+      "primary_metric": "Bean: Large | Rust: Low resistance/susceptible",
       "category": "varietals",
       "roast_tier": "City",
       "roast_points": 60,
       "sponsored": false,
       "shop_url": null,
-      "updated_at": "2026-12-03 08:14:23",
+      "updated_at": "2026-12-13T16:20:31.941Z",
       "verified": 1,
-      "primary_source_title": "World Coffee Research — Arabica Coffee Varieties Catalog: SL28",
+      "primary_source_title": "World Coffee Research: SL28 Arabica Variety Dossier",
       "primary_source_url": "https://varieties.worldcoffeeresearch.org/varieties/sl28",
-      "source_excerpt": "Drought tolerant and very good cup quality potential, but susceptible to major diseases. Found commonly in Kenya, Malawi, Uganda, Zimbabwe.",
-      "reviewed_by": "editorial-audit",
+      "source_excerpt": "Drought tolerant and very good cup quality potential, but susceptible to major diseases.",
+      "reviewed_by": "wcr-etl",
       "is_keystone": 1,
       "tags": [
         "arabica-cultivar",
         "bourbon-lineage",
-        "ethiopia",
-        "hybrid-cultivar",
-        "kenya"
+        "kenya",
+        "typica-lineage",
+        "wcr-catalog"
       ],
       "aliases": [
-        "Kenyan SL28",
-        "SL 28",
-        "SL-28",
-        "Scott Labs 28"
+        "SL28"
       ],
       "specs": {
-        "Bean Screen Size": "Large (WCR scale)",
-        "Genetic Lineage": "Bourbon-Typica group (Kenyan SL selection)",
-        "Leaf Rust Resistance": "Susceptible (also susceptible to CBD)",
-        "Optimal Altitude (MASL)": "N/A",
+        "Bean Screen Size": "Large",
+        "Genetic Lineage": "Bourbon-Typica group (Bourbon related); Selection of \"Tanganika Drought Resistant.\" Bourbon-like genetic background.",
+        "Leaf Rust Resistance": "Low resistance/susceptible",
+        "Optimal Altitude (MASL)": "Medium (1200-1600m at 0-5°); High (>1600m at 0-5°)",
         "Species": "Coffea arabica",
         "Stature": "Tall"
       },
       "prompts": [
         "classic-varietal-brewer",
-        "rare-cultivar-ferment",
         "varietal"
       ],
       "citations": [
         {
           "ref_num": 1,
-          "source_title": "World Coffee Research, Arabica Coffee Varieties Catalog: SL28",
-          "deep_url": "https://varieties.worldcoffeeresearch.org/varieties/sl28#:~:text=Drought%20tolerant",
-          "locator": "WCR Entry: SL28",
-          "verbatim_quote": "Drought tolerant and very good cup quality potential, but susceptible to major diseases. Found commonly in Kenya, Malawi, Uganda, Zimbabwe."
+          "source_title": "World Coffee Research, Coffee Varieties Catalog: SL28",
+          "deep_url": "https://varieties.worldcoffeeresearch.org/varieties/sl28#:~:text=Drought%20tolerant%20and%20very%20good%20cup%20quality%20potential%2C",
+          "locator": "Morphology, Agronomy & Summary",
+          "verbatim_quote": "Drought tolerant and very good cup quality potential, but susceptible to major diseases."
         },
         {
           "ref_num": 2,
-          "source_title": "NCBI PubChem Compound Summary for CID 1004: Phosphoric Acid",
-          "deep_url": "https://pubchem.ncbi.nlm.nih.gov/compound/1004#:~:text=Phosphoric%20acid",
-          "locator": "PubChem CID 1004 · Compound Summary",
-          "verbatim_quote": "Phosphoric acid is a phosphorus oxoacid that consists of one oxo and three hydroxy groups joined covalently to a central phosphorus atom."
-        },
-        {
-          "ref_num": 3,
-          "source_title": "Specialty Coffee Association, SCA Coffee Standards",
-          "deep_url": "https://sca.coffee/research/coffee-standards#:~:text=documented%20set%20of%20guidelines",
-          "locator": "SCA Technical Standards Framework",
-          "verbatim_quote": "A standard is a documented set of guidelines or requirements used across an industry to create consistency, quality, and shared best practices."
-        },
-        {
-          "ref_num": 4,
-          "source_title": "Cameron, M.I. et al. (2020), Systematically Improving Espresso: Insights from Mathematical Modeling and Experiment, Matter",
-          "deep_url": "https://doi.org/10.1016/j.matt.2019.12.019",
-          "locator": "Matter Vol. 2, Issue 3 (2020)",
-          "verbatim_quote": "Grinding too fine under standard 9-bar pressure decreases extraction yield due to clogged puck flow and channeling; lowering pressure with coarser grinds restores flow uniformity."
+          "source_title": "World Coffee Research, Coffee Varieties Catalog: SL28 (Background)",
+          "deep_url": "https://varieties.worldcoffeeresearch.org/varieties/sl28#:~:text=SL28%20is%20among%20the%20most%20well-known%20and%20well-regarded",
+          "locator": "Background & Agronomic Notes",
+          "verbatim_quote": "SL28 is among the most well-known and well-regarded varieties of Africa."
         }
       ]
     },
     {
       "slug": "varietals/sl34",
       "title": "SL34",
-      "description": "Rain-tolerant Kenyan French Mission Bourbon selection paired with SL28 in Nyeri lots for heavier syrupy body and crisp red-currant acidity.",
+      "description": "Exceptional cup quality but highly susceptible to coffee berry disease. Found mostly in Kenya.",
       "subtitle": null,
-      "primary_metric": null,
-      "category": "varietals",
-      "roast_tier": "Full City",
-      "roast_points": 30,
-      "sponsored": false,
-      "shop_url": null,
-      "updated_at": "2026-12-02T19:22:56.402Z",
-      "verified": 0,
-      "primary_source_title": "Pending verification audit",
-      "primary_source_url": "",
-      "source_excerpt": "",
-      "reviewed_by": "quarantined",
-      "is_keystone": 0,
-      "tags": [
-        "arabica-cultivar",
-        "bourbon-lineage",
-        "kenya"
-      ],
-      "aliases": [
-        "SL 34",
-        "SL-34",
-        "SL34",
-        "Scott Labs 34"
-      ],
-      "specs": {
-        "Agronomy": "Higher yield & rainfall tolerance than SL28",
-        "Altitude": "1,500–2,100 masl",
-        "Breeder": "Scott Agricultural Laboratories (1930s)",
-        "Cup Profile": "Red currant, blood orange, dark caramel, winey body",
-        "Parentage": "French Mission Bourbon selection",
-        "Region Hub": "Nyeri, Kirinyaga, Murang'a (Kenya)"
-      },
-      "prompts": [
-        "classic-varietal-brewer",
-        "varietal"
-      ],
-      "citations": []
-    },
-    {
-      "slug": "varietals/sln-795",
-      "title": "SLN 795",
-      "description": "Iconic Indian specialty cultivar crossing Kent and S.288 for maple syrup sweetness, cardamom spice, and mild berry.",
-      "subtitle": null,
-      "primary_metric": null,
+      "primary_metric": "Bean: Large | Rust: Low resistance/susceptible",
       "category": "varietals",
       "roast_tier": "City",
       "roast_points": 60,
       "sponsored": false,
       "shop_url": null,
-      "updated_at": "2026-12-02T19:22:56.402Z",
-      "verified": 0,
-      "primary_source_title": "Pending verification audit",
-      "primary_source_url": "",
-      "source_excerpt": "",
-      "reviewed_by": "quarantined",
+      "updated_at": "2026-12-13T16:20:33.062Z",
+      "verified": 1,
+      "primary_source_title": "World Coffee Research: SL34 Arabica Variety Dossier",
+      "primary_source_url": "https://varieties.worldcoffeeresearch.org/varieties/sl34",
+      "source_excerpt": "Exceptional cup quality but highly susceptible to coffee berry disease.",
+      "reviewed_by": "wcr-etl",
       "is_keystone": 0,
       "tags": [
         "arabica-cultivar",
-        "hybrid-cultivar",
+        "bourbon-lineage",
         "kenya",
-        "typica-lineage"
+        "typica-lineage",
+        "wcr-catalog"
       ],
       "aliases": [
-        "Indian S.795",
-        "S.795",
-        "S795",
-        "SLN 795",
-        "Selection 795"
+        "SL34"
       ],
       "specs": {
-        "Altitude": "1,000–1,600 masl (shade-grown)",
-        "Breeder": "Central Coffee Research Institute (India, 1940s)",
-        "Cup Profile": "Maple syrup, cardamom, roasted hazelnut, dried fig",
-        "Disease Resistance": "Strong resistance to coffee leaf rust races I & II",
-        "Origin Hub": "Chikmagalur, Coorg, Biligirirangan Hills (India)",
-        "Parentage": "Kent × S.288 (Coffea liberica introgression)"
+        "Bean Screen Size": "Large",
+        "Genetic Lineage": "Bourbon-Typica group (Typica related); Typica-like genetic background.",
+        "Leaf Rust Resistance": "Low resistance/susceptible",
+        "Optimal Altitude (MASL)": "Medium (1200-1600m at 0-5°); High (>1600m at 0-5°)",
+        "Species": "Coffea arabica",
+        "Stature": "Tall"
       },
       "prompts": [
         "classic-varietal-brewer",
         "varietal"
       ],
-      "citations": []
+      "citations": [
+        {
+          "ref_num": 1,
+          "source_title": "World Coffee Research, Coffee Varieties Catalog: SL34",
+          "deep_url": "https://varieties.worldcoffeeresearch.org/varieties/sl34#:~:text=Exceptional%20cup%20quality%20but%20highly%20susceptible%20to%20coffee",
+          "locator": "Morphology, Agronomy & Summary",
+          "verbatim_quote": "Exceptional cup quality but highly susceptible to coffee berry disease."
+        },
+        {
+          "ref_num": 2,
+          "source_title": "World Coffee Research, Coffee Varieties Catalog: SL34 (Background)",
+          "deep_url": "https://varieties.worldcoffeeresearch.org/varieties/sl34#:~:text=SL34%20was%20originally%20selected%20in%20Kenya%20the%20late",
+          "locator": "Background & Agronomic Notes",
+          "verbatim_quote": "SL34 was originally selected in Kenya the late 1930s at the Scott Agricultural Laboratories (for more on Scott Labs, see SL28)."
+        }
+      ]
+    },
+    {
+      "slug": "varietals/sln-795",
+      "title": "SLN 795",
+      "description": "High-yielding variety that is widely cultivated in India.",
+      "subtitle": "Selection 3",
+      "primary_metric": "Bean: Large | Rust: Low resistance/susceptible",
+      "category": "varietals",
+      "roast_tier": "Nordic",
+      "roast_points": 85,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-13T16:20:48.441Z",
+      "verified": 1,
+      "primary_source_title": "World Coffee Research: S795 Arabica Variety Dossier",
+      "primary_source_url": "https://varieties.worldcoffeeresearch.org/varieties/s795",
+      "source_excerpt": "High-yielding variety that is widely cultivated in India.",
+      "reviewed_by": "wcr-etl",
+      "is_keystone": 0,
+      "tags": [
+        "arabica-cultivar",
+        "hybrid-cultivar",
+        "wcr-catalog"
+      ],
+      "aliases": [
+        "S.795",
+        "S795",
+        "SLN 795",
+        "Selection 3"
+      ],
+      "specs": {
+        "Bean Screen Size": "Large",
+        "Genetic Lineage": "Introgressed (Other); S288 x Kent",
+        "Leaf Rust Resistance": "Low resistance/susceptible",
+        "Optimal Altitude (MASL)": "High (>1600m at 0-5°); Medium (1200-1600m at 0-5°)",
+        "Species": "Coffea arabica",
+        "Stature": "Tall"
+      },
+      "prompts": [
+        "rare-cultivar-ferment",
+        "varietal"
+      ],
+      "citations": [
+        {
+          "ref_num": 1,
+          "source_title": "World Coffee Research, Coffee Varieties Catalog: S795",
+          "deep_url": "https://varieties.worldcoffeeresearch.org/varieties/s795#:~:text=High-yielding%20variety%20that%20is%20widely%20cultivated%20in%20India.",
+          "locator": "Morphology, Agronomy & Summary",
+          "verbatim_quote": "High-yielding variety that is widely cultivated in India."
+        },
+        {
+          "ref_num": 2,
+          "source_title": "World Coffee Research, Coffee Varieties Catalog: S795 (Background)",
+          "deep_url": "https://varieties.worldcoffeeresearch.org/varieties/s795#:~:text=S795%20is%20one%20of%20the%20most%20widely%20cultivated",
+          "locator": "Background & Agronomic Notes",
+          "verbatim_quote": "S795 is one of the most widely cultivated Arabica varieties in India."
+        }
+      ]
+    },
+    {
+      "slug": "varietals/starmaya",
+      "title": "Starmaya",
+      "description": "High yielding plant adapted to medium altitudes. Notably high acidity in the cup.",
+      "subtitle": null,
+      "primary_metric": "Bean: Large | Rust: Highly resistant",
+      "category": "varietals",
+      "roast_tier": "Ultralight",
+      "roast_points": 100,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-13T16:20:45.131Z",
+      "verified": 1,
+      "primary_source_title": "World Coffee Research: Starmaya Arabica Variety Dossier",
+      "primary_source_url": "https://varieties.worldcoffeeresearch.org/varieties/starmaya",
+      "source_excerpt": "High yielding plant adapted to medium altitudes.",
+      "reviewed_by": "wcr-etl",
+      "is_keystone": 0,
+      "tags": [
+        "arabica-cultivar",
+        "ethiopia",
+        "heirloom-landrace",
+        "hybrid-cultivar",
+        "rust-resistant",
+        "wcr-catalog"
+      ],
+      "aliases": [
+        "Starmaya"
+      ],
+      "specs": {
+        "Bean Screen Size": "Large",
+        "Genetic Lineage": "F1 hybrid (introgressed); Marsallesa x wild Ethiopian/Sudanese natural mutant",
+        "Leaf Rust Resistance": "Highly resistant",
+        "Optimal Altitude (MASL)": "Medium (1200-1600m at 0-5° lat; 900-1300m at 5-15°)",
+        "Species": "Coffea arabica",
+        "Stature": "Dwarf/Compact"
+      },
+      "prompts": [
+        "rare-cultivar-ferment",
+        "varietal"
+      ],
+      "citations": [
+        {
+          "ref_num": 1,
+          "source_title": "World Coffee Research, Coffee Varieties Catalog: Starmaya",
+          "deep_url": "https://varieties.worldcoffeeresearch.org/varieties/starmaya#:~:text=High%20yielding%20plant%20adapted%20to%20medium%20altitudes.",
+          "locator": "Morphology, Agronomy & Summary",
+          "verbatim_quote": "High yielding plant adapted to medium altitudes."
+        },
+        {
+          "ref_num": 2,
+          "source_title": "World Coffee Research, Coffee Varieties Catalog: Starmaya (Background)",
+          "deep_url": "https://varieties.worldcoffeeresearch.org/varieties/starmaya#:~:text=A%20first-generation%20F1%20hybrid%20originating%20from%20a%20cross",
+          "locator": "Background & Agronomic Notes",
+          "verbatim_quote": "A first-generation (F1) hybrid originating from a cross between Marsellesa and a male-sterile Ethiopian or Sudanese landrace variety."
+        }
+      ]
     },
     {
       "slug": "varietals/stenophylla",
@@ -3668,41 +5327,94 @@
       "citations": []
     },
     {
+      "slug": "varietals/tekisic",
+      "title": "Tekisic",
+      "description": "A variety selected in El Salvador, and known for very good cup quality in the highest altitudes.",
+      "subtitle": "Improved Bourbon",
+      "primary_metric": "Bean: Average | Rust: Low resistance/susceptible",
+      "category": "varietals",
+      "roast_tier": "Ultralight",
+      "roast_points": 100,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-13T16:20:49.533Z",
+      "verified": 1,
+      "primary_source_title": "World Coffee Research: Tekisic Arabica Variety Dossier",
+      "primary_source_url": "https://varieties.worldcoffeeresearch.org/varieties/tekisic",
+      "source_excerpt": "A variety selected in El Salvador, and known for very good cup quality in the highest altitudes.",
+      "reviewed_by": "wcr-etl",
+      "is_keystone": 0,
+      "tags": [
+        "arabica-cultivar",
+        "bourbon-lineage",
+        "typica-lineage",
+        "wcr-catalog"
+      ],
+      "aliases": [
+        "Improved Bourbon",
+        "Tekisic"
+      ],
+      "specs": {
+        "Bean Screen Size": "Average",
+        "Genetic Lineage": "Bourbon-Typica group (Bourbon related); A selection of the Bourbon variety",
+        "Leaf Rust Resistance": "Low resistance/susceptible",
+        "Optimal Altitude (MASL)": "High (>1600m at 0-5° lat; >1300m at 5-15°)",
+        "Species": "Coffea arabica",
+        "Stature": "Tall"
+      },
+      "prompts": [
+        "rare-cultivar-ferment",
+        "varietal"
+      ],
+      "citations": [
+        {
+          "ref_num": 1,
+          "source_title": "World Coffee Research, Coffee Varieties Catalog: Tekisic",
+          "deep_url": "https://varieties.worldcoffeeresearch.org/varieties/tekisic#:~:text=A%20variety%20selected%20in%20El%20Salvador%2C%20and%20known",
+          "locator": "Morphology, Agronomy & Summary",
+          "verbatim_quote": "A variety selected in El Salvador, and known for very good cup quality in the highest altitudes."
+        },
+        {
+          "ref_num": 2,
+          "source_title": "World Coffee Research, Coffee Varieties Catalog: Tekisic (Background)",
+          "deep_url": "https://varieties.worldcoffeeresearch.org/varieties/tekisic#:~:text=A%20selection%20of%20the%20Bourbon%20variety%20made%20by",
+          "locator": "Background & Agronomic Notes",
+          "verbatim_quote": "A selection of the Bourbon variety made by the Salvadoran Institute for Coffee Research (ISIC) beginning in the 1949 and released in 1977."
+        }
+      ]
+    },
+    {
       "slug": "varietals/typica",
       "title": "Typica",
-      "description": "Foundational tall Coffea arabica cultivar with bronze leaf tips, large beans, and clean Central American cup quality.",
+      "description": "One of the most culturally and genetically important C. arabica coffees in the world, with high quality in Central America. Very high susceptibility to coffee leaf rust, well-adapted to the coldest conditions.",
       "subtitle": null,
-      "primary_metric": null,
+      "primary_metric": "Bean: Large | Rust: Low resistance/susceptible",
       "category": "varietals",
       "roast_tier": "Full City",
       "roast_points": 30,
       "sponsored": false,
       "shop_url": null,
-      "updated_at": "2026-12-03 08:14:23",
+      "updated_at": "2026-12-13T16:20:29.927Z",
       "verified": 1,
-      "primary_source_title": "World Coffee Research — Arabica Coffee Varieties Catalog: Typica",
+      "primary_source_title": "World Coffee Research: Typica Arabica Variety Dossier",
       "primary_source_url": "https://varieties.worldcoffeeresearch.org/varieties/typica",
-      "source_excerpt": "One of the most culturally and genetically important C. arabica coffees in the world, with high quality in Central America. Very high susceptibility to coffee leaf rust, well-adapted to the coldest conditions.",
-      "reviewed_by": "editorial-audit",
+      "source_excerpt": "One of the most culturally and genetically important C. arabica coffees in the world, with high quality in Central America.",
+      "reviewed_by": "wcr-etl",
       "is_keystone": 1,
       "tags": [
         "arabica-cultivar",
         "bourbon-lineage",
-        "heirloom-landrace",
-        "typica-lineage"
+        "typica-lineage",
+        "wcr-catalog"
       ],
       "aliases": [
-        "Blue Mountain",
-        "Coffea arabica var. typica",
-        "Criollo",
-        "Kona",
         "Typica"
       ],
       "specs": {
-        "Bean Screen Size": "Large (WCR scale)",
-        "Genetic Lineage": "Bourbon-Typica group (Typica related)",
-        "Leaf Rust Resistance": "Very high susceptibility",
-        "Optimal Altitude (MASL)": "N/A",
+        "Bean Screen Size": "Large",
+        "Genetic Lineage": "Bourbon-Typica group (Typica related); Also called Criollo (Creole), Indio (Indian), Arábigo (Arabica), Plume Hidalgo, Blue Mountain, and Sumatra.",
+        "Leaf Rust Resistance": "Low resistance/susceptible",
+        "Optimal Altitude (MASL)": "High (>1600m at 0-5° lat; >1300m at 5-15°)",
         "Species": "Coffea arabica",
         "Stature": "Tall"
       },
@@ -3713,17 +5425,73 @@
       "citations": [
         {
           "ref_num": 1,
-          "source_title": "World Coffee Research, Arabica Coffee Varieties Catalog: Typica",
-          "deep_url": "https://varieties.worldcoffeeresearch.org/varieties/typica#:~:text=coffee%20leaf%20rust",
-          "locator": "WCR Entry: Typica",
-          "verbatim_quote": "One of the most culturally and genetically important C. arabica coffees in the world, with high quality in Central America. Very high susceptibility to coffee leaf rust, well-adapted to the coldest conditions."
+          "source_title": "World Coffee Research, Coffee Varieties Catalog: Typica",
+          "deep_url": "https://varieties.worldcoffeeresearch.org/varieties/typica#:~:text=One%20of%20the%20most%20culturally%20and%20genetically%20important",
+          "locator": "Morphology, Agronomy & Summary",
+          "verbatim_quote": "One of the most culturally and genetically important C. arabica coffees in the world, with high quality in Central America."
         },
         {
           "ref_num": 2,
-          "source_title": "Specialty Coffee Association, SCA Coffee Standards",
-          "deep_url": "https://sca.coffee/research/coffee-standards#:~:text=documented%20set%20of%20guidelines",
-          "locator": "SCA Technical Standards Framework",
-          "verbatim_quote": "A standard is a documented set of guidelines or requirements used across an industry to create consistency, quality, and shared best practices."
+          "source_title": "World Coffee Research, Coffee Varieties Catalog: Typica (Background)",
+          "deep_url": "https://varieties.worldcoffeeresearch.org/varieties/typica#:~:text=Typica%20is%20the%20most%20famous%20of%20the%20Typica-descended",
+          "locator": "Background & Agronomic Notes",
+          "verbatim_quote": "Typica is the most famous of the Typica-descended varieties."
+        }
+      ]
+    },
+    {
+      "slug": "varietals/villa-sarchi",
+      "title": "Villa Sarchi",
+      "description": "Well-adpated to highest altitude conditions and tolerant of strong winds.",
+      "subtitle": null,
+      "primary_metric": "Bean: Below Average | Rust: Low resistance/susceptible",
+      "category": "varietals",
+      "roast_tier": "City",
+      "roast_points": 60,
+      "sponsored": false,
+      "shop_url": null,
+      "updated_at": "2026-12-13T16:20:46.434Z",
+      "verified": 1,
+      "primary_source_title": "World Coffee Research: Villa Sarchi Arabica Variety Dossier",
+      "primary_source_url": "https://varieties.worldcoffeeresearch.org/varieties/villa-sarchi",
+      "source_excerpt": "Well-adpated to highest altitude conditions and tolerant of strong winds.",
+      "reviewed_by": "wcr-etl",
+      "is_keystone": 0,
+      "tags": [
+        "arabica-cultivar",
+        "bourbon-lineage",
+        "typica-lineage",
+        "wcr-catalog"
+      ],
+      "aliases": [
+        "Villa Sarchi"
+      ],
+      "specs": {
+        "Bean Screen Size": "Below Average",
+        "Genetic Lineage": "Bourbon-Typica group (Bourbon related); A natural mutation of Bourbon",
+        "Leaf Rust Resistance": "Low resistance/susceptible",
+        "Optimal Altitude (MASL)": "High (>1600m at 0-5° lat; >1300m at 5-15°)",
+        "Species": "Coffea arabica",
+        "Stature": "Dwarf/Compact"
+      },
+      "prompts": [
+        "classic-varietal-brewer",
+        "varietal"
+      ],
+      "citations": [
+        {
+          "ref_num": 1,
+          "source_title": "World Coffee Research, Coffee Varieties Catalog: Villa Sarchi",
+          "deep_url": "https://varieties.worldcoffeeresearch.org/varieties/villa-sarchi#:~:text=Well-adpated%20to%20highest%20altitude%20conditions%20and%20tolerant%20of",
+          "locator": "Morphology, Agronomy & Summary",
+          "verbatim_quote": "Well-adpated to highest altitude conditions and tolerant of strong winds."
+        },
+        {
+          "ref_num": 2,
+          "source_title": "World Coffee Research, Coffee Varieties Catalog: Villa Sarchi (Background)",
+          "deep_url": "https://varieties.worldcoffeeresearch.org/varieties/villa-sarchi#:~:text=Like%20Caturra%20and%20Pacas%2C%20Villa%20Sarchi%20also%20called",
+          "locator": "Background & Agronomic Notes",
+          "verbatim_quote": "Like Caturra and Pacas, Villa Sarchi (also called La Luisa or Villalobos Bourbon) is a natural mutation of a Bourbon population with a single-gene mutation that causes the plant to grow smaller (called “Dwarf/Compactism’)."
         }
       ]
     },

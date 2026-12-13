@@ -1,16 +1,19 @@
-Bred in 1958 by the Instituto Salvadoreño de Investigaciones del Café (ISIC) through crossing high-yielding dwarf Pacas (a single-gene [Bourbon](/varietals/bourbon/) mutation) with giant [Maragogipe](/varietals/maragogipe/), **Pacamara** pairs manageable tree height with giant screen `19` to `20` seeds.[^1] Ongoing genetic segregation in F3 and F4 progeny orchards across El Salvador's Chalatenango and Nicaragua's Nueva Segovia (`1,400` to `1,800 masl`) occasionally produces moderate bean size variance within a single harvest.[^2]
+**Pacamara** is a cultivated [Arabica](/varietals/arabica/) (*Coffea arabica*) variety cataloged by World Coffee Research: capable of producing exceptional cup quality. Very high susceptibility to coffee leaf rust. Variety not uniform; plants are not stable from one generation to the next.[^1]
 
-## Porous Endosperm Structure and Pyrazine Dualism
+## Origin & Context
 
-Compared against tightly packed highland [Caturra](/varietals/caturra/) seeds, Pacamara greens carry lower bulk density (`~0.64` to `0.68 g/mL`), irregular center-cut clefts, high lipid pockets, and higher methoxypyrazine aroma precursors.[^3] Aggressive drum heat blisters seed outer ribs ("tipping") while leaving porous inner cells tasting grassy or peanut-raw; conversely, steady `14%` to `16%` development past crack reveals ripe [Stone Fruit (Peach & Apricot)](/notes/stone-fruit/), sweet mango, pink peppercorn, and creamy marzipan body. Controlled [Honey Process](/processing/honey-process/) beds deepen tropical nectar viscosity, whereas [Washed](/processing/washed/) lots accentuate spiced red berry clarity.
+Originated from a cross between [Pacas](/varietals/pacas/) and [Maragogipe](/varietals/maragogipe/). An incomplete pedigree selection was conducted by the Salvadoran Institute of Coffee Research (ISIC). Grown primarily in El Salvador, where it is frequently dominates Cup of Excellence competitions for high cup quality.A similar variety, Maracaturra, likely originated from a natural cross between [Caturra](/varietals/caturra/) x Maragogipe in Nicaragua. Initial selections were made by the Nicaraguan Institute of Agricultural Technology (INTA) in 1976, which were never completed following the Sandinista revolution. Further selections were made by private producers in Central America, but the variety has never been stabilized.[^2] World Coffee Research classifies its genetic group as `Bourbon-Typica group (Typica and Bourbon related)`, with documented lineage `Pacas x Maragogipe` and recorded breeder `Instituto Salvadoreño de Investigaciones del Café (ISIC)`.[^1]
 
-## Fine-Burr Calibration and Temperature Compensation
+## Mechanism & Composition
 
-Because oversized soft Pacamara particles yield fewer migration fines at typical filter burr gaps, gravitational drawdowns drain quickly unless compensated. Dose `16 g : 256 g` (`1:16`) at `93` to `95 °C` inside a [V60](/brewing/v60/) or flat-bed [Kalita Wave](/brewing/kalita-wave/), tightening grind (`~550 µm`) if herbaceous bell-pepper notes obscure mango sweetness.[^4]
+According to World Coffee Research morphological descriptors, Pacamara exhibits `Dwarf/Compact` tree stature, `Green or Bronze` new leaf tip coloration, `Very Large` bean size, and `Low` yield potential.[^1] Agronomic benchmarks recorded in the catalog list first fruit production in `Year 3`, `Medium` nutrition demand, `Average` fruit ripening timing, `Average` cherry-to-green-bean outturn, and a recommended planting density of `5000-6000 plants/ha (using single-stem pruning)`.[^1]
 
-> **Roaster's Margin Note:** Pass mixed-grade green Pacamara over `17` and `19` sieves when farm sorting appears erratic; roasting wide screen splits together forces smaller screen-17 seeds dark while screen-20 halves stay under-developed.
+## Sensory & Practical Parameters
 
-[^1]: ISIC El Salvador (1985), *Características Agronómicas y Tecnológicas de la Variedad Pacamara*.
-[^2]: World Coffee Research (2023), *Arabica Coffee Varieties Catalog: Pacamara Breeding History and Genetic Stability*.
-[^3]: Flament, I. (2002), *Coffee Flavor Chemistry*, Alkylpyrazines and Methoxypyrazines in *Coffea* Endosperm.
-[^4]: Cup of Excellence El Salvador (2018–2024), Jury Cupping Logs and Screen-Size Correlation Sheets.
+World Coffee Research rates Pacamara's quality potential at high altitude as `Exceptional`, with optimal cultivation altitude classified as `High (>1600m at 0-5° lat; >1300m at 5-15°)`.[^1] Specific cupping flavor descriptors, green moisture percentages, sieve screen numbers, roast curves, and brewing recipes are not documented in the WCR botanical catalog record for Pacamara.[^1]
+
+## Limitations & Edge Cases
+
+Disease and pest ratings published by World Coffee Research list coffee leaf rust (*Hemileia vastatrix*) reaction as `Low resistance/susceptible`, nematode (*Meloidogyne* spp. / *Pratylenchus* spp.) status as `Susceptible`, and Coffee Berry Disease (*Colletotrichum kahawae*) reaction as `Susceptible`.[^1] Highly susceptible to the Ojo de Gallo disease. Pacamara is not homogeneous; plants are not stable from one generation to the next. Yield and rust resistance for this variety were globally evaluated at 23 sites in 15 countries as part of WCR’s International Multilocation Variety Trial. A variety's local performance may vary based on which races of rust are present in the environment.[^2]
+
+> **Roaster's Margin Note:** WCR records Pacamara bean size as `Very Large`, high-altitude quality potential as `Exceptional`, and optimal altitude as `High`; evaluate physical green density and screen distribution prior to profiling because roast and brew parameters are not specified by WCR.

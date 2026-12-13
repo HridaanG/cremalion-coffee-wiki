@@ -1,0 +1,19 @@
+**Mundo Novo** is a cultivated [Arabica](/varietals/arabica/) (*Coffea arabica*) variety cataloged by World Coffee Research: a vigorous and productive plant with good quality cup but susceptible to major diseases. Grown widely in South America, but rarely in Central America and the Caribbean.[^1]
+
+## Origin & Context
+
+Mundo Novo is the result of a natural cross between the [Bourbon](/varietals/bourbon/) and [Typica](/varietals/typica/) varieties found in Mineiros do Tiete, Sao Paulo, Brazil. Seeds of the original coffee plants were planted in the municipality of Novo Mundo, today called Urupês, where selection gave rise to the variety Mundo Novo. The variety was discovered in 1943. The first selections of Mundo Novo in Brazil were completed between 1943 and 1952. The variety has been distributed to farmers in Brazil since 1952. New selections were released by the IAC in Brazil beginning in 1977. The variety has commercial importance in Brazil and other South American countries, including Peru, but is little used in Central America. It first arrived in Costa Rica in 1952, though it was not widely adopted because farmers disliked its very tall statute. There were several introductions to Guatemala in 1963-64. It was introduced to Honduras from CATIE in 1974. In Africa, it is also found in Malawi. The plant is characterized by its very tall stature. It is vigorous and productive for a traditional American type variety, but is late maturing. Its leaf tips can be green or bronze.A cross between Mundo Novo and Dwarf/Compact [Caturra](/varietals/caturra/) gave rise to Dwarf/Compact [Catuai](/varietals/catuai/).[^2] World Coffee Research classifies its genetic group as `Bourbon-Typica group (Typica and Bourbon related)`, with documented lineage `Typica x Bourbon` and recorded breeder `Instituto Agronómico de Campinas (IAC), Brasil`.[^1]
+
+## Mechanism & Composition
+
+According to World Coffee Research morphological descriptors, Mundo Novo exhibits `Tall` tree stature, `Green or Bronze` new leaf tip coloration, `Average` bean size, and `Medium` yield potential.[^1] Agronomic benchmarks recorded in the catalog list first fruit production in `Year 3`, `High` nutrition demand, `Average` fruit ripening timing, `Average` cherry-to-green-bean outturn, and a recommended planting density of `3000-4000 plants/ha (using single-stem pruning)`.[^1]
+
+## Sensory & Practical Parameters
+
+World Coffee Research rates Mundo Novo's quality potential at high altitude as `Good`, with optimal cultivation altitude classified as `High (>1600m at 0-5° lat; >1300m at 5-15°)`.[^1] Specific cupping flavor descriptors, green moisture percentages, sieve screen numbers, roast curves, and brewing recipes are not documented in the WCR botanical catalog record for Mundo Novo.[^1]
+
+## Limitations & Edge Cases
+
+Disease and pest ratings published by World Coffee Research list coffee leaf rust (*Hemileia vastatrix*) reaction as `Low resistance/susceptible`, nematode (*Meloidogyne* spp. / *Pratylenchus* spp.) status as `Susceptible`, and Coffee Berry Disease (*Colletotrichum kahawae*) reaction as `Susceptible`.[^1] Yield and rust resistance for this variety were globally evaluated at 23 sites in 15 countries as part of WCR’s International Multilocation Variety Trial. A variety's local performance may vary based on which races of rust are present in the environment. Very high vegetative vigor, excellent response to pruning, and suitable for mechanical harvesting. In Peru, the recommended elevation is >1500m.[^2]
+
+> **Roaster's Margin Note:** WCR records Mundo Novo bean size as `Average`, high-altitude quality potential as `Good`, and optimal altitude as `High`; evaluate physical green density and screen distribution prior to profiling because roast and brew parameters are not specified by WCR.

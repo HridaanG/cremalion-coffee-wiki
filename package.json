@@ -23,6 +23,7 @@
     "@astrojs/check": "^0.9.12",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
+    "cheerio": "^1.2.0",
     "typescript": "^6.0.3",
     "yaml": "^2.9.1"
   }

@@ -42,6 +42,7 @@ const showSpecCard =
 		{description && <p class="entry-editorial-head__deck">{description}</p>}
 		{showSpecCard && (
 			<WikiSpecCard
+				slug={normalizedId}
 				title={title}
 				category={category}
 				catalogCode={catalogCode}
